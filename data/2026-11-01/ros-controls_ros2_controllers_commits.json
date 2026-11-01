@@ -1,0 +1,20 @@
+[
+ {
+  "sha": "5f7878d8",
+  "author_date": "2026-11-01T04:35:26Z",
+  "committer_date": "2026-11-01T04:35:26Z",
+  "title": "Bump version of pre-commit hooks (#2723)",
+  "full": "Bump version of pre-commit hooks (#2723)",
+  "author": "github-actions[bot]",
+  "url": "https://github.com/ros-controls/ros2_controllers/commit/5f7878d8e9ea20cf04a6c04d83e1de45dc9c3a0b"
+ },
+ {
+  "sha": "31340686",
+  "author_date": "2026-10-30T18:22:46Z",
+  "committer_date": "2026-10-30T18:22:46Z",
+  "title": "test(joint_trajectory_controller): fix feedback index boundary (#2689)",
+  "full": "test(joint_trajectory_controller): fix feedback index boundary (#2689)",
+  "author": "anwei",
+  "url": "https://github.com/ros-controls/ros2_controllers/commit/31340686167611bd1ede1962bc05bcbe73ee541e"
+ }
+]

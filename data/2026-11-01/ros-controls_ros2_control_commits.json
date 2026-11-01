@@ -1,0 +1,38 @@
+[
+ {
+  "sha": "6e839c05",
+  "author_date": "2026-11-01T13:01:07Z",
+  "committer_date": "2026-11-01T13:01:07Z",
+  "title": "Fix hang and client leak in rqt_controller_manager parameter calls (#3722)",
+  "full": "Fix hang and client leak in rqt_controller_manager parameter calls (#3722)\n\n* Fix hang and client leak in rqt_controller_manager parameter calls\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* Document the timeouts\n\n---------\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+  "author": "Christoph Fröhlich",
+  "url": "https://github.com/ros-controls/ros2_control/commit/6e839c055d81e640c48d74dcae331745e61026d9"
+ },
+ {
+  "sha": "ab5b8928",
+  "author_date": "2026-11-01T09:24:03Z",
+  "committer_date": "2026-11-01T09:24:03Z",
+  "title": "Fix data race on is_command_limited_ between limiter and introspection sampler (#3720)",
+  "full": "Fix data race on is_command_limited_ between limiter and introspection sampler (#3720)",
+  "author": "Sai Kishor Kothakota",
+  "url": "https://github.com/ros-controls/ros2_control/commit/ab5b8928c88272ade44614aec209797750ae69e9"
+ },
+ {
+  "sha": "a2247ca5",
+  "author_date": "2026-11-01T08:44:11Z",
+  "committer_date": "2026-11-01T08:44:11Z",
+  "title": "fix(spawner): Allow empty arguments and add regression tests (#3710)",
+  "full": "fix(spawner): Allow empty arguments and add regression tests (#3710)",
+  "author": "Christoph Fröhlich",
+  "url": "https://github.com/ros-controls/ros2_control/commit/a2247ca5a54b57bd39ecc74492e0f08a83d97dc3"
+ },
+ {
+  "sha": "5c0b7daa",
+  "author_date": "2026-11-01T04:35:10Z",
+  "committer_date": "2026-11-01T04:35:10Z",
+  "title": "Bump version of pre-commit hooks (#3726)",
+  "full": "Bump version of pre-commit hooks (#3726)",
+  "author": "github-actions[bot]",
+  "url": "https://github.com/ros-controls/ros2_control/commit/5c0b7daaed59be0b7a76be5529150b809e6f06bd"
+ }
+]

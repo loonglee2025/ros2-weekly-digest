@@ -1,0 +1,119 @@
+[
+ {
+  "sha": "dad15e23",
+  "author_date": "2026-10-30T02:07:00Z",
+  "committer_date": "2026-10-30T02:07:00Z",
+  "title": "Make sure to pass physics SDF to gz-physics (#4091)",
+  "full": "Make sure to pass physics SDF to gz-physics (#4091)\n\nSigned-off-by: Luca Della Vedova <lucadv@intrinsic.ai>",
+  "author": "Luca Della Vedova",
+  "url": "https://github.com/gazebosim/gz-sim/commit/dad15e230aecc0c685b8a56db8a593f65e213c7c"
+ },
+ {
+  "sha": "a6906abd",
+  "author_date": "2026-10-29T10:13:13Z",
+  "committer_date": "2026-10-29T10:13:13Z",
+  "title": "Add namespace support to SwerveDrive (#4140)",
+  "full": "Add namespace support to SwerveDrive (#4140)\n\n* Add namespace support to SwerveDrive\n\nResolve command, odometry, and TF topics using model namespaces.\nPreserve absolute topics and existing behavior without a namespace.\nAdd documentation, a resolved-topic accessor, and unit tests.\n\nFixes #4103\nSigned-off-by: Navid Mahdian <mahdian.navid@gmail.com>\nAssisted-by: OpenAI Codex (GPT-6.1 Sol)",
+  "author": "noyzzz",
+  "url": "https://github.com/gazebosim/gz-sim/commit/a6906abd8f59530b3eb16e48a3e6031456825de8"
+ },
+ {
+  "sha": "3fa9b4d6",
+  "author_date": "2026-10-29T09:40:46Z",
+  "committer_date": "2026-10-29T09:40:46Z",
+  "title": "OdometryPublisher: set the previous pose on the first update (#4146)",
+  "full": "OdometryPublisher: set the previous pose on the first update (#4146)\n\nThe first call of UpdateOdometry only records the start time. The previous\npose (lastUpdatePose) stays at its default, the identity at the origin. The\nnext update computes the velocity from the distance to that pose, so a model\nthat does not start at the origin publishes a first twist of the order of\n(distance / time step), and a yaw other than zero gives a matching angular\nvelocity. The rolling mean then carries the error over the next samples.\n\nRecord the pose of the model, with the offsets applied, on the first update.\n\nAdd a test with models at rest away from the origin (2D, 3D, with an offset\nand with global and local offsets) that checks the twist of the published\nmessages is zero.\n\nAssisted-by: Claude Opus 5.5\n\nSigned-off-by: Davide Faconti <dfaconti@anybotics.com>\nCo-authored-by: Davide Faconti <dfaconti@anybotics.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+  "author": "Davide Faconti",
+  "url": "https://github.com/gazebosim/gz-sim/commit/3fa9b4d6cf3c52d5c9e7f4a2b06fb2e8bdc69234"
+ },
+ {
+  "sha": "8a6217f1",
+  "author_date": "2026-10-27T21:32:53Z",
+  "committer_date": "2026-10-27T21:32:53Z",
+  "title": "Add namespace support to KineticEnergyMonitor (#4127)",
+  "full": "Add namespace support to KineticEnergyMonitor (#4127)\n\nResolve the kinetic energy topic with scopedNamespace and\nresolvedTopicName. A model namespace becomes the topic prefix, relative\ncustom topics are placed under it and absolute topics are left unchanged.\nModels without a namespace keep their existing topic.\n\nFixes #4108\n\nSigned-off-by: Amit Gangwar <amit0101ag@gmail.com>",
+  "author": "Amit Gangwar",
+  "url": "https://github.com/gazebosim/gz-sim/commit/8a6217f19276b482c4f8b22ead9fed05a223a4b3"
+ },
+ {
+  "sha": "3c9c865c",
+  "author_date": "2026-10-27T06:42:12Z",
+  "committer_date": "2026-10-27T06:42:12Z",
+  "title": "Add namespace support to PerformerDetector (#4126)",
+  "full": "Add namespace support to PerformerDetector (#4126)\n\n* Add namespace support to PerformerDetector\n\nResolve the detector status topic using the model namespace. Relative\nnames are prefixed with the namespace and absolute names are left\nunchanged. The default becomes <namespace>/performer_detector/status\nwhen a namespace is set, and stays\n/model/<model_name>/performer_detector/status otherwise.\n\nAdd unit tests for absolute, relative and default names, with and\nwithout a namespace. Exclude the test from the Bazel system library and\nadd a Bazel test target.\n\nFixes #4109\n\nSigned-off-by: Amit Gangwar <amit0101ag@gmail.com>\n\n* Address PerformerDetector review comments\n\nRemove the redundant test dependency and the explicit main() since gz_build_tests already links gtest_main.\n\nSigned-off-by: Amit Gangwar <amit0101ag@gmail.com>\n\n---------\n\nSigned-off-by: Amit Gangwar <amit0101ag@gmail.com>",
+  "author": "Amit Gangwar",
+  "url": "https://github.com/gazebosim/gz-sim/commit/3c9c865c8fc6ebd183a093a53fcacf04b559e719"
+ },
+ {
+  "sha": "a4f9d825",
+  "author_date": "2026-10-27T01:06:41Z",
+  "committer_date": "2026-10-27T01:06:41Z",
+  "title": "Add namespace support to PosePublisher (#4121)",
+  "full": "Add namespace support to PosePublisher (#4121)\n\nAssisted-by: Claude:claude-opus-5-5\nSigned-off-by: Amit Gangwar <amit0101ag@gmail.com>",
+  "author": "Amit Gangwar",
+  "url": "https://github.com/gazebosim/gz-sim/commit/a4f9d825ba2a874d87680a32604c6a6871b4cce8"
+ },
+ {
+  "sha": "3a2c0ec5",
+  "author_date": "2026-10-26T19:46:27Z",
+  "committer_date": "2026-10-26T19:46:27Z",
+  "title": "Extend Physics system's kinematic mode to support disabling / enabling contacts (#4101)",
+  "full": "Extend Physics system's kinematic mode to support disabling / enabling contacts (#4101)\n\nAssisted by: Gemini\nSigned-off-by: Cherie Hu <cheriehu@intrinsic.ai>\nSigned-off-by: Ian Chen <iche@intrinsic.ai>\nSigned-off-by: Carlos Agüero <caguero@honurobotics.com>",
+  "author": "Ian Chen",
+  "url": "https://github.com/gazebosim/gz-sim/commit/3a2c0ec55404603bf32e3488a9a202ef34a2a700"
+ },
+ {
+  "sha": "4f4b9c3c",
+  "author_date": "2026-10-26T15:51:07Z",
+  "committer_date": "2026-10-26T15:51:07Z",
+  "title": "Set all links to kinematic with physics plugin flag (#4077)",
+  "full": "Set all links to kinematic with physics plugin flag (#4077)\n\nAssisted by: Gemini\nSigned-off-by: Cherie Hu <cheriehu@intrinsic.ai>",
+  "author": "cheriehu",
+  "url": "https://github.com/gazebosim/gz-sim/commit/4f4b9c3cd724daf535f3bbabd98dda0e10de902b"
+ },
+ {
+  "sha": "f5da96b2",
+  "author_date": "2026-10-26T15:21:15Z",
+  "committer_date": "2026-10-26T15:21:15Z",
+  "title": "Add namespace support to FreeSpaceExplorer (#4125)",
+  "full": "Add namespace support to FreeSpaceExplorer (#4125)\n\nResolve the lidar, image and start topics using the model namespace.\nRelative names are prefixed with the namespace and absolute names are\nleft unchanged. Default names become <namespace>/scan,\n<namespace>/scan_image and <namespace>/start when a namespace is set,\nand stay scan, scan_image and start otherwise.\n\nAdd unit tests for absolute, relative and default names, with and\nwithout a namespace. Exclude the test from the Bazel system library and\nadd a Bazel test target.\n\nFixes #4111\n\nSigned-off-by: Amit Gangwar <amit0101ag@gmail.com>",
+  "author": "Amit Gangwar",
+  "url": "https://github.com/gazebosim/gz-sim/commit/f5da96b2b11a9c6de32198f9e9cca5b5b5776458"
+ },
+ {
+  "sha": "a624366a",
+  "author_date": "2026-10-26T14:51:55Z",
+  "committer_date": "2026-10-26T14:51:55Z",
+  "title": "Add namespace support to DetachableJoint (#4123)",
+  "full": "Add namespace support to DetachableJoint (#4123)\n\nResolve the detach, attach and output topics with scopedNamespace and\nresolvedTopicName. A model namespace becomes the topic prefix, relative\ncustom topics are placed under it and absolute topics are left unchanged.\nModels without a namespace keep their existing topics.\n\nFixes #4114\n\nSigned-off-by: Amit Gangwar <amit0101ag@gmail.com>\nCo-authored-by: Alejandro Hernández Cordero <ahcorde@gmail.com>",
+  "author": "Amit Gangwar",
+  "url": "https://github.com/gazebosim/gz-sim/commit/a624366a47973a1fe4837680f181a9fd2c961ea8"
+ },
+ {
+  "sha": "a16d60aa",
+  "author_date": "2026-10-26T09:24:35Z",
+  "committer_date": "2026-10-26T09:24:35Z",
+  "title": "Document custom render engine plugin path (#4129)",
+  "full": "Document custom render engine plugin path (#4129)\n\nExplain that Gazebo Sim searches GZ_SIM_RENDER_ENGINE_PATH for custom render engine plugins.\n\nAI-assisted-by: OpenAI Codex (GPT-5.6 Sol)\n\nSigned-off-by: Himanshu Singh <105373622+Himanshu-singh04@users.noreply.github.com>",
+  "author": "Himanshu Singh",
+  "url": "https://github.com/gazebosim/gz-sim/commit/a16d60aa2046f0c488d4936d5a2e0d082f988189"
+ },
+ {
+  "sha": "ee30f1b6",
+  "author_date": "2026-10-26T09:24:08Z",
+  "committer_date": "2026-10-26T09:24:08Z",
+  "title": "Breadcrumbs: Support model namespaces (#4128)",
+  "full": "Breadcrumbs: Support model namespaces (#4128)\n\nResolve default and relative deploy topics against the model namespace while preserving absolute custom topics and legacy behavior. Add CMake and Bazel unit coverage for deploy and remaining topic names.\n\nAI-assisted-by: OpenAI Codex (GPT-5.6 Sol)\nSigned-off-by: Himanshu Singh <105373622+Himanshu-singh04@users.noreply.github.com>",
+  "author": "Himanshu Singh",
+  "url": "https://github.com/gazebosim/gz-sim/commit/ee30f1b6d6a68fc057c7fb236ac0d3368eddc7c2"
+ },
+ {
+  "sha": "7ce0ab0b",
+  "author_date": "2026-10-26T02:24:05Z",
+  "committer_date": "2026-10-26T02:24:05Z",
+  "title": "Cleanup for ComponentInspectorEditor/ModelEditor (#4083)",
+  "full": "Cleanup for ComponentInspectorEditor/ModelEditor (#4083)\n\nSigned-off-by: Maksim Derbasov <ntfs.hard@gmail.com>\nCo-authored-by: Luca Della Vedova <lucadv@intrinsic.ai>",
+  "author": "Maksim Derbasov",
+  "url": "https://github.com/gazebosim/gz-sim/commit/7ce0ab0b411b54bbd822d316a86c2c311086f176"
+ }
+]

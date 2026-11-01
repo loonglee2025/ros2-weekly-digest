@@ -1,0 +1,11 @@
+[
+ {
+  "sha": "ea3f8b83",
+  "author_date": "2026-10-27T19:06:48Z",
+  "committer_date": "2026-10-27T19:06:48Z",
+  "title": "Disable 24.04 CI on Rotary (#1156)",
+  "full": "Disable 24.04 CI on Rotary (#1156)\n\nSigned-off-by: Steve Peters <scpeters@intrinsic.ai>",
+  "author": "Steve Peters",
+  "url": "https://github.com/gazebosim/gz-physics/commit/ea3f8b83551e96c523c06fa40dc418cd142c3284"
+ }
+]

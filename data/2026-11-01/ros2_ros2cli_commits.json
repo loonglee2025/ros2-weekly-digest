@@ -1,0 +1,20 @@
+[
+ {
+  "sha": "21537acb",
+  "author_date": "2026-10-30T15:36:18Z",
+  "committer_date": "2026-10-30T15:36:18Z",
+  "title": "Fix typo in subscriber timeout message (#1347)",
+  "full": "Fix typo in subscriber timeout message (#1347)\n\nSigned-off-by: Viviyan Prince P <266143263+viviyan-prince@users.noreply.github.com>\nSigned-off-by: Alejandro Hernández Cordero <ahcorde@gmail.com>\nCo-authored-by: Alejandro Hernández Cordero <ahcorde@gmail.com>\nCo-authored-by: Miguel Company <miguelcompany@eprosima.com>",
+  "author": "VIVIYAN PRINCE P",
+  "url": "https://github.com/ros2/ros2cli/commit/21537acb6a2e16f5e568206381e4d45c7ea314fd"
+ },
+ {
+  "sha": "c538c9f1",
+  "author_date": "2026-10-26T12:12:33Z",
+  "committer_date": "2026-10-26T12:12:33Z",
+  "title": "Add color output utilities and tests (#1248)",
+  "full": "Add color output utilities and tests (#1248)\n\n- Add cross-platform ANSI color helpers via colorama.\n- Support --color flag to enable color for a single invocation.\n- Support ROS2CLI_COLOR_OUTPUT env var to enable color persistently.\n- Apply color to ros2node info output as a reference integration.\n\nSigned-off-by: Peng Wang <penwang@qti.qualcomm.com>",
+  "author": "Peng Wang",
+  "url": "https://github.com/ros2/ros2cli/commit/c538c9f1d2a3cd93ced50fa6b27f941525f848d0"
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "sha": "7430d0bc",
+  "author_date": "2026-10-29T14:23:39Z",
+  "committer_date": "2026-10-29T14:23:39Z",
+  "title": "Rebind EndpointInfoStorage strings on copy and move (#1091)",
+  "full": "Rebind EndpointInfoStorage strings on copy and move (#1091)\n\nThe default copy and move operations left info pointing into the\nsource's strings.\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+  "author": "Maurice Alexander Purnawan",
+  "url": "https://github.com/ros2/rmw_zenoh/commit/7430d0bc5ba43df31208366823a570989fb14415"
+ },
+ {
+  "sha": "75c44f38",
+  "author_date": "2026-10-29T14:19:55Z",
+  "committer_date": "2026-10-29T14:19:55Z",
+  "title": "Ignore repeated graph puts of the same entity (#1087)",
+  "full": "Ignore repeated graph puts of the same entity (#1087)\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+  "author": "Maurice Alexander Purnawan",
+  "url": "https://github.com/ros2/rmw_zenoh/commit/75c44f38f098b6c1fe286cc6255abe54661ea792"
+ },
+ {
+  "sha": "f31ac09c",
+  "author_date": "2026-10-29T08:25:22Z",
+  "committer_date": "2026-10-29T08:25:22Z",
+  "title": "fix: release lock before calling into DataCallbackManager (#1061)",
+  "full": "fix: release lock before calling into DataCallbackManager (#1061)\n\n* fix: release lock before calling into DataCallbackManager\n\nSubscriptionData, ClientData, and ServiceData each held their own\nmutex_ across the call into data_callback_mgr_ -- both when new\ndata arrives (trigger_callback()) and when a user registers a new\ncallback (set_callback(), which can fire retroactively for\nalready-queued data). data_callback_mgr_'s own callback can run\narbitrary user code, including code that re-enters this class, and\nset_callback() doesn't need mutex_ at all: data_callback_mgr_ has\nits own internal locking and no other state guarded by mutex_ is\ntouched there.\n\nIf that user code ever runs on a thread also contended for mutex_\n(for example a language binding whose callback runs while holding\nits own interpreter lock, and a concurrent thread wants both that\nlock and mutex_), this is a genuine self-deadlock/AB-BA hazard.\n\nNarrows mutex_'s scope in all three entities to just the queue\nmutation, releasing it before trigger_callback()/set_callback() run.\n\n* fix: avoid re-indenting function bodies for the lock-scope fix\n\nUse unique_lock + explicit unlock() before trigger_callback() instead\nof wrapping the queue-mutation code in a new nested block. Keeps the\ndiff limited to the actual lock-scope change instead of reindenting\nevery line of add_new_reply/add_new_query/add_new_message.\n\n* fix: keep wait set notify under entity mutex\n\nReleasing mutex_ before the wait-set notify let detach_condition_and_queue_is_empty() clear wait_set_data_ and the caller destroy the wait set while add_new_*() was still using it: an unlocked read racing a locked write, and a null or freed dereference on the second read of wait_set_data_.\n\nNotify the wait set under mutex_, then release it and call into the user callback. mutex_ then condition_mutex is the only lock order, since rmw_wait() never takes mutex_ while holding condition_mutex.\n\n* docs: state lock invariants at the members\n\nReplace the comments that narrated the lock-scope change with the properties they protect, stated once at the member declarations: the lock order, that wait_set_data_ is guarded by mutex_ while it is notified, and that data_callback_mgr_ must not be called with mutex_ held. The call sites keep one line each. No code change.",
+  "author": "Yuyuan Yuan",
+  "url": "https://github.com/ros2/rmw_zenoh/commit/f31ac09c2031e4d4a699a692cd3ecf475089e9db"
+ },
+ {
+  "sha": "dcadccc8",
+  "author_date": "2026-10-26T19:35:00Z",
+  "committer_date": "2026-10-26T19:35:00Z",
+  "title": "Handle publish errors on the buffer-aware path like the base path (#1089)",
+  "full": "Handle publish errors on the buffer-aware path like the base path (#1089)\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+  "author": "Maurice Alexander Purnawan",
+  "url": "https://github.com/ros2/rmw_zenoh/commit/dcadccc895b7db99f9aef658823912486d07f8fc"
+ }
+]

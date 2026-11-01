@@ -1,0 +1,128 @@
+[
+ {
+  "sha": "191ddd42",
+  "author_date": "2026-11-01T01:50:01Z",
+  "committer_date": "2026-11-01T01:50:01Z",
+  "title": "3di | Related packages (#7240)",
+  "full": "3di | Related packages (#7240)\n\n* Add related packages solution\n\n* Update to align with most recent requirements\n\n* Update related scope metadata values\n\n* Add readme\n\n* Align related packages meta key matching with docs conventions\n\n* Move cache source rationale out of code into the extension docs\n\n* Prefix package.xml exports with ros2_documentation\n\nAddress Shane's feedback on ros2/rclcpp#3309 to have the names in export prefixed.",
+  "author": "Kacper Bojakowski",
+  "url": "https://github.com/ros2/ros2_documentation/commit/191ddd42100db66c379772f309c95f7166aad96f"
+ },
+ {
+  "sha": "2d4fb5ac",
+  "author_date": "2026-10-30T21:14:58Z",
+  "committer_date": "2026-10-30T21:14:58Z",
+  "title": "docs: add subordinate nodes concept section and C++ tutorial (#5457) (#7297)",
+  "full": "docs: add subordinate nodes concept section and C++ tutorial (#5457) (#7297)\n\nCo-authored-by: Katherine Scott <katherineAScott@gmail.com>",
+  "author": "Paneendra Kumar",
+  "url": "https://github.com/ros2/ros2_documentation/commit/2d4fb5ac503836be029771a7fc08357e7343a0f2"
+ },
+ {
+  "sha": "a7727b52",
+  "author_date": "2026-10-30T20:46:26Z",
+  "committer_date": "2026-10-30T20:46:26Z",
+  "title": "Update the VS Code and Docker container guide (#7313)",
+  "full": "Update the VS Code and Docker container guide (#7313)\n\n- Source ROS in ~/.bashrc. VS Code replaces the image entrypoint, so\n  ros_entrypoint.sh does not run and integrated terminals had no ROS.\n- Run rosdep update without sudo. With sudo the cache is written to\n  /root and rosdep commands run as the container user fail.\n- Run apt-get update before rosdep install.\n- Replace unmaintained extensions: twxs.cmake -> ms-vscode.cmake-tools,\n  donjayamanne.python-extension-pack -> ms-python.python,\n  ms-iot.vscode-ros -> ranch-hand-robotics.rde-pack.\n- Remove the duplicate DISPLAY in containerEnv (runArgs already sets it).\n- Remove consistency=cached, which has no effect on Linux.\n- Use the ENV key=value form (fixes the LegacyKeyValueFormat warning).\n\nSigned-off-by: muthanii <muthanalsaadi@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: Tomoya Fujita <fujita.tomoya@triorb.co.jp>",
+  "author": "Muthana Ali",
+  "url": "https://github.com/ros2/ros2_documentation/commit/a7727b5230ffc4b25b6f9af8052490f856ef7650"
+ },
+ {
+  "sha": "23388615",
+  "author_date": "2026-10-30T09:03:50Z",
+  "committer_date": "2026-10-30T09:03:50Z",
+  "title": "Revise RoboPlan entry and remove pyroboplan (#7370)",
+  "full": "Revise RoboPlan entry and remove pyroboplan (#7370)\n\nSigned-off-by: Sebastian Castro <4603398+sea-bass@users.noreply.github.com>",
+  "author": "Sebastian Castro",
+  "url": "https://github.com/ros2/ros2_documentation/commit/23388615713450ca5d113222c8a15b548d32a285"
+ },
+ {
+  "sha": "6cb321a9",
+  "author_date": "2026-10-30T08:55:02Z",
+  "committer_date": "2026-10-30T08:55:02Z",
+  "title": "Nadav Elkabets (#7372)",
+  "full": "Nadav Elkabets (#7372)\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+  "author": "Alejandro Hernández Cordero",
+  "url": "https://github.com/ros2/ros2_documentation/commit/6cb321a972898edf223606f113e3bafe56053996"
+ },
+ {
+  "sha": "3cbc8bae",
+  "author_date": "2026-10-29T23:41:27Z",
+  "committer_date": "2026-10-29T23:41:27Z",
+  "title": "Rename Enhance PR review title to Article metadata (#7337)",
+  "full": "Rename Enhance PR review title to Article metadata (#7337)\n\nThe bot comment was titled \"Documentation enhancements\", which sounds optional. Rename it to \"Article metadata\" and reword the summary so that authors can see when articles are missing metadata or using values outside the allowed vocabulary.\n\nCo-authored-by: Tomoya Fujita <fujita.tomoya@triorb.co.jp>",
+  "author": "Kacper Bojakowski",
+  "url": "https://github.com/ros2/ros2_documentation/commit/3cbc8bae79d9e399666f6d6cb1c880c97a947e90"
+ },
+ {
+  "sha": "71c0f4c3",
+  "author_date": "2026-10-28T16:50:35Z",
+  "committer_date": "2026-10-28T16:50:35Z",
+  "title": "Add link to Fedora status page on RHEL/RPM install page (#7338)",
+  "full": "Add link to Fedora status page on RHEL/RPM install page (#7338)\n\nFedora 44 for Rolling, Fedora 43 for Lyrical.\n\nBackport to Lyrical, making sure to change to Fedora 43.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+  "author": "Christophe Bedard",
+  "url": "https://github.com/ros2/ros2_documentation/commit/71c0f4c35f6cd004159c3cd8d9003d064afdf718"
+ },
+ {
+  "sha": "f74212c4",
+  "author_date": "2026-10-27T23:10:01Z",
+  "committer_date": "2026-10-27T23:10:01Z",
+  "title": "Added Leo Rossetti as a ROS 2 committer (#7360)",
+  "full": "Added Leo Rossetti as a ROS 2 committer (#7360)\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+  "author": "Alejandro Hernández Cordero",
+  "url": "https://github.com/ros2/ros2_documentation/commit/f74212c4cbe9b08d3ef3eb4003a47809cfe47dc0"
+ },
+ {
+  "sha": "f0435988",
+  "author_date": "2026-10-27T14:26:30Z",
+  "committer_date": "2026-10-27T14:26:30Z",
+  "title": "Add Acceleration Memory Transport WG to Governance page (#7335)",
+  "full": "Add Acceleration Memory Transport WG to Governance page (#7335)\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+  "author": "Alejandro Hernández Cordero",
+  "url": "https://github.com/ros2/ros2_documentation/commit/f0435988d97560ad2a3cc806df502612431ac075"
+ },
+ {
+  "sha": "89cd7f6c",
+  "author_date": "2026-10-26T21:45:15Z",
+  "committer_date": "2026-10-26T21:45:15Z",
+  "title": "Add rclgo to community-maintained client libraries (backport #6906) (#7349)",
+  "full": "Add rclgo to community-maintained client libraries (backport #6906) (#7349)\n\n(cherry picked from commit fef05bcc915b1dfad53c3509fbef3ea84d912bcd)\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\nCo-authored-by: Dave Patton <dp1140a@users.noreply.github.com>\nCo-authored-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+  "author": "mergify[bot]",
+  "url": "https://github.com/ros2/ros2_documentation/commit/89cd7f6c0c6bf8695fc9d377fd6fc042b6db9731"
+ },
+ {
+  "sha": "1a69a9f1",
+  "author_date": "2026-10-26T18:34:27Z",
+  "committer_date": "2026-10-26T18:34:27Z",
+  "title": "Add testing repo instructions tab for Fedora (#7339)",
+  "full": "Add testing repo instructions tab for Fedora (#7339)\n\nThe differences come down to the version of dnf used.\n\nBackport to Lyrical. Since Fedora 44 and 43 both use dnf5, these Fedora\ncommands should work as-is for Lyrical.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+  "author": "Christophe Bedard",
+  "url": "https://github.com/ros2/ros2_documentation/commit/1a69a9f1b69869d3cdf924a6581d57a97240fb8e"
+ },
+ {
+  "sha": "96249d44",
+  "author_date": "2026-10-26T18:27:38Z",
+  "committer_date": "2026-10-26T18:27:38Z",
+  "title": "update ROS 2 project lead (#7336)",
+  "full": "update ROS 2 project lead (#7336)\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+  "author": "Alejandro Hernández Cordero",
+  "url": "https://github.com/ros2/ros2_documentation/commit/96249d44f82073ae08420c0c53c5973fe44bc4d7"
+ },
+ {
+  "sha": "16b3f1f3",
+  "author_date": "2026-10-26T18:26:59Z",
+  "committer_date": "2026-10-26T18:26:59Z",
+  "title": "Include ROSCon 2026 videos (#7334)",
+  "full": "Include ROSCon 2026 videos (#7334)\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+  "author": "Alejandro Hernández Cordero",
+  "url": "https://github.com/ros2/ros2_documentation/commit/16b3f1f300213c36bb6154d16fd15fa721365bd8"
+ },
+ {
+  "sha": "9559af3d",
+  "author_date": "2026-10-26T09:25:43Z",
+  "committer_date": "2026-10-26T09:25:43Z",
+  "title": "Add Black Coffee Robotics to adopters list (#7329)",
+  "full": "Add Black Coffee Robotics to adopters list (#7329)\n\nAdded Black Coffee Robotics as an adopter with project details and description.\n\nSigned-off-by: Gaurav Gupta <ggupta9777@gmail.com>",
+  "author": "Gaurav Gupta",
+  "url": "https://github.com/ros2/ros2_documentation/commit/9559af3db220b511e1445cd5b758b3d7b295c759"
+ }
+]

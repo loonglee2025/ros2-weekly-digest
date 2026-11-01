@@ -1,0 +1,47 @@
+[
+ {
+  "sha": "0047afb9",
+  "author_date": "2026-10-29T08:28:07Z",
+  "committer_date": "2026-10-29T08:28:07Z",
+  "title": " Fix buffer discovery during participant initialization (#960)",
+  "full": " Fix buffer discovery during participant initialization (#960)\n\nSigned-off-by: ObeliskGate <unnamets@gmail.com>",
+  "author": "ObeliskGate",
+  "url": "https://github.com/ros2/rmw_fastrtps/commit/0047afb9f4f793090d1185fc0a8cdaebe67a79f5"
+ },
+ {
+  "sha": "d8eea6cd",
+  "author_date": "2026-10-29T08:25:52Z",
+  "committer_date": "2026-10-29T08:25:52Z",
+  "title": "Report correct new message counts for buffer-aware subscriptions (#951)",
+  "full": "Report correct new message counts for buffer-aware subscriptions (#951)\n\nFixes #950.\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+  "author": "Maurice Alexander Purnawan",
+  "url": "https://github.com/ros2/rmw_fastrtps/commit/d8eea6cd22e7844cda53599ed98a2c276a28ae0b"
+ },
+ {
+  "sha": "35ab0061",
+  "author_date": "2026-10-28T07:10:29Z",
+  "committer_date": "2026-10-28T07:10:29Z",
+  "title": "Return an error when a buffer-aware publish fails (#958)",
+  "full": "Return an error when a buffer-aware publish fails (#958)\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+  "author": "Maurice Alexander Purnawan",
+  "url": "https://github.com/ros2/rmw_fastrtps/commit/35ab0061904e3dc2c6c9226fedd8df35ca216be3"
+ },
+ {
+  "sha": "62b6dc7b",
+  "author_date": "2026-10-26T18:37:20Z",
+  "committer_date": "2026-10-26T18:37:20Z",
+  "title": "Check rmw_take_with_info arguments before the buffer-aware path (#955)",
+  "full": "Check rmw_take_with_info arguments before the buffer-aware path (#955)\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+  "author": "Maurice Alexander Purnawan",
+  "url": "https://github.com/ros2/rmw_fastrtps/commit/62b6dc7b5af03f50c6ee6970ba666e1e98a1b4c2"
+ },
+ {
+  "sha": "63a36e9d",
+  "author_date": "2026-10-26T08:50:36Z",
+  "committer_date": "2026-10-26T08:50:36Z",
+  "title": "Fix spurious QoS event wakeups in rmw_wait (#930)",
+  "full": "Fix spurious QoS event wakeups in rmw_wait (#930)\n\nSigned-off-by: Dennis Lanov <dennis.lanov@gmail.com>\nCo-authored-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+  "author": "Dennis Lanov",
+  "url": "https://github.com/ros2/rmw_fastrtps/commit/63a36e9d61e1da6158c9d3a21c37c86dc4587e14"
+ }
+]

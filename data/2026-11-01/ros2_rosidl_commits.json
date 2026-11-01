@@ -1,0 +1,29 @@
+[
+ {
+  "sha": "e4368a65",
+  "author_date": "2026-10-30T13:30:41Z",
+  "committer_date": "2026-10-30T13:30:41Z",
+  "title": "rosidl: add precompiled headers (PCH) for generated C/C++ interface targets (#988)",
+  "full": "rosidl: add precompiled headers (PCH) for generated C/C++ interface targets (#988)\n\n- Add target_precompile_headers to rosidl_typesupport_introspection_cpp\n- Add target_precompile_headers to rosidl_typesupport_introspection_c\n- Add target_precompile_headers to rosidl_generator_c\n\nSigned-off-by: William Woodall <wjwwood@google.com>",
+  "author": "William Woodall",
+  "url": "https://github.com/ros2/rosidl/commit/e4368a65c740782c983d7b802b9d629985f27f4e"
+ },
+ {
+  "sha": "dae40aa3",
+  "author_date": "2026-10-26T11:55:34Z",
+  "committer_date": "2026-10-26T11:55:34Z",
+  "title": "fix(rosidl_cmake): prevent typesupport lookup cache collisions (#1006)",
+  "full": "fix(rosidl_cmake): prevent typesupport lookup cache collisions (#1006)\n\nSigned-off-by: Esteve Fernandez <esteve.fernandez@bonsairobotics.ai>\nSigned-off-by: Esteve Fernandez <esteve@apache.org>",
+  "author": "Esteve Fernandez",
+  "url": "https://github.com/ros2/rosidl/commit/dae40aa358cf2b726abcb904079fc11b0548ffb3"
+ },
+ {
+  "sha": "ad835724",
+  "author_date": "2026-10-26T08:46:40Z",
+  "committer_date": "2026-10-26T08:46:40Z",
+  "title": "Use rosidl_find_package_idl() to find .idl file paths (#1013)",
+  "full": "Use rosidl_find_package_idl() to find .idl file paths (#1013)\n\n* Use rosidl_find_package_idl() to find .idl file paths\n\nThis was introduced as an abstracted and centralized function in\nhttps://github.com/ros2/rosidl/pull/754 to replace all the various\nreimplemented logic across the various rosidl packages.\n\nIn this case, we're looking for the path to the containing directory\nrather than any specific .idl file. This is managed by passing the\nspecial directory entry \".\" instead of a filename.\n\nSigned-off-by: Nathan Wiebe Neufeldt <nwiebeneufeldt@clearpath.ai>\n\n* Only search DATADIR in rosidl_find_package_idl when it is set\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_017ZQdyod4FChpaz7iDYs7P5\nSigned-off-by: Mike Purvis <mike.purvis@simberobotics.com>\n\n---------\n\nSigned-off-by: Nathan Wiebe Neufeldt <nwiebeneufeldt@clearpath.ai>\nSigned-off-by: Mike Purvis <mike.purvis@simberobotics.com>\nCo-authored-by: Mike Purvis <mike.purvis@simberobotics.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+  "author": "Nathan Wiebe Neufeldt",
+  "url": "https://github.com/ros2/rosidl/commit/ad8357247b28ba0a5d555fb08927d8f38d78b87a"
+ }
+]

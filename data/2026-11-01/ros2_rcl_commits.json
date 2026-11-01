@@ -1,0 +1,11 @@
+[
+ {
+  "sha": "1705594b",
+  "author_date": "2026-10-27T17:38:50Z",
+  "committer_date": "2026-10-27T17:38:50Z",
+  "title": "Make sure to wait for the rcl_action server. (#1354)",
+  "full": "Make sure to wait for the rcl_action server. (#1354)\n\nWe need to wait for it to be available before we start\nrunning the tests.  Do that with a ten-second loop over\nrcl_action_server_is_available, with a 10ms sleep between\niterations.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>",
+  "author": "Chris Lalancette",
+  "url": "https://github.com/ros2/rcl/commit/1705594ba63a4a83beec3848c079d4ff60ce1052"
+ }
+]

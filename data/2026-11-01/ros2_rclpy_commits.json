@@ -1,0 +1,29 @@
+[
+ {
+  "sha": "f69e0c2d",
+  "author_date": "2026-10-30T20:13:25Z",
+  "committer_date": "2026-10-30T20:13:25Z",
+  "title": "Fix Context._cleanup skipping every other tracked node on shutdown. (#1752)",
+  "full": "Fix Context._cleanup skipping every other tracked node on shutdown. (#1752)\n\nBaseNode.destroy_node() calls Context.untrack_node(), which deletes the\nnode from __node_weak_ref_list. Since _cleanup() iterated over that same\nlist, the deletion shifted the remaining elements and every second\ntracked node was skipped, leaving its rcl_node_t alive after shutdown.\n\nIterate over a snapshot of the list instead, and clear it afterwards.\n\nFixes https://github.com/ros2/rclpy/issues/1751\n\nSigned-off-by: Tomoya Fujita <fujita.tomoya@triorb.co.jp>\nCo-authored-by: Claude Fable 5.1 <noreply@anthropic.com>",
+  "author": "Tomoya Fujita",
+  "url": "https://github.com/ros2/rclpy/commit/f69e0c2df624deb540f4163177e0c345b0c78a9e"
+ },
+ {
+  "sha": "2f9adaeb",
+  "author_date": "2026-10-29T08:53:10Z",
+  "committer_date": "2026-10-29T08:53:10Z",
+  "title": "Notify AsyncNode on new events via socket (#1723)",
+  "full": "Notify AsyncNode on new events via socket (#1723)\n\nSigned-off-by: Nadav Elkabets <elnadav12@gmail.com>",
+  "author": "Nadav Elkabets",
+  "url": "https://github.com/ros2/rclpy/commit/2f9adaeb269de87c814b504aa1d40e724b33c3b0"
+ },
+ {
+  "sha": "501ed6cc",
+  "author_date": "2026-10-26T11:41:17Z",
+  "committer_date": "2026-10-26T11:41:17Z",
+  "title": "Add a test dependency on python3-types-pyyaml. (#1748)",
+  "full": "Add a test dependency on python3-types-pyyaml. (#1748)\n\nrclpy/parameter.py imports yaml, and the mypy test needs the PyYAML\ntype stubs to check it.  Nothing pulled those stubs in, so on a clean\nbuildfarm machine mypy fails with:\n\n  rclpy/parameter.py:34:1: error: Library stubs not installed for \"yaml\"  [import-untyped]\n\nDeclare the stubs as a test dependency, the same way launch does.  The\nrosdep key resolves to python3-typeshed on Ubuntu/Debian and to\npython3-types-pyyaml on RHEL/Fedora; Windows CI already gets\ntypes-pyyaml from the ros2 pixi manifest.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>",
+  "author": "Chris Lalancette",
+  "url": "https://github.com/ros2/rclpy/commit/501ed6cc971a3ce392d3834dad6a6fcd773213a4"
+ }
+]

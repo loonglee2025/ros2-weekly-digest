@@ -1,0 +1,38 @@
+[
+ {
+  "sha": "e7e618da",
+  "author_date": "2026-10-30T13:45:02Z",
+  "committer_date": "2026-10-30T13:45:02Z",
+  "title": "33.2.0",
+  "full": "33.2.0",
+  "author": "Michael Carroll",
+  "url": "https://github.com/ros2/rclcpp/commit/e7e618da6d3fb60dafc9341f0744118d7ae2315a"
+ },
+ {
+  "sha": "11bf065c",
+  "author_date": "2026-10-30T13:45:01Z",
+  "committer_date": "2026-10-30T13:45:01Z",
+  "title": "Changelog.",
+  "full": "Changelog.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+  "author": "Michael Carroll",
+  "url": "https://github.com/ros2/rclcpp/commit/11bf065c07c3ada7b8ef44b42d4769cd9432f480"
+ },
+ {
+  "sha": "685402cf",
+  "author_date": "2026-10-26T18:37:43Z",
+  "committer_date": "2026-10-26T18:37:43Z",
+  "title": "Emit executor execute tracepoint from shared entity paths (#3368)",
+  "full": "Emit executor execute tracepoint from shared entity paths (#3368)\n\nSigned-off-by: Chaosheng Qu <chaosheng.qu.linux@gmail.com>",
+  "author": "渠超胜",
+  "url": "https://github.com/ros2/rclcpp/commit/685402cf7e1b3abfb714935b94d20051cda58d23"
+ },
+ {
+  "sha": "b2ff681e",
+  "author_date": "2026-10-26T09:13:46Z",
+  "committer_date": "2026-10-26T09:13:46Z",
+  "title": "Remove stale MessageMemoryPool TODO from the executor (#3374)",
+  "full": "Remove stale MessageMemoryPool TODO from the executor (#3374)\n\nThe TODO said that MessagePoolMemoryStrategy could return a message to the pool while a callback\nstill holds a shared_ptr to it. That was fixed by #2336, which returns pool slots from the\nshared_ptr deleter once nothing else references the message and left return_message() empty.\n\nSigned-off-by: mini-1235 <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+  "author": "Maurice Alexander Purnawan",
+  "url": "https://github.com/ros2/rclcpp/commit/b2ff681e47a264492a985c40b48b241e41d5d755"
+ }
+]

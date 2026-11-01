@@ -1,0 +1,92 @@
+[
+ {
+  "sha": "c633de75",
+  "author_date": "2026-10-30T22:25:42Z",
+  "committer_date": "2026-10-30T22:25:42Z",
+  "title": "[Graceful Controller] Only validate simulated trajectories that reach the target (#6685)",
+  "full": "[Graceful Controller] Only validate simulated trajectories that reach the target (#6685)\n\n* fix(graceful_controller): only validate simulated trajectories that reach the target\n\nSigned-off-by: Alberto Tudela <ajtudela@gmail.com>\n\n* Update nav2_graceful_controller/src/graceful_controller.cpp\n\nCo-authored-by: Steve Macenski <stevenmacenski@gmail.com>\nSigned-off-by: Alberto Tudela <ajtudela@gmail.com>\n\n* fix(graceful_controller): stop the simulation when it no longer gets closer to the target\n\nSigned-off-by: Alberto Tudela <ajtudela@gmail.com>\n\n---------\n\nSigned-off-by: Alberto Tudela <ajtudela@gmail.com>\nCo-authored-by: Steve Macenski <stevenmacenski@gmail.com>",
+  "author": "Alberto Tudela",
+  "url": "https://github.com/ros-navigation/navigation2/commit/c633de75b9663e54dbe48d8177b1a2cd11cfd986"
+ },
+ {
+  "sha": "1e1abb8d",
+  "author_date": "2026-10-29T21:23:31Z",
+  "committer_date": "2026-10-29T21:23:31Z",
+  "title": "nav2_simple_commander: Handle zero-length footprint edges (#6714)",
+  "full": "nav2_simple_commander: Handle zero-length footprint edges (#6714)\n\n* nav2_simple_commander: Handle zero-length footprint edges\n\nReturn the cell cost when an edge has equal map coordinates.\nCover single-cell footprints, collapsed edges, and fractional endpoints.\nKeep the LineIterator zero-length rejection unchanged.\n\nSigned-off-by: Shubham Shah <shubham.shah09@gmail.com>\n\n* Remove test changes\n\nKeep this PR to the lineCost fix.\n\nSigned-off-by: Shubham Shah <shubham.shah09@gmail.com>\n\n---------\n\nSigned-off-by: Shubham Shah <shubham.shah09@gmail.com>",
+  "author": "Supernovae",
+  "url": "https://github.com/ros-navigation/navigation2/commit/1e1abb8dc29ffa14de93a060d37a56f61d18446a"
+ },
+ {
+  "sha": "d093c2c2",
+  "author_date": "2026-10-29T19:14:37Z",
+  "committer_date": "2026-10-29T19:14:37Z",
+  "title": "nav2_amcl: Fix beam model hang on short scans (#6711)",
+  "full": "nav2_amcl: Fix beam model hang on short scans (#6711)\n\nWith fewer readings than max_beams the step was 0, so the loop never\nadvanced. Use the same guard as LikelihoodFieldModel.\n\nSigned-off-by: Shubham Shah <shubham.shah09@gmail.com>",
+  "author": "Supernovae",
+  "url": "https://github.com/ros-navigation/navigation2/commit/d093c2c259dc804c9f768d254b0e50cc4e375eb3"
+ },
+ {
+  "sha": "4584491f",
+  "author_date": "2026-10-29T18:01:59Z",
+  "committer_date": "2026-10-29T18:01:59Z",
+  "title": "nav2_velocity_smoother: Initialize first command flag (#6710)",
+  "full": "nav2_velocity_smoother: Initialize first command flag (#6710)\n\nThe timer read received_first_command_ before any command set it, so the\nwait for the first command depended on leftover memory.\n\nSigned-off-by: Shubham Shah <shubham.shah09@gmail.com>",
+  "author": "Supernovae",
+  "url": "https://github.com/ros-navigation/navigation2/commit/4584491f67cda337d25cd1d99edaeb8b4f45a4d9"
+ },
+ {
+  "sha": "ab816e16",
+  "author_date": "2026-10-29T15:54:49Z",
+  "committer_date": "2026-10-29T15:54:49Z",
+  "title": "nav2_mppi_controller: Fix dynamic parameter updates writing to destroyed locals (#6700)",
+  "full": "nav2_mppi_controller: Fix dynamic parameter updates writing to destroyed locals (#6700)\n\n* nav2_mppi_controller: Fix dynamic velocity deadband updates\n\nUpdate the live critic state after initialization and reject invalid sizes.\nExercise parameter updates through the node API without masking registration.\n\nSigned-off-by: Shubham Shah <shubham.shah09@gmail.com>\n\n* nav2_mppi_controller: Fix dynamic path angle mode updates\n\nUpdate the live mode and share the no-reversing fallback with initialization.\nReject invalid modes and exercise runtime changes through the node API.\n\nSigned-off-by: Shubham Shah <shubham.shah09@gmail.com>\n\n* nav2_mppi_controller: Make the motion model parameter static\n\nReject runtime changes because the optimizer does not reload motion models.\nTest rejection after initialization and preserve the configured plugin.\n\nSigned-off-by: Shubham Shah <shubham.shah09@gmail.com>\n\n* nav2_mppi_controller: Fix deadband and path angle README entries\n\nThe deadband array is [vx, vy, wz], matching the critic's scoring.\nThe PathAngleCritic example used the removed forward_preference\nparameter; use mode instead.\n\nSigned-off-by: Shubham Shah <shubham.shah09@gmail.com>\n\n* nav2_mppi_controller: Test combined rejection reasons\n\nCover the deadband and path angle guards when another parameter in the\nsame atomic update has already been rejected.\n\nSigned-off-by: Shubham Shah <shubham.shah09@gmail.com>\n\n* Make critic parameters static\n\nUse static deadband and path angle settings to avoid callbacks to locals.\nRemove custom callbacks and guards, and test rejected runtime updates.\n\nSigned-off-by: Shubham Shah <shubham.shah09@gmail.com>\n\n* Read initial reverse limit directly\n\nRead vx_min without registering a callback to the local value.\nKeep shared updates dynamic and test both registration orders.\n\nSigned-off-by: Shubham Shah <shubham.shah09@gmail.com>\n\n* Revert vx_min change\n\nRestore the existing vx_min read as requested in review.\nThis reverts commit d80ee29a7bcf0005237135f5bbf04cf4b82c2e17.\n\nSigned-off-by: Shubham Shah <shubham.shah09@gmail.com>\n\n* Remove test changes\n\nSigned-off-by: Shubham Shah <shubham.shah09@gmail.com>\n\n---------\n\nSigned-off-by: Shubham Shah <shubham.shah09@gmail.com>",
+  "author": "Supernovae",
+  "url": "https://github.com/ros-navigation/navigation2/commit/ab816e16d433d223706c89a9860daf676a22de22"
+ },
+ {
+  "sha": "b798842e",
+  "author_date": "2026-10-28T21:29:07Z",
+  "committer_date": "2026-10-28T21:29:07Z",
+  "title": "[MPPI] Fix absolute speed limit for reverse-only configurations (#6707)",
+  "full": "[MPPI] Fix absolute speed limit for reverse-only configurations (#6707)\n\nIn absolute mode, Optimizer::setSpeedLimit() divided the speed limit by\nthe base vx_max. With a reverse-only configuration (vx_max == 0) the\nratio became inf, leaving vx_max NaN and vx_min, vy and wz infinite.\n\nUse vx_max as the reference speed when it is non-zero, otherwise\n|vx_min|. When both are zero there is no reference speed, so the update\nis rejected with an error and the current constraints are kept.\nBehavior for vx_max != 0, percentage mode and NO_SPEED_LIMIT is\nunchanged.\n\nAdd unit tests for the reverse-only and both-zero cases.\n\nSigned-off-by: brsbilgin <bbilgin7854@gmail.com>\nCo-authored-by: brsbilgin <bbilgin7854@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+  "author": "brsbilgin",
+  "url": "https://github.com/ros-navigation/navigation2/commit/b798842e54d7d5bded51244fced5d1130cad2784"
+ },
+ {
+  "sha": "44f83e73",
+  "author_date": "2026-10-27T20:56:36Z",
+  "committer_date": "2026-10-27T20:56:36Z",
+  "title": "Fix costmap publishing below publish_frequency (#6678)",
+  "full": "Fix costmap publishing below publish_frequency (#6678)\n\n* Fix costmap publishing below publish_frequency\n\nThe publish check in mapUpdateLoop() runs once per update cycle and\nrequired strictly more than publish_cycle_ since the actual time of the\nprevious publication. Loop jitter made that elapsed time land at or just\nunder publish_cycle_ often, delaying publication by a full update period,\nand periods that are not a multiple of the update period were always\nrounded up (e.g. 1.67 Hz for publish 2 Hz / update 5 Hz).\n\nTreat a publish as due within half an update period of its scheduled\ntime, advance the schedule by publish_cycle_ so the average rate is\nexact, and resynchronize when more than a cycle off.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: mini-1235 <mauricepurnawan@gmail.com>\n\n* Rename last_publish_ to next_publish_time_\n\nlast_publish_ held the scheduled slot of the previous publication rather\nthan the time it was published, and could lead now(). Store the scheduled\ntime of the next publication instead, which is what the publish check\ncompares against. Behavior is unchanged.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: mini-1235 <mauricepurnawan@gmail.com>\n\n---------\n\nSigned-off-by: mini-1235 <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+  "author": "Maurice Alexander Purnawan",
+  "url": "https://github.com/ros-navigation/navigation2/commit/44f83e73b5859aaf940e18de8d41f666c4bc4a20"
+ },
+ {
+  "sha": "714017c5",
+  "author_date": "2026-10-27T16:57:09Z",
+  "committer_date": "2026-10-27T16:57:09Z",
+  "title": "🛠️ Bump docker/login-action from 4.6.0 to 4.7.0 (#6692)",
+  "full": "🛠️ Bump docker/login-action from 4.6.0 to 4.7.0 (#6692)\n\nBumps [docker/login-action](https://github.com/docker/login-action) from 4.6.0 to 4.7.0.\n- [Release notes](https://github.com/docker/login-action/releases)\n- [Commits](https://github.com/docker/login-action/compare/v4.6.0...v4.7.0)\n\n---\nupdated-dependencies:\n- dependency-name: docker/login-action\n  dependency-version: 4.7.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+  "author": "dependabot[bot]",
+  "url": "https://github.com/ros-navigation/navigation2/commit/714017c573358abdaf6bf7e6b6601bcfa1525626"
+ },
+ {
+  "sha": "700dd598",
+  "author_date": "2026-10-27T16:43:57Z",
+  "committer_date": "2026-10-27T16:43:57Z",
+  "title": "nav2_graceful_controller: Fix crash when collision detection is disabled (#6696)",
+  "full": "nav2_graceful_controller: Fix crash when collision detection is disabled (#6696)\n\n* nav2_graceful_controller: Always create the collision checker\n\nKeep the checker available when collision detection starts disabled.\nCover near-goal commands and enabling collision detection at runtime.\n\nSigned-off-by: Shubham Shah <shubham.shah09@gmail.com>\n\n* nav2_graceful_controller: Skip approach risk checks when disabled\n\nHonor use_collision_detection when selecting an approach trajectory.\nVerify a high-cost cell leaves the disabled-mode command unchanged.\n\nSigned-off-by: Shubham Shah <shubham.shah09@gmail.com>\n\n---------\n\nSigned-off-by: Shubham Shah <shubham.shah09@gmail.com>",
+  "author": "Supernovae",
+  "url": "https://github.com/ros-navigation/navigation2/commit/700dd5989348017a5352ae0c27eab4411a131e02"
+ },
+ {
+  "sha": "a92a2166",
+  "author_date": "2026-10-27T13:08:07Z",
+  "committer_date": "2026-10-27T13:08:07Z",
+  "title": "nav2_costmap_2d: Preserve lethal footprint costs (#6691)",
+  "full": "nav2_costmap_2d: Preserve lethal footprint costs (#6691)\n\nCheck each edge for a lethal cost before aggregating footprint costs.\nApply the same precedence to the closing edge and the Python checker.\nCover mixed unknown/lethal edges and unknown-only footprints in tests.\n\nSigned-off-by: Shubham Shah <shubham.shah09@gmail.com>",
+  "author": "Supernovae",
+  "url": "https://github.com/ros-navigation/navigation2/commit/a92a2166214b53693272c4cebd228b454b7cccf9"
+ }
+]

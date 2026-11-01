@@ -1,0 +1,20 @@
+[
+ {
+  "sha": "6ed6372a",
+  "author_date": "2026-10-28T18:43:54Z",
+  "committer_date": "2026-10-28T18:43:54Z",
+  "title": "Add @130s as a release maintainer (#3948)",
+  "full": "Add @130s as a release maintainer (#3948)",
+  "author": "Isaac Saito",
+  "url": "https://github.com/moveit/moveit2/commit/6ed6372a72ba9b121ed12ef574ea4ff4d3d92f09"
+ },
+ {
+  "sha": "fc2f394d",
+  "author_date": "2026-10-26T16:22:11Z",
+  "committer_date": "2026-10-26T16:22:11Z",
+  "title": "Pin pre-commit Python to 3.14 (#3937)",
+  "full": "Pin pre-commit Python to 3.14 (#3937)",
+  "author": "Marq Rasmussen",
+  "url": "https://github.com/moveit/moveit2/commit/fc2f394d1453208bd1b21dfc5dbf0d99014bfdc8"
+ }
+]

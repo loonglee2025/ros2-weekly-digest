@@ -1,0 +1,29 @@
+[
+ {
+  "sha": "b9e08730",
+  "author_date": "2026-10-30T11:16:54Z",
+  "committer_date": "2026-10-30T11:16:54Z",
+  "title": "Avoid a 333 ms wait when opening a healthy shared memory port (#6559)",
+  "full": "Avoid a 333 ms wait when opening a healthy shared memory port (#6559)\n\n* Avoid a 333 ms wait when opening a healthy shared memory port\n\nhealthy_check() considers a waiting listener alive only once its counter\ndiffers from last_verified_counter. The watchdog task runs the same check\nand, when the listener is healthy, ends up storing counter into\nlast_verified_counter. Any open performed right after that verification\ntherefore finds the two values equal and has to wait for the listener to\nmove its counter again. An idle listener refreshes it once per\nport_wait_timeout_ms, which is healthy_check_timeout_ms / 3: 333 ms with\nthe default timeout.\n\nAsk the listeners for a heartbeat instead of waiting for their next\ntimeout. The notification carries no buffer, so wait_pop() must refresh\nthe counter on every wake up and not only when its wait times out.\n\nOpening a healthy port with the default timeout goes from 333 ms to about\n1 ms, and a listener that stopped making progress is still reported as\nunhealthy, as SharedMemTests keeps verifying.\n\nSigned-off-by: Quchaosheng <quchaosheng000406@163.com>\n\n* Fix uncrustify formatting in shared memory test\n\nSigned-off-by: Chaosheng Qu <chaosheng.qu.linux@gmail.com>\n\n---------\n\nSigned-off-by: Quchaosheng <quchaosheng000406@163.com>\nSigned-off-by: Chaosheng Qu <chaosheng.qu.linux@gmail.com>",
+  "author": "渠超胜",
+  "url": "https://github.com/eProsima/Fast-DDS/commit/b9e087308b4ef02f2c8c8982abaf8286166f8457"
+ },
+ {
+  "sha": "24141edc",
+  "author_date": "2026-10-29T06:56:58Z",
+  "committer_date": "2026-10-29T06:56:58Z",
+  "title": "Validate shared-memory index links and check segment creation (#6598)",
+  "full": "Validate shared-memory index links and check segment creation (#6598)\n\n* Validate shared-memory index links and check segment creation\n\ncheck_sanity() only validated the allocator, and the free-block walk\nfollowed offset pointers without checking they stay inside the segment.\nopen_port_internal then calls find<PortNode>(), which walks the named\nindex through more offset pointers. A segment left inconsistent by an\nabruptly terminated process makes that traversal fault. The fault is not\na C++ exception, so the recovery in open_port_internal never runs.\n\nAdd a bounds-checked walk (tree_sanity.hpp) that verifies every node\nlies inside the segment, is aligned, and has consistent parent/child\nlinks before it is dereferenced. Use it for the free-block tree and for\nthe named and unique indexes.\n\nAlso check the result of construct_func in managed_open_or_create_impl.\nWhen create_impl failed (it swallows exceptions from constructing the\nsegment manager) the result was ignored, the segment was marked\ninitialized, and the caller got a segment with a null segment manager\nthat faulted on first use.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>\n\n* Fix uncrustify divergence\n\nMark the vendored boost headers INDENT-OFF so they keep their upstream\nformatting, format the new tree_sanity.hpp, and re-indent the lambda in\nSharedMemTests.cpp that the linter flags.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>\n\n* Match upstream boost style in vendored shared-memory sanity checks\n\nDrop the INDENT-OFF markers and use the standard boost::interprocess\ncopyright header and C++03-compatible style in tree_sanity.hpp.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>\n\n---------\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+  "author": "Michael Carroll",
+  "url": "https://github.com/eProsima/Fast-DDS/commit/24141edc4c20207c81cd30d60e4e356e1c1d1c43"
+ },
+ {
+  "sha": "e31068a3",
+  "author_date": "2026-10-08T14:07:36Z",
+  "committer_date": "2026-10-28T10:30:21Z",
+  "title": "Fix GHSA-w75r-338m-pc5x",
+  "full": "Fix GHSA-w75r-338m-pc5x\n\nThis fixes GHSA-w75r-338m-pc5x by checking null terminators when deserializing strings.\n\nThis is a squashed commit of a privately reviewed branch.\n\nSigned-off-by: Zakaria Talbi Lalmi <zakariatalbi@eprosima.com>\nReviewed-by: Carlos Ferreira González <carlosferreira@eprosima.com>",
+  "author": "Zakaria Talbi Lalmi",
+  "url": "https://github.com/eProsima/Fast-DDS/commit/e31068a3151dcff93bba632328cdbf5e807b0c6a"
+ }
+]

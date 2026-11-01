@@ -1,0 +1,20 @@
+[
+ {
+  "sha": "71a5734f",
+  "author_date": "2026-10-26T21:22:23Z",
+  "committer_date": "2026-10-26T21:22:23Z",
+  "title": "docs: fix broken conceptual and tutorial links in README (#1054)",
+  "full": "docs: fix broken conceptual and tutorial links in README (#1054)\n\nSigned-off-by: Shru <shrut.g@gmail.com>",
+  "author": "Shruti G",
+  "url": "https://github.com/ros2/launch/commit/71a5734f25891ed0892c27f487c37062d4960450"
+ },
+ {
+  "sha": "f8b1b5ae",
+  "author_date": "2026-10-26T08:28:10Z",
+  "committer_date": "2026-10-26T08:28:10Z",
+  "title": "fix: preserve pytest collection ignore behavior (#1048)",
+  "full": "fix: preserve pytest collection ignore behavior (#1048)\n\nSigned-off-by: Dennis Lanov <dennis.lanov@gmail.com>",
+  "author": "Dennis Lanov",
+  "url": "https://github.com/ros2/launch/commit/f8b1b5ae4d9486fe14b9a8316c6e063a9e39cddc"
+ }
+]

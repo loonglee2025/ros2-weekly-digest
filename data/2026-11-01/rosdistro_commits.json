@@ -1,0 +1,898 @@
+[
+ {
+  "sha": "4cda2d16",
+  "committer_date": "2026-11-01T15:21:23Z",
+  "author_date": "2026-11-01T15:21:23Z",
+  "title": "roboplan_ros: 0.8.0-1 in 'rolling/distribution.yaml' [bloom] (#55007)",
+  "full": "roboplan_ros: 0.8.0-1 in 'rolling/distribution.yaml' [bloom] (#55007)"
+ },
+ {
+  "sha": "c87dbbb5",
+  "committer_date": "2026-11-01T15:21:16Z",
+  "author_date": "2026-11-01T15:21:16Z",
+  "title": "roboplan_ros: 0.8.0-1 in 'lyrical/distribution.yaml' [bloom] (#55006)",
+  "full": "roboplan_ros: 0.8.0-1 in 'lyrical/distribution.yaml' [bloom] (#55006)"
+ },
+ {
+  "sha": "0935ac6f",
+  "committer_date": "2026-11-01T15:21:09Z",
+  "author_date": "2026-11-01T15:21:09Z",
+  "title": "roboplan_ros: 0.8.0-1 in 'kilted/distribution.yaml' [bloom] (#55005)",
+  "full": "roboplan_ros: 0.8.0-1 in 'kilted/distribution.yaml' [bloom] (#55005)"
+ },
+ {
+  "sha": "43190d67",
+  "committer_date": "2026-11-01T15:21:03Z",
+  "author_date": "2026-11-01T15:21:03Z",
+  "title": "roboplan_ros: 0.8.0-1 in 'jazzy/distribution.yaml' [bloom] (#55004)",
+  "full": "roboplan_ros: 0.8.0-1 in 'jazzy/distribution.yaml' [bloom] (#55004)"
+ },
+ {
+  "sha": "64105069",
+  "committer_date": "2026-11-01T15:20:56Z",
+  "author_date": "2026-11-01T15:20:56Z",
+  "title": "reduct_bridge: 0.5.6-1 in 'humble/distribution.yaml' [bloom] (#55003)",
+  "full": "reduct_bridge: 0.5.6-1 in 'humble/distribution.yaml' [bloom] (#55003)"
+ },
+ {
+  "sha": "c37f1d36",
+  "committer_date": "2026-11-01T15:20:50Z",
+  "author_date": "2026-11-01T15:20:50Z",
+  "title": "roboplan: 0.8.0-1 in 'rolling/distribution.yaml' [bloom] (#55002)",
+  "full": "roboplan: 0.8.0-1 in 'rolling/distribution.yaml' [bloom] (#55002)"
+ },
+ {
+  "sha": "a233c37b",
+  "committer_date": "2026-11-01T15:20:42Z",
+  "author_date": "2026-11-01T15:20:42Z",
+  "title": "roboplan: 0.8.0-1 in 'kilted/distribution.yaml' [bloom] (#55000)",
+  "full": "roboplan: 0.8.0-1 in 'kilted/distribution.yaml' [bloom] (#55000)"
+ },
+ {
+  "sha": "c600b2db",
+  "committer_date": "2026-11-01T15:20:34Z",
+  "author_date": "2026-11-01T15:20:34Z",
+  "title": "roboplan: 0.8.0-1 in 'jazzy/distribution.yaml' [bloom] (#54999)",
+  "full": "roboplan: 0.8.0-1 in 'jazzy/distribution.yaml' [bloom] (#54999)"
+ },
+ {
+  "sha": "8b44347b",
+  "committer_date": "2026-11-01T15:20:28Z",
+  "author_date": "2026-11-01T15:20:28Z",
+  "title": "message_tf_frame_transformer: 1.2.0-1 in 'rolling/distribution.yaml' [bloom] (#54998)",
+  "full": "message_tf_frame_transformer: 1.2.0-1 in 'rolling/distribution.yaml' [bloom] (#54998)"
+ },
+ {
+  "sha": "0e46a801",
+  "committer_date": "2026-11-01T15:20:22Z",
+  "author_date": "2026-11-01T15:20:22Z",
+  "title": "message_tf_frame_transformer: 1.2.0-1 in 'lyrical/distribution.yaml' [bloom] (#54997)",
+  "full": "message_tf_frame_transformer: 1.2.0-1 in 'lyrical/distribution.yaml' [bloom] (#54997)"
+ },
+ {
+  "sha": "42a66f89",
+  "committer_date": "2026-11-01T15:20:16Z",
+  "author_date": "2026-11-01T15:20:16Z",
+  "title": "message_tf_frame_transformer: 1.2.0-1 in 'kilted/distribution.yaml' [bloom] (#54996)",
+  "full": "message_tf_frame_transformer: 1.2.0-1 in 'kilted/distribution.yaml' [bloom] (#54996)"
+ },
+ {
+  "sha": "e2aa049c",
+  "committer_date": "2026-11-01T15:20:09Z",
+  "author_date": "2026-11-01T15:20:09Z",
+  "title": "message_tf_frame_transformer: 1.2.0-2 in 'jazzy/distribution.yaml' [bloom] (#54995)",
+  "full": "message_tf_frame_transformer: 1.2.0-2 in 'jazzy/distribution.yaml' [bloom] (#54995)"
+ },
+ {
+  "sha": "f6b22425",
+  "committer_date": "2026-11-01T15:20:03Z",
+  "author_date": "2026-11-01T15:20:03Z",
+  "title": "message_tf_frame_transformer: 1.2.0-2 in 'humble/distribution.yaml' [bloom] (#54994)",
+  "full": "message_tf_frame_transformer: 1.2.0-2 in 'humble/distribution.yaml' [bloom] (#54994)"
+ },
+ {
+  "sha": "30f5d682",
+  "committer_date": "2026-11-01T15:19:56Z",
+  "author_date": "2026-11-01T15:19:56Z",
+  "title": "mqtt_client: 2.5.2-1 in 'rolling/distribution.yaml' [bloom] (#54993)",
+  "full": "mqtt_client: 2.5.2-1 in 'rolling/distribution.yaml' [bloom] (#54993)"
+ },
+ {
+  "sha": "ef4f5f6e",
+  "committer_date": "2026-11-01T15:19:50Z",
+  "author_date": "2026-11-01T15:19:50Z",
+  "title": "mqtt_client: 2.5.2-1 in 'lyrical/distribution.yaml' [bloom] (#54992)",
+  "full": "mqtt_client: 2.5.2-1 in 'lyrical/distribution.yaml' [bloom] (#54992)"
+ },
+ {
+  "sha": "cd46adf1",
+  "committer_date": "2026-11-01T15:19:44Z",
+  "author_date": "2026-11-01T15:19:44Z",
+  "title": "mqtt_client: 2.5.2-1 in 'kilted/distribution.yaml' [bloom] (#54991)",
+  "full": "mqtt_client: 2.5.2-1 in 'kilted/distribution.yaml' [bloom] (#54991)"
+ },
+ {
+  "sha": "c0c456d9",
+  "committer_date": "2026-11-01T15:19:37Z",
+  "author_date": "2026-11-01T15:19:37Z",
+  "title": "mqtt_client: 2.5.2-1 in 'jazzy/distribution.yaml' [bloom] (#54990)",
+  "full": "mqtt_client: 2.5.2-1 in 'jazzy/distribution.yaml' [bloom] (#54990)"
+ },
+ {
+  "sha": "064d9ed2",
+  "committer_date": "2026-11-01T15:19:31Z",
+  "author_date": "2026-11-01T15:19:31Z",
+  "title": "mqtt_client: 2.5.2-1 in 'humble/distribution.yaml' [bloom] (#54989)",
+  "full": "mqtt_client: 2.5.2-1 in 'humble/distribution.yaml' [bloom] (#54989)"
+ },
+ {
+  "sha": "6f402ead",
+  "committer_date": "2026-10-30T20:21:33Z",
+  "author_date": "2026-10-30T20:21:33Z",
+  "title": "Remove ecl and kobuki packages from rolling (#54978)",
+  "full": "Remove ecl and kobuki packages from rolling (#54978)\n\necl_core, ecl_lite and kobuki_core have no binaries for the current version on rolling. ecl_eigen and ecl_tools are dropped with the rest of ecl, and kobuki_velocity_smoother (unbuilt, depends on ecl_tools) goes with them."
+ },
+ {
+  "sha": "8a941bdc",
+  "committer_date": "2026-10-30T20:20:17Z",
+  "author_date": "2026-10-30T20:20:17Z",
+  "title": "novatel_gps_driver: 5.1.0-1 in 'rolling/distribution.yaml' [bloom] (#54987)",
+  "full": "novatel_gps_driver: 5.1.0-1 in 'rolling/distribution.yaml' [bloom] (#54987)"
+ },
+ {
+  "sha": "310b8e12",
+  "committer_date": "2026-10-30T20:20:11Z",
+  "author_date": "2026-10-30T20:20:11Z",
+  "title": "novatel_gps_driver: 5.1.0-1 in 'lyrical/distribution.yaml' [bloom] (#54986)",
+  "full": "novatel_gps_driver: 5.1.0-1 in 'lyrical/distribution.yaml' [bloom] (#54986)"
+ },
+ {
+  "sha": "f082e3f0",
+  "committer_date": "2026-10-30T20:19:59Z",
+  "author_date": "2026-10-30T20:19:59Z",
+  "title": "novatel_gps_driver: 5.1.0-1 in 'kilted/distribution.yaml' [bloom] (#54985)",
+  "full": "novatel_gps_driver: 5.1.0-1 in 'kilted/distribution.yaml' [bloom] (#54985)"
+ },
+ {
+  "sha": "746676e0",
+  "committer_date": "2026-10-30T20:19:44Z",
+  "author_date": "2026-10-30T20:19:44Z",
+  "title": "novatel_gps_driver: 5.1.0-1 in 'jazzy/distribution.yaml' [bloom] (#54984)",
+  "full": "novatel_gps_driver: 5.1.0-1 in 'jazzy/distribution.yaml' [bloom] (#54984)"
+ },
+ {
+  "sha": "b313b066",
+  "committer_date": "2026-10-30T20:19:30Z",
+  "author_date": "2026-10-30T20:19:30Z",
+  "title": "novatel_gps_driver: 5.1.0-1 in 'humble/distribution.yaml' [bloom] (#54983)",
+  "full": "novatel_gps_driver: 5.1.0-1 in 'humble/distribution.yaml' [bloom] (#54983)"
+ },
+ {
+  "sha": "36b9c28f",
+  "committer_date": "2026-10-30T16:06:47Z",
+  "author_date": "2026-10-30T16:06:47Z",
+  "title": "linear_feedback_controller: 4.1.0-1 in 'rolling/distribution.yaml' [bloom] (#54970)",
+  "full": "linear_feedback_controller: 4.1.0-1 in 'rolling/distribution.yaml' [bloom] (#54970)"
+ },
+ {
+  "sha": "f4d6be3b",
+  "committer_date": "2026-10-30T16:06:40Z",
+  "author_date": "2026-10-30T16:06:40Z",
+  "title": "linear_feedback_controller: 4.1.0-1 in 'lyrical/distribution.yaml' [bloom] (#54969)",
+  "full": "linear_feedback_controller: 4.1.0-1 in 'lyrical/distribution.yaml' [bloom] (#54969)"
+ },
+ {
+  "sha": "1d437f04",
+  "committer_date": "2026-10-30T16:06:17Z",
+  "author_date": "2026-10-30T16:06:17Z",
+  "title": "linear_feedback_controller: 4.1.0-1 in 'kilted/distribution.yaml' [bloom] (#54968)",
+  "full": "linear_feedback_controller: 4.1.0-1 in 'kilted/distribution.yaml' [bloom] (#54968)"
+ },
+ {
+  "sha": "323ff688",
+  "committer_date": "2026-10-30T16:06:01Z",
+  "author_date": "2026-10-30T16:06:01Z",
+  "title": "mapviz: 4.2.0-1 in 'rolling/distribution.yaml' [bloom] (#54977)",
+  "full": "mapviz: 4.2.0-1 in 'rolling/distribution.yaml' [bloom] (#54977)"
+ },
+ {
+  "sha": "fe06c8b9",
+  "committer_date": "2026-10-30T16:05:48Z",
+  "author_date": "2026-10-30T16:05:48Z",
+  "title": "mapviz: 4.2.0-1 in 'lyrical/distribution.yaml' [bloom] (#54976)",
+  "full": "mapviz: 4.2.0-1 in 'lyrical/distribution.yaml' [bloom] (#54976)"
+ },
+ {
+  "sha": "736d069a",
+  "committer_date": "2026-10-30T16:05:05Z",
+  "author_date": "2026-10-30T16:05:05Z",
+  "title": "mapviz: 4.2.0-1 in 'kilted/distribution.yaml' [bloom] (#54975)",
+  "full": "mapviz: 4.2.0-1 in 'kilted/distribution.yaml' [bloom] (#54975)"
+ },
+ {
+  "sha": "0c748320",
+  "committer_date": "2026-10-30T16:04:43Z",
+  "author_date": "2026-10-30T16:04:43Z",
+  "title": "mapviz: 4.2.0-2 in 'jazzy/distribution.yaml' [bloom] (#54974)",
+  "full": "mapviz: 4.2.0-2 in 'jazzy/distribution.yaml' [bloom] (#54974)"
+ },
+ {
+  "sha": "9c666f2d",
+  "committer_date": "2026-10-30T15:42:59Z",
+  "author_date": "2026-10-30T15:42:59Z",
+  "title": "mapviz: 4.2.0-1 in 'humble/distribution.yaml' [bloom] (#54972)",
+  "full": "mapviz: 4.2.0-1 in 'humble/distribution.yaml' [bloom] (#54972)"
+ },
+ {
+  "sha": "65728484",
+  "committer_date": "2026-10-30T15:42:50Z",
+  "author_date": "2026-10-30T15:42:50Z",
+  "title": "rclcpp: 33.2.0-2 in 'rolling/distribution.yaml' [bloom] (#54971)",
+  "full": "rclcpp: 33.2.0-2 in 'rolling/distribution.yaml' [bloom] (#54971)"
+ },
+ {
+  "sha": "343cb596",
+  "committer_date": "2026-10-30T14:16:05Z",
+  "author_date": "2026-10-30T14:16:05Z",
+  "title": "linear_feedback_controller: 4.1.0-1 in 'jazzy/distribution.yaml' [bloom] (#54967)",
+  "full": "linear_feedback_controller: 4.1.0-1 in 'jazzy/distribution.yaml' [bloom] (#54967)"
+ },
+ {
+  "sha": "cb409727",
+  "committer_date": "2026-10-30T14:15:31Z",
+  "author_date": "2026-10-30T14:15:31Z",
+  "title": "linear_feedback_controller: 4.1.0-1 in 'humble/distribution.yaml' [bloom] (#54966)",
+  "full": "linear_feedback_controller: 4.1.0-1 in 'humble/distribution.yaml' [bloom] (#54966)"
+ },
+ {
+  "sha": "416731a2",
+  "committer_date": "2026-10-30T14:09:02Z",
+  "author_date": "2026-10-30T14:09:02Z",
+  "title": "jsk_common: 3.0.1-1 in 'lyrical/distribution.yaml' [bloom] (#54961)",
+  "full": "jsk_common: 3.0.1-1 in 'lyrical/distribution.yaml' [bloom] (#54961)\n\n* jsk_common: 3.0.1-1 in 'lyrical/distribution.yaml' [bloom]\n\nIncreasing version of package(s) in repository `jsk_common` to `3.0.1-1`:\n\n- upstream repository: https://github.com/jsk-ros-pkg/jsk_common\n- release repository: https://github.com/tork-a/jsk_common-release.git\n- distro file: `lyrical/distribution.yaml`\n- bloom version: `0.14.4`\n- previous version for package: `null`\n\n* Add doc/source stanza to jsk_common entry per review feedback"
+ },
+ {
+  "sha": "16c3603e",
+  "committer_date": "2026-10-30T14:07:05Z",
+  "author_date": "2026-10-30T14:07:05Z",
+  "title": "jsk_common: 3.0.1-1 in 'kilted/distribution.yaml' [bloom] (#54960)",
+  "full": "jsk_common: 3.0.1-1 in 'kilted/distribution.yaml' [bloom] (#54960)\n\n* jsk_common: 3.0.1-1 in 'kilted/distribution.yaml' [bloom]\n\nIncreasing version of package(s) in repository `jsk_common` to `3.0.1-1`:\n\n- upstream repository: https://github.com/jsk-ros-pkg/jsk_common\n- release repository: https://github.com/tork-a/jsk_common-release.git\n- distro file: `kilted/distribution.yaml`\n- bloom version: `0.14.4`\n- previous version for package: `null`\n\n* Add doc/source stanza to jsk_common entry per review feedback"
+ },
+ {
+  "sha": "262852e4",
+  "committer_date": "2026-10-30T08:57:34Z",
+  "author_date": "2026-10-30T08:57:34Z",
+  "title": "reduct_bridge: 0.5.6-1 in 'jazzy/distribution.yaml' [bloom] (#54965)",
+  "full": "reduct_bridge: 0.5.6-1 in 'jazzy/distribution.yaml' [bloom] (#54965)"
+ },
+ {
+  "sha": "3a0fc856",
+  "committer_date": "2026-10-30T01:02:20Z",
+  "author_date": "2026-10-30T01:02:20Z",
+  "title": "geometry_tutorials: 0.7.1-1 in 'lyrical/distribution.yaml' [bloom] (#54964)",
+  "full": "geometry_tutorials: 0.7.1-1 in 'lyrical/distribution.yaml' [bloom] (#54964)"
+ },
+ {
+  "sha": "d87fad88",
+  "committer_date": "2026-10-30T01:02:08Z",
+  "author_date": "2026-10-30T01:02:08Z",
+  "title": "geometry_tutorials: 0.7.1-1 in 'rolling/distribution.yaml' [bloom] (#54963)",
+  "full": "geometry_tutorials: 0.7.1-1 in 'rolling/distribution.yaml' [bloom] (#54963)"
+ },
+ {
+  "sha": "787987f3",
+  "committer_date": "2026-10-29T20:21:14Z",
+  "author_date": "2026-10-29T20:21:14Z",
+  "title": "mujoco_ros2_control: 0.1.4-1 in 'kilted/distribution.yaml' [bloom] (#54958)",
+  "full": "mujoco_ros2_control: 0.1.4-1 in 'kilted/distribution.yaml' [bloom] (#54958)\n\n* mujoco_ros2_control: 0.1.4-1 in 'kilted/distribution.yaml' [bloom]\n\n* Fix REP URL"
+ },
+ {
+  "sha": "6f4aaa7b",
+  "committer_date": "2026-10-29T20:21:01Z",
+  "author_date": "2026-10-29T20:21:01Z",
+  "title": "mujoco_ros2_control: 0.1.4-1 in 'jazzy/distribution.yaml' [bloom] (#54957)",
+  "full": "mujoco_ros2_control: 0.1.4-1 in 'jazzy/distribution.yaml' [bloom] (#54957)\n\n* mujoco_ros2_control: 0.1.4-1 in 'jazzy/distribution.yaml' [bloom]\n\n* Fix REP URL"
+ },
+ {
+  "sha": "67a9bf31",
+  "committer_date": "2026-10-29T20:18:17Z",
+  "author_date": "2026-10-29T20:18:17Z",
+  "title": "sick_scan_xd: 3.10.0-1 in 'lyrical/distribution.yaml' [bloom] (#54948)",
+  "full": "sick_scan_xd: 3.10.0-1 in 'lyrical/distribution.yaml' [bloom] (#54948)\n\n* sick_scan_xd: 3.10.0-1 in 'lyrical/distribution.yaml' [bloom]\n\n* Update distribution.yaml\n\nRevert REP143 entry\n\n---------\n\nCo-authored-by: michael1309 <michael.lehning@gmail.com>"
+ },
+ {
+  "sha": "679b0724",
+  "committer_date": "2026-10-29T20:18:03Z",
+  "author_date": "2026-10-29T20:18:03Z",
+  "title": "mujoco_ros2_control: 0.1.4-1 in 'rolling/distribution.yaml' [bloom] (#54956)",
+  "full": "mujoco_ros2_control: 0.1.4-1 in 'rolling/distribution.yaml' [bloom] (#54956)\n\n* mujoco_ros2_control: 0.1.4-1 in 'rolling/distribution.yaml' [bloom]\n\n* Fix REP URL"
+ },
+ {
+  "sha": "69a5cc37",
+  "committer_date": "2026-10-29T20:08:46Z",
+  "author_date": "2026-10-29T20:08:46Z",
+  "title": "mujoco_ros2_control: 0.1.4-1 in 'humble/distribution.yaml' [bloom] (#54959)",
+  "full": "mujoco_ros2_control: 0.1.4-1 in 'humble/distribution.yaml' [bloom] (#54959)\n\n* mujoco_ros2_control: 0.1.4-1 in 'humble/distribution.yaml' [bloom]\n\n* Fix REP URL"
+ },
+ {
+  "sha": "d6d5737f",
+  "committer_date": "2026-10-29T20:02:58Z",
+  "author_date": "2026-10-29T20:02:58Z",
+  "title": "mujoco_ros2_control: 0.1.4-1 in 'lyrical/distribution.yaml' [bloom] (#54955)",
+  "full": "mujoco_ros2_control: 0.1.4-1 in 'lyrical/distribution.yaml' [bloom] (#54955)\n\n* mujoco_ros2_control: 0.1.4-1 in 'lyrical/distribution.yaml' [bloom]\n\n* fix REP URL"
+ },
+ {
+  "sha": "fac96f18",
+  "committer_date": "2026-10-29T17:23:50Z",
+  "author_date": "2026-10-29T17:23:50Z",
+  "title": "jsk_common: 3.0.1-1 in 'jazzy/distribution.yaml' [bloom] (#54954)",
+  "full": "jsk_common: 3.0.1-1 in 'jazzy/distribution.yaml' [bloom] (#54954)"
+ },
+ {
+  "sha": "a0166646",
+  "committer_date": "2026-10-29T17:22:01Z",
+  "author_date": "2026-10-29T17:22:01Z",
+  "title": "mrpt_navigation: 2.7.0-1 in 'humble/distribution.yaml' [bloom] (#54953)",
+  "full": "mrpt_navigation: 2.7.0-1 in 'humble/distribution.yaml' [bloom] (#54953)"
+ },
+ {
+  "sha": "867c2104",
+  "committer_date": "2026-10-29T16:52:36Z",
+  "author_date": "2026-10-29T16:52:36Z",
+  "title": "mrpt_navigation: 2.7.0-1 in 'jazzy/distribution.yaml' [bloom] (#54952)",
+  "full": "mrpt_navigation: 2.7.0-1 in 'jazzy/distribution.yaml' [bloom] (#54952)"
+ },
+ {
+  "sha": "dd64bca4",
+  "committer_date": "2026-10-29T16:51:10Z",
+  "author_date": "2026-10-29T16:51:10Z",
+  "title": "mrpt_navigation: 2.7.0-1 in 'kilted/distribution.yaml' [bloom] (#54951)",
+  "full": "mrpt_navigation: 2.7.0-1 in 'kilted/distribution.yaml' [bloom] (#54951)"
+ },
+ {
+  "sha": "b37925e4",
+  "committer_date": "2026-10-29T16:49:37Z",
+  "author_date": "2026-10-29T16:49:37Z",
+  "title": "mrpt_navigation: 2.7.0-1 in 'rolling/distribution.yaml' [bloom] (#54949)",
+  "full": "mrpt_navigation: 2.7.0-1 in 'rolling/distribution.yaml' [bloom] (#54949)"
+ },
+ {
+  "sha": "38eb4dd2",
+  "committer_date": "2026-10-29T16:48:34Z",
+  "author_date": "2026-10-29T16:48:34Z",
+  "title": "mrpt_navigation: 2.7.0-1 in 'lyrical/distribution.yaml' [bloom] (#54950)",
+  "full": "mrpt_navigation: 2.7.0-1 in 'lyrical/distribution.yaml' [bloom] (#54950)"
+ },
+ {
+  "sha": "a7abfa5c",
+  "committer_date": "2026-10-29T15:01:41Z",
+  "author_date": "2026-10-29T15:01:41Z",
+  "title": "sick_scan_xd: 3.10.0-1 in 'kilted/distribution.yaml' [bloom] (#54947)",
+  "full": "sick_scan_xd: 3.10.0-1 in 'kilted/distribution.yaml' [bloom] (#54947)\n\nCo-authored-by: michael1309 <michael.lehning@gmail.com>"
+ },
+ {
+  "sha": "9552574c",
+  "committer_date": "2026-10-29T15:01:14Z",
+  "author_date": "2026-10-29T15:01:14Z",
+  "title": "sick_scan_xd: 3.10.0-1 in 'jazzy/distribution.yaml' [bloom] (#54946)",
+  "full": "sick_scan_xd: 3.10.0-1 in 'jazzy/distribution.yaml' [bloom] (#54946)\n\nCo-authored-by: michael1309 <michael.lehning@gmail.com>"
+ },
+ {
+  "sha": "d41e6871",
+  "committer_date": "2026-10-29T15:00:43Z",
+  "author_date": "2026-10-29T15:00:43Z",
+  "title": "gz_physics_vendor: 0.0.10-1 in 'jazzy/distribution.yaml' [bloom] (#54945)",
+  "full": "gz_physics_vendor: 0.0.10-1 in 'jazzy/distribution.yaml' [bloom] (#54945)"
+ },
+ {
+  "sha": "f6819a46",
+  "committer_date": "2026-10-29T15:00:22Z",
+  "author_date": "2026-10-29T15:00:22Z",
+  "title": "gz_physics_vendor: 0.2.7-1 in 'kilted/distribution.yaml' [bloom] (#54944)",
+  "full": "gz_physics_vendor: 0.2.7-1 in 'kilted/distribution.yaml' [bloom] (#54944)"
+ },
+ {
+  "sha": "aa2bf46b",
+  "committer_date": "2026-10-29T15:00:10Z",
+  "author_date": "2026-10-29T15:00:10Z",
+  "title": "gz_physics_vendor: 0.4.9-1 in 'lyrical/distribution.yaml' [bloom] (#54943)",
+  "full": "gz_physics_vendor: 0.4.9-1 in 'lyrical/distribution.yaml' [bloom] (#54943)"
+ },
+ {
+  "sha": "6357e2b0",
+  "committer_date": "2026-10-29T14:59:27Z",
+  "author_date": "2026-10-29T14:59:27Z",
+  "title": "sick_scan_xd: 3.10.0-1 in 'humble/distribution.yaml' [bloom] (#54942)",
+  "full": "sick_scan_xd: 3.10.0-1 in 'humble/distribution.yaml' [bloom] (#54942)\n\nCo-authored-by: michael1309 <michael.lehning@gmail.com>"
+ },
+ {
+  "sha": "02f1d3cf",
+  "committer_date": "2026-10-29T12:32:56Z",
+  "author_date": "2026-10-29T12:32:56Z",
+  "title": "wirestead: 0.10.1-1 in 'humble/distribution.yaml' [bloom] (#54941)",
+  "full": "wirestead: 0.10.1-1 in 'humble/distribution.yaml' [bloom] (#54941)"
+ },
+ {
+  "sha": "58ff8ba1",
+  "committer_date": "2026-10-29T12:32:40Z",
+  "author_date": "2026-10-29T12:32:40Z",
+  "title": "wirestead: 0.10.1-1 in 'jazzy/distribution.yaml' [bloom] (#54940)",
+  "full": "wirestead: 0.10.1-1 in 'jazzy/distribution.yaml' [bloom] (#54940)"
+ },
+ {
+  "sha": "bd0b7dad",
+  "committer_date": "2026-10-29T08:38:53Z",
+  "author_date": "2026-10-29T08:38:53Z",
+  "title": "proxsuite: 0.8.2-1 in 'rolling/distribution.yaml' [bloom] (#54939)",
+  "full": "proxsuite: 0.8.2-1 in 'rolling/distribution.yaml' [bloom] (#54939)"
+ },
+ {
+  "sha": "be1340f6",
+  "committer_date": "2026-10-29T08:38:42Z",
+  "author_date": "2026-10-29T08:38:42Z",
+  "title": "proxsuite: 0.8.2-1 in 'lyrical/distribution.yaml' [bloom] (#54938)",
+  "full": "proxsuite: 0.8.2-1 in 'lyrical/distribution.yaml' [bloom] (#54938)"
+ },
+ {
+  "sha": "5276b2f6",
+  "committer_date": "2026-10-29T08:38:18Z",
+  "author_date": "2026-10-29T08:38:18Z",
+  "title": "proxsuite: 0.8.2-1 in 'kilted/distribution.yaml' [bloom] (#54937)",
+  "full": "proxsuite: 0.8.2-1 in 'kilted/distribution.yaml' [bloom] (#54937)"
+ },
+ {
+  "sha": "becc3f3c",
+  "committer_date": "2026-10-29T08:38:04Z",
+  "author_date": "2026-10-29T08:38:04Z",
+  "title": "proxsuite: 0.8.2-1 in 'jazzy/distribution.yaml' [bloom] (#54936)",
+  "full": "proxsuite: 0.8.2-1 in 'jazzy/distribution.yaml' [bloom] (#54936)"
+ },
+ {
+  "sha": "3658c92d",
+  "committer_date": "2026-10-29T08:37:49Z",
+  "author_date": "2026-10-29T08:37:49Z",
+  "title": "proxsuite: 0.8.2-1 in 'humble/distribution.yaml' [bloom] (#54935)",
+  "full": "proxsuite: 0.8.2-1 in 'humble/distribution.yaml' [bloom] (#54935)"
+ },
+ {
+  "sha": "cc6105f9",
+  "committer_date": "2026-10-29T08:37:34Z",
+  "author_date": "2026-10-29T08:37:34Z",
+  "title": "clearpath_simulator: 2.9.5-1 in 'jazzy/distribution.yaml' [bloom] (#54934)",
+  "full": "clearpath_simulator: 2.9.5-1 in 'jazzy/distribution.yaml' [bloom] (#54934)"
+ },
+ {
+  "sha": "e45d2ae5",
+  "committer_date": "2026-10-29T08:37:20Z",
+  "author_date": "2026-10-29T08:37:20Z",
+  "title": "clearpath_nav2_demos: 2.9.0-1 in 'jazzy/distribution.yaml' [bloom] (#54933)",
+  "full": "clearpath_nav2_demos: 2.9.0-1 in 'jazzy/distribution.yaml' [bloom] (#54933)"
+ },
+ {
+  "sha": "79a8fbd9",
+  "committer_date": "2026-10-29T08:37:09Z",
+  "author_date": "2026-10-29T08:37:09Z",
+  "title": "clearpath_common: 2.9.19-1 in 'jazzy/distribution.yaml' [bloom] (#54932)",
+  "full": "clearpath_common: 2.9.19-1 in 'jazzy/distribution.yaml' [bloom] (#54932)"
+ },
+ {
+  "sha": "ad81cc6d",
+  "committer_date": "2026-10-28T23:48:54Z",
+  "author_date": "2026-10-28T23:48:54Z",
+  "title": "rolling: add decision-node-ros2 (source and doc) (#54585)",
+  "full": "rolling: add decision-node-ros2 (source and doc) (#54585)\n\nCo-authored-by: Michael Carroll <mjcarroll.oss@gmail.com>"
+ },
+ {
+  "sha": "1b711272",
+  "committer_date": "2026-10-28T23:43:04Z",
+  "author_date": "2026-10-28T23:43:04Z",
+  "title": "humble: add pcam_driver (#54874)",
+  "full": "humble: add pcam_driver (#54874)\n\n* Update distribution.yaml\n\nAdd pcam_ros2 to Humble distribution\n\n* Update distribution.yaml\n\n* Update distribution.yaml\n\n* Update distribution.yaml\n\n---------\n\nCo-authored-by: Michael Carroll <mjcarroll.oss@gmail.com>"
+ },
+ {
+  "sha": "c815a1cc",
+  "committer_date": "2026-10-28T20:09:33Z",
+  "author_date": "2026-10-28T20:09:33Z",
+  "title": "mono_depth_viewer: 0.1.1-2 in 'humble/distribution.yaml' [bloom] (#54875)",
+  "full": "mono_depth_viewer: 0.1.1-2 in 'humble/distribution.yaml' [bloom] (#54875)\n\n* mono_depth_viewer: 0.1.1-2 in 'humble/distribution.yaml' [bloom]\n\n* Add source stanza for mono_depth_viewer\n\n---------\n\nCo-authored-by: Michael Carroll <mjcarroll.oss@gmail.com>"
+ },
+ {
+  "sha": "c9f9bcfb",
+  "committer_date": "2026-10-28T14:37:06Z",
+  "author_date": "2026-10-28T14:37:06Z",
+  "title": "reduct_bridge: 0.5.6-1 in 'lyrical/distribution.yaml' [bloom] (#54930)",
+  "full": "reduct_bridge: 0.5.6-1 in 'lyrical/distribution.yaml' [bloom] (#54930)"
+ },
+ {
+  "sha": "f2387d1c",
+  "committer_date": "2026-10-28T13:07:28Z",
+  "author_date": "2026-10-28T13:07:28Z",
+  "title": "Update base.yaml with recent debian and ubuntu releases (#54906)",
+  "full": "Update base.yaml with recent debian and ubuntu releases (#54906)\n\nSigned-off-by: R Kent James <kent@caspia.com>\nCo-authored-by: Michael Carroll <mjcarroll.oss@gmail.com>"
+ },
+ {
+  "sha": "93e4b4dd",
+  "committer_date": "2026-10-28T13:04:15Z",
+  "author_date": "2026-10-28T13:04:15Z",
+  "title": "Add actionlint check and fix what it reports (#54757)",
+  "full": "Add actionlint check and fix what it reports (#54757)\n\nAdd an actionlint job to build_test.yaml so workflow changes are\nlinted before merge. yamllint only checks YAML syntax; this catches\nbad expressions, stale actions and shell problems in run steps.\n\nFix the existing findings:\n- actions/labeler v3 -> v7.0.0 and actions/stale v8 -> v11.0.0, whose\n  runners are too old for GitHub Actions. Pinned by SHA like the other\n  third-party actions in autorelease.yaml.\n- Convert labeler-config.yaml to the changed-files/any-glob-to-any-file\n  schema required by labeler v5 and later. Label semantics are unchanged.\n- Quote $GITHUB_ENV and group the redirects in autorelease.yaml.\n\nAssisted-by: Claude:claude-sonnet-5-5\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>"
+ },
+ {
+  "sha": "c9160b03",
+  "committer_date": "2026-10-28T12:54:14Z",
+  "author_date": "2026-10-28T12:54:14Z",
+  "title": "reduct_bridge: 0.5.5-1 in 'lyrical/distribution.yaml' [bloom] (#54929)",
+  "full": "reduct_bridge: 0.5.5-1 in 'lyrical/distribution.yaml' [bloom] (#54929)"
+ },
+ {
+  "sha": "18ff30c6",
+  "committer_date": "2026-10-28T12:50:09Z",
+  "author_date": "2026-10-28T12:50:09Z",
+  "title": "reduct_bridge: 0.5.5-1 in 'humble/distribution.yaml' [bloom] (#54928)",
+  "full": "reduct_bridge: 0.5.5-1 in 'humble/distribution.yaml' [bloom] (#54928)"
+ },
+ {
+  "sha": "c4a9928a",
+  "committer_date": "2026-10-28T12:48:21Z",
+  "author_date": "2026-10-28T12:48:21Z",
+  "title": "reduct_bridge: 0.5.5-1 in 'jazzy/distribution.yaml' [bloom] (#54927)",
+  "full": "reduct_bridge: 0.5.5-1 in 'jazzy/distribution.yaml' [bloom] (#54927)"
+ },
+ {
+  "sha": "32f0efbb",
+  "committer_date": "2026-10-28T12:44:56Z",
+  "author_date": "2026-10-28T12:44:56Z",
+  "title": "Add resolute and trixie entries to python.yaml (#54889)",
+  "full": "Add resolute and trixie entries to python.yaml (#54889)\n\n* Add resolute and trixie entries to python.yaml\n\nAdd scripts/rosdep_add_releases.py, which adds entries for new Ubuntu and\nDebian releases to rosdep rules that have release-specific entries, when\nthe packages of the newest such entry exist in the new release. Use it to\nadd 29 resolute and trixie entries to rosdep/python.yaml.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: R Kent James <kent@caspia.com>\n\n* remove script, leaving only changed rosdep\n\nSigned-off-by: R Kent James <kent@caspia.com>\n\n---------\n\nSigned-off-by: R Kent James <kent@caspia.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>"
+ },
+ {
+  "sha": "0ebfd157",
+  "committer_date": "2026-10-28T12:43:50Z",
+  "author_date": "2026-10-28T12:43:50Z",
+  "title": "rosdep: Added jsonnet to base.yaml (#54885)",
+  "full": "rosdep: Added jsonnet to base.yaml (#54885)\n\n* Added jsonnet to base.yaml\n\n* Added mac, nixos, and opensuse\n\n* Update base.yaml\n\n* arch go-jsonnet -> jsonnet\n\n* Removed arch for jsonnet as it is not found\n\n---------\n\nCo-authored-by: Michael Carroll <mjcarroll.oss@gmail.com>"
+ },
+ {
+  "sha": "14716cda",
+  "committer_date": "2026-10-28T12:41:24Z",
+  "author_date": "2026-10-28T12:41:24Z",
+  "title": "mrpt3: 3.6.0-1 in 'humble/distribution.yaml' [bloom] (#54922)",
+  "full": "mrpt3: 3.6.0-1 in 'humble/distribution.yaml' [bloom] (#54922)"
+ },
+ {
+  "sha": "2403b35c",
+  "committer_date": "2026-10-28T12:41:14Z",
+  "author_date": "2026-10-28T12:41:14Z",
+  "title": "mrpt3: 3.6.0-1 in 'jazzy/distribution.yaml' [bloom] (#54923)",
+  "full": "mrpt3: 3.6.0-1 in 'jazzy/distribution.yaml' [bloom] (#54923)"
+ },
+ {
+  "sha": "1dff586e",
+  "committer_date": "2026-10-28T12:40:42Z",
+  "author_date": "2026-10-28T12:40:42Z",
+  "title": "mrpt3: 3.6.0-1 in 'kilted/distribution.yaml' [bloom] (#54924)",
+  "full": "mrpt3: 3.6.0-1 in 'kilted/distribution.yaml' [bloom] (#54924)"
+ },
+ {
+  "sha": "db48d734",
+  "committer_date": "2026-10-28T12:40:40Z",
+  "author_date": "2026-10-28T12:40:40Z",
+  "title": "mrpt3: 3.6.0-1 in 'lyrical/distribution.yaml' [bloom] (#54925)",
+  "full": "mrpt3: 3.6.0-1 in 'lyrical/distribution.yaml' [bloom] (#54925)"
+ },
+ {
+  "sha": "c9a606ed",
+  "committer_date": "2026-10-28T12:40:19Z",
+  "author_date": "2026-10-28T12:40:19Z",
+  "title": "mrpt3: 3.6.0-1 in 'rolling/distribution.yaml' [bloom] (#54926)",
+  "full": "mrpt3: 3.6.0-1 in 'rolling/distribution.yaml' [bloom] (#54926)"
+ },
+ {
+  "sha": "7d963198",
+  "committer_date": "2026-10-27T23:43:04Z",
+  "author_date": "2026-10-27T23:43:04Z",
+  "title": "proxsuite: 0.8.1-1 in 'jazzy/distribution.yaml' [bloom] (#54900)",
+  "full": "proxsuite: 0.8.1-1 in 'jazzy/distribution.yaml' [bloom] (#54900)"
+ },
+ {
+  "sha": "a8fb977e",
+  "committer_date": "2026-10-27T23:42:49Z",
+  "author_date": "2026-10-27T23:42:49Z",
+  "title": "proxsuite: 0.8.1-1 in 'lyrical/distribution.yaml' [bloom] (#54902)",
+  "full": "proxsuite: 0.8.1-1 in 'lyrical/distribution.yaml' [bloom] (#54902)"
+ },
+ {
+  "sha": "b102cc38",
+  "committer_date": "2026-10-27T23:41:02Z",
+  "author_date": "2026-10-27T23:41:02Z",
+  "title": "proxsuite: 0.8.1-1 in 'kilted/distribution.yaml' [bloom] (#54901)",
+  "full": "proxsuite: 0.8.1-1 in 'kilted/distribution.yaml' [bloom] (#54901)"
+ },
+ {
+  "sha": "f2c4270b",
+  "committer_date": "2026-10-27T23:17:51Z",
+  "author_date": "2026-10-27T23:17:51Z",
+  "title": "mola_sm_loop_closure: 1.3.1-1 in 'humble/distribution.yaml' [bloom] (#54907)",
+  "full": "mola_sm_loop_closure: 1.3.1-1 in 'humble/distribution.yaml' [bloom] (#54907)"
+ },
+ {
+  "sha": "9792cb2d",
+  "committer_date": "2026-10-27T23:17:41Z",
+  "author_date": "2026-10-27T23:17:41Z",
+  "title": "mola_sm_loop_closure: 1.3.1-1 in 'jazzy/distribution.yaml' [bloom] (#54908)",
+  "full": "mola_sm_loop_closure: 1.3.1-1 in 'jazzy/distribution.yaml' [bloom] (#54908)"
+ },
+ {
+  "sha": "0b3d0c30",
+  "committer_date": "2026-10-27T23:17:29Z",
+  "author_date": "2026-10-27T23:17:29Z",
+  "title": "mola_sm_loop_closure: 1.3.1-1 in 'kilted/distribution.yaml' [bloom] (#54909)",
+  "full": "mola_sm_loop_closure: 1.3.1-1 in 'kilted/distribution.yaml' [bloom] (#54909)"
+ },
+ {
+  "sha": "ffdbbfad",
+  "committer_date": "2026-10-27T23:17:19Z",
+  "author_date": "2026-10-27T23:17:19Z",
+  "title": "mola_sm_loop_closure: 1.3.1-1 in 'lyrical/distribution.yaml' [bloom] (#54910)",
+  "full": "mola_sm_loop_closure: 1.3.1-1 in 'lyrical/distribution.yaml' [bloom] (#54910)"
+ },
+ {
+  "sha": "e8893332",
+  "committer_date": "2026-10-27T23:17:10Z",
+  "author_date": "2026-10-27T23:17:10Z",
+  "title": "mola_sm_loop_closure: 1.3.1-1 in 'rolling/distribution.yaml' [bloom] (#54911)",
+  "full": "mola_sm_loop_closure: 1.3.1-1 in 'rolling/distribution.yaml' [bloom] (#54911)"
+ },
+ {
+  "sha": "455bf01c",
+  "committer_date": "2026-10-27T23:16:50Z",
+  "author_date": "2026-10-27T23:16:50Z",
+  "title": "mrpt_sensors: 0.4.1-1 in 'humble/distribution.yaml' [bloom] (#54912)",
+  "full": "mrpt_sensors: 0.4.1-1 in 'humble/distribution.yaml' [bloom] (#54912)"
+ },
+ {
+  "sha": "14c24b5d",
+  "committer_date": "2026-10-27T23:16:12Z",
+  "author_date": "2026-10-27T23:16:12Z",
+  "title": "mrpt_sensors: 0.4.1-1 in 'jazzy/distribution.yaml' [bloom] (#54913)",
+  "full": "mrpt_sensors: 0.4.1-1 in 'jazzy/distribution.yaml' [bloom] (#54913)"
+ },
+ {
+  "sha": "983a3c1a",
+  "committer_date": "2026-10-27T23:15:58Z",
+  "author_date": "2026-10-27T23:15:58Z",
+  "title": "mrpt_sensors: 0.4.1-1 in 'kilted/distribution.yaml' [bloom] (#54914)",
+  "full": "mrpt_sensors: 0.4.1-1 in 'kilted/distribution.yaml' [bloom] (#54914)"
+ },
+ {
+  "sha": "5378eb5c",
+  "committer_date": "2026-10-27T23:14:58Z",
+  "author_date": "2026-10-27T23:14:58Z",
+  "title": "mrpt_sensors: 0.4.1-1 in 'lyrical/distribution.yaml' [bloom] (#54915)",
+  "full": "mrpt_sensors: 0.4.1-1 in 'lyrical/distribution.yaml' [bloom] (#54915)"
+ },
+ {
+  "sha": "fdc098b3",
+  "committer_date": "2026-10-27T23:14:47Z",
+  "author_date": "2026-10-27T23:14:47Z",
+  "title": "mrpt_sensors: 0.4.1-1 in 'rolling/distribution.yaml' [bloom] (#54916)",
+  "full": "mrpt_sensors: 0.4.1-1 in 'rolling/distribution.yaml' [bloom] (#54916)"
+ },
+ {
+  "sha": "b8990579",
+  "committer_date": "2026-10-27T23:14:35Z",
+  "author_date": "2026-10-27T23:14:35Z",
+  "title": "mrpt_path_planning: 2.1.0-1 in 'humble/distribution.yaml' [bloom] (#54917)",
+  "full": "mrpt_path_planning: 2.1.0-1 in 'humble/distribution.yaml' [bloom] (#54917)"
+ },
+ {
+  "sha": "876b8d27",
+  "committer_date": "2026-10-27T23:14:26Z",
+  "author_date": "2026-10-27T23:14:26Z",
+  "title": "mrpt_path_planning: 2.1.0-1 in 'jazzy/distribution.yaml' [bloom] (#54918)",
+  "full": "mrpt_path_planning: 2.1.0-1 in 'jazzy/distribution.yaml' [bloom] (#54918)"
+ },
+ {
+  "sha": "cb7ce6ca",
+  "committer_date": "2026-10-27T23:14:16Z",
+  "author_date": "2026-10-27T23:14:16Z",
+  "title": "mrpt_path_planning: 2.1.0-1 in 'kilted/distribution.yaml' [bloom] (#54919)",
+  "full": "mrpt_path_planning: 2.1.0-1 in 'kilted/distribution.yaml' [bloom] (#54919)"
+ },
+ {
+  "sha": "0d4424a5",
+  "committer_date": "2026-10-27T23:13:04Z",
+  "author_date": "2026-10-27T23:13:04Z",
+  "title": "mrpt_path_planning: 2.1.0-1 in 'lyrical/distribution.yaml' [bloom] (#54920)",
+  "full": "mrpt_path_planning: 2.1.0-1 in 'lyrical/distribution.yaml' [bloom] (#54920)"
+ },
+ {
+  "sha": "938426df",
+  "committer_date": "2026-10-27T23:12:54Z",
+  "author_date": "2026-10-27T23:12:54Z",
+  "title": "mrpt_path_planning: 2.1.0-1 in 'rolling/distribution.yaml' [bloom] (#54921)",
+  "full": "mrpt_path_planning: 2.1.0-1 in 'rolling/distribution.yaml' [bloom] (#54921)"
+ },
+ {
+  "sha": "2f18aac4",
+  "committer_date": "2026-10-27T17:38:13Z",
+  "author_date": "2026-10-27T17:38:13Z",
+  "title": "proxsuite: 0.8.1-1 in 'rolling/distribution.yaml' [bloom] (#54903)",
+  "full": "proxsuite: 0.8.1-1 in 'rolling/distribution.yaml' [bloom] (#54903)"
+ },
+ {
+  "sha": "99590312",
+  "committer_date": "2026-10-27T17:37:44Z",
+  "author_date": "2026-10-27T17:37:44Z",
+  "title": "chore: revert url change for #54898 (#54904)",
+  "full": "chore: revert url change for #54898 (#54904)\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>"
+ },
+ {
+  "sha": "11d0aa42",
+  "committer_date": "2026-10-27T16:44:06Z",
+  "author_date": "2026-10-27T16:44:06Z",
+  "title": "proxsuite: 0.8.1-1 in 'humble/distribution.yaml' [bloom] (#54898)",
+  "full": "proxsuite: 0.8.1-1 in 'humble/distribution.yaml' [bloom] (#54898)"
+ },
+ {
+  "sha": "ba4f16cc",
+  "committer_date": "2026-10-27T16:09:54Z",
+  "author_date": "2026-10-27T16:09:54Z",
+  "title": "humble: add decision-node-ros2 (source and doc) (#54584)",
+  "full": "humble: add decision-node-ros2 (source and doc) (#54584)\n\nCo-authored-by: Michael Carroll <mjcarroll.oss@gmail.com>"
+ },
+ {
+  "sha": "06a9eb42",
+  "committer_date": "2026-10-27T15:57:07Z",
+  "author_date": "2026-10-27T15:57:07Z",
+  "title": "jazzy: add decision-node-ros2 (source and doc) (#54583)",
+  "full": "jazzy: add decision-node-ros2 (source and doc) (#54583)\n\nCo-authored-by: Michael Carroll <mjcarroll.oss@gmail.com>"
+ },
+ {
+  "sha": "62525ae0",
+  "committer_date": "2026-10-27T14:54:33Z",
+  "author_date": "2026-10-27T14:54:33Z",
+  "title": "reduct_bridge: 0.5.4-1 in 'humble/distribution.yaml' [bloom] (#54897)",
+  "full": "reduct_bridge: 0.5.4-1 in 'humble/distribution.yaml' [bloom] (#54897)"
+ },
+ {
+  "sha": "cb4811f1",
+  "committer_date": "2026-10-27T14:54:14Z",
+  "author_date": "2026-10-27T14:54:14Z",
+  "title": "reduct_bridge: 0.5.4-2 in 'jazzy/distribution.yaml' [bloom] (#54896)",
+  "full": "reduct_bridge: 0.5.4-2 in 'jazzy/distribution.yaml' [bloom] (#54896)"
+ },
+ {
+  "sha": "593bb338",
+  "committer_date": "2026-10-27T14:10:22Z",
+  "author_date": "2026-10-27T14:10:22Z",
+  "title": "rosdep: add openeuler package mappings for common keys (#53911)",
+  "full": "rosdep: add openeuler package mappings for common keys (#53911)\n\nRe-applies the changes from #36933, which was closed in 2023 pending\nupstream openeuler support in rosdep. The prerequisite work has since\nlanded:\n\n- ros-infrastructure/rospkg#274 (openeuler OS detection)\n- ros-infrastructure/rosdep#1021 (openeuler platform support)\n\nThe original head repository has been deleted, so the PR cannot be\nreopened and this new PR recreates it.\n\nDifferences from the original patch:\n\n- the python-evdev, python-flake8 and python-flask keys no longer exist\n  in python.yaml; their python3-* equivalents are used instead\n- entries are placed in alphabetical order within each key block as\n  enforced by scripts/check_rosdep.py\n\nCo-authored-by: GLM-5.3\n\nSigned-off-by: Z572 <873216071@qq.com>\nCo-authored-by: XiaoqiangWu <wuxiaoqiang.rtos@huawei.com>\nCo-authored-by: Christophe Bedard <bedard.christophe@gmail.com>\nCo-authored-by: Michael Carroll <mjcarroll.oss@gmail.com>"
+ },
+ {
+  "sha": "679dc694",
+  "committer_date": "2026-10-27T13:53:02Z",
+  "author_date": "2026-10-27T13:53:02Z",
+  "title": "`libfftw3`: remove `libfftw3-3` from the debian and ubuntu rules (#54634)",
+  "full": "`libfftw3`: remove `libfftw3-3` from the debian and ubuntu rules (#54634)\n\n* libfftw3: remove libfftw3-3 from the debian and ubuntu rules\n\nThe rule named libfftw3-3, a binary package that Ubuntu removed after\njammy and Debian removed after bullseye. Dependency installation thus\nfailed on all platforms newer than those, which include the Jazzy,\nKilted and Lyrical distributions.\n\nThe rules name libfftw3-dev alone. That package depends on libfftw3-bin,\nlibfftw3-double3, libfftw3-long3, libfftw3-quad3 and libfftw3-single3,\nso each runtime precision is installed and no library is lost.\n\n* Split libfftw3 into a runtime key and a development key\n\nThe libfftw3 key resolved to libfftw3-3, a package Ubuntu removed\nafter jammy and Debian removed after bullseye. Dependency\ninstallation thus failed on all newer platforms.\n\nThe key now names the runtime library for each precision, and a new\nlibfftw3-dev key names the development package. The quad precision\nlibrary is not named, because it is published for amd64 and i386 only.\n\n* Name a package for RHEL and openSUSE in both libfftw3 keys\n\nThe two keys named no package for RHEL or openSUSE, so they resolved\nto nothing on either platform.\n\nBoth keys now name one. The runtime key takes fftw on RHEL and\nlibfftw3-3 on openSUSE. The development key takes fftw-devel and\nfftw3-devel. Alpine has no package for this library under any name,\nand stays unnamed."
+ },
+ {
+  "sha": "168f19f9",
+  "committer_date": "2026-10-27T13:38:38Z",
+  "author_date": "2026-10-27T13:38:38Z",
+  "title": "rviz_satellite: 4.4.0-1 in 'jazzy/distribution.yaml' [bloom] (#54879)",
+  "full": "rviz_satellite: 4.4.0-1 in 'jazzy/distribution.yaml' [bloom] (#54879)"
+ },
+ {
+  "sha": "944b6997",
+  "committer_date": "2026-10-27T13:37:57Z",
+  "author_date": "2026-10-27T13:37:57Z",
+  "title": "rviz_satellite: 4.4.0-1 in 'kilted/distribution.yaml' [bloom] (#54878)",
+  "full": "rviz_satellite: 4.4.0-1 in 'kilted/distribution.yaml' [bloom] (#54878)"
+ },
+ {
+  "sha": "3caadb10",
+  "committer_date": "2026-10-27T13:34:49Z",
+  "author_date": "2026-10-27T13:34:49Z",
+  "title": "rviz_satellite: 4.4.0-1 in 'rolling/distribution.yaml' [bloom] (#54880)",
+  "full": "rviz_satellite: 4.4.0-1 in 'rolling/distribution.yaml' [bloom] (#54880)"
+ },
+ {
+  "sha": "c1a3b388",
+  "committer_date": "2026-10-27T13:26:52Z",
+  "author_date": "2026-10-27T13:26:52Z",
+  "title": "rviz_satellite: 4.4.0-1 in 'lyrical/distribution.yaml' [bloom] (#54877)",
+  "full": "rviz_satellite: 4.4.0-1 in 'lyrical/distribution.yaml' [bloom] (#54877)"
+ },
+ {
+  "sha": "3db338b6",
+  "committer_date": "2026-10-27T12:33:41Z",
+  "author_date": "2026-10-27T12:33:41Z",
+  "title": "oscp_ros2_driver: point humble, jazzy and lyrical at their own branches (#54886)",
+  "full": "oscp_ros2_driver: point humble, jazzy and lyrical at their own branches (#54886)"
+ },
+ {
+  "sha": "19ae739b",
+  "committer_date": "2026-10-27T09:21:41Z",
+  "author_date": "2026-10-27T09:21:41Z",
+  "title": "rmw_int2dds: 1.0.0-1 in 'rolling/distribution.yaml' [bloom] (#54895)",
+  "full": "rmw_int2dds: 1.0.0-1 in 'rolling/distribution.yaml' [bloom] (#54895)"
+ },
+ {
+  "sha": "c66c7e66",
+  "committer_date": "2026-10-27T09:21:22Z",
+  "author_date": "2026-10-27T09:21:22Z",
+  "title": "rmw_int2dds: 1.0.0-1 in 'lyrical/distribution.yaml' [bloom] (#54894)",
+  "full": "rmw_int2dds: 1.0.0-1 in 'lyrical/distribution.yaml' [bloom] (#54894)"
+ },
+ {
+  "sha": "47c51ba4",
+  "committer_date": "2026-10-27T09:21:04Z",
+  "author_date": "2026-10-27T09:21:04Z",
+  "title": "rmw_int2dds: 1.0.0-1 in 'jazzy/distribution.yaml' [bloom] (#54893)",
+  "full": "rmw_int2dds: 1.0.0-1 in 'jazzy/distribution.yaml' [bloom] (#54893)"
+ },
+ {
+  "sha": "9e3e0cbd",
+  "committer_date": "2026-10-27T09:20:45Z",
+  "author_date": "2026-10-27T09:20:45Z",
+  "title": "rmw_int2dds: 1.0.0-1 in 'humble/distribution.yaml' [bloom] (#54892)",
+  "full": "rmw_int2dds: 1.0.0-1 in 'humble/distribution.yaml' [bloom] (#54892)"
+ },
+ {
+  "sha": "bef7eaa1",
+  "committer_date": "2026-10-27T09:12:38Z",
+  "author_date": "2026-10-27T09:12:38Z",
+  "title": "fusioncore: 0.5.0-1 in 'humble/distribution.yaml' [bloom] (#54891)",
+  "full": "fusioncore: 0.5.0-1 in 'humble/distribution.yaml' [bloom] (#54891)"
+ },
+ {
+  "sha": "dee0038b",
+  "committer_date": "2026-10-27T09:11:57Z",
+  "author_date": "2026-10-27T09:11:57Z",
+  "title": "fusioncore: 0.5.0-1 in 'jazzy/distribution.yaml' [bloom] (#54890)",
+  "full": "fusioncore: 0.5.0-1 in 'jazzy/distribution.yaml' [bloom] (#54890)"
+ },
+ {
+  "sha": "d3559520",
+  "committer_date": "2026-10-26T19:10:15Z",
+  "author_date": "2026-10-26T19:10:15Z",
+  "title": "ptz_action_server: 2.0.4-1 in 'jazzy/distribution.yaml' [bloom] (#54888)",
+  "full": "ptz_action_server: 2.0.4-1 in 'jazzy/distribution.yaml' [bloom] (#54888)"
+ },
+ {
+  "sha": "6a2ccc8c",
+  "committer_date": "2026-10-26T19:07:32Z",
+  "author_date": "2026-10-26T19:07:32Z",
+  "title": "axis_camera: 3.0.3-1 in 'jazzy/distribution.yaml' [bloom] (#54887)",
+  "full": "axis_camera: 3.0.3-1 in 'jazzy/distribution.yaml' [bloom] (#54887)"
+ },
+ {
+  "sha": "3149a386",
+  "committer_date": "2026-10-26T19:06:59Z",
+  "author_date": "2026-10-26T19:06:59Z",
+  "title": "teleop_tools: 2.1.0-1 in 'jazzy/distribution.yaml' [bloom] (#54884)",
+  "full": "teleop_tools: 2.1.0-1 in 'jazzy/distribution.yaml' [bloom] (#54884)"
+ },
+ {
+  "sha": "c4f02373",
+  "committer_date": "2026-10-26T19:06:09Z",
+  "author_date": "2026-10-26T19:06:09Z",
+  "title": "teleop_tools: 2.1.0-1 in 'kilted/distribution.yaml' [bloom] (#54883)",
+  "full": "teleop_tools: 2.1.0-1 in 'kilted/distribution.yaml' [bloom] (#54883)"
+ },
+ {
+  "sha": "4d97a9ad",
+  "committer_date": "2026-10-26T19:04:10Z",
+  "author_date": "2026-10-26T19:04:10Z",
+  "title": "teleop_tools: 2.1.0-1 in 'lyrical/distribution.yaml' [bloom] (#54882)",
+  "full": "teleop_tools: 2.1.0-1 in 'lyrical/distribution.yaml' [bloom] (#54882)"
+ },
+ {
+  "sha": "da9db71d",
+  "committer_date": "2026-10-26T19:03:43Z",
+  "author_date": "2026-10-26T19:03:43Z",
+  "title": "teleop_tools: 2.1.0-1 in 'rolling/distribution.yaml' [bloom] (#54881)",
+  "full": "teleop_tools: 2.1.0-1 in 'rolling/distribution.yaml' [bloom] (#54881)"
+ }
+]
