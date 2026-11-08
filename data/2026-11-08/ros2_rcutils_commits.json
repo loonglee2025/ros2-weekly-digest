@@ -1,0 +1,84 @@
+[
+ {
+  "sha": "49411f067281a590f2a245aa085e060cf7d3bda5",
+  "node_id": "C_kwDOBNtYFdoAKDQ5NDExZjA2NzI4MWE1OTBmMmEyNDVhYTA4NWUwNjBjZjdkM2JkYTU",
+  "commit": {
+   "author": {
+    "name": "Chris Lalancette",
+    "email": "clalancette@gmail.com",
+    "date": "2026-11-02T22:15:12Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-02T22:15:12Z"
+   },
+   "message": "Remove custom ament_cppcheck usage. (#610)\n\nament_cppcheck has been effectively dead since 2022, when it was disabled for\nthe 2.x versions having very long scan times.  We haven't seemed to miss it\nin the intervening 4 years, so I think it is time to stop using it at all.\nRemove the custom ament_cppcheck setup in this repository.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>",
+   "tree": {
+    "sha": "a836c9fa14a24d10d7b3a0a8a215bcefd93ae5b7",
+    "url": "https://api.github.com/repos/ros2/rcutils/git/trees/a836c9fa14a24d10d7b3a0a8a215bcefd93ae5b7"
+   },
+   "url": "https://api.github.com/repos/ros2/rcutils/git/commits/49411f067281a590f2a245aa085e060cf7d3bda5",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6QtwCRC1aQ7uu5UhlAAA+toQAA1ZGGrYXigQjCse1yWlwZw/\nIEDfHJqtNt6L1AKSaDh2KzYWHRtwxenUNYIzzom1m3kSegmtPx3vWdpu2M9Jzby0\nMIUICm11ZR6/jBfL7UEVkrSSJIgWO5kzEISjQPV/iET91CmqMHt8mxW9cTXJGCY3\n/kxcRhdoHOtHNJ+ZkJhgvu4zPvm5n+s3LAV8SEmR6xSuxiUCrssxpSqOTwgATxg5\ng3Yz80PSrQAaKs72wzxkg5JqxHwSC4JVMGb4SHA89Weugi/wQi6bCgfjWOFKiTWR\nZYO1rj7cvkbJL7/CQN3E4ELv5r1I2lOeaAjAwgvoOYpph9k+2jaQzjwt0yIH0Xcu\nbVgFzeqvkRFFQlRuw67lf8ojvw2vPVsDPT8fEfBxM2n2kW1XF8kdKWswUJIuT3i6\nuTQQ4kvyW7QgjTRrvBsaMCNjoE6u67fzgM/QmUSNYnuaxHCMv/gJRECeZuPscNRR\nhq4cvbA/SfLGaYuglyn5oRgNZulJ0LVjYJqWuklxjcYec9s/LST3Y4jYtKKrBpRc\nYfQPkpaxaSkQXCSaN26O1tuwn54zx5+9vez03PJ3mmIle59sx+X8jKLRHf7+iK5W\naYJe9Fri22DZUDb34HYd5i6jX5LbE+gQapMF2fcf2aJhtu874CVc4ALotFTB9lj5\niRZzAlZLfhMbsg5a+5AS\n=8htR\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree a836c9fa14a24d10d7b3a0a8a215bcefd93ae5b7\nparent 999c6f900499bc864118486d01ce7467f80080fb\nauthor Chris Lalancette <clalancette@gmail.com> 1793657712 -0500\ncommitter GitHub <noreply@github.com> 1793657712 -0500\n\nRemove custom ament_cppcheck usage. (#610)\n\nament_cppcheck has been effectively dead since 2022, when it was disabled for\nthe 2.x versions having very long scan times.  We haven't seemed to miss it\nin the intervening 4 years, so I think it is time to stop using it at all.\nRemove the custom ament_cppcheck setup in this repository.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>",
+    "verified_at": "2026-11-02T22:15:13Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rcutils/commits/49411f067281a590f2a245aa085e060cf7d3bda5",
+  "html_url": "https://github.com/ros2/rcutils/commit/49411f067281a590f2a245aa085e060cf7d3bda5",
+  "comments_url": "https://api.github.com/repos/ros2/rcutils/commits/49411f067281a590f2a245aa085e060cf7d3bda5/comments",
+  "author": {
+   "login": "clalancette",
+   "id": 163000,
+   "node_id": "MDQ6VXNlcjE2MzAwMA==",
+   "avatar_url": "https://avatars.githubusercontent.com/u/163000?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/clalancette",
+   "html_url": "https://github.com/clalancette",
+   "followers_url": "https://api.github.com/users/clalancette/followers",
+   "following_url": "https://api.github.com/users/clalancette/following{/other_user}",
+   "gists_url": "https://api.github.com/users/clalancette/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/clalancette/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/clalancette/subscriptions",
+   "organizations_url": "https://api.github.com/users/clalancette/orgs",
+   "repos_url": "https://api.github.com/users/clalancette/repos",
+   "events_url": "https://api.github.com/users/clalancette/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/clalancette/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "999c6f900499bc864118486d01ce7467f80080fb",
+    "url": "https://api.github.com/repos/ros2/rcutils/commits/999c6f900499bc864118486d01ce7467f80080fb",
+    "html_url": "https://github.com/ros2/rcutils/commit/999c6f900499bc864118486d01ce7467f80080fb"
+   }
+  ]
+ }
+]

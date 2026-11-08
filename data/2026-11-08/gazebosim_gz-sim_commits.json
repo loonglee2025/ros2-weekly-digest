@@ -1,0 +1,494 @@
+[
+ {
+  "sha": "19a0fc606537f88ed7d02aa84d1e0ce5c88e437b",
+  "node_id": "C_kwDOD0AxsdoAKDE5YTBmYzYwNjUzN2Y4OGVkN2QwMmFhODRkMWUwY2U1Yzg4ZTQzN2I",
+  "commit": {
+   "author": {
+    "name": "Akhmad",
+    "email": "142459419+firuzakhmad@users.noreply.github.com",
+    "date": "2026-11-08T14:30:39Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-08T14:30:39Z"
+   },
+   "message": "Use EcmScope in projector, particle_emitter and spacecraft tests (#4184)\n\n# \ud83e\udd9f Test refactor\n\nPart of #4178.\n\n## Summary\n\nSecond batch after #4180. This moves `projector.cc`, `particle_emitter.cc` and `spacecraft.cc` from relay systems to `EcmScope`.\n\n- `projector` and `particle_emitter`: instead of looping over every entity in a relay, the tests now look the entities up by name and check them directly. In `particle_emitter` I also added an explicit check that the world has two emitters, since the old `else` branch relied on that.\n- `spacecraft`: the relay recorded a pose on every step, but only the last one was used. The test now runs, sends the thruster command, runs again and checks the final pose.\n\nI left `lookup_wheel_slip_system` and `apply_joint_force_system` as they are for now. The first checks the pose on every step, and the second reads a command during PreUpdate, so a relay still makes sense there.\n\n## Backport Policy\n\n- [x] This **should not** be backported\n\n`EcmScope` isn't on the older branches yet.\n\n---------\n\nSigned-off-by: Ali Akhmad Firuz Akhmad <firuzakhmad@gmail.com>",
+   "tree": {
+    "sha": "2c342b4191289d452b898e4b307e2d05bef6d9e6",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/2c342b4191289d452b898e4b307e2d05bef6d9e6"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/19a0fc606537f88ed7d02aa84d1e0ce5c88e437b",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq8IePCRC1aQ7uu5UhlAAAqZMQAA0JgRz0bUjLqdpnNbXMshRs\nTNOa3H39IP6fjFwwFjhd0v72ZXP0irITj46VXCE1vVF9jMzk3ULMW97soIY6SeBd\nf1o+3BeXy+sadDVbW1Bouoo0e+3hMGAvcKB5Rt1LoWDrCGRhG1FqPU7yNxAjoWJQ\nqREv/M7iGiUCfQ8d0DrU/Tj7WStIg8Wp2kA0RUwxK6K3Tr4qEAeND/qSSF2ocINC\nKGMS8TjBGAfjBZcGulvjes8dlnuboQlGHVql5YtxKb62tvFvoysQYIR6HkB5cKa/\nrlVTTdtQu8RfGyRpExBvRHqc/vnOmYb8ShLdwEjJHq285SLxEFW8sbXzTRUHE+4p\nHz946Ba4R52E4pAmJyZA2KB4YZktY0EZSSdP8qk06WBSIglsLcPcyuLKofjm0eP9\nPJwtOBCMRL6R1ZWCiJ4Wpjo5EbJ9PIxztHCshr/+5usSLYrUF8vtFGBCY9xOIywj\nTftEFViXyQvw4CXPb0zW547TLf+QgETYvhZ9PDYkoJRxzi3CxJDwRb/qYIGP7TPV\ntzYeNo8t2HhCBvuA0YwYX39RZecx23aduSgQ9eBX6jAaJuCykpbAnEspV2j9MPbx\n5xi6oFUaXPU9MGX20cDV2MEakT23W1khn3opQu6X/4QfwQujrqH8PGcBDWEp1eBT\nQfiulqGDzJHKv953D46R\n=g27c\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 2c342b4191289d452b898e4b307e2d05bef6d9e6\nparent 10ce31be9198e1d93bcf6a24bd1fc3c9bf8fe5a7\nauthor Akhmad <142459419+firuzakhmad@users.noreply.github.com> 1794148239 -0800\ncommitter GitHub <noreply@github.com> 1794148239 +0800\n\nUse EcmScope in projector, particle_emitter and spacecraft tests (#4184)\n\n# \ud83e\udd9f Test refactor\n\nPart of #4178.\n\n## Summary\n\nSecond batch after #4180. This moves `projector.cc`, `particle_emitter.cc` and `spacecraft.cc` from relay systems to `EcmScope`.\n\n- `projector` and `particle_emitter`: instead of looping over every entity in a relay, the tests now look the entities up by name and check them directly. In `particle_emitter` I also added an explicit check that the world has two emitters, since the old `else` branch relied on that.\n- `spacecraft`: the relay recorded a pose on every step, but only the last one was used. The test now runs, sends the thruster command, runs again and checks the final pose.\n\nI left `lookup_wheel_slip_system` and `apply_joint_force_system` as they are for now. The first checks the pose on every step, and the second reads a command during PreUpdate, so a relay still makes sense there.\n\n## Backport Policy\n\n- [x] This **should not** be backported\n\n`EcmScope` isn't on the older branches yet.\n\n---------\n\nSigned-off-by: Ali Akhmad Firuz Akhmad <firuzakhmad@gmail.com>",
+    "verified_at": "2026-11-08T14:30:39Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/19a0fc606537f88ed7d02aa84d1e0ce5c88e437b",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/19a0fc606537f88ed7d02aa84d1e0ce5c88e437b",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/19a0fc606537f88ed7d02aa84d1e0ce5c88e437b/comments",
+  "author": {
+   "login": "firuzakhmad",
+   "id": 142459419,
+   "node_id": "U_kgDOCH3CGw",
+   "avatar_url": "https://avatars.githubusercontent.com/u/142459419?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/firuzakhmad",
+   "html_url": "https://github.com/firuzakhmad",
+   "followers_url": "https://api.github.com/users/firuzakhmad/followers",
+   "following_url": "https://api.github.com/users/firuzakhmad/following{/other_user}",
+   "gists_url": "https://api.github.com/users/firuzakhmad/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/firuzakhmad/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/firuzakhmad/subscriptions",
+   "organizations_url": "https://api.github.com/users/firuzakhmad/orgs",
+   "repos_url": "https://api.github.com/users/firuzakhmad/repos",
+   "events_url": "https://api.github.com/users/firuzakhmad/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/firuzakhmad/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "10ce31be9198e1d93bcf6a24bd1fc3c9bf8fe5a7",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/10ce31be9198e1d93bcf6a24bd1fc3c9bf8fe5a7",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/10ce31be9198e1d93bcf6a24bd1fc3c9bf8fe5a7"
+   }
+  ]
+ },
+ {
+  "sha": "10ce31be9198e1d93bcf6a24bd1fc3c9bf8fe5a7",
+  "node_id": "C_kwDOD0AxsdoAKDEwY2UzMWJlOTE5OGUxZDkzYmNmNmEyNGJkMWZjM2M5YmY4ZmU1YTc",
+  "commit": {
+   "author": {
+    "name": "Adarsh Karan Kesavadas Prasanth",
+    "email": "112091438+AdarshKaran@users.noreply.github.com",
+    "date": "2026-11-06T21:57:16Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-06T21:57:16Z"
+   },
+   "message": "Add dynamic detachable joint plugin (#3086)\n\n* Added dynamic detachable joint system\n\n---------\n\nSigned-off-by: Adarsh Karan Kesavadas Prasanth <adarshkaran01@gmail.com>\nSigned-off-by: Ian Chen <iche@intrinsic.ai>\nCo-authored-by: Arjo Chakravarty <arjoc@intrinsic.ai>\nCo-authored-by: Ian Chen <iche@intrinsic.ai>",
+   "tree": {
+    "sha": "824e463ea1b32a0fd1c5915911a29fc847a9d26a",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/824e463ea1b32a0fd1c5915911a29fc847a9d26a"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/10ce31be9198e1d93bcf6a24bd1fc3c9bf8fe5a7",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq7k08CRC1aQ7uu5UhlAAAtd0QAIG1ugWcv6bWCgXEO3Noq3CB\nL1X2Hi+xASyV+Xl6+0Ywu7Ta4O/mhz3ZhsEWj1n6bL0OlDkk01NgJo3+rFcmT35t\n/SEa7EeBgwMLgLAYxZvm3NWSknuoEonkin8veYf+ek/bMv4PLVmaV3/LW4BpZ5UK\nGDjEDm8CrRnr+l01HYKblSUnBrQXPI97hXlRoJ9Sj5ALAuaMIR3Zag+kGIGO9X8I\nWXqcuxevyKaehqrQLRlvuitlPB1xmGNJhpPVg/FrHcPZ58Cb3faxRqTVZxOBqomW\naTufPgeta0Id2DD+V0YKrRCOC7MeMN6C0iadMqcaxF+JhkS5lFMoZ5uCE/u4RgR7\nz9SBuHN0bvcfxLCiYIj3qYtSx3yTx/MxBtC64oa+ZhWBuZ361Ee4XcR4/4eFaeyh\nAN7skxJjeSKrxh4umKNSrsL8Vcq2XNxG6viqB8tSmukz5IVvu6mpFu6Z0xNTkjjc\nzuarnU6sexUZj3/qNA4zPHxwFvocsH9M/1T+lXvdGCY4SHTAv+qtXNh9GrsGs5K1\nUbvy1sDu7AXzW+MLTuzd5N+a14h48QQPd6PEB+gEb5iME1W4TwIaRzp2rBp84s+K\nGWXVS6Xpy4NMPL+25/Gd3oIvmMEBSgz8QUdygcPAXe/lAx8YYUdLohRziOwtlZVd\nJvI02gCqwmRemskbU7CJ\n=NnA3\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 824e463ea1b32a0fd1c5915911a29fc847a9d26a\nparent 0206aeb92b66c3e1bf1212e42c4054e19e9939e0\nauthor Adarsh Karan Kesavadas Prasanth <112091438+AdarshKaran@users.noreply.github.com> 1794002236 +0530\ncommitter GitHub <noreply@github.com> 1794002236 -0800\n\nAdd dynamic detachable joint plugin (#3086)\n\n* Added dynamic detachable joint system\n\n---------\n\nSigned-off-by: Adarsh Karan Kesavadas Prasanth <adarshkaran01@gmail.com>\nSigned-off-by: Ian Chen <iche@intrinsic.ai>\nCo-authored-by: Arjo Chakravarty <arjoc@intrinsic.ai>\nCo-authored-by: Ian Chen <iche@intrinsic.ai>",
+    "verified_at": "2026-11-06T21:57:16Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/10ce31be9198e1d93bcf6a24bd1fc3c9bf8fe5a7",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/10ce31be9198e1d93bcf6a24bd1fc3c9bf8fe5a7",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/10ce31be9198e1d93bcf6a24bd1fc3c9bf8fe5a7/comments",
+  "author": {
+   "login": "AdarshKaran",
+   "id": 112091438,
+   "node_id": "U_kgDOBq5hLg",
+   "avatar_url": "https://avatars.githubusercontent.com/u/112091438?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/AdarshKaran",
+   "html_url": "https://github.com/AdarshKaran",
+   "followers_url": "https://api.github.com/users/AdarshKaran/followers",
+   "following_url": "https://api.github.com/users/AdarshKaran/following{/other_user}",
+   "gists_url": "https://api.github.com/users/AdarshKaran/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/AdarshKaran/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/AdarshKaran/subscriptions",
+   "organizations_url": "https://api.github.com/users/AdarshKaran/orgs",
+   "repos_url": "https://api.github.com/users/AdarshKaran/repos",
+   "events_url": "https://api.github.com/users/AdarshKaran/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/AdarshKaran/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "0206aeb92b66c3e1bf1212e42c4054e19e9939e0",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/0206aeb92b66c3e1bf1212e42c4054e19e9939e0",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/0206aeb92b66c3e1bf1212e42c4054e19e9939e0"
+   }
+  ]
+ },
+ {
+  "sha": "0206aeb92b66c3e1bf1212e42c4054e19e9939e0",
+  "node_id": "C_kwDOD0AxsdoAKDAyMDZhZWI5MmI2NmMzZTFiZjEyMTJlNDJjNDA1NGUxOWU5OTM5ZTA",
+  "commit": {
+   "author": {
+    "name": "Hu Ming Jie",
+    "email": "mingjiehu5@gmail.com",
+    "date": "2026-11-06T09:59:00Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-06T09:59:00Z"
+   },
+   "message": "Add namespace support to JointTrajectoryController (#4115)\n\nSigned-off-by: humjie <mingjiehu5@gmail.com>\nSigned-off-by: Hu Ming Jie <mingjiehu5@gmail.com>\nCo-authored-by: Jiayi Cai <jyc12888@gmail.com>",
+   "tree": {
+    "sha": "f4cacbe410a32748194602814d8b0b3c2f562f78",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/f4cacbe410a32748194602814d8b0b3c2f562f78"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/0206aeb92b66c3e1bf1212e42c4054e19e9939e0",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq7aTkCRC1aQ7uu5UhlAAAl+cQAJ5rQB8duKnfwy7oZv8NlxPs\neDswoycqfZksgIrwyMrtfAbPV7QKtbkWtx/eMRIY2K/hdc20tcTbGV3VanwaaVWN\nyW8i38wzfMPSqUILz4oi364NHfp9gHwwuSy6aZbAs38f1H6yuiYABzEU8h6WhgTX\nBdrSHVe3Zys0eflc+Vo8hMEaDlfZPPULvjS+LbzafwnGOL13CkqMGaEhmmoVc4WN\npEUnym3eNkbkjTV3kKx6PAK36SZ+EgbY3E6lCgpRFsg+4eN9mPhlT+c7uc+4fKMP\n+79WE68gPUmfgWvUBvrqKDODv6j61zRkRxtCb3WnFsEaCL1jLsT6z+XrBaluoBrD\n9Nl5kk6KevhHj1JYGOiddcuQGBBwyD1k4iH6l/MHGRYUCNq03C5+Vh4Cq6dQEbBY\n8Oc/rlH3ZPM6t+rLaBMH6rublMYOkEPd0H9A6uVH4J8eJPeu4je7Y2152q00iZHk\nqNroJ9nMoRfX8EiY1Mv3vrFGU7IDgoXdLvidSsL9Iz3zzT44zjvb+q2cIIvWMW4w\nEloQ70ttSXlQZETLeluVp+7/3kJahfT2AHzYPQqtMmh7y9373Nin+Uo0xc3N/zlO\nKb+nLMRhEvKr58UVc+jIHBSnHPbkOw7xNGrmQOjXDFSaCunHD2X5dFVIHUYkaFDG\n4iplYe7LzmstgP/U5ZtW\n=u+qj\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree f4cacbe410a32748194602814d8b0b3c2f562f78\nparent 00d3a8c9feb4f1e61ff23111279eef025e983e74\nauthor Hu Ming Jie <mingjiehu5@gmail.com> 1793959140 +0800\ncommitter GitHub <noreply@github.com> 1793959140 +0000\n\nAdd namespace support to JointTrajectoryController (#4115)\n\nSigned-off-by: humjie <mingjiehu5@gmail.com>\nSigned-off-by: Hu Ming Jie <mingjiehu5@gmail.com>\nCo-authored-by: Jiayi Cai <jyc12888@gmail.com>",
+    "verified_at": "2026-11-06T09:59:01Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/0206aeb92b66c3e1bf1212e42c4054e19e9939e0",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/0206aeb92b66c3e1bf1212e42c4054e19e9939e0",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/0206aeb92b66c3e1bf1212e42c4054e19e9939e0/comments",
+  "author": {
+   "login": "humjie",
+   "id": 165542868,
+   "node_id": "U_kgDOCd371A",
+   "avatar_url": "https://avatars.githubusercontent.com/u/165542868?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/humjie",
+   "html_url": "https://github.com/humjie",
+   "followers_url": "https://api.github.com/users/humjie/followers",
+   "following_url": "https://api.github.com/users/humjie/following{/other_user}",
+   "gists_url": "https://api.github.com/users/humjie/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/humjie/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/humjie/subscriptions",
+   "organizations_url": "https://api.github.com/users/humjie/orgs",
+   "repos_url": "https://api.github.com/users/humjie/repos",
+   "events_url": "https://api.github.com/users/humjie/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/humjie/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "00d3a8c9feb4f1e61ff23111279eef025e983e74",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/00d3a8c9feb4f1e61ff23111279eef025e983e74",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/00d3a8c9feb4f1e61ff23111279eef025e983e74"
+   }
+  ]
+ },
+ {
+  "sha": "00d3a8c9feb4f1e61ff23111279eef025e983e74",
+  "node_id": "C_kwDOD0AxsdoAKDAwZDNhOGM5ZmViNGYxZTYxZmYyMzExMTI3OWVlZjAyNWU5ODNlNzQ",
+  "commit": {
+   "author": {
+    "name": "Jiayi Cai",
+    "email": "jyc12888@gmail.com",
+    "date": "2026-11-06T00:35:33Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-06T00:35:33Z"
+   },
+   "message": "UserCommands: Deprecate EntityFactoryWithNs and EntityFactoryWithNs_V (#4057)\n\nSigned-off-by: C88-YQ <jyc12888@gmail.com>",
+   "tree": {
+    "sha": "882f32accebb61c1c8f1caaf538e1c8bb4df2cb9",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/882f32accebb61c1c8f1caaf538e1c8bb4df2cb9"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/00d3a8c9feb4f1e61ff23111279eef025e983e74",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq7SDVCRC1aQ7uu5UhlAAAVzwQAHJoHFCB+JfVQVmM2e/nK7JM\n1IrOU1WK8M+5r42dIcpMOLNSrwOBLR7Gb2fOCpzC5bqvhT1gkW3t/d8lVxPOQKvV\n52DZAk9W0VHZ3y182jruer2jPB0UZjMVPAr8pbHfVPnW4hFrLTygj8qxCZPEEJ0T\nlLaaXXoRN4SDr2rQ2Ib4ysK512/vISvlT+jv7PVNj3HgcHJRRSJ9JUVeS1E5FINU\nUbttTJRMyYXHbk+LfJdrk4mWPEXB5L88A+/k60gb3u6MxwcysJhw/9ihVgCHJlOb\n6pX8sY/4tD7syPA+83FoOALoxn/GL+ldA9b3CFXoSCxo4576ZUC6hTSlcQhCRxIp\nAVsIWpEH3DMUP8Jju2GJogRghfgyjsW2d36hHa/XGgL7Va+uKQ9gf4e6k+9ObTWo\n0ftL8u+m6t0+oa24aZEAD/fBdg3KLUFEnQWX6iMceaSav1CgzexSUmD3nt3h81jR\nyHCJASyeQzkmpL/NMY0kkZdR1vdAXK5QWZMXgnLQ/HVuaqd8vu6cUfxOQGv5w8Oc\n5IPzYI0NyAwt0pjXqMW2Cv90KImVrW+PGFfpWS0VDe4BXrvW7ohoOkMOP1fEaMG7\nUPl6ekxY2kKeq4lFgzMlynzeUbj8n2Zs50a6O1OPcM3XVszSXpRY+n9dxvq9fmQX\nHQbHoZRwKKW93AKsIXpE\n=tt5D\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 882f32accebb61c1c8f1caaf538e1c8bb4df2cb9\nparent 6d008f031f6f18475bc9d32ce74694d175ad85d6\nauthor Jiayi Cai <jyc12888@gmail.com> 1793925333 +0800\ncommitter GitHub <noreply@github.com> 1793925333 +0800\n\nUserCommands: Deprecate EntityFactoryWithNs and EntityFactoryWithNs_V (#4057)\n\nSigned-off-by: C88-YQ <jyc12888@gmail.com>",
+    "verified_at": "2026-11-06T00:35:33Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/00d3a8c9feb4f1e61ff23111279eef025e983e74",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/00d3a8c9feb4f1e61ff23111279eef025e983e74",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/00d3a8c9feb4f1e61ff23111279eef025e983e74/comments",
+  "author": {
+   "login": "C88-YQ",
+   "id": 126311933,
+   "node_id": "U_kgDOB4dd_Q",
+   "avatar_url": "https://avatars.githubusercontent.com/u/126311933?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/C88-YQ",
+   "html_url": "https://github.com/C88-YQ",
+   "followers_url": "https://api.github.com/users/C88-YQ/followers",
+   "following_url": "https://api.github.com/users/C88-YQ/following{/other_user}",
+   "gists_url": "https://api.github.com/users/C88-YQ/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/C88-YQ/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/C88-YQ/subscriptions",
+   "organizations_url": "https://api.github.com/users/C88-YQ/orgs",
+   "repos_url": "https://api.github.com/users/C88-YQ/repos",
+   "events_url": "https://api.github.com/users/C88-YQ/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/C88-YQ/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "6d008f031f6f18475bc9d32ce74694d175ad85d6",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/6d008f031f6f18475bc9d32ce74694d175ad85d6",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/6d008f031f6f18475bc9d32ce74694d175ad85d6"
+   }
+  ]
+ },
+ {
+  "sha": "6d008f031f6f18475bc9d32ce74694d175ad85d6",
+  "node_id": "C_kwDOD0AxsdoAKDZkMDA4ZjAzMWY2ZjE4NDc1YmM5ZDMyY2U3NDY5NGQxNzVhZDg1ZDY",
+  "commit": {
+   "author": {
+    "name": "czself",
+    "email": "3421798408@qq.com",
+    "date": "2026-11-05T23:04:13Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-05T23:04:13Z"
+   },
+   "message": "Reuse compiled system sources in unit tests (#4162)\n\nSigned-off-by: czself <czself@users.noreply.github.com>\nCo-authored-by: czself <czself@users.noreply.github.com>",
+   "tree": {
+    "sha": "e17999e5a6648f0a1ada585af5fd68e9de4a5766",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/e17999e5a6648f0a1ada585af5fd68e9de4a5766"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/6d008f031f6f18475bc9d32ce74694d175ad85d6",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq7QttCRC1aQ7uu5UhlAAAPOQQAJHgJAF1gn+j/ZhF2xpRcdsa\npG9knU16X1CJfe8GOLQUw9kb26o0bZc5ricAjg9bY5FPAVXqP11IKwBhe7VZbEDp\nFNwhtGH8R1w+rojZkxUiOuRz891xEutpA77Zl8UGWz8OmEl7aiF16UbC2WaNnJ8w\ncaFIpfwtNumX7tT6yRG1Ea9ZZ+LAEhrx5K1DfKWYwWqt79caQP1MIhJ52dwNxBDk\nDREyrnUoBSR5/bOIePI4eQtzyT/HGLO8TcKYhSvqnl5kUybjiYQfJecSSJzr9uRH\nuF2dAruPA5yarjgUE66epcn8HMZAreIYKJE78LMxGl/SNwqhGo/jsKbvuF9hbJZG\n3DxmE7sOpNX66O52RVmW+5L5z+9QPkU9piWBWlHxjU71GyvcK9lD+fGLWnvhOPuq\nG1kwoYxCy/6mWKyHZqGHF2omGn8lCakgyy+HDD0iM0nP06KnlYOe+K3/fL9LpNzg\nF6GJ/aviNcgWOiFYqMulE/pDsgFJT95PK4w6ttu/ueWXTIcsNpRcWOGVFzjNj2h7\nOpiB+IWOtRKi9BFOsgzYILSYZIhvFq5FUfAC+Eiixr4GgtKTh3scEYB07Ko+VdrA\nY/+DJgmFYMLwZ8S5WRibeD607YxyCyuclxMMoAbaeZ7aB7+PDuxn5Z6xX4jhywNG\nq98Ee9d0BWomckT0OhSe\n=gl8z\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree e17999e5a6648f0a1ada585af5fd68e9de4a5766\nparent 952ccd7049fb3e2f62a04c0b8c93ce2cecec317f\nauthor czself <3421798408@qq.com> 1793919853 +0800\ncommitter GitHub <noreply@github.com> 1793919853 +0800\n\nReuse compiled system sources in unit tests (#4162)\n\nSigned-off-by: czself <czself@users.noreply.github.com>\nCo-authored-by: czself <czself@users.noreply.github.com>",
+    "verified_at": "2026-11-05T23:04:14Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/6d008f031f6f18475bc9d32ce74694d175ad85d6",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/6d008f031f6f18475bc9d32ce74694d175ad85d6",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/6d008f031f6f18475bc9d32ce74694d175ad85d6/comments",
+  "author": {
+   "login": "czself",
+   "id": 242913295,
+   "node_id": "U_kgDODnqQDw",
+   "avatar_url": "https://avatars.githubusercontent.com/u/242913295?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/czself",
+   "html_url": "https://github.com/czself",
+   "followers_url": "https://api.github.com/users/czself/followers",
+   "following_url": "https://api.github.com/users/czself/following{/other_user}",
+   "gists_url": "https://api.github.com/users/czself/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/czself/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/czself/subscriptions",
+   "organizations_url": "https://api.github.com/users/czself/orgs",
+   "repos_url": "https://api.github.com/users/czself/repos",
+   "events_url": "https://api.github.com/users/czself/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/czself/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "952ccd7049fb3e2f62a04c0b8c93ce2cecec317f",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/952ccd7049fb3e2f62a04c0b8c93ce2cecec317f",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/952ccd7049fb3e2f62a04c0b8c93ce2cecec317f"
+   }
+  ]
+ },
+ {
+  "sha": "952ccd7049fb3e2f62a04c0b8c93ce2cecec317f",
+  "node_id": "C_kwDOD0AxsdoAKDk1MmNjZDcwNDlmYjNlMmY2MmEwNGMwYjhjOTNjZTJjZWNlYzMxN2Y",
+  "commit": {
+   "author": {
+    "name": "Ian Chen",
+    "email": "iche@intrinsic.ai",
+    "date": "2026-11-04T19:31:01Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-04T19:31:01Z"
+   },
+   "message": "Add components for setting a link's kinematic property (#4171)\n\nAdd components and APIs for toggling a link to be kinematic and non-kinematic (dynamic). This allows a plugin to change the link property at run time.\n\n---------\n\nSigned-off-by: Ian Chen <iche@intrinsic.ai>",
+   "tree": {
+    "sha": "f89bc050a2115b174df3295de120d0c3ce962627",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/f89bc050a2115b174df3295de120d0c3ce962627"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/952ccd7049fb3e2f62a04c0b8c93ce2cecec317f",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq64f1CRC1aQ7uu5UhlAAA8wsQADuxJkQdUnU+KSGm3VZ0IfF4\njPH9VNFH3XY1E5cdBA0hFGrnKYvZnpflG0UWZTh2BPieXtte8h5fdexfHmxyCL4K\nXEjB8mHLZHm/7R1TSdaG4HbMN2+UT0GJqN1Xbf70FgkfhLTV8t7k9Klu8UytYo3T\nTSlnDFtHS5SZIZz4WqWAH3PAxfR6Cm5H0H3iHTbiDBEL/Nhn9CpMLCbGzq4tkC12\nrjvRO6VPvkt6ZGEbrTW0A1AtXzbnLXojcFE+DNTefs+wxPI4Xv1FL0ayJ4H4chp3\nOGNEYZyyNQ+eFSUHLPo74AY8mzjGtQkvuVhteQo0XNHrkJ05U5yujiFiKSs5F6i8\nDiY0X/RLfG6zUqdJAgZK9w+xLyRoJrSMQSQv4rFiJ+aYBdH/TCaM/Zugq5rlNZVz\nu4Tc9XoUKGLpLYv/ysYuQH5sd2UKpbFZe36u2fXmPk2IMzeI8roarHxsqchEXBkz\nAcDubjJDlGGCWqlbIb9BxOHVlCKSJ83c3uKFRBt+iSBxno7EqUQzKAeZf9qmBhfc\nXISIjUNTo2qspSDoQFVhzD5EudwDVssF1mZQnrsKG4p2BpPTnrn1hUy3Lu6DZ3YZ\nv2HmQX8ch5gqUidZjryUymRbfhlKzaYd4zsUKI7+CTbL0/R69cBLSiInhyn3JLeo\n1HXGalw+CQPQGuLPeXxt\n=rA8Z\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree f89bc050a2115b174df3295de120d0c3ce962627\nparent dad15e230aecc0c685b8a56db8a593f65e213c7c\nauthor Ian Chen <iche@intrinsic.ai> 1793820661 -0500\ncommitter GitHub <noreply@github.com> 1793820661 -0800\n\nAdd components for setting a link's kinematic property (#4171)\n\nAdd components and APIs for toggling a link to be kinematic and non-kinematic (dynamic). This allows a plugin to change the link property at run time.\n\n---------\n\nSigned-off-by: Ian Chen <iche@intrinsic.ai>",
+    "verified_at": "2026-11-04T19:31:01Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/952ccd7049fb3e2f62a04c0b8c93ce2cecec317f",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/952ccd7049fb3e2f62a04c0b8c93ce2cecec317f",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/952ccd7049fb3e2f62a04c0b8c93ce2cecec317f/comments",
+  "author": {
+   "login": "iche033",
+   "id": 4000684,
+   "node_id": "MDQ6VXNlcjQwMDA2ODQ=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/4000684?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/iche033",
+   "html_url": "https://github.com/iche033",
+   "followers_url": "https://api.github.com/users/iche033/followers",
+   "following_url": "https://api.github.com/users/iche033/following{/other_user}",
+   "gists_url": "https://api.github.com/users/iche033/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/iche033/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/iche033/subscriptions",
+   "organizations_url": "https://api.github.com/users/iche033/orgs",
+   "repos_url": "https://api.github.com/users/iche033/repos",
+   "events_url": "https://api.github.com/users/iche033/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/iche033/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "dad15e230aecc0c685b8a56db8a593f65e213c7c",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/dad15e230aecc0c685b8a56db8a593f65e213c7c",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/dad15e230aecc0c685b8a56db8a593f65e213c7c"
+   }
+  ]
+ }
+]

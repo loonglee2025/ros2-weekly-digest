@@ -1,0 +1,248 @@
+[
+ {
+  "sha": "c38dc1b6894c33723fa3fe9fe8433389fdfaa2c6",
+  "node_id": "C_kwDOD0Ax7toAKGMzOGRjMWI2ODk0YzMzNzIzZmEzZmU5ZmU4NDMzMzg5ZmRmYWEyYzY",
+  "commit": {
+   "author": {
+    "name": "Ian Chen",
+    "email": "iche@intrinsic.ai",
+    "date": "2026-11-05T06:37:40Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-05T06:37:40Z"
+   },
+   "message": "bullet-featherstone: Combine contact damping using harmonic mean (#1181)\n\nSigned-off-by: Ian Chen <iche@intrinsic.ai>",
+   "tree": {
+    "sha": "3b537021a0a231e0699b4362975657805e3591e7",
+    "url": "https://api.github.com/repos/gazebosim/gz-physics/git/trees/3b537021a0a231e0699b4362975657805e3591e7"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-physics/git/commits/c38dc1b6894c33723fa3fe9fe8433389fdfaa2c6",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq7CQ0CRC1aQ7uu5UhlAAAAB8QAB/U1ycz477o9/aVSYZ/qU/T\nSuIZWNLtgatEwS2KABP+JN32R58PGix4wUMvrrgfb7ttfB0yCRlAJAX6VqvLBsvx\ndHKhSZ2HRfh12Lz7VjUmqVdQnJBjF7Jn/AC9knlbgtiZdrpJZrrX9FA0Tc+srGOI\nLQTMwvfg6JsoCD6RnE/duipCx/AY9DxuK8v1eJpIsWlib5DB6w27yFFIEfdT2TCK\n9zFiAWJytKzASgnXrvM2yqbeK0iZkgT7u1YbMA7gvikg866MK1NnR7LZ+CacDT3I\ntILz0quXyGrol70Oe19Rv2FS0LTWGPHWxqYA3PcMpYoJ3as7S53siKqZ+TXiZLG6\nYwB6HIiFOPBc/6n6v+w4PmOci2blCklzUz/LBMIPc6ilXDg7WH9/J1JORZDMHgOn\ndkLcPdOkFXWWRdx3uLjOK2zucC2EkUIcOVbVvJGMZIAj96GEB4GqgJ/gU0WWfdWl\n+O0oYLVLyroxp+d3JeU0HRIjpUbyT1EmHGc8QNzD3KiwpxnFbcutNevEI7QGcPf5\nysZHJc/0R6vbbq8jE2ctLLdSGrLn9DMHl5kW4Vvzp9I2ZOTiSGgZMAFDP/m/fkUk\nO58/ZnOQN71+kxIs0HcJUzL0pFiKyb/9Hv5mqevhC+NUg19tPfXJtgsaTLZhjclb\nKbIfUSSrYTe4M4era2tI\n=Qeft\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 3b537021a0a231e0699b4362975657805e3591e7\nparent 0daf8aea2a5e864c4c52cc673ca5dcef33bbe60e\nauthor Ian Chen <iche@intrinsic.ai> 1793860660 -0500\ncommitter GitHub <noreply@github.com> 1793860660 +0800\n\nbullet-featherstone: Combine contact damping using harmonic mean (#1181)\n\nSigned-off-by: Ian Chen <iche@intrinsic.ai>",
+    "verified_at": "2026-11-05T06:37:40Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-physics/commits/c38dc1b6894c33723fa3fe9fe8433389fdfaa2c6",
+  "html_url": "https://github.com/gazebosim/gz-physics/commit/c38dc1b6894c33723fa3fe9fe8433389fdfaa2c6",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-physics/commits/c38dc1b6894c33723fa3fe9fe8433389fdfaa2c6/comments",
+  "author": {
+   "login": "iche033",
+   "id": 4000684,
+   "node_id": "MDQ6VXNlcjQwMDA2ODQ=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/4000684?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/iche033",
+   "html_url": "https://github.com/iche033",
+   "followers_url": "https://api.github.com/users/iche033/followers",
+   "following_url": "https://api.github.com/users/iche033/following{/other_user}",
+   "gists_url": "https://api.github.com/users/iche033/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/iche033/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/iche033/subscriptions",
+   "organizations_url": "https://api.github.com/users/iche033/orgs",
+   "repos_url": "https://api.github.com/users/iche033/repos",
+   "events_url": "https://api.github.com/users/iche033/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/iche033/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "0daf8aea2a5e864c4c52cc673ca5dcef33bbe60e",
+    "url": "https://api.github.com/repos/gazebosim/gz-physics/commits/0daf8aea2a5e864c4c52cc673ca5dcef33bbe60e",
+    "html_url": "https://github.com/gazebosim/gz-physics/commit/0daf8aea2a5e864c4c52cc673ca5dcef33bbe60e"
+   }
+  ]
+ },
+ {
+  "sha": "0daf8aea2a5e864c4c52cc673ca5dcef33bbe60e",
+  "node_id": "C_kwDOD0Ax7toAKDBkYWY4YWVhMmE1ZTg2NGM0YzUyY2M2NzNjYTVkY2VmMzNiYmU2MGU",
+  "commit": {
+   "author": {
+    "name": "Luca Della Vedova",
+    "email": "lucadv@intrinsic.ai",
+    "date": "2026-11-04T07:48:03Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-04T07:48:03Z"
+   },
+   "message": "Read sdf kp / kd for bullet-featherstone (#1176)\n\nSigned-off-by: Luca Della Vedova <lucadv@intrinsic.ai>\nCo-authored-by: Ian Chen <iche@intrinsic.ai>",
+   "tree": {
+    "sha": "1478fa7bd23ae9b3a39fdc1186501d8275291d6e",
+    "url": "https://api.github.com/repos/gazebosim/gz-physics/git/trees/1478fa7bd23ae9b3a39fdc1186501d8275291d6e"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-physics/git/commits/0daf8aea2a5e864c4c52cc673ca5dcef33bbe60e",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6uMzCRC1aQ7uu5UhlAAAKOwQAGuB9DGgwB/5GYTdNVuriUU0\nP8eHrxbfoIqB3F2f6/Qx+W9CBOlGe+D9F5HHBejt/MRh/cpCaEjbP7AWuhmF1AtW\n80qa+AbekVcQM/mBrT5JT7cMcmYiHv/2MvQP8VrHdqLE3NElivO4beS8jdTb9oYm\n42vu0mTZDz/9uCHml+zSvyMVjwn9d7RkP2rWCBa1RlGZ5vDfwwkvHyFbdCt131an\nrr6iG2i9Av3zyGQadSz7r12PgwxPjnJgfrOk1OZdIrbDaZIPOzoJuHXjkX7MBi1e\n4M96rCMPSNYwrwYyGT4CDfoldSPlvpRI78VWbj/g97EVF62zmnU9oa/VAS8V53T1\nMCPmSiKudnG+JRtzuUtFCXwsoax1Mr43q1gFCGTLqtEkq1XRNWuwa7yXP79JXWRg\nyvHHodPIB1lDoQdk4tTImPwx0fq46WGmMtw7nSxSXbyb9nbAb2wO+eEfKoCwhNcg\nQpv0Y4oDvvugYbDO5WAQtE4rSseBilcrEeRWeURpkL6P30lboerCpqGDu1BfQkRA\n87BsrDSO1bHTF59pGb1JBIWIfRmIos6q2GEBOzBk+60AAJnavBKBbD4DC9UFkWRd\n9Tk2tEp0FMZ3Dks/LQ896xHXiwhNeicb2GLUMpBcjKsDhBsvJKOjNofnPszxoycS\nSTwYgJpQjVqNa87ASici\n=UIjA\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 1478fa7bd23ae9b3a39fdc1186501d8275291d6e\nparent 963ca8e25a583a433e70081c74a011aa1a122020\nauthor Luca Della Vedova <lucadv@intrinsic.ai> 1793778483 +0800\ncommitter GitHub <noreply@github.com> 1793778483 +0800\n\nRead sdf kp / kd for bullet-featherstone (#1176)\n\nSigned-off-by: Luca Della Vedova <lucadv@intrinsic.ai>\nCo-authored-by: Ian Chen <iche@intrinsic.ai>",
+    "verified_at": "2026-11-04T07:48:03Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-physics/commits/0daf8aea2a5e864c4c52cc673ca5dcef33bbe60e",
+  "html_url": "https://github.com/gazebosim/gz-physics/commit/0daf8aea2a5e864c4c52cc673ca5dcef33bbe60e",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-physics/commits/0daf8aea2a5e864c4c52cc673ca5dcef33bbe60e/comments",
+  "author": {
+   "login": "luca-della-vedova",
+   "id": 9111558,
+   "node_id": "MDQ6VXNlcjkxMTE1NTg=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/9111558?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/luca-della-vedova",
+   "html_url": "https://github.com/luca-della-vedova",
+   "followers_url": "https://api.github.com/users/luca-della-vedova/followers",
+   "following_url": "https://api.github.com/users/luca-della-vedova/following{/other_user}",
+   "gists_url": "https://api.github.com/users/luca-della-vedova/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/luca-della-vedova/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/luca-della-vedova/subscriptions",
+   "organizations_url": "https://api.github.com/users/luca-della-vedova/orgs",
+   "repos_url": "https://api.github.com/users/luca-della-vedova/repos",
+   "events_url": "https://api.github.com/users/luca-della-vedova/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/luca-della-vedova/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "963ca8e25a583a433e70081c74a011aa1a122020",
+    "url": "https://api.github.com/repos/gazebosim/gz-physics/commits/963ca8e25a583a433e70081c74a011aa1a122020",
+    "html_url": "https://github.com/gazebosim/gz-physics/commit/963ca8e25a583a433e70081c74a011aa1a122020"
+   }
+  ]
+ },
+ {
+  "sha": "963ca8e25a583a433e70081c74a011aa1a122020",
+  "node_id": "C_kwDOD0Ax7toAKDk2M2NhOGUyNWE1ODNhNDMzZTcwMDgxYzc0YTAxMWFhMWExMjIwMjA",
+  "commit": {
+   "author": {
+    "name": "Himanshu Singh",
+    "email": "105373622+Himanshu-singh04@users.noreply.github.com",
+    "date": "2026-11-02T01:26:43Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-02T01:26:43Z"
+   },
+   "message": "Fix TPE RemoveModel return values (#1172)\n\nReturn the removal result from the TPE world index and name selectors, and assert successful return values in the existing entity management test.\n\nAssisted-by: OpenCode (GPT-5.6 Sol)\n\nSigned-off-by: Himanshu Singh <105373622+Himanshu-singh04@users.noreply.github.com>",
+   "tree": {
+    "sha": "0b297087d475c6bc4817f6665635ce0650211503",
+    "url": "https://api.github.com/repos/gazebosim/gz-physics/git/trees/0b297087d475c6bc4817f6665635ce0650211503"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-physics/git/commits/963ca8e25a583a433e70081c74a011aa1a122020",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq5+bTCRC1aQ7uu5UhlAAADqAQAJW+E2U33tGzcM48q9Hce/Be\n++4mx2ubYEi+dsU2Rpi1VRbCQMz+2nX4fjaLAiCC8YWAqaqbSfaX+4Q3QDfoW+xX\nnHZ6Xhr9EanDZX93OLILTHYglhAERaw4Ad3AZ2KcPUXMG4YiYwIYaxOW2Dm0ob4+\nPD5pDgPE0+OtTFHrX269qlttoGtysmW4CHqEZnZc3bcM2HGuF54BRkNalIMK2ky2\ns1RbmXI09ezHOkU4Hnh8fFnQIWddoxtp4uiN0Zb9nvcO6/g5BtGooYf4MKgkY7CM\nOqLXAU4jHJHKCRTiNi9hnDpNnmvxZeanAGaBhWSl5IVKQZ1zWJ+490bJTWzImztH\nCK0e5MA2d6022PsL5E4tAYZJFwnwMyo4GUDE8CMZW4bw16QQKX8Sh2+UITGRK3AT\nczci7TQq02XVcyhcXJXKqUv50IabZ4tHLPZkZYzcsoJnumHlgHxlBykS6SihwX1H\nQwop37+er6S6B6r5ZMtB//wDO+6A+BXLNFNr1Z0kUycUmLTA44uiDl/R7uhbGjkt\ngjZSQV4plJlrBzm7xjKukJnikgmiqHnDMSApobfIrO4gyALyqbOhjgxf8pTy0kEG\nTm3AG5D931Wz3WT6LGIdIrbr66gLtzU8egqxEWyT+ubG4kwd44fdf3yJeY1pAEa3\nkxkESXIDOe2i6mNuKZ+g\n=gQ5S\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 0b297087d475c6bc4817f6665635ce0650211503\nparent ea3f8b83551e96c523c06fa40dc418cd142c3284\nauthor Himanshu Singh <105373622+Himanshu-singh04@users.noreply.github.com> 1793582803 +0530\ncommitter GitHub <noreply@github.com> 1793582803 +0800\n\nFix TPE RemoveModel return values (#1172)\n\nReturn the removal result from the TPE world index and name selectors, and assert successful return values in the existing entity management test.\n\nAssisted-by: OpenCode (GPT-5.6 Sol)\n\nSigned-off-by: Himanshu Singh <105373622+Himanshu-singh04@users.noreply.github.com>",
+    "verified_at": "2026-11-02T01:26:43Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-physics/commits/963ca8e25a583a433e70081c74a011aa1a122020",
+  "html_url": "https://github.com/gazebosim/gz-physics/commit/963ca8e25a583a433e70081c74a011aa1a122020",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-physics/commits/963ca8e25a583a433e70081c74a011aa1a122020/comments",
+  "author": {
+   "login": "Himanshu-singh04",
+   "id": 105373622,
+   "node_id": "U_kgDOBkfftg",
+   "avatar_url": "https://avatars.githubusercontent.com/u/105373622?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Himanshu-singh04",
+   "html_url": "https://github.com/Himanshu-singh04",
+   "followers_url": "https://api.github.com/users/Himanshu-singh04/followers",
+   "following_url": "https://api.github.com/users/Himanshu-singh04/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Himanshu-singh04/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Himanshu-singh04/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Himanshu-singh04/subscriptions",
+   "organizations_url": "https://api.github.com/users/Himanshu-singh04/orgs",
+   "repos_url": "https://api.github.com/users/Himanshu-singh04/repos",
+   "events_url": "https://api.github.com/users/Himanshu-singh04/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Himanshu-singh04/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "ea3f8b83551e96c523c06fa40dc418cd142c3284",
+    "url": "https://api.github.com/repos/gazebosim/gz-physics/commits/ea3f8b83551e96c523c06fa40dc418cd142c3284",
+    "html_url": "https://github.com/gazebosim/gz-physics/commit/ea3f8b83551e96c523c06fa40dc418cd142c3284"
+   }
+  ]
+ }
+]

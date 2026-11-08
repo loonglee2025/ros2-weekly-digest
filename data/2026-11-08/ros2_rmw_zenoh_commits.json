@@ -1,0 +1,412 @@
+[
+ {
+  "sha": "4ce65216eed316103f8a76c97e3bebe5a0b47dee",
+  "node_id": "C_kwDOEIN-tNoAKDRjZTY1MjE2ZWVkMzE2MTAzZjhhNzZjOTdlM2JlYmU1YTBiNDdkZWU",
+  "commit": {
+   "author": {
+    "name": "Maurice Alexander Purnawan",
+    "email": "mauricepurnawan@gmail.com",
+    "date": "2026-11-05T23:39:16Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-05T23:39:16Z"
+   },
+   "message": "Fail serialized takes of messages received through a buffer backend (#1097)\n\nTheir bytes contain a buffer descriptor, so they cannot be deserialized.\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "9e4a5179c547e3ef6b5866a30868f8e84fe347a7",
+    "url": "https://api.github.com/repos/ros2/rmw_zenoh/git/trees/9e4a5179c547e3ef6b5866a30868f8e84fe347a7"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_zenoh/git/commits/4ce65216eed316103f8a76c97e3bebe5a0b47dee",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq7ROkCRC1aQ7uu5UhlAAA/IEQACHKdJYPgX9Ktxi8JheTyqyd\nwbGi9KevPCJ2eu/gFRY9sFtzMvatfZdQPzy/igfBB0TD3cDo/e6BXKuU8H4fZVGN\nFzqarayRODZb0rswZtz4jIRHps3aI7MCfEa4DdzD0KB3sKrH4sNtXTdV2z69Yc42\nfzYTuRhEStGTB9zh/B/C6DrrRvZMfxA7FaNeVbNgEm3vh2deffE+KsCcV2ktKXPI\nf9ugFf/OSuHyP9Ii+LfpbIPS37OaIdRGw7mSFV0SGdytKcCw8l6jOF4iv35GU9H/\nvFiY1J66+XdxJ4QWvmlCMkfBvKYDWhzLIlfBmg0GCryj57lKJZ+2MmyJ9eTCUh7n\nk3sQVVFaH8EGW7AfAy4qqK3jgbEw9Ddy8UhBOUAshQMAIUGI+SgUWwPkXr0On8i3\nV6GYIBMaXvznaoz8oQomqJmOCWIKjeQd/MMoxtyWHxlpdZUzdZlsc0TMh5Au63qQ\nGgjS82D7BHVD3I40mVFy3fUCZSQOuFW0L6s5vX59mDMbPx8HyeCqoRd6HnRCKrjl\nKCZd+O716+j8P4+QTcTqF5kBAemLDw4/H6GOPcl4QzeGLu0LoKhd9P/NHaSmSKqB\nBgy6tAOLGDgYgdQOXM36R1qpzcJb62obS/JNM69A5QW7fktwd5ou3Z3zBtRifCs1\nfCfEp/THBf+hPRiYDVAL\n=PDRJ\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 9e4a5179c547e3ef6b5866a30868f8e84fe347a7\nparent 99e7a05c7dbdf8b8713fe4854cb4cf8e26cf3978\nauthor Maurice Alexander Purnawan <mauricepurnawan@gmail.com> 1793921956 +0800\ncommitter GitHub <noreply@github.com> 1793921956 +0100\n\nFail serialized takes of messages received through a buffer backend (#1097)\n\nTheir bytes contain a buffer descriptor, so they cannot be deserialized.\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "verified_at": "2026-11-05T23:39:17Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/4ce65216eed316103f8a76c97e3bebe5a0b47dee",
+  "html_url": "https://github.com/ros2/rmw_zenoh/commit/4ce65216eed316103f8a76c97e3bebe5a0b47dee",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/4ce65216eed316103f8a76c97e3bebe5a0b47dee/comments",
+  "author": {
+   "login": "mini-1235",
+   "id": 58433591,
+   "node_id": "MDQ6VXNlcjU4NDMzNTkx",
+   "avatar_url": "https://avatars.githubusercontent.com/u/58433591?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mini-1235",
+   "html_url": "https://github.com/mini-1235",
+   "followers_url": "https://api.github.com/users/mini-1235/followers",
+   "following_url": "https://api.github.com/users/mini-1235/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mini-1235/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mini-1235/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mini-1235/subscriptions",
+   "organizations_url": "https://api.github.com/users/mini-1235/orgs",
+   "repos_url": "https://api.github.com/users/mini-1235/repos",
+   "events_url": "https://api.github.com/users/mini-1235/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mini-1235/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "99e7a05c7dbdf8b8713fe4854cb4cf8e26cf3978",
+    "url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/99e7a05c7dbdf8b8713fe4854cb4cf8e26cf3978",
+    "html_url": "https://github.com/ros2/rmw_zenoh/commit/99e7a05c7dbdf8b8713fe4854cb4cf8e26cf3978"
+   }
+  ]
+ },
+ {
+  "sha": "99e7a05c7dbdf8b8713fe4854cb4cf8e26cf3978",
+  "node_id": "C_kwDOEIN-tNoAKDk5ZTdhMDVjN2RiZGY4Yjg3MTNmZTQ4NTRjYjRjZjhlMjZjZjM5Nzg",
+  "commit": {
+   "author": {
+    "name": "Rahul Seervi",
+    "email": "156231451+Rahul-cs50@users.noreply.github.com",
+    "date": "2026-11-03T20:46:51Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-03T20:46:51Z"
+   },
+   "message": "Reject malformed data instead of letting std::length_error escape (#1095)\n\nTypeSupport::deserialize_ros_message() and its endpoint variant only\ncaught Fast CDR exceptions. The generated code also throws standard\nexceptions, e.g. std::length_error when data declares a bounded\nsequence longer than its bound, and those escaped through the rmw API.\nThe service request and client response paths have no catch of their\nown, so a malformed request or response aborted the process.\n\nCatch std::exception there too and fail the deserialization, as the\nsubscription path already does at its call site.\n\nFixes #1094\n\nSigned-off-by: Rahul-cs50 <rahulseervi.dev@gmail.com>\nCo-authored-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+   "tree": {
+    "sha": "8ead77cb45c7733220cb363be25cfe6278eced78",
+    "url": "https://api.github.com/repos/ros2/rmw_zenoh/git/trees/8ead77cb45c7733220cb363be25cfe6278eced78"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_zenoh/git/commits/99e7a05c7dbdf8b8713fe4854cb4cf8e26cf3978",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6kg7CRC1aQ7uu5UhlAAAcSoQAKBn1cdjbkWVQe439q5xNVfz\nenrcXNnCn63WWbn5g2threzl6kUGN9yuJ+mpbZwzKCS6s4QaqEttG65DWYnzZpHj\nPvRjMGaMkoKu8AM45X5OvkDBATI+pc+Aj6G8xgt8t1GJssSmG0kkNfGnsHRn5RG2\n+K6SErdteloFbPjsT/CXDe5uYolFR5DX0HFDnXeygF1EqR8mtmUy0HklsletPC6T\n/AV7BKi8d7q+O4KDa8bPeLPau6IBG6+Ko/coLwrUjTrdW4KkO0hCbwnT8zh0STv8\nir2uwd/rYDjlRKFeIjVycGL4FFwZbKFoS0MaL/HTp7ZZru/Czqv4UrlSlCXSHMwJ\niRIneLay1g5+yubAElruc0UwTHT3ELMzB2Eoh4nwUqoOiXFhZ2uP0jgoHuqfcebp\nbDZvx9FOd5UnqKSFltJ2XW++NqqkQhvcOV3rk6Ubb8Z24vPYCjlAxB+VFmJrFSAH\ng9J/Z0LLu8T055Y9FbfaIGEYzz0SxVpPLzVXA+awZFM6enlOuiqik6NQNyGHZP5a\n5yXsNdqCi/u4NLggvR2UIsVDBjH/vuHVkyErIy55usrF0OkoLLoKi/e9fSgmccwg\nJmz7vHs0Y+i6OH8lpHwjLabT1p7luGnhNNodUDRzmpDRAGSgo5+CrGN9WZ4So7nH\nqvyEHq3r/2kPAalcedmv\n=Fbix\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 8ead77cb45c7733220cb363be25cfe6278eced78\nparent 8ce7ee68978074d84b77f998cfffa98406a8be8a\nauthor Rahul Seervi <156231451+Rahul-cs50@users.noreply.github.com> 1793738811 +0530\ncommitter GitHub <noreply@github.com> 1793738811 +0100\n\nReject malformed data instead of letting std::length_error escape (#1095)\n\nTypeSupport::deserialize_ros_message() and its endpoint variant only\ncaught Fast CDR exceptions. The generated code also throws standard\nexceptions, e.g. std::length_error when data declares a bounded\nsequence longer than its bound, and those escaped through the rmw API.\nThe service request and client response paths have no catch of their\nown, so a malformed request or response aborted the process.\n\nCatch std::exception there too and fail the deserialization, as the\nsubscription path already does at its call site.\n\nFixes #1094\n\nSigned-off-by: Rahul-cs50 <rahulseervi.dev@gmail.com>\nCo-authored-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+    "verified_at": "2026-11-03T20:46:51Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/99e7a05c7dbdf8b8713fe4854cb4cf8e26cf3978",
+  "html_url": "https://github.com/ros2/rmw_zenoh/commit/99e7a05c7dbdf8b8713fe4854cb4cf8e26cf3978",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/99e7a05c7dbdf8b8713fe4854cb4cf8e26cf3978/comments",
+  "author": {
+   "login": "Rahul-cs50",
+   "id": 156231451,
+   "node_id": "U_kgDOCU_nGw",
+   "avatar_url": "https://avatars.githubusercontent.com/u/156231451?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Rahul-cs50",
+   "html_url": "https://github.com/Rahul-cs50",
+   "followers_url": "https://api.github.com/users/Rahul-cs50/followers",
+   "following_url": "https://api.github.com/users/Rahul-cs50/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Rahul-cs50/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Rahul-cs50/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Rahul-cs50/subscriptions",
+   "organizations_url": "https://api.github.com/users/Rahul-cs50/orgs",
+   "repos_url": "https://api.github.com/users/Rahul-cs50/repos",
+   "events_url": "https://api.github.com/users/Rahul-cs50/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Rahul-cs50/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "8ce7ee68978074d84b77f998cfffa98406a8be8a",
+    "url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/8ce7ee68978074d84b77f998cfffa98406a8be8a",
+    "html_url": "https://github.com/ros2/rmw_zenoh/commit/8ce7ee68978074d84b77f998cfffa98406a8be8a"
+   }
+  ]
+ },
+ {
+  "sha": "8ce7ee68978074d84b77f998cfffa98406a8be8a",
+  "node_id": "C_kwDOEIN-tNoAKDhjZTdlZTY4OTc4MDc0ZDg0Yjc3Zjk5OGNmZmZhOTg0MDZhOGJlOGE",
+  "commit": {
+   "author": {
+    "name": "Alejandro Hernandez Cordero",
+    "email": "ahcorde@gmail.com",
+    "date": "2026-11-03T12:10:38Z"
+   },
+   "committer": {
+    "name": "Alejandro Hernandez Cordero",
+    "email": "ahcorde@gmail.com",
+    "date": "2026-11-03T12:10:38Z"
+   },
+   "message": "0.14.1",
+   "tree": {
+    "sha": "f4c1c3e08280695c9b0f5e14433b280ea0422bc5",
+    "url": "https://api.github.com/repos/ros2/rmw_zenoh/git/trees/f4c1c3e08280695c9b0f5e14433b280ea0422bc5"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_zenoh/git/commits/8ce7ee68978074d84b77f998cfffa98406a8be8a",
+   "comment_count": 0,
+   "verification": {
+    "verified": false,
+    "reason": "unsigned",
+    "signature": null,
+    "payload": null,
+    "verified_at": null
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/8ce7ee68978074d84b77f998cfffa98406a8be8a",
+  "html_url": "https://github.com/ros2/rmw_zenoh/commit/8ce7ee68978074d84b77f998cfffa98406a8be8a",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/8ce7ee68978074d84b77f998cfffa98406a8be8a/comments",
+  "author": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "462edb39f4d01b14681a161286b9e64779c0e6e1",
+    "url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/462edb39f4d01b14681a161286b9e64779c0e6e1",
+    "html_url": "https://github.com/ros2/rmw_zenoh/commit/462edb39f4d01b14681a161286b9e64779c0e6e1"
+   }
+  ]
+ },
+ {
+  "sha": "462edb39f4d01b14681a161286b9e64779c0e6e1",
+  "node_id": "C_kwDOEIN-tNoAKDQ2MmVkYjM5ZjRkMDFiMTQ2ODFhMTYxMjg2YjllNjQ3NzljMGU2ZTE",
+  "commit": {
+   "author": {
+    "name": "Alejandro Hernandez Cordero",
+    "email": "ahcorde@gmail.com",
+    "date": "2026-11-03T12:10:36Z"
+   },
+   "committer": {
+    "name": "Alejandro Hernandez Cordero",
+    "email": "ahcorde@gmail.com",
+    "date": "2026-11-03T12:10:36Z"
+   },
+   "message": "Changelog\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+   "tree": {
+    "sha": "7291a39f3b1ce821ee4c2334d5982ec368730c45",
+    "url": "https://api.github.com/repos/ros2/rmw_zenoh/git/trees/7291a39f3b1ce821ee4c2334d5982ec368730c45"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_zenoh/git/commits/462edb39f4d01b14681a161286b9e64779c0e6e1",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\niQGzBAABCgAdFiEEpj2WZs9ysrG3GRdo2JW9m1AYO70FAmrpzzwACgkQ2JW9m1AY\nO70fugv/TAkqdW8vgq0qALJVbL8NZcV/luz0YiHzQCbwcPfk0hcyPi88yFa9Uc1r\nkiFYVjOH+mJjVqnOFDRTJ3yG9ixzTN5UXP2n/APanjXR1SzNkxNO9w4kDMNujF1Y\nYK7QEoL4CY0opxW2F66PJHMAc+PU0+zUeckW5th+QdRrOU5ElgNIQntCj7iswqsF\nZ4+/1Ul5XnclW5DY15osCjYX3N24NLKMlXFnvaZ34xf4Gvz6rN4JUKAgTp8QxtV4\n+6W6rbZrQH2eEwwZEVbJTZWUNMftPdIoajwxcz/Uir9CcZ78rTuT58H7R/UwYzLo\nhmrA0gB666nSTqc02TqrlLZM82wbLWVhIjPLlHLB9atyHCmpVqjCtay5l6uKvkPM\nawUxnAERRkidqk/8ebtRV3QiO4TE+6MAyCFD9aN4xHnETXIotNEJunoYctz9+Xcs\nKV8mDqiFHXfdPAQVpIjOHuEgRe4Bu6wsY9nHLgIBf0I5s5J6SpAdGpTir3NEXXaD\nufxQ1jJX\n=VG8o\n-----END PGP SIGNATURE-----",
+    "payload": "tree 7291a39f3b1ce821ee4c2334d5982ec368730c45\nparent 14a0391be4097c6bd9f5fe4b00eb33ecc52e6968\nauthor Alejandro Hernandez Cordero <ahcorde@gmail.com> 1793707836 +0100\ncommitter Alejandro Hernandez Cordero <ahcorde@gmail.com> 1793707836 +0100\n\nChangelog\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\n",
+    "verified_at": "2026-11-03T12:10:41Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/462edb39f4d01b14681a161286b9e64779c0e6e1",
+  "html_url": "https://github.com/ros2/rmw_zenoh/commit/462edb39f4d01b14681a161286b9e64779c0e6e1",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/462edb39f4d01b14681a161286b9e64779c0e6e1/comments",
+  "author": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "14a0391be4097c6bd9f5fe4b00eb33ecc52e6968",
+    "url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/14a0391be4097c6bd9f5fe4b00eb33ecc52e6968",
+    "html_url": "https://github.com/ros2/rmw_zenoh/commit/14a0391be4097c6bd9f5fe4b00eb33ecc52e6968"
+   }
+  ]
+ },
+ {
+  "sha": "14a0391be4097c6bd9f5fe4b00eb33ecc52e6968",
+  "node_id": "C_kwDOEIN-tNoAKDE0YTAzOTFiZTQwOTdjNmJkOWY1ZmU0YjAwZWIzM2VjYzUyZTY5Njg",
+  "commit": {
+   "author": {
+    "name": "Maurice Alexander Purnawan",
+    "email": "mauricepurnawan@gmail.com",
+    "date": "2026-11-02T14:28:45Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-02T14:28:45Z"
+   },
+   "message": "Report the written length in rmw_serialize (#1092)\n\nThe size estimate is an upper bound for a non-CPU Buffer, so report the\nnumber of bytes written instead.\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "1d0ff08fe1acc0e984fd4ee93a703440358b0216",
+    "url": "https://api.github.com/repos/ros2/rmw_zenoh/git/trees/1d0ff08fe1acc0e984fd4ee93a703440358b0216"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_zenoh/git/commits/14a0391be4097c6bd9f5fe4b00eb33ecc52e6968",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6J4dCRC1aQ7uu5UhlAAAmVIQADS3JFQGWGvevRiKrWE5ARWu\njeyiHN6i12Ad54R/HWoT3S2koJLYFgrViRfi4/Ax1/QdS4FbqZRM1JWLuMVNYnuU\nnWgTPwvs79rQ8j15uuvGPf3bgG9XAVpi+xGRkIVa7G46nhJLPeYthgjftwUp8Okr\nGhk69DYc49Zs8X9asp9NAztlvf3WzEKhEdTxtj7fDNcqzeQz3k9LKOl/hkdon3F9\nIMlfnWvzHFIeEKltq2ZA5vLaGfZU7v24qQpPFb0gX/3wZXRomkYUfN1K8dF04/xE\nViuQNwIwlvvQc2vPHrQpSZC+tISPoUbqWS4guBCcSpPVh4XLi6G4rvHHIJFY6Rm3\nBhj4BE3iFSk8SgbgomgjrEuLkhiLovAIDQyc8NtWXyS+qP18uNtxMx0YSAv5haIf\nl7bYy9VbYhRN9GGVDrmuDufpgnhzizYw6SUicf30ezTDFVzEm18mrs8TPTXiSkbk\nejd8HO4QqhIRYGyc0WIXTo4c7AssD7+aFpws2QhOKk1zrzpwLQHL+gLzmjtoLJCr\nOj5oYsxFvO0Y02qoaBnu7Z+qILHkYA36VfMTJF61xf0+uPuBNzZEW4Rd3f+Vt5vh\nUXEARnfSB5mzZirZBt+YNxfReDDTLL3qaEic2SgfyqNFFKm+zXFmJbfYS+20+1P4\nuPI2aGc/a8BqCQlacjtG\n=jox7\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 1d0ff08fe1acc0e984fd4ee93a703440358b0216\nparent 7430d0bc5ba43df31208366823a570989fb14415\nauthor Maurice Alexander Purnawan <mauricepurnawan@gmail.com> 1793629725 +0800\ncommitter GitHub <noreply@github.com> 1793629725 +0100\n\nReport the written length in rmw_serialize (#1092)\n\nThe size estimate is an upper bound for a non-CPU Buffer, so report the\nnumber of bytes written instead.\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "verified_at": "2026-11-02T14:28:45Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/14a0391be4097c6bd9f5fe4b00eb33ecc52e6968",
+  "html_url": "https://github.com/ros2/rmw_zenoh/commit/14a0391be4097c6bd9f5fe4b00eb33ecc52e6968",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/14a0391be4097c6bd9f5fe4b00eb33ecc52e6968/comments",
+  "author": {
+   "login": "mini-1235",
+   "id": 58433591,
+   "node_id": "MDQ6VXNlcjU4NDMzNTkx",
+   "avatar_url": "https://avatars.githubusercontent.com/u/58433591?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mini-1235",
+   "html_url": "https://github.com/mini-1235",
+   "followers_url": "https://api.github.com/users/mini-1235/followers",
+   "following_url": "https://api.github.com/users/mini-1235/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mini-1235/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mini-1235/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mini-1235/subscriptions",
+   "organizations_url": "https://api.github.com/users/mini-1235/orgs",
+   "repos_url": "https://api.github.com/users/mini-1235/repos",
+   "events_url": "https://api.github.com/users/mini-1235/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mini-1235/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "7430d0bc5ba43df31208366823a570989fb14415",
+    "url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/7430d0bc5ba43df31208366823a570989fb14415",
+    "html_url": "https://github.com/ros2/rmw_zenoh/commit/7430d0bc5ba43df31208366823a570989fb14415"
+   }
+  ]
+ }
+]

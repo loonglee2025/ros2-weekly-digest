@@ -1,0 +1,166 @@
+[
+ {
+  "sha": "183399c89a45d97f22aa32e0adee709c7af8fd0a",
+  "node_id": "C_kwDOBRLSVtoAKDE4MzM5OWM4OWE0NWQ5N2YyMmFhMzJlMGFkZWU3MDljN2FmOGZkMGE",
+  "commit": {
+   "author": {
+    "name": "Chris Lalancette",
+    "email": "clalancette@gmail.com",
+    "date": "2026-11-03T17:19:32Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-03T17:19:32Z"
+   },
+   "message": "Wait for static transforms instead of sleeping in test_static_publisher. (#1006)\n\nmultiple_parent_test slept for a fixed 200 ms after sending a static\ntransform and then asserted that the listener had received it.  On a\nloaded machine discovery between the new publisher and the listener can\ntake longer than that, which made the test flaky.\n\nReplace the fixed sleeps, and the hand-rolled MAX_ATTEMPTS polling loops\nat the start of each test, with a waitForTransform() helper that polls\nevery 10 ms until the transform is available or a 5 second deadline\npasses.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>\nCo-authored-by: Claude Fable 5.1 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "433511330d6d0e2914d2819cb9e0069bc1531a25",
+    "url": "https://api.github.com/repos/ros2/geometry2/git/trees/433511330d6d0e2914d2819cb9e0069bc1531a25"
+   },
+   "url": "https://api.github.com/repos/ros2/geometry2/git/commits/183399c89a45d97f22aa32e0adee709c7af8fd0a",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6helCRC1aQ7uu5UhlAAAMuMQAKDsSlxX1OKTOKpE7s19rNNv\n2AodUSVlHJsm/hZBQfXicA9H81lQJN+EZLk47SC5E629W+8iJh7BW41I1z7MbMJN\n+jNLO+KAb+TZB9xgwFkW0zPn/aL2iE3xoSxp4a6Q6pVpvoXbufMN2TnilTlppohe\nhHK6KQK4a6iRYFQecQEnS7nQDqif8QgzrHhjpwfqTm53XfwBAi6d3QVwJ7dxz96n\njFWnmoXybI3aabT5B6cJThwZaPRWeRaTgMWpCqDCJK55i3pKMwtW1REWDrcqDbxi\nvsXjJxrGolrXoUUWTY/Qysit2HyMeg74DxA7VgXiS0+xW6pwdDNRcTJ+dkgv3A36\nspm/17DTXmpWwO7UsBkuT72kqRBHn+xQwmGAMRh/W1iPHFf0hwmminNG6WDTn4n4\nzoGU44gBoQhdvXNZOpMndOCjy5+DMV3EZG1UJIyAlPGLjemBcHA7cy1aIVUokgfb\ngAUaQsnkxpV6Lbs7R20ZJtfXiF2f70mCLFv4FuhuZgKjdSvhZJsM3duCXwRP6k7t\nAtGSYK1Zc/fjEDkQcQZHbwQ2u810EdmLgD9lN0+GXy1nocVfblObsA5GY6B56d8c\nPOxxXrED1Qy+Mm+i7aAb57Ima4ydOgjJ9yFV1Jl0Q9M0x2N5ZrVHbjJbMhzO2FYK\nTQMfdI9jY0yrXEQF1CQP\n=8e1v\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 433511330d6d0e2914d2819cb9e0069bc1531a25\nparent 6554db56521f3dfc6647797e832b109abbac722b\nauthor Chris Lalancette <clalancette@gmail.com> 1793726372 -0500\ncommitter GitHub <noreply@github.com> 1793726372 -0500\n\nWait for static transforms instead of sleeping in test_static_publisher. (#1006)\n\nmultiple_parent_test slept for a fixed 200 ms after sending a static\ntransform and then asserted that the listener had received it.  On a\nloaded machine discovery between the new publisher and the listener can\ntake longer than that, which made the test flaky.\n\nReplace the fixed sleeps, and the hand-rolled MAX_ATTEMPTS polling loops\nat the start of each test, with a waitForTransform() helper that polls\nevery 10 ms until the transform is available or a 5 second deadline\npasses.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>\nCo-authored-by: Claude Fable 5.1 <noreply@anthropic.com>",
+    "verified_at": "2026-11-03T17:19:33Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/geometry2/commits/183399c89a45d97f22aa32e0adee709c7af8fd0a",
+  "html_url": "https://github.com/ros2/geometry2/commit/183399c89a45d97f22aa32e0adee709c7af8fd0a",
+  "comments_url": "https://api.github.com/repos/ros2/geometry2/commits/183399c89a45d97f22aa32e0adee709c7af8fd0a/comments",
+  "author": {
+   "login": "clalancette",
+   "id": 163000,
+   "node_id": "MDQ6VXNlcjE2MzAwMA==",
+   "avatar_url": "https://avatars.githubusercontent.com/u/163000?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/clalancette",
+   "html_url": "https://github.com/clalancette",
+   "followers_url": "https://api.github.com/users/clalancette/followers",
+   "following_url": "https://api.github.com/users/clalancette/following{/other_user}",
+   "gists_url": "https://api.github.com/users/clalancette/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/clalancette/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/clalancette/subscriptions",
+   "organizations_url": "https://api.github.com/users/clalancette/orgs",
+   "repos_url": "https://api.github.com/users/clalancette/repos",
+   "events_url": "https://api.github.com/users/clalancette/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/clalancette/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "6554db56521f3dfc6647797e832b109abbac722b",
+    "url": "https://api.github.com/repos/ros2/geometry2/commits/6554db56521f3dfc6647797e832b109abbac722b",
+    "html_url": "https://github.com/ros2/geometry2/commit/6554db56521f3dfc6647797e832b109abbac722b"
+   }
+  ]
+ },
+ {
+  "sha": "6554db56521f3dfc6647797e832b109abbac722b",
+  "node_id": "C_kwDOBRLSVtoAKDY1NTRkYjU2NTIxZjNkZmM2NjQ3Nzk3ZTgzMmIxMDlhYmJhYzcyMmI",
+  "commit": {
+   "author": {
+    "name": "Chris Lalancette",
+    "email": "clalancette@gmail.com",
+    "date": "2026-11-02T22:13:02Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-02T22:13:02Z"
+   },
+   "message": "Remove custom ament_cppcheck usage. (#1005)\n\nament_cppcheck has been effectively dead since 2022, when it was disabled for\nthe 2.x versions having very long scan times.  We haven't seemed to miss it\nin the intervening 4 years, so I think it is time to stop using it at all.\nRemove the custom ament_cppcheck setup in this repository.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>",
+   "tree": {
+    "sha": "e84d42ad12ca01ac48fe3ce5d9d178d58f782b3c",
+    "url": "https://api.github.com/repos/ros2/geometry2/git/trees/e84d42ad12ca01ac48fe3ce5d9d178d58f782b3c"
+   },
+   "url": "https://api.github.com/repos/ros2/geometry2/git/commits/6554db56521f3dfc6647797e832b109abbac722b",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6QruCRC1aQ7uu5UhlAAAt90QAGKAimRr+865s1HvjRCUWm7b\n+fNryYJP42gvlk3LTZ/LQGk3GukiOUB4P4IwM4mcXsIBADU9vZL5URi9FCVa3Bd9\nvegJMaVDZoHkKGT3qn87L4ZTLo/PMYpRTSd9yaKRNIUuDJ5fkNGCOfQVJDWhaZIb\nIYfcI9HqUIqlzQVf/G6lnlx6uU6/9uHMT0ZzWWz+BFTmkDBJ4jiEke38O/mF/meA\nONOsKLiQ6RaMCF+bA5/wRguvfd2uRnKvHc60rDbBLgHbVmb4QoM6HDVgclJcJb2l\neGFroCe0XGdlVbRwvNSCF8xdYhokPdKetG1IdQTOTDOlF+6mxz8aqpEWY66ANQD/\n7pD4dig3udJnGQq5TVhy6rVARvefhYtlV1Vt10gF43D87sjLJWkJDZCfKgCyRTBd\nXzARsW23Z6H0BkzSKo2jP6EcQDjUc5ZttkXYXAiO5dUKmczM/8HBBwAlLnIEOPLu\n7mlAub4Zdz/y2tyY/qFFOlLNBxNizRniALEKaW3DYwHjcEt7BjpC1z9vkb3yO/js\nnhoi82/C79lqlh01MDr5qjZhWDdBiJc6vwzhvwenMd9aIi+nw0qNiEgle/pSz8v3\nXhm7ILiQyKG5LT1bZLqN7m72EX4JR5J8cwhA1psFLRozKP2hcH/8zksxfLFBLF1c\nrtm6IdEZ3FTJzKMakhFW\n=oFJO\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree e84d42ad12ca01ac48fe3ce5d9d178d58f782b3c\nparent 7e8419c9b4a073ce25cafc0c047b615409697faa\nauthor Chris Lalancette <clalancette@gmail.com> 1793657582 -0500\ncommitter GitHub <noreply@github.com> 1793657582 -0500\n\nRemove custom ament_cppcheck usage. (#1005)\n\nament_cppcheck has been effectively dead since 2022, when it was disabled for\nthe 2.x versions having very long scan times.  We haven't seemed to miss it\nin the intervening 4 years, so I think it is time to stop using it at all.\nRemove the custom ament_cppcheck setup in this repository.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>",
+    "verified_at": "2026-11-02T22:13:02Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/geometry2/commits/6554db56521f3dfc6647797e832b109abbac722b",
+  "html_url": "https://github.com/ros2/geometry2/commit/6554db56521f3dfc6647797e832b109abbac722b",
+  "comments_url": "https://api.github.com/repos/ros2/geometry2/commits/6554db56521f3dfc6647797e832b109abbac722b/comments",
+  "author": {
+   "login": "clalancette",
+   "id": 163000,
+   "node_id": "MDQ6VXNlcjE2MzAwMA==",
+   "avatar_url": "https://avatars.githubusercontent.com/u/163000?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/clalancette",
+   "html_url": "https://github.com/clalancette",
+   "followers_url": "https://api.github.com/users/clalancette/followers",
+   "following_url": "https://api.github.com/users/clalancette/following{/other_user}",
+   "gists_url": "https://api.github.com/users/clalancette/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/clalancette/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/clalancette/subscriptions",
+   "organizations_url": "https://api.github.com/users/clalancette/orgs",
+   "repos_url": "https://api.github.com/users/clalancette/repos",
+   "events_url": "https://api.github.com/users/clalancette/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/clalancette/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "7e8419c9b4a073ce25cafc0c047b615409697faa",
+    "url": "https://api.github.com/repos/ros2/geometry2/commits/7e8419c9b4a073ce25cafc0c047b615409697faa",
+    "html_url": "https://github.com/ros2/geometry2/commit/7e8419c9b4a073ce25cafc0c047b615409697faa"
+   }
+  ]
+ }
+]

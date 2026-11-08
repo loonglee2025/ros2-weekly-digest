@@ -1,0 +1,1068 @@
+[
+ {
+  "sha": "35d920348c447babf02889d82812993f3967298a",
+  "node_id": "C_kwDOCBF7SNoAKDM1ZDkyMDM0OGM0NDdiYWJmMDI4ODlkODI4MTI5OTNmMzk2NzI5OGE",
+  "commit": {
+   "author": {
+    "name": "Nisarg Panchal",
+    "email": "71684502+Nisarg236@users.noreply.github.com",
+    "date": "2026-11-05T19:51:29Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-05T19:51:29Z"
+   },
+   "message": "fix: no effect of parameter (#6744)\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>",
+   "tree": {
+    "sha": "0d795200dc9a6462ef2ed11b12bbeb97c175aca9",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/0d795200dc9a6462ef2ed11b12bbeb97c175aca9"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/35d920348c447babf02889d82812993f3967298a",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq7N5BCRC1aQ7uu5UhlAAA0/UQAI8sXoVQo1LC0IKqzRMMuVI5\nNjdTVD+kXVpStN4bpA1IG246QNg250yv1U2g8xEThP2gz6JZpq7yiguuvnKnEtYz\noUJAndxIJmYBpLn59SiXgffNoTyBjNNriC+L6dhau6+Yugoe+Qpmw2UvnSFOhaG7\ngfXK0avNoXji/VLqTbxhFXhfRbJZ0bg0+8SK/jWfSs1mcIffcmQzrlSLj+kb7dgx\noBf6cbNGyIxoBM+G2KsDdgaaEBF2njuFBeE52TxsuxF21egNAVK+nglI9MSsmRyD\nzm0comr1FbyC8pUBv37sly+8nCz1MBxVxi3pDajN9B/z9hXmK6x2OrEqbnccQE5s\nezA9TLDvCZOewJhTVssHD7okUVoY1tHYKmH/z43oku7eHdN1yIqT/HaFbZBatsFa\nJEelz0byUgui6D8SQ/aMPTu8xeA+sJWmyQbu0o00RFUyjiCogusJ5AXhzWXoCjvg\nkzwYKVE/gNMBtKfQL7dfjBfUo5ngBGZiRs1kKT7JAdLHFNFXv2ZTQo52lW+AwtdO\nalmi/iWrtSS2JM32mUfZ3/FUfr0TBf7KpUu/hixNaQiIFpp/e0jXPc6r7Ye+xhON\nRxaPwEoluTsW+JhFxsgGzz6V4PBm2khNEGR34D5loIaJhO3oWul6aHikrrhZB9y8\nlI6Wk4fbxiyZPm+blbKd\n=9JFg\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 0d795200dc9a6462ef2ed11b12bbeb97c175aca9\nparent b39704905c399f2cc5f6d7bef109c833e7a704db\nauthor Nisarg Panchal <71684502+Nisarg236@users.noreply.github.com> 1793908289 +0900\ncommitter GitHub <noreply@github.com> 1793908289 -0800\n\nfix: no effect of parameter (#6744)\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>",
+    "verified_at": "2026-11-05T19:51:29Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/35d920348c447babf02889d82812993f3967298a",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/35d920348c447babf02889d82812993f3967298a",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/35d920348c447babf02889d82812993f3967298a/comments",
+  "author": {
+   "login": "Nisarg236",
+   "id": 71684502,
+   "node_id": "MDQ6VXNlcjcxNjg0NTAy",
+   "avatar_url": "https://avatars.githubusercontent.com/u/71684502?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Nisarg236",
+   "html_url": "https://github.com/Nisarg236",
+   "followers_url": "https://api.github.com/users/Nisarg236/followers",
+   "following_url": "https://api.github.com/users/Nisarg236/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Nisarg236/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Nisarg236/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Nisarg236/subscriptions",
+   "organizations_url": "https://api.github.com/users/Nisarg236/orgs",
+   "repos_url": "https://api.github.com/users/Nisarg236/repos",
+   "events_url": "https://api.github.com/users/Nisarg236/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Nisarg236/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "b39704905c399f2cc5f6d7bef109c833e7a704db",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/b39704905c399f2cc5f6d7bef109c833e7a704db",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/b39704905c399f2cc5f6d7bef109c833e7a704db"
+   }
+  ]
+ },
+ {
+  "sha": "b39704905c399f2cc5f6d7bef109c833e7a704db",
+  "node_id": "C_kwDOCBF7SNoAKGIzOTcwNDkwNWMzOTlmMmNjNWY2ZDdiZWYxMDljODMzZTdhNzA0ZGI",
+  "commit": {
+   "author": {
+    "name": "Renan Salles",
+    "email": "renan028@gmail.com",
+    "date": "2026-11-05T19:14:49Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-05T19:14:49Z"
+   },
+   "message": "add footprint fill option for collision checking in GetCost service (#6739)\n\nSigned-off-by: Renan Freitas <renan028@gmail.com>",
+   "tree": {
+    "sha": "ae37b6cc466c0026de258e67bc410500fe4c204b",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/ae37b6cc466c0026de258e67bc410500fe4c204b"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/b39704905c399f2cc5f6d7bef109c833e7a704db",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq7NWpCRC1aQ7uu5UhlAAAr00QACAvG4Bj6295ombVDmz/8Pl1\n7Pfzemq44v/A4YeGuBaCS72ltHETl0xWDxxl6PhLAUvmWg5UuRaWC4kQq03Kc3XF\nyuhng13uyD3MU30l/Vtcrq2af7YfZ3akzlQ3NsR1nmslS5b9JAATKnPaFjR53iI9\nYIK3KO0umFVHLVSyh5458XeUgipWlb7PevuZaM2WYPGvVkAJf7sCeOO5GSqGfpqd\nnCISjjFemKwQy4JxD6eAdnkHIosDSc59618ZesRxOPiQMmwI/45jYaB5z9MXTju2\nCBXdV9rApSK4NwehiB+gclkgre0dzEcE/40Bl49tLrYVgzYS3Vr42IQk/wBi1wXY\n/ofHvdfjkkquvfv/kPI9TN8eUi6sDih0oYjIN6zSHii8LrcGgzP8BfwR8yWoOMA4\nHKOhFA1gC1vnlUSGl3EMkzL++iz5Cpijd4INXaHtXltIshQXZOZbRmcHuQrlZBCh\nuCjjoHQ+LC99FuwXsyJvNANKfgQWvGMm8XVbSDBpzKnPlRf5e0S8h9k3fAE9iyq8\njxaaPeQcGzWXvv0taOXrO3+UMkuK3m2YuOAuCQg2L8lMpc4zawZrpknFLjbtZRSP\nADjpWL6bGNdQtPmajWVCY2MzVrW6UW7EyeNs1s0iQMUHWOIwC+Bi18v8qkLaKcLg\n8CgMQnKR540CK12E/d2r\n=69nW\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree ae37b6cc466c0026de258e67bc410500fe4c204b\nparent 4da19d695101682759d0be4294f09b030d223118\nauthor Renan Salles <renan028@gmail.com> 1793906089 +0100\ncommitter GitHub <noreply@github.com> 1793906089 -0800\n\nadd footprint fill option for collision checking in GetCost service (#6739)\n\nSigned-off-by: Renan Freitas <renan028@gmail.com>",
+    "verified_at": "2026-11-05T19:14:50Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/b39704905c399f2cc5f6d7bef109c833e7a704db",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/b39704905c399f2cc5f6d7bef109c833e7a704db",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/b39704905c399f2cc5f6d7bef109c833e7a704db/comments",
+  "author": {
+   "login": "renan028",
+   "id": 6097267,
+   "node_id": "MDQ6VXNlcjYwOTcyNjc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/6097267?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/renan028",
+   "html_url": "https://github.com/renan028",
+   "followers_url": "https://api.github.com/users/renan028/followers",
+   "following_url": "https://api.github.com/users/renan028/following{/other_user}",
+   "gists_url": "https://api.github.com/users/renan028/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/renan028/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/renan028/subscriptions",
+   "organizations_url": "https://api.github.com/users/renan028/orgs",
+   "repos_url": "https://api.github.com/users/renan028/repos",
+   "events_url": "https://api.github.com/users/renan028/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/renan028/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "4da19d695101682759d0be4294f09b030d223118",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/4da19d695101682759d0be4294f09b030d223118",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/4da19d695101682759d0be4294f09b030d223118"
+   }
+  ]
+ },
+ {
+  "sha": "4da19d695101682759d0be4294f09b030d223118",
+  "node_id": "C_kwDOCBF7SNoAKDRkYTE5ZDY5NTEwMTY4Mjc1OWQwYmU0Mjk0ZjA5YjAzMGQyMjMxMTg",
+  "commit": {
+   "author": {
+    "name": "Renan Salles",
+    "email": "renan028@gmail.com",
+    "date": "2026-11-05T17:33:24Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-05T17:33:24Z"
+   },
+   "message": "return footprint by vector (#6736)\n\nSigned-off-by: Renan Freitas <renan028@gmail.com>",
+   "tree": {
+    "sha": "8f061e3d1bf4b7ad2e61f48e406627c13659784d",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/8f061e3d1bf4b7ad2e61f48e406627c13659784d"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/4da19d695101682759d0be4294f09b030d223118",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq7L3kCRC1aQ7uu5UhlAAAraMQAFxJCHtCr6R4nXnai8LXH4N1\ndk+c92bcv/ihsxqNCyRjud2uJ9PSCAfOTEfGM8xMN4p73d3u4K/mxpfx+d6irBO7\nUTlc7doWp7H3QsJUxg44/51bp+pDdxF8p+aMstOyt0rf/onEQ3gXYQsEJ7zF+EjS\nq0r/bVuJRX+XrMSF/9LfNGAJ/Ajgsy7mpKCHaZtRg60UwnvczCPQ420V3iuI1Lir\n7L8IB1hnWcPnM3zAXwBybRYuT5w4MJZ5jeN0/KG0/eWFchI5foyAyNitEp0WRAvK\nRwsLm4JQSEL1iV4irp8TFKTT3nB+sTa8mMlTagDUyY5o7/YOyhKfRvfHA81QEZX8\nGcz0ZR/fYl+ufIEiFl39vkIWiAqAByFxK1IKd+oGXiw66lIEMiyquOsfAyx0LkhG\nWUpVH9b3d5jCj5aPWbaYJxfZU0BUkXYGTDZ7vpvHZsqaZVDBd7pBn+0d2Ji/kfzS\nhfvUAu9SUN6d7KWzLYRnbiJACU928V5o70FASrNT2YHZfF3tzLtlQFi+3fwIO99D\nt2i6utHD5L4BMduZs+xmBlgWA1SJIjnj9BRUG0tMAhRjY8uAj1t7ImD0NlTz93Te\n/GnHOrLGkbPBFFat2/oAel7YBbiqTKXyv8JiQINh3uyYwgf/b03eYh2HYt7mAlgr\nzvIAoPDFR48ipcma9ydb\n=Vp+H\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 8f061e3d1bf4b7ad2e61f48e406627c13659784d\nparent 20b9fa3e77f019cac243cded0dd10e35997c9423\nauthor Renan Salles <renan028@gmail.com> 1793900004 +0100\ncommitter GitHub <noreply@github.com> 1793900004 -0800\n\nreturn footprint by vector (#6736)\n\nSigned-off-by: Renan Freitas <renan028@gmail.com>",
+    "verified_at": "2026-11-05T17:33:24Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/4da19d695101682759d0be4294f09b030d223118",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/4da19d695101682759d0be4294f09b030d223118",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/4da19d695101682759d0be4294f09b030d223118/comments",
+  "author": {
+   "login": "renan028",
+   "id": 6097267,
+   "node_id": "MDQ6VXNlcjYwOTcyNjc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/6097267?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/renan028",
+   "html_url": "https://github.com/renan028",
+   "followers_url": "https://api.github.com/users/renan028/followers",
+   "following_url": "https://api.github.com/users/renan028/following{/other_user}",
+   "gists_url": "https://api.github.com/users/renan028/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/renan028/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/renan028/subscriptions",
+   "organizations_url": "https://api.github.com/users/renan028/orgs",
+   "repos_url": "https://api.github.com/users/renan028/repos",
+   "events_url": "https://api.github.com/users/renan028/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/renan028/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "20b9fa3e77f019cac243cded0dd10e35997c9423",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/20b9fa3e77f019cac243cded0dd10e35997c9423",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/20b9fa3e77f019cac243cded0dd10e35997c9423"
+   }
+  ]
+ },
+ {
+  "sha": "20b9fa3e77f019cac243cded0dd10e35997c9423",
+  "node_id": "C_kwDOCBF7SNoAKDIwYjlmYTNlNzdmMDE5Y2FjMjQzY2RlZDBkZDEwZTM1OTk3Yzk0MjM",
+  "commit": {
+   "author": {
+    "name": "Renan Salles",
+    "email": "renan028@gmail.com",
+    "date": "2026-11-03T17:54:15Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-03T17:54:15Z"
+   },
+   "message": "fix frame for footprint test (#6738)\n\nSigned-off-by: Renan Freitas <renan028@gmail.com>",
+   "tree": {
+    "sha": "b08641e53f054463797711d7ab061e69d0cfdf0e",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/b08641e53f054463797711d7ab061e69d0cfdf0e"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/20b9fa3e77f019cac243cded0dd10e35997c9423",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6h/HCRC1aQ7uu5UhlAAA3AEQAGmGZOI+YPln/nkqYiiVIap+\nJmunPKVQam3RJFrELWXNk1yzLYHENx/gtQDE0y/csfRmyuTSgX+GOZk64qS6R8mu\n3/1KlIIErD7i6J/s0VFKhDSEp5MOQo3Y4Xyj+D4dpNvcTjT1XnwXOlxLw/qIOFy6\nDAltKmRVCRmKVi44OHNAMmXEqldZaFv8lQkeTKlVv+VV5j9CvvF/IU8LwgxfE58X\n+fwhuBP+1UqY5Y3ySvCu6XMU0ne/oX5hiatcixUQFTatUxSPC8AAoPZ9TLdAGOWr\nyDZxU2pXr3Eg2X3oNDRMrONuyt8eU1Q5g1O4bS0yvhSI3vFocXomgJoclK8pADH+\nhaOSlPt4Di5rmCuuFhYmhuzI9Ad+qy6Z9b7J9jbm+iwu/S6B9kROwTXW81jSaRQe\nMQIS4/8XQrzEuf+etzlQ+UcDiUR3YwvIm+UcoJXeLzUpoJGWjtRT5+HR0vm0Rlbj\nKMNVX5VcDKRiWxzkn1xHutg+1+afh6GgMY3yexEmYQWsJBTEVkvxNe8bhHN1YkVz\nSkt0ED2+F8y7b0vxEwijcMoSnPMyuGWH/6T872PEjif/zFjQ6GzFDC3h1tpqcd9A\nR/7hqqjm4tg2P01A3wS+9AGfUP4vMohKvFbjzo+dMXEqkldlKp9tyrvjryECrgq3\nb0h/hxzGxXqSL5z/6AR/\n=rDTL\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree b08641e53f054463797711d7ab061e69d0cfdf0e\nparent c88288827fcea5a39cffa3078c5ba109c3af995a\nauthor Renan Salles <renan028@gmail.com> 1793728455 +0100\ncommitter GitHub <noreply@github.com> 1793728455 -0800\n\nfix frame for footprint test (#6738)\n\nSigned-off-by: Renan Freitas <renan028@gmail.com>",
+    "verified_at": "2026-11-03T17:54:15Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/20b9fa3e77f019cac243cded0dd10e35997c9423",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/20b9fa3e77f019cac243cded0dd10e35997c9423",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/20b9fa3e77f019cac243cded0dd10e35997c9423/comments",
+  "author": {
+   "login": "renan028",
+   "id": 6097267,
+   "node_id": "MDQ6VXNlcjYwOTcyNjc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/6097267?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/renan028",
+   "html_url": "https://github.com/renan028",
+   "followers_url": "https://api.github.com/users/renan028/followers",
+   "following_url": "https://api.github.com/users/renan028/following{/other_user}",
+   "gists_url": "https://api.github.com/users/renan028/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/renan028/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/renan028/subscriptions",
+   "organizations_url": "https://api.github.com/users/renan028/orgs",
+   "repos_url": "https://api.github.com/users/renan028/repos",
+   "events_url": "https://api.github.com/users/renan028/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/renan028/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "c88288827fcea5a39cffa3078c5ba109c3af995a",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/c88288827fcea5a39cffa3078c5ba109c3af995a",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/c88288827fcea5a39cffa3078c5ba109c3af995a"
+   }
+  ]
+ },
+ {
+  "sha": "c88288827fcea5a39cffa3078c5ba109c3af995a",
+  "node_id": "C_kwDOCBF7SNoAKGM4ODI4ODgyN2ZjZWE1YTM5Y2ZmYTMwNzhjNWJhMTA5YzNhZjk5NWE",
+  "commit": {
+   "author": {
+    "name": "Anirban_bhattacharyya",
+    "email": "62070825+anirban2190@users.noreply.github.com",
+    "date": "2026-11-03T17:50:56Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-03T17:50:56Z"
+   },
+   "message": "nav2_lifecycle_manager: remove rcl preshutdown callback on destruction (#6721)\n\nStore the PreShutdownCallbackHandle and remove the callback in ~LifecycleManager(), as nav2_util::LifecycleNode does. Fixes a segfault on shutdown when the lifecycle manager is composed in a component container (#6690).\n\nSigned-off-by: Anirban Bhattacharyya <62070825+anirban2190@users.noreply.github.com>",
+   "tree": {
+    "sha": "236fbc96bf21a69a6e6c72bddc0844451ce0950e",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/236fbc96bf21a69a6e6c72bddc0844451ce0950e"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/c88288827fcea5a39cffa3078c5ba109c3af995a",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6h8ACRC1aQ7uu5UhlAAAehkQABS9GuKtWwwQ1nArYms4msD4\nwxO6+fGXc4ZIva0k2wK3FJFagYjn6+Ry1HtPsyvX1+xJZ+ZosmgMX6kYxcsTflBn\ntGi/FbAw20yOJjzxfrrYNQ8b9h+loLCT9e/iMgV+lmys57EZIPs3zP4drm0jd0Al\nRs+B5He5K0brMUcr9m0fNDDMEVc7kqKLmbGpx+CdOa0yVpwpvj6Vz1Qkoh1/2SmF\n1n0gjahLbJuuXPTHA9OQ8SxbGHLZfWbe7hWD10cp5niF9EgzxQFaBBHxTWYFA0DQ\n2gn4yWqzKtzk9zIXNYSV0vcbEb3vn0+/J8Uq2eVq0ELcobBJGgLej6/pbAtwVGKj\nFhPv0UXQP4OeSs3AuRb5NGp7/TNSnXBFJ+CLItcTxtN8vbaCl3dNJ+9ShUW7zxNC\nhJkYaot+rFHf+n8NcCw/9VoFpY//gMc79pCoYxoiItT/rgqLdGrRg0FxOdxyUO9E\n0RKnCUJ/595PO/TRlQNgCOpb125tID9uVYGUkdCbN0w9lypVQeoyb6pTeTxygwMu\nzDfzWLSmaertCjXfD50bGylcgd3P+z+CPrT44rOG086zfcOVrsJR77R5kXx48C2N\neA0WBEzgGs9Mg6gtuFR0yqjymLU0gt6FBg3xSfsiC4DidxjNfobrYcZ2OqeZFMbx\na0ClieyZVZmpnK95WvpK\n=a7S/\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 236fbc96bf21a69a6e6c72bddc0844451ce0950e\nparent 7034cf1a506d31d6b3640d284e5f21272d485cff\nauthor Anirban_bhattacharyya <62070825+anirban2190@users.noreply.github.com> 1793728256 +0100\ncommitter GitHub <noreply@github.com> 1793728256 -0800\n\nnav2_lifecycle_manager: remove rcl preshutdown callback on destruction (#6721)\n\nStore the PreShutdownCallbackHandle and remove the callback in ~LifecycleManager(), as nav2_util::LifecycleNode does. Fixes a segfault on shutdown when the lifecycle manager is composed in a component container (#6690).\n\nSigned-off-by: Anirban Bhattacharyya <62070825+anirban2190@users.noreply.github.com>",
+    "verified_at": "2026-11-03T17:50:57Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/c88288827fcea5a39cffa3078c5ba109c3af995a",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/c88288827fcea5a39cffa3078c5ba109c3af995a",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/c88288827fcea5a39cffa3078c5ba109c3af995a/comments",
+  "author": {
+   "login": "anirban2190",
+   "id": 62070825,
+   "node_id": "MDQ6VXNlcjYyMDcwODI1",
+   "avatar_url": "https://avatars.githubusercontent.com/u/62070825?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/anirban2190",
+   "html_url": "https://github.com/anirban2190",
+   "followers_url": "https://api.github.com/users/anirban2190/followers",
+   "following_url": "https://api.github.com/users/anirban2190/following{/other_user}",
+   "gists_url": "https://api.github.com/users/anirban2190/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/anirban2190/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/anirban2190/subscriptions",
+   "organizations_url": "https://api.github.com/users/anirban2190/orgs",
+   "repos_url": "https://api.github.com/users/anirban2190/repos",
+   "events_url": "https://api.github.com/users/anirban2190/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/anirban2190/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "7034cf1a506d31d6b3640d284e5f21272d485cff",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/7034cf1a506d31d6b3640d284e5f21272d485cff",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/7034cf1a506d31d6b3640d284e5f21272d485cff"
+   }
+  ]
+ },
+ {
+  "sha": "7034cf1a506d31d6b3640d284e5f21272d485cff",
+  "node_id": "C_kwDOCBF7SNoAKDcwMzRjZjFhNTA2ZDMxZDZiMzY0MGQyODRlNWYyMTI3MmQ0ODVjZmY",
+  "commit": {
+   "author": {
+    "name": "Maurice Alexander Purnawan",
+    "email": "mauricepurnawan@gmail.com",
+    "date": "2026-11-03T17:49:14Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-03T17:49:14Z"
+   },
+   "message": "Fix unknown_is_valid test for lethal precedence (#6740)\n\n#6691 made lethal cells take precedence over unknown ones, so the default\nchecker now reports LETHAL_OBSTACLE for a footprint with both. Update the\nexpectation from #6526 and cover the unknown-only case, where\nunknown_is_valid still changes the result.\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "ff01317ef4a4d621a8123c71f68bdecf080c68af",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/ff01317ef4a4d621a8123c71f68bdecf080c68af"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/7034cf1a506d31d6b3640d284e5f21272d485cff",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6h6aCRC1aQ7uu5UhlAAASlkQAF2ghqMEOtmzVJ1zY1fNPU6n\ndFQ+D91eFknX+qsSEthTrmKx2HDNPrq0xc1hqT3r2egLHpg3lQyhTchfLWAbQtli\n1906sLDzblXBGLvbHd8neRE6AGBP8mV19kTwv1cnEXLPGitc6hadIRUvPaZsgGj/\nvW/YQs5TpJLgP3WXPS04c5HUTQITcDtHz9UGoxMz9wJofBVXvcC+mZobRHTdEIp7\nIa7kL7FUKgKi7J9BoeKV/MVIVJwYn0rCh+mM/zow/YLonuVhyFtaBLJIh2l+aHaU\noBpU3BYVKq/ZWk9MSVl45NS5+RjXWzLA4xMrnuwaGw7WAJ7V8eiddvj/3Pmz81dP\naMM0q4KbVnExCc3kyUWptKpBLxNqEmqAc5s9Xt5Zz9kfWsDeiyB+8u57VRRPR8Lq\nXZnf8Wwkhxw5u9wNtqZSzqmb+BkrBYSnwnrFbNgXYwb8dEOaV1D7n++qy0SIAxVJ\n50Syn+SQPf53sNc/Wxc2CIjO5q4HMJz9cqNVZ8FWpH5mnMV6byfiQ+7ppYgfjWTk\nC8fqHWytnj4u0jTS8PWWjJAovepjtTNCgBd7NWAOuucomQXGKILJUIZOKbldILBG\nitdN9Zfk2dM8YiA3MG+XdLqf784QkaK1TNNL8dL7iVRjO5nfHHv4VntI2HHmKdRl\nfPueROs3yzSRNQIHRe9U\n=imdg\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree ff01317ef4a4d621a8123c71f68bdecf080c68af\nparent 2d3d1cc569b411b2b5f477be620c35796edb75c6\nauthor Maurice Alexander Purnawan <mauricepurnawan@gmail.com> 1793728154 +0800\ncommitter GitHub <noreply@github.com> 1793728154 -0800\n\nFix unknown_is_valid test for lethal precedence (#6740)\n\n#6691 made lethal cells take precedence over unknown ones, so the default\nchecker now reports LETHAL_OBSTACLE for a footprint with both. Update the\nexpectation from #6526 and cover the unknown-only case, where\nunknown_is_valid still changes the result.\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "verified_at": "2026-11-03T17:49:14Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/7034cf1a506d31d6b3640d284e5f21272d485cff",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/7034cf1a506d31d6b3640d284e5f21272d485cff",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/7034cf1a506d31d6b3640d284e5f21272d485cff/comments",
+  "author": {
+   "login": "mini-1235",
+   "id": 58433591,
+   "node_id": "MDQ6VXNlcjU4NDMzNTkx",
+   "avatar_url": "https://avatars.githubusercontent.com/u/58433591?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mini-1235",
+   "html_url": "https://github.com/mini-1235",
+   "followers_url": "https://api.github.com/users/mini-1235/followers",
+   "following_url": "https://api.github.com/users/mini-1235/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mini-1235/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mini-1235/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mini-1235/subscriptions",
+   "organizations_url": "https://api.github.com/users/mini-1235/orgs",
+   "repos_url": "https://api.github.com/users/mini-1235/repos",
+   "events_url": "https://api.github.com/users/mini-1235/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mini-1235/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "2d3d1cc569b411b2b5f477be620c35796edb75c6",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/2d3d1cc569b411b2b5f477be620c35796edb75c6",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/2d3d1cc569b411b2b5f477be620c35796edb75c6"
+   }
+  ]
+ },
+ {
+  "sha": "2d3d1cc569b411b2b5f477be620c35796edb75c6",
+  "node_id": "C_kwDOCBF7SNoAKDJkM2QxY2M1NjliNDExYjJiNWY0NzdiZTYyMGMzNTc5NmVkYjc1YzY",
+  "commit": {
+   "author": {
+    "name": "Vince Reda",
+    "email": "60265874+redvinaa@users.noreply.github.com",
+    "date": "2026-11-03T02:53:15Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-03T02:53:15Z"
+   },
+   "message": "Keepout check footprint (#6526)\n\n* Use footprint checker in keepout layer\n\nSigned-off-by: redvinaa <redvinaa@gmail.com>\n\n* Move keepout layer to plugins, before inflation layer\n\nSigned-off-by: redvinaa <redvinaa@gmail.com>\n\n* Fix empty footprint in keepout filter\n\nSigned-off-by: redvinaa <redvinaa@gmail.com>\n\n* Fix keepout mask boundary handling\n\nSigned-off-by: redvinaa <redvinaa@gmail.com>\n\n* Add keepout filter regression tests\n\nSigned-off-by: redvinaa <redvinaa@gmail.com>\n\n* Add AI generated comment\n\nSigned-off-by: redvinaa <redvinaa@gmail.com>\n\n* Revert moving keepout_filter to plugins\n\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\n\n* Convert to and only keep Costmap2D mask\n\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\n\n* Fall back to point check on empty footprint\n\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\n\n* Add mutex to updateBounds\n\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\n\n* Construct FootprintCollisionChecker inline\n\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\n\n* Add brackets\n\nCo-authored-by: Steve Macenski <stevenmacenski@gmail.com>\nSigned-off-by: Vince Reda <60265874+redvinaa@users.noreply.github.com>\n\n* Remove empty footprint check\n\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\n\n* Ignore unknown space in keepout footprint check\n\nFix NO_INFORMATION shadowing LETHAL_OBSTACLE by adding unknown_is_valid\nflag to FootprintCollisionChecker\n\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\n\n* Remove test: check keepout with empty footprint\n\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\n\n* Add unknown_is_valid to current constructor instead of creating a new one\n\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\n\n* Remove out of bounds check\n\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\n\n* Fix no footprint crash in test: add small footprint\n\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\n\n---------\n\nSigned-off-by: redvinaa <redvinaa@gmail.com>\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\nSigned-off-by: Vince Reda <60265874+redvinaa@users.noreply.github.com>\nCo-authored-by: Steve Macenski <stevenmacenski@gmail.com>",
+   "tree": {
+    "sha": "6db5e0b44d66c256be9af25af883de755e38a729",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/6db5e0b44d66c256be9af25af883de755e38a729"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/2d3d1cc569b411b2b5f477be620c35796edb75c6",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6UybCRC1aQ7uu5UhlAAAky8QAAWgvpyMcEpYygJNiHdlKDvA\nSIFmOWj/bmDH0awuw/RyRdffbSCEMYmeASay4USsmaouckFMS0jw6PutknTJNd76\nylpjAIVhShHo1VeJ49j3BJzKfo7c6byZuiSvUT3bXsGdDtWl3XTCY9eGxgk3f06y\ndHzGceu0+BtL3GnGK1H9NVpfwfnLE4ezPEJxSZ/qXfMkqyw0BZ2kyY0/6ECKxaTq\n1NpfnjAy6UQP1fO6ajLf7BHHpfCG/8lgAuVBFO1kIFvMR7jtGYOWAb4Ph4Y9ZNQn\nSIo/uE645tYc0f40H8CidoxgMgVVZonK4HBqiGMcF00tVwCKNii0pXg1pQRxzI3W\n9cFtSl3oPe/C9e7HZ4Ow1MiIV1TZQ2URBsfYYbSrYMgu9SWCpZGgacNGB/ivUZTx\nnoGJHhvLX/B9y6AN0SsD0+Xm85oUGFw7TR9zDhfWgB/auiY37BPFXZqgdBCZAGWC\nDQTQ9qkdWMQnF/fz+99DheNHmaJ13JAv7pVs+7JFAJ2M8NqHhEjOV1FaStOCS4i6\nxNyK55R4BwjIK3P1I/urfDwzGnspLBdo/0efF0nstMswGIfXi/IcBFeyAb6epmrN\nMWeA8BU5MUA6AkF4rRcKf0GJXcCd7B5ApHRYv6qkWcb9GyoEf+CnHUqC/JXKAIgo\n71OniuIucQDosvrDiVdv\n=B4br\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 6db5e0b44d66c256be9af25af883de755e38a729\nparent 12fa6a63e955718b3a756fc346a0de795f82f51e\nauthor Vince Reda <60265874+redvinaa@users.noreply.github.com> 1793674395 +0100\ncommitter GitHub <noreply@github.com> 1793674395 -0800\n\nKeepout check footprint (#6526)\n\n* Use footprint checker in keepout layer\n\nSigned-off-by: redvinaa <redvinaa@gmail.com>\n\n* Move keepout layer to plugins, before inflation layer\n\nSigned-off-by: redvinaa <redvinaa@gmail.com>\n\n* Fix empty footprint in keepout filter\n\nSigned-off-by: redvinaa <redvinaa@gmail.com>\n\n* Fix keepout mask boundary handling\n\nSigned-off-by: redvinaa <redvinaa@gmail.com>\n\n* Add keepout filter regression tests\n\nSigned-off-by: redvinaa <redvinaa@gmail.com>\n\n* Add AI generated comment\n\nSigned-off-by: redvinaa <redvinaa@gmail.com>\n\n* Revert moving keepout_filter to plugins\n\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\n\n* Convert to and only keep Costmap2D mask\n\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\n\n* Fall back to point check on empty footprint\n\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\n\n* Add mutex to updateBounds\n\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\n\n* Construct FootprintCollisionChecker inline\n\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\n\n* Add brackets\n\nCo-authored-by: Steve Macenski <stevenmacenski@gmail.com>\nSigned-off-by: Vince Reda <60265874+redvinaa@users.noreply.github.com>\n\n* Remove empty footprint check\n\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\n\n* Ignore unknown space in keepout footprint check\n\nFix NO_INFORMATION shadowing LETHAL_OBSTACLE by adding unknown_is_valid\nflag to FootprintCollisionChecker\n\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\n\n* Remove test: check keepout with empty footprint\n\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\n\n* Add unknown_is_valid to current constructor instead of creating a new one\n\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\n\n* Remove out of bounds check\n\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\n\n* Fix no footprint crash in test: add small footprint\n\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\n\n---------\n\nSigned-off-by: redvinaa <redvinaa@gmail.com>\nSigned-off-by: Vince Reda <redvinaa@gmail.com>\nSigned-off-by: Vince Reda <60265874+redvinaa@users.noreply.github.com>\nCo-authored-by: Steve Macenski <stevenmacenski@gmail.com>",
+    "verified_at": "2026-11-03T02:53:15Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/2d3d1cc569b411b2b5f477be620c35796edb75c6",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/2d3d1cc569b411b2b5f477be620c35796edb75c6",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/2d3d1cc569b411b2b5f477be620c35796edb75c6/comments",
+  "author": {
+   "login": "redvinaa",
+   "id": 60265874,
+   "node_id": "MDQ6VXNlcjYwMjY1ODc0",
+   "avatar_url": "https://avatars.githubusercontent.com/u/60265874?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/redvinaa",
+   "html_url": "https://github.com/redvinaa",
+   "followers_url": "https://api.github.com/users/redvinaa/followers",
+   "following_url": "https://api.github.com/users/redvinaa/following{/other_user}",
+   "gists_url": "https://api.github.com/users/redvinaa/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/redvinaa/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/redvinaa/subscriptions",
+   "organizations_url": "https://api.github.com/users/redvinaa/orgs",
+   "repos_url": "https://api.github.com/users/redvinaa/repos",
+   "events_url": "https://api.github.com/users/redvinaa/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/redvinaa/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "12fa6a63e955718b3a756fc346a0de795f82f51e",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/12fa6a63e955718b3a756fc346a0de795f82f51e",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/12fa6a63e955718b3a756fc346a0de795f82f51e"
+   }
+  ]
+ },
+ {
+  "sha": "12fa6a63e955718b3a756fc346a0de795f82f51e",
+  "node_id": "C_kwDOCBF7SNoAKDEyZmE2YTYzZTk1NTcxOGIzYTc1NmZjMzQ2YTBkZTc5NWY4MmY1MWU",
+  "commit": {
+   "author": {
+    "name": "Shanmukha Vishnu",
+    "email": "50124557+iam-shanmukha@users.noreply.github.com",
+    "date": "2026-11-02T22:08:45Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-02T22:08:45Z"
+   },
+   "message": "fix: apply BinaryFilter default_state on startup (#6729)\n\n* fix: apply BinaryFilter default_state on startup\n\nbinary_state_ was initialized from default_state_ in the constructor,\nbefore the default_state parameter is read, so the filter always started\n(and published) false. Set it from default_state_ on the first\ninitializeFilter() only, so a costmap reset still keeps the current state\nas intended by #5370.\n\nSigned-off-by: iam-shanmukha <vishnushanmukha@gmail.com>\n\n* fix: restore BinaryFilter default_state on lifecycle reactivation\n\nClear binary_state_initialized_ on deactivate(), so the next activate()\nstarts again from default_state_, as before #5370. A costmap reset()\nstill keeps the current state. CostmapFilter::deactivate() is no longer\nfinal so BinaryFilter can extend it.\n\nSigned-off-by: iam-shanmukha <vishnushanmukha@gmail.com>\n\n* Update nav2_costmap_2d/plugins/costmap_filters/binary_filter.cpp\n\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\n\n---------\n\nSigned-off-by: iam-shanmukha <vishnushanmukha@gmail.com>\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\nCo-authored-by: Steve Macenski <stevenmacenski@gmail.com>",
+   "tree": {
+    "sha": "74c6e78f6272c29c89747ab4bc9829b883c7e977",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/74c6e78f6272c29c89747ab4bc9829b883c7e977"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/12fa6a63e955718b3a756fc346a0de795f82f51e",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6QntCRC1aQ7uu5UhlAAA4/MQAKfDoVKLq8bzRPmpZN4zINyL\nnLvkjcR0nTAwy2KxlgLKlZVSHp7GFpKt4Cw4vlhHPxWPrklo6x97IdATr+NSrgUw\nebJEJwxTQOFLOZ97Wnv8KFra3NMOSvxhtVvC9pF7RsX8eEKFLwS4A+D5XQFxQG98\n5kVq3YemHUmrcVqdIVyoYIyogIjiojFqoHFvleRUo1SUVf9BPKCXp99uBAs53y7n\nMZpu0KosIrJYa4T7CWaBTjBgLMq0KVSWGFIK9bWMuxG1FmJZtR/RyY8SDU1IPSv8\n1HNeeZFrYS7F2dW9evYeIufrcFqcOsbaTKNUFE5uCKZ1vz5T1IYI+grz7atjy5ka\nPK+sts5oLUsIIEqUxoJ6NmVO/2EVq1Avkobk377iidavhtOyUwyBN76HeBiJzytc\nnWlsN6lcGaN0X1YarGqpWTEC7/nTjgPdALZ7Tr0eYUN/bLJPa51bf0JRO7a0xZ08\n5Scbqt9T/59r+eINtzW9gKw9jSeHzfddxWVLkF5Si9RwPAqN1F6zlrZMXlTFv5FN\nr3UvIp+r/d1emygAGanKlDTu1LjidDbX/RxEd3EPs0dVvENfyoOgvXjXqWZX/RDl\nYdQJ5d0/AdC2pXtyvwzlMgIwa9mrDptx75T20bxNAmdrxUoE1trBGXad6AARPS36\nNeSxEn7j36/9BXQJd3oX\n=qfQ0\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 74c6e78f6272c29c89747ab4bc9829b883c7e977\nparent a8c6d7c981890723fb865a308617169106e1af4b\nauthor Shanmukha Vishnu <50124557+iam-shanmukha@users.noreply.github.com> 1793657325 -0800\ncommitter GitHub <noreply@github.com> 1793657325 -0800\n\nfix: apply BinaryFilter default_state on startup (#6729)\n\n* fix: apply BinaryFilter default_state on startup\n\nbinary_state_ was initialized from default_state_ in the constructor,\nbefore the default_state parameter is read, so the filter always started\n(and published) false. Set it from default_state_ on the first\ninitializeFilter() only, so a costmap reset still keeps the current state\nas intended by #5370.\n\nSigned-off-by: iam-shanmukha <vishnushanmukha@gmail.com>\n\n* fix: restore BinaryFilter default_state on lifecycle reactivation\n\nClear binary_state_initialized_ on deactivate(), so the next activate()\nstarts again from default_state_, as before #5370. A costmap reset()\nstill keeps the current state. CostmapFilter::deactivate() is no longer\nfinal so BinaryFilter can extend it.\n\nSigned-off-by: iam-shanmukha <vishnushanmukha@gmail.com>\n\n* Update nav2_costmap_2d/plugins/costmap_filters/binary_filter.cpp\n\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\n\n---------\n\nSigned-off-by: iam-shanmukha <vishnushanmukha@gmail.com>\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\nCo-authored-by: Steve Macenski <stevenmacenski@gmail.com>",
+    "verified_at": "2026-11-02T22:08:46Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/12fa6a63e955718b3a756fc346a0de795f82f51e",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/12fa6a63e955718b3a756fc346a0de795f82f51e",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/12fa6a63e955718b3a756fc346a0de795f82f51e/comments",
+  "author": {
+   "login": "iam-shanmukha",
+   "id": 50124557,
+   "node_id": "MDQ6VXNlcjUwMTI0NTU3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/50124557?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/iam-shanmukha",
+   "html_url": "https://github.com/iam-shanmukha",
+   "followers_url": "https://api.github.com/users/iam-shanmukha/followers",
+   "following_url": "https://api.github.com/users/iam-shanmukha/following{/other_user}",
+   "gists_url": "https://api.github.com/users/iam-shanmukha/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/iam-shanmukha/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/iam-shanmukha/subscriptions",
+   "organizations_url": "https://api.github.com/users/iam-shanmukha/orgs",
+   "repos_url": "https://api.github.com/users/iam-shanmukha/repos",
+   "events_url": "https://api.github.com/users/iam-shanmukha/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/iam-shanmukha/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "a8c6d7c981890723fb865a308617169106e1af4b",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/a8c6d7c981890723fb865a308617169106e1af4b",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/a8c6d7c981890723fb865a308617169106e1af4b"
+   }
+  ]
+ },
+ {
+  "sha": "a8c6d7c981890723fb865a308617169106e1af4b",
+  "node_id": "C_kwDOCBF7SNoAKGE4YzZkN2M5ODE4OTA3MjNmYjg2NWEzMDg2MTcxNjkxMDZlMWFmNGI",
+  "commit": {
+   "author": {
+    "name": "Shanmukha Vishnu",
+    "email": "50124557+iam-shanmukha@users.noreply.github.com",
+    "date": "2026-11-02T21:31:09Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-02T21:31:09Z"
+   },
+   "message": "Fix search_window parameter name in NavigateToPose and NavigateThroughPoses navigators (#6730)\n\n* Fix search_window parameter name in NavigateToPose and NavigateThroughPoses navigators\n\nSigned-off-by: iam-shanmukha <vishnushanmukha@gmail.com>\n\n* chore: remove navigator params test per review\n\nSigned-off-by: iam-shanmukha <vishnushanmukha@gmail.com>\n\n---------\n\nSigned-off-by: iam-shanmukha <vishnushanmukha@gmail.com>",
+   "tree": {
+    "sha": "0662e5072a70db04ab234a7eb4d20b5e1b71402b",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/0662e5072a70db04ab234a7eb4d20b5e1b71402b"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/a8c6d7c981890723fb865a308617169106e1af4b",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6QEdCRC1aQ7uu5UhlAAAPXUQAEZbwdc0wq/sPnWu9bfg4d7+\nkpJ67k9x+P77yJAfGIKgpxoVra6bp/Z58AgZAPzu6yyT+0tjlBDmV2og6SkhZY8z\niApXgLan78QTwbJawwGEkWlKKLbaQzsGra5W/yIXrAatUw8Q4T/N8Sk9x0jHkMng\nN00bB36xIrMrh7DnMHe2Cc+xVwm8Uexx4ZnsujI6M2rFE3rxQPqRRa2CmKuBcMLI\nT9oDoWoYh6SAW1auBrNVW6OmDX9l+yi1EAtJ2EqODizUSJmTpJdxwspqbF6kX4Jv\nKmCj+4MEuSgXp+/kjF2ZOVzd0XaKgHSG8wU9saxDoIv3PafvHvuf+uUKO/V6z+ko\nUmDUgjkrY9VoAhrXYKpFELYpk26kgAOpZdQV++CnFAFsSluZnKP8gv3MzLPgS6cT\nokusrz2FkxNNOSM+9qpLT0AB9mG8eEql60NAty1WG1Y1CMNUGaN6mHx9TLaHBaME\nF1imS8Vj8uXVSUILfIo6vPO+9nasmJExYQLJJF7sb2bF3Zey5QS8WtWqTSRuNuZ3\neyEGQFatjCKY5b+hDga07tdvh7UbwnlegLgCu7RQmh9K8J8nkmiH43SW5OCEIWhf\nbZIs0h0ifzbYbSqiyUJob0RZltMXI5KSBK+rc7rk1Lds76aNkroeYNNiiZvBkwLc\nmrl4MVgNpQDww3/FcjRL\n=9lyx\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 0662e5072a70db04ab234a7eb4d20b5e1b71402b\nparent 6f67e0e2d8898853bb6d95deac1b0ab47a7c73b0\nauthor Shanmukha Vishnu <50124557+iam-shanmukha@users.noreply.github.com> 1793655069 -0800\ncommitter GitHub <noreply@github.com> 1793655069 -0800\n\nFix search_window parameter name in NavigateToPose and NavigateThroughPoses navigators (#6730)\n\n* Fix search_window parameter name in NavigateToPose and NavigateThroughPoses navigators\n\nSigned-off-by: iam-shanmukha <vishnushanmukha@gmail.com>\n\n* chore: remove navigator params test per review\n\nSigned-off-by: iam-shanmukha <vishnushanmukha@gmail.com>\n\n---------\n\nSigned-off-by: iam-shanmukha <vishnushanmukha@gmail.com>",
+    "verified_at": "2026-11-02T21:31:09Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/a8c6d7c981890723fb865a308617169106e1af4b",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/a8c6d7c981890723fb865a308617169106e1af4b",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/a8c6d7c981890723fb865a308617169106e1af4b/comments",
+  "author": {
+   "login": "iam-shanmukha",
+   "id": 50124557,
+   "node_id": "MDQ6VXNlcjUwMTI0NTU3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/50124557?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/iam-shanmukha",
+   "html_url": "https://github.com/iam-shanmukha",
+   "followers_url": "https://api.github.com/users/iam-shanmukha/followers",
+   "following_url": "https://api.github.com/users/iam-shanmukha/following{/other_user}",
+   "gists_url": "https://api.github.com/users/iam-shanmukha/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/iam-shanmukha/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/iam-shanmukha/subscriptions",
+   "organizations_url": "https://api.github.com/users/iam-shanmukha/orgs",
+   "repos_url": "https://api.github.com/users/iam-shanmukha/repos",
+   "events_url": "https://api.github.com/users/iam-shanmukha/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/iam-shanmukha/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "6f67e0e2d8898853bb6d95deac1b0ab47a7c73b0",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/6f67e0e2d8898853bb6d95deac1b0ab47a7c73b0",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/6f67e0e2d8898853bb6d95deac1b0ab47a7c73b0"
+   }
+  ]
+ },
+ {
+  "sha": "6f67e0e2d8898853bb6d95deac1b0ab47a7c73b0",
+  "node_id": "C_kwDOCBF7SNoAKDZmNjdlMGUyZDg4OTg4NTNiYjZkOTVkZWFjMWIwYWI0N2E3YzczYjA",
+  "commit": {
+   "author": {
+    "name": "Alberto Tudela",
+    "email": "ajtudela@gmail.com",
+    "date": "2026-11-02T19:35:38Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-02T19:35:38Z"
+   },
+   "message": "docs(graceful_controller): update README parameters, topics and guide link (#6718)\n\nSigned-off-by: Alberto Tudela <ajtudela@gmail.com>",
+   "tree": {
+    "sha": "2e8b2c30154728c4ecba63faa19dd733d1ab3d95",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/2e8b2c30154728c4ecba63faa19dd733d1ab3d95"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/6f67e0e2d8898853bb6d95deac1b0ab47a7c73b0",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6OYKCRC1aQ7uu5UhlAAAOZcQAGmKhU5suczj9CWHJ2PCbPGv\nvBtFlJlvhi7pZ17CK0tjvnqBsXKamxuLpExTG3Hvx+FXzN3R7jTOH0mCsEpfkeMn\n9gNeYfTT7VLisFEwX6VhvWydh7VbP0j649nr1bkyXSQJAudcXl2nBuQVnxTVB7rm\nSfyDq6ubhrRb4GRfN8eWrt6WSUmqRqBT2Yux6P8k4XYMFFCy2cJXXabruQdU/uwH\nKVXqXlMWEvEXwhlWGxDbkcaUypUJIUhk3ivdNIDdVh/kVLBlvPwXCBllOf10XL0o\nqOzyWwgbyGgjk9mI3dKk8p9ab4Sy6eHRuD6TEfOx7mKvYCD8rqPdLK+mbbA46FWo\nhQpj0hjg42L6WfMIpapxHtMKcKm3sSPKuVeBD73/lN/NytPPOnsidhC4Zx/CP70D\nwPBVunMBQeOnAlCFaKfBoYw5HpR1sixKZuE2i3Sq0zabDyyGUOmDuXEqcrVPNizm\nuTCBCJwNiwfICfxBnsD9qrm30UqICOT/7DX/D14MKwbUC6FwM2DGjk0z3kX1d43T\nx0yijqNkRm33Yez08E+wCYPmVTWveT7YgbLZppCoHZeTlxanhzqyyrk4a1VBUMe3\nijxPsNNie2ayCGXg+CtQJxvSsmVAwrUh1VLiTkAZAlF4ej2SF9qR3YvAaNWM5oS0\nopCObcT1b8lI1b0R/UKh\n=jtAb\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 2e8b2c30154728c4ecba63faa19dd733d1ab3d95\nparent 09d2544fe5263a63027d5339750ce1d38d7154f7\nauthor Alberto Tudela <ajtudela@gmail.com> 1793648138 +0100\ncommitter GitHub <noreply@github.com> 1793648138 -0800\n\ndocs(graceful_controller): update README parameters, topics and guide link (#6718)\n\nSigned-off-by: Alberto Tudela <ajtudela@gmail.com>",
+    "verified_at": "2026-11-02T19:35:38Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/6f67e0e2d8898853bb6d95deac1b0ab47a7c73b0",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/6f67e0e2d8898853bb6d95deac1b0ab47a7c73b0",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/6f67e0e2d8898853bb6d95deac1b0ab47a7c73b0/comments",
+  "author": {
+   "login": "ajtudela",
+   "id": 4681902,
+   "node_id": "MDQ6VXNlcjQ2ODE5MDI=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/4681902?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ajtudela",
+   "html_url": "https://github.com/ajtudela",
+   "followers_url": "https://api.github.com/users/ajtudela/followers",
+   "following_url": "https://api.github.com/users/ajtudela/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ajtudela/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ajtudela/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ajtudela/subscriptions",
+   "organizations_url": "https://api.github.com/users/ajtudela/orgs",
+   "repos_url": "https://api.github.com/users/ajtudela/repos",
+   "events_url": "https://api.github.com/users/ajtudela/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ajtudela/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "09d2544fe5263a63027d5339750ce1d38d7154f7",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/09d2544fe5263a63027d5339750ce1d38d7154f7",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/09d2544fe5263a63027d5339750ce1d38d7154f7"
+   }
+  ]
+ },
+ {
+  "sha": "09d2544fe5263a63027d5339750ce1d38d7154f7",
+  "node_id": "C_kwDOCBF7SNoAKDA5ZDI1NDRmZTUyNjNhNjMwMjdkNTMzOTc1MGNlMWQzOGQ3MTU0Zjc",
+  "commit": {
+   "author": {
+    "name": "Shanmukha Vishnu",
+    "email": "50124557+iam-shanmukha@users.noreply.github.com",
+    "date": "2026-11-02T19:31:02Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-02T19:31:02Z"
+   },
+   "message": "fix: RoundRobin returns last child's SUCCESS when wrap_around is disabled (#6723)\n\nWith wrap_around=false the loop broke out at the last child before the\nstatus switch, so a SUCCESS from the last child was reported as FAILURE.\nReset the child index on that success so the next tick does not index\npast the children vector.\n\nSigned-off-by: iam-shanmukha <vishnushanmukha@gmail.com>",
+   "tree": {
+    "sha": "d78d884a13f2570b03a619f8cb3d07bc0dff98e3",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/d78d884a13f2570b03a619f8cb3d07bc0dff98e3"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/09d2544fe5263a63027d5339750ce1d38d7154f7",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6OT2CRC1aQ7uu5UhlAAA6AIQAELJ0VRqcJkmOKqSRmKgPODj\nC5vwU5b94U0cJRumKuKv3Nu3reLFj9BZ4C0ajGT9Emrj8RBt6f//+iEjfUjo//Yi\ndBs5yaIbKyqVWKDaXt1vy4ssbi3BOIYWGgwVYR9EZ5F2Hi99Ws9n6QcGXP2qAG4t\nqhga3dBpKQCdV1i6cVkyN8O2VR8/Pr4Vox95lxyh6fGfZ7Q5kicMMZkcnrtzM4Td\nbpzU8i2BDBdzI1ETeEbh70u3eqzo1PuOJmXK4FDBqY0/qQ4qXkTF/qPcgtCnhK+I\nrI+WYzSf7BX71ozI5XOND9948MOnBdbu5Ky2ZB2Ai4GoplmYM/ZcuohyLMbIHmQc\nNhUDBCQypC1Ay9kmNX9oHG38TCxN4ekt8icqckQ8qctlUU/6fd8pNa6MeYarbzcZ\nfiyFoineByH6k4sz5MoRZ50TZ6FaxH7lHhae76c4ZA2N45aqSLonEf+ZAIBIw54F\nc92gQ4ckeA36iy6mqV7p8VtsvJlTOQH6jZAuMXV198JzJqUGWxvf1KnGnjXQ+TDT\nAbcvuzFRzvxnYz2VpoidlGKw7qXux2xVVBU6I3tDJGFQ1nRSBpJsGR0fVh6SZIpw\nwpO0eDcvQMVYkddd431uvAk8GRP8Ey/gNa5VPOS6REE/YC2FgfxxtwS0YrwG5NcC\nX5EgtiJxMpVc/NU+DL0q\n=duBb\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree d78d884a13f2570b03a619f8cb3d07bc0dff98e3\nparent 28439d0c8f858dcc9f10a371ffd3c5b25d5f2181\nauthor Shanmukha Vishnu <50124557+iam-shanmukha@users.noreply.github.com> 1793647862 -0800\ncommitter GitHub <noreply@github.com> 1793647862 -0800\n\nfix: RoundRobin returns last child's SUCCESS when wrap_around is disabled (#6723)\n\nWith wrap_around=false the loop broke out at the last child before the\nstatus switch, so a SUCCESS from the last child was reported as FAILURE.\nReset the child index on that success so the next tick does not index\npast the children vector.\n\nSigned-off-by: iam-shanmukha <vishnushanmukha@gmail.com>",
+    "verified_at": "2026-11-02T19:31:03Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/09d2544fe5263a63027d5339750ce1d38d7154f7",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/09d2544fe5263a63027d5339750ce1d38d7154f7",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/09d2544fe5263a63027d5339750ce1d38d7154f7/comments",
+  "author": {
+   "login": "iam-shanmukha",
+   "id": 50124557,
+   "node_id": "MDQ6VXNlcjUwMTI0NTU3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/50124557?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/iam-shanmukha",
+   "html_url": "https://github.com/iam-shanmukha",
+   "followers_url": "https://api.github.com/users/iam-shanmukha/followers",
+   "following_url": "https://api.github.com/users/iam-shanmukha/following{/other_user}",
+   "gists_url": "https://api.github.com/users/iam-shanmukha/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/iam-shanmukha/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/iam-shanmukha/subscriptions",
+   "organizations_url": "https://api.github.com/users/iam-shanmukha/orgs",
+   "repos_url": "https://api.github.com/users/iam-shanmukha/repos",
+   "events_url": "https://api.github.com/users/iam-shanmukha/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/iam-shanmukha/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "28439d0c8f858dcc9f10a371ffd3c5b25d5f2181",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/28439d0c8f858dcc9f10a371ffd3c5b25d5f2181",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/28439d0c8f858dcc9f10a371ffd3c5b25d5f2181"
+   }
+  ]
+ },
+ {
+  "sha": "28439d0c8f858dcc9f10a371ffd3c5b25d5f2181",
+  "node_id": "C_kwDOCBF7SNoAKDI4NDM5ZDBjOGY4NThkY2M5ZjEwYTM3MWZmZDNjNWIyNWQ1ZjIxODE",
+  "commit": {
+   "author": {
+    "name": "Shanmukha Vishnu",
+    "email": "50124557+iam-shanmukha@users.noreply.github.com",
+    "date": "2026-11-02T19:27:41Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-02T19:27:41Z"
+   },
+   "message": "fix: reject non-positive Theta* terminal_checking_interval (#6725)\n\n* fix: reject non-positive Theta* terminal_checking_interval\n\nterminal_checking_interval is used as a modulo divisor in the search\nloop, so a value of 0 crashed planner_server with SIGFPE on the first\nexpanded node. Reject values <= 0 in the dynamic parameter validator\nand fall back to the default (5000) with a warning at startup.\n\nSigned-off-by: iam-shanmukha <vishnushanmukha@gmail.com>\n\n* fix: satisfy cpplint readability/braces in Theta* parameter validation\n\nSigned-off-by: iam-shanmukha <vishnushanmukha@gmail.com>\n\n---------\n\nSigned-off-by: iam-shanmukha <vishnushanmukha@gmail.com>",
+   "tree": {
+    "sha": "0a194c877e0191658ef3927f06892fd80249b55d",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/0a194c877e0191658ef3927f06892fd80249b55d"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/28439d0c8f858dcc9f10a371ffd3c5b25d5f2181",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6OQtCRC1aQ7uu5UhlAAAo3cQABniXYVerIZzQZrBm+Fu6vD9\nH69rlf2ZxJjh1FsQP8/fVDXgk93Dqc14OZDqq8iESdJF/Qwt2duzTLagQcL4LLoF\nutJL0cxp90dUiBA+cLNkEcNmLueaDupqFgqdnw6dXXhKgOXxYjYAj6FlIeMSPUmG\nY+kk2zOlFtp3iisGC4hmBe3UZ3RwmzRjynwYrXaimB1k8XphyT4YNxIWTNsQgwg1\nwHaQ2fYU1DtmmFTpeg/74Tjdj/YkApyTtzehBnoQTruoFiOxGK+0NZuHLnIKFAnX\n6qUfdlQVEfs2R/HjuQSQaawZFD9C+akWkjmGJkE/vNHH9TPlewA3rT1U7KrC8ikC\ndkKv0DG7khdso+1OiAJnye0MO3jwUfl9IFk6naZ6ckqZbEbXdUnN0OQ6CeAM/tai\nA+LNF86kTm+epH6f6GF4CuzzZWW28UENGel7y3PcFQfd0J4K0alcOEYFQbqPF+yQ\nHCfVCfeIQ5lzykKTc+nsOWZKPBTUuid+SqfSVGUDcFvVMYnBQIQk38O7KZLJQMBk\n6WPn9tWB+GOg93GiruO6OtXHgwm1JN5uKXYS7YKBDcQHagBAFRt+Tewl4Sh5AN6P\nDOe1OE+9UIl75ef5IH8vwp2sYklJQmtIyxThIfNPtD7XJ+qbJ89kXarvL7wI3O4Y\nfW2FkgbN+kkGHKjo85OA\n=id8Z\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 0a194c877e0191658ef3927f06892fd80249b55d\nparent f91ae93704b7c40d3584b6a91b0eb06bd2e4ae09\nauthor Shanmukha Vishnu <50124557+iam-shanmukha@users.noreply.github.com> 1793647661 -0800\ncommitter GitHub <noreply@github.com> 1793647661 -0800\n\nfix: reject non-positive Theta* terminal_checking_interval (#6725)\n\n* fix: reject non-positive Theta* terminal_checking_interval\n\nterminal_checking_interval is used as a modulo divisor in the search\nloop, so a value of 0 crashed planner_server with SIGFPE on the first\nexpanded node. Reject values <= 0 in the dynamic parameter validator\nand fall back to the default (5000) with a warning at startup.\n\nSigned-off-by: iam-shanmukha <vishnushanmukha@gmail.com>\n\n* fix: satisfy cpplint readability/braces in Theta* parameter validation\n\nSigned-off-by: iam-shanmukha <vishnushanmukha@gmail.com>\n\n---------\n\nSigned-off-by: iam-shanmukha <vishnushanmukha@gmail.com>",
+    "verified_at": "2026-11-02T19:27:41Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/28439d0c8f858dcc9f10a371ffd3c5b25d5f2181",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/28439d0c8f858dcc9f10a371ffd3c5b25d5f2181",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/28439d0c8f858dcc9f10a371ffd3c5b25d5f2181/comments",
+  "author": {
+   "login": "iam-shanmukha",
+   "id": 50124557,
+   "node_id": "MDQ6VXNlcjUwMTI0NTU3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/50124557?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/iam-shanmukha",
+   "html_url": "https://github.com/iam-shanmukha",
+   "followers_url": "https://api.github.com/users/iam-shanmukha/followers",
+   "following_url": "https://api.github.com/users/iam-shanmukha/following{/other_user}",
+   "gists_url": "https://api.github.com/users/iam-shanmukha/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/iam-shanmukha/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/iam-shanmukha/subscriptions",
+   "organizations_url": "https://api.github.com/users/iam-shanmukha/orgs",
+   "repos_url": "https://api.github.com/users/iam-shanmukha/repos",
+   "events_url": "https://api.github.com/users/iam-shanmukha/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/iam-shanmukha/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "f91ae93704b7c40d3584b6a91b0eb06bd2e4ae09",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/f91ae93704b7c40d3584b6a91b0eb06bd2e4ae09",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/f91ae93704b7c40d3584b6a91b0eb06bd2e4ae09"
+   }
+  ]
+ },
+ {
+  "sha": "f91ae93704b7c40d3584b6a91b0eb06bd2e4ae09",
+  "node_id": "C_kwDOCBF7SNoAKGY5MWFlOTM3MDRiN2M0MGQzNTg0YjZhOTFiMGViMDZiZDJlNGFlMDk",
+  "commit": {
+   "author": {
+    "name": "Shanmukha Vishnu",
+    "email": "50124557+iam-shanmukha@users.noreply.github.com",
+    "date": "2026-11-02T19:26:48Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-02T19:26:48Z"
+   },
+   "message": "fix: allow negative laser_min_range/laser_max_range in AMCL dynamic parameters (#6724)\n\nThe validation callback excluded the laser range parameters from the\n>= 0 check with (name != min || name != max), which is always true, so\nboth were rejected when set back to their -1 'use the scan range' value.\nUse && so both names are exempted.\n\nSigned-off-by: iam-shanmukha <vishnushanmukha@gmail.com>",
+   "tree": {
+    "sha": "27b3488bb6c649e25597ad3d1a151ae83d73d456",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/27b3488bb6c649e25597ad3d1a151ae83d73d456"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/f91ae93704b7c40d3584b6a91b0eb06bd2e4ae09",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6OP4CRC1aQ7uu5UhlAAAZkQQAAwz3Cg2Hh7SXMsnvLN30Vkq\nBujfUdDYucFVl+nvn6U6ggUOSYglKXpMQMEZ/sAtOF+0cnu0AIckw+suVbcehuoC\nZ0y2F9jGAfmerRe+UUfXcsmpsm9uzgaA/duptiS1LIGwsegBgRy1vLcMOeaHPFlW\nIR1ZxBVXtzOoqttVFZ5FZ4/ZemDW52dJkyCH4BtRnNmXoq/E/hvKjiSD1dKw49n5\ns+lOJbf9RkbAaaWkG7Auuso0j+W/Y+e6CUOXyojC8V9yuy0Zc9pPiJC/VnUacgni\nlZ47iwwA5iWDpfRnqkvj3S9pDpZCYzqVUM9z6nBECpOZVFdUV0hH9spZgcLllqgv\neIQ82rpibV/O9vYurIjE4+/EFy0O9pnzHRUjAEdB/UrTqxh8IPSTFaengNogGMTa\nn5bZgJFKVSRUPwIjw6ObE/M1rAG63CUMQWZR/ogN+sq3fyTFOnYU1QLzZstwsKNw\neJSHFevAosizUP+M9uaRGEG0oqmh+8UlYr0a41BBO1watj2VY6qFc3mpvP/JCc/U\n6gSTXRRj0gkv2INkOJjqvP1NXhal3BJE2rjNtG5+yDI2wA+pt49MKI5XPTTvzzMM\n7LWq3K1nPrMkgB2tp2oEKi5Men8zYn5HQhWcHIVyztkCAk61dyeBitOx5hpUztHd\nMW90TwAEYRVvsjEPsyi6\n=ThOW\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 27b3488bb6c649e25597ad3d1a151ae83d73d456\nparent c633de75b9663e54dbe48d8177b1a2cd11cfd986\nauthor Shanmukha Vishnu <50124557+iam-shanmukha@users.noreply.github.com> 1793647608 -0800\ncommitter GitHub <noreply@github.com> 1793647608 -0800\n\nfix: allow negative laser_min_range/laser_max_range in AMCL dynamic parameters (#6724)\n\nThe validation callback excluded the laser range parameters from the\n>= 0 check with (name != min || name != max), which is always true, so\nboth were rejected when set back to their -1 'use the scan range' value.\nUse && so both names are exempted.\n\nSigned-off-by: iam-shanmukha <vishnushanmukha@gmail.com>",
+    "verified_at": "2026-11-02T19:26:48Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/f91ae93704b7c40d3584b6a91b0eb06bd2e4ae09",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/f91ae93704b7c40d3584b6a91b0eb06bd2e4ae09",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/f91ae93704b7c40d3584b6a91b0eb06bd2e4ae09/comments",
+  "author": {
+   "login": "iam-shanmukha",
+   "id": 50124557,
+   "node_id": "MDQ6VXNlcjUwMTI0NTU3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/50124557?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/iam-shanmukha",
+   "html_url": "https://github.com/iam-shanmukha",
+   "followers_url": "https://api.github.com/users/iam-shanmukha/followers",
+   "following_url": "https://api.github.com/users/iam-shanmukha/following{/other_user}",
+   "gists_url": "https://api.github.com/users/iam-shanmukha/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/iam-shanmukha/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/iam-shanmukha/subscriptions",
+   "organizations_url": "https://api.github.com/users/iam-shanmukha/orgs",
+   "repos_url": "https://api.github.com/users/iam-shanmukha/repos",
+   "events_url": "https://api.github.com/users/iam-shanmukha/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/iam-shanmukha/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "c633de75b9663e54dbe48d8177b1a2cd11cfd986",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/c633de75b9663e54dbe48d8177b1a2cd11cfd986",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/c633de75b9663e54dbe48d8177b1a2cd11cfd986"
+   }
+  ]
+ }
+]

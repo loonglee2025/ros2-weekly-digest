@@ -1,0 +1,166 @@
+[
+ {
+  "sha": "9b4fdf261aa38962c47a4032c1c90015b57c8ff2",
+  "node_id": "C_kwDOBZO9q9oAKDliNGZkZjI2MWFhMzg5NjJjNDdhNDAzMmMxYzkwMDE1YjU3YzhmZjI",
+  "commit": {
+   "author": {
+    "name": "Alejandro Hernandez Cordero",
+    "email": "ahcorde@gmail.com",
+    "date": "2026-11-03T12:17:31Z"
+   },
+   "committer": {
+    "name": "Alejandro Hernandez Cordero",
+    "email": "ahcorde@gmail.com",
+    "date": "2026-11-03T12:17:31Z"
+   },
+   "message": "0.42.2",
+   "tree": {
+    "sha": "b63f3b0c7740356a77c9323fcc66e6eb419e55d2",
+    "url": "https://api.github.com/repos/ros2/ros2cli/git/trees/b63f3b0c7740356a77c9323fcc66e6eb419e55d2"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2cli/git/commits/9b4fdf261aa38962c47a4032c1c90015b57c8ff2",
+   "comment_count": 0,
+   "verification": {
+    "verified": false,
+    "reason": "unsigned",
+    "signature": null,
+    "payload": null,
+    "verified_at": null
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2cli/commits/9b4fdf261aa38962c47a4032c1c90015b57c8ff2",
+  "html_url": "https://github.com/ros2/ros2cli/commit/9b4fdf261aa38962c47a4032c1c90015b57c8ff2",
+  "comments_url": "https://api.github.com/repos/ros2/ros2cli/commits/9b4fdf261aa38962c47a4032c1c90015b57c8ff2/comments",
+  "author": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "bd732b405dbce34a74798f52643d79951ec1421f",
+    "url": "https://api.github.com/repos/ros2/ros2cli/commits/bd732b405dbce34a74798f52643d79951ec1421f",
+    "html_url": "https://github.com/ros2/ros2cli/commit/bd732b405dbce34a74798f52643d79951ec1421f"
+   }
+  ]
+ },
+ {
+  "sha": "bd732b405dbce34a74798f52643d79951ec1421f",
+  "node_id": "C_kwDOBZO9q9oAKGJkNzMyYjQwNWRiY2UzNGE3NDc5OGY1MjY0M2Q3OTk1MWVjMTQyMWY",
+  "commit": {
+   "author": {
+    "name": "Alejandro Hernandez Cordero",
+    "email": "ahcorde@gmail.com",
+    "date": "2026-11-03T12:17:28Z"
+   },
+   "committer": {
+    "name": "Alejandro Hernandez Cordero",
+    "email": "ahcorde@gmail.com",
+    "date": "2026-11-03T12:17:28Z"
+   },
+   "message": "Changelog\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+   "tree": {
+    "sha": "d942e0783fd8077aa13ddff0f570ae04aca39fcc",
+    "url": "https://api.github.com/repos/ros2/ros2cli/git/trees/d942e0783fd8077aa13ddff0f570ae04aca39fcc"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2cli/git/commits/bd732b405dbce34a74798f52643d79951ec1421f",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\niQGzBAABCgAdFiEEpj2WZs9ysrG3GRdo2JW9m1AYO70FAmrp0NgACgkQ2JW9m1AY\nO70mTwv/d63AoBY/EumnXKHPHxLvrskYxXjKs7+UUx9ArSCQWqFiuj98jUlDrQ2h\nEZj3WFwNe3XocuGybCF75/ujsegu4WzaBW5PSoU8Q4kl5MM0pgGbNBkBgO5kkmQE\nNOQOStYZEdtEbMedTjACjZCHQUqvApefndXGrX5qItM5l0XdZDtkr+d0IVkX4LHx\ndTJXBN89hPxbghVNCja41pPh7whHLdyM+4OpJmpnFmCb/zBDMGmdqIvb3RA/8G6W\nl5Ht+/sgwFZDUKXSv7pwceUskkAMhCYxXqxJWqZNkqno6EgFoA/ZghE8h0y9C8yb\n4kns0lCVpp7LzEpvfPPIK55OMQROnVTGT0FB4wmCkRGDy6mtuSPhlgRQBXYvB5GL\nqfNzih6/mXTodQF8CaqDHTdm9CzVf6/qJ6RsZzPGJWpodqcvYUCEHyNuZIGnXmAB\nZFHzEIMBXJSbCjNB+Cx4dVSWTG3sl0InbR55B9rPH3mX3dTV/p6n6ZmBbWB2X3Bn\nAyD/yM1O\n=am6P\n-----END PGP SIGNATURE-----",
+    "payload": "tree d942e0783fd8077aa13ddff0f570ae04aca39fcc\nparent 21537acb6a2e16f5e568206381e4d45c7ea314fd\nauthor Alejandro Hernandez Cordero <ahcorde@gmail.com> 1793708248 +0100\ncommitter Alejandro Hernandez Cordero <ahcorde@gmail.com> 1793708248 +0100\n\nChangelog\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\n",
+    "verified_at": "2026-11-03T12:17:34Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2cli/commits/bd732b405dbce34a74798f52643d79951ec1421f",
+  "html_url": "https://github.com/ros2/ros2cli/commit/bd732b405dbce34a74798f52643d79951ec1421f",
+  "comments_url": "https://api.github.com/repos/ros2/ros2cli/commits/bd732b405dbce34a74798f52643d79951ec1421f/comments",
+  "author": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "21537acb6a2e16f5e568206381e4d45c7ea314fd",
+    "url": "https://api.github.com/repos/ros2/ros2cli/commits/21537acb6a2e16f5e568206381e4d45c7ea314fd",
+    "html_url": "https://github.com/ros2/ros2cli/commit/21537acb6a2e16f5e568206381e4d45c7ea314fd"
+   }
+  ]
+ }
+]

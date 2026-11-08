@@ -1,0 +1,166 @@
+[
+ {
+  "sha": "5fd1b9c00ab37c8af1784c57e14b515e589a300d",
+  "node_id": "C_kwDOCFxtptoAKDVmZDFiOWMwMGFiMzdjOGFmMTc4NGM1N2UxNGI1MTVlNTg5YTMwMGQ",
+  "commit": {
+   "author": {
+    "name": "Alejandro Hernandez Cordero",
+    "email": "ahcorde@gmail.com",
+    "date": "2026-11-03T11:58:06Z"
+   },
+   "committer": {
+    "name": "Alejandro Hernandez Cordero",
+    "email": "ahcorde@gmail.com",
+    "date": "2026-11-03T11:58:06Z"
+   },
+   "message": "4.2.2",
+   "tree": {
+    "sha": "345417d3deb73ac545e6ddcf472024dd4670ba66",
+    "url": "https://api.github.com/repos/ros2/rmw_cyclonedds/git/trees/345417d3deb73ac545e6ddcf472024dd4670ba66"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_cyclonedds/git/commits/5fd1b9c00ab37c8af1784c57e14b515e589a300d",
+   "comment_count": 0,
+   "verification": {
+    "verified": false,
+    "reason": "unsigned",
+    "signature": null,
+    "payload": null,
+    "verified_at": null
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_cyclonedds/commits/5fd1b9c00ab37c8af1784c57e14b515e589a300d",
+  "html_url": "https://github.com/ros2/rmw_cyclonedds/commit/5fd1b9c00ab37c8af1784c57e14b515e589a300d",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_cyclonedds/commits/5fd1b9c00ab37c8af1784c57e14b515e589a300d/comments",
+  "author": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "0d6f9b2085129efc552c64464c24bc7a11987c0e",
+    "url": "https://api.github.com/repos/ros2/rmw_cyclonedds/commits/0d6f9b2085129efc552c64464c24bc7a11987c0e",
+    "html_url": "https://github.com/ros2/rmw_cyclonedds/commit/0d6f9b2085129efc552c64464c24bc7a11987c0e"
+   }
+  ]
+ },
+ {
+  "sha": "0d6f9b2085129efc552c64464c24bc7a11987c0e",
+  "node_id": "C_kwDOCFxtptoAKDBkNmY5YjIwODUxMjllZmM1NTJjNjQ0NjRjMjRiYzdhMTE5ODdjMGU",
+  "commit": {
+   "author": {
+    "name": "Alejandro Hernandez Cordero",
+    "email": "ahcorde@gmail.com",
+    "date": "2026-11-03T11:58:04Z"
+   },
+   "committer": {
+    "name": "Alejandro Hernandez Cordero",
+    "email": "ahcorde@gmail.com",
+    "date": "2026-11-03T11:58:04Z"
+   },
+   "message": "Changelog\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+   "tree": {
+    "sha": "fc5fd8839e6cdf1d5768dd963ec1075b6965c01a",
+    "url": "https://api.github.com/repos/ros2/rmw_cyclonedds/git/trees/fc5fd8839e6cdf1d5768dd963ec1075b6965c01a"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_cyclonedds/git/commits/0d6f9b2085129efc552c64464c24bc7a11987c0e",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\niQGzBAABCgAdFiEEpj2WZs9ysrG3GRdo2JW9m1AYO70FAmrpzEwACgkQ2JW9m1AY\nO72bxAwAt2IySOJzmoerG1/WV67eanhK3Tcnwy8qPnI21Qh4ipz3BwVDgpJAVnfa\nCz0/9VDh0mSA1niTrddVF3RGA6nSOGt8Pe8shd+NOWV59yOiOQndW8oYtyrRLOws\nJxXxGWscYEs6HbNGaWMmqz92/sYFqgwDNc/iLAKgyn1NJlCOV+v+5qHWuODQsoMr\nwQuqO35UrITL5gpc/ww4qtVV7aAyl4Cpd8zjZcPa/8C6Bbv5xbutpIF3xfZwy69u\ns5J9R/S/h222NErgO9T3912NkR+me88Ko4sY+a5JCzLH+RRsh3Htk/cNmBZBYWck\nG3Idkfx0mEcEm5YQe61rnKTmCL1ru/+wggjPN/1EMQxZBW+sk2e0r/QamWRAmKwl\nM9uoDcMdjssm0HYXMqCDbRXa/4lgS/1Wy5Arz/H3bmWKxTFGuBKNne5rGIB7lu+a\nsVXAOwRz/CJ0gRkMdBJ/MuCPmQKRswak815DaRNSgkbyeDYYWU/+20oib8UucE9w\nezgI3nn7\n=DUdO\n-----END PGP SIGNATURE-----",
+    "payload": "tree fc5fd8839e6cdf1d5768dd963ec1075b6965c01a\nparent b0afbaba84a94176f1955c2a030bb9182927a100\nauthor Alejandro Hernandez Cordero <ahcorde@gmail.com> 1793707084 +0100\ncommitter Alejandro Hernandez Cordero <ahcorde@gmail.com> 1793707084 +0100\n\nChangelog\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\n",
+    "verified_at": "2026-11-03T11:58:09Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_cyclonedds/commits/0d6f9b2085129efc552c64464c24bc7a11987c0e",
+  "html_url": "https://github.com/ros2/rmw_cyclonedds/commit/0d6f9b2085129efc552c64464c24bc7a11987c0e",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_cyclonedds/commits/0d6f9b2085129efc552c64464c24bc7a11987c0e/comments",
+  "author": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "b0afbaba84a94176f1955c2a030bb9182927a100",
+    "url": "https://api.github.com/repos/ros2/rmw_cyclonedds/commits/b0afbaba84a94176f1955c2a030bb9182927a100",
+    "html_url": "https://github.com/ros2/rmw_cyclonedds/commit/b0afbaba84a94176f1955c2a030bb9182927a100"
+   }
+  ]
+ }
+]

@@ -1,0 +1,248 @@
+[
+ {
+  "sha": "5cc4d94e40ccf95c6aceb4b1da9ec74a03f2d037",
+  "node_id": "C_kwDOAsXFmdoAKDVjYzRkOTRlNDBjY2Y5NWM2YWNlYjRiMWRhOWVjNzRhMDNmMmQwMzc",
+  "commit": {
+   "author": {
+    "name": "Alejandro Hernandez Cordero",
+    "email": "ahcorde@gmail.com",
+    "date": "2026-11-03T11:35:20Z"
+   },
+   "committer": {
+    "name": "Alejandro Hernandez Cordero",
+    "email": "ahcorde@gmail.com",
+    "date": "2026-11-03T11:35:20Z"
+   },
+   "message": "11.0.4",
+   "tree": {
+    "sha": "2f921b3443924eb00a2b75c0a0e8e1b1821defcd",
+    "url": "https://api.github.com/repos/ros2/rclpy/git/trees/2f921b3443924eb00a2b75c0a0e8e1b1821defcd"
+   },
+   "url": "https://api.github.com/repos/ros2/rclpy/git/commits/5cc4d94e40ccf95c6aceb4b1da9ec74a03f2d037",
+   "comment_count": 0,
+   "verification": {
+    "verified": false,
+    "reason": "unsigned",
+    "signature": null,
+    "payload": null,
+    "verified_at": null
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclpy/commits/5cc4d94e40ccf95c6aceb4b1da9ec74a03f2d037",
+  "html_url": "https://github.com/ros2/rclpy/commit/5cc4d94e40ccf95c6aceb4b1da9ec74a03f2d037",
+  "comments_url": "https://api.github.com/repos/ros2/rclpy/commits/5cc4d94e40ccf95c6aceb4b1da9ec74a03f2d037/comments",
+  "author": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "11102e2f8c3efe3581053d70a04e099a56c44fb5",
+    "url": "https://api.github.com/repos/ros2/rclpy/commits/11102e2f8c3efe3581053d70a04e099a56c44fb5",
+    "html_url": "https://github.com/ros2/rclpy/commit/11102e2f8c3efe3581053d70a04e099a56c44fb5"
+   }
+  ]
+ },
+ {
+  "sha": "11102e2f8c3efe3581053d70a04e099a56c44fb5",
+  "node_id": "C_kwDOAsXFmdoAKDExMTAyZTJmOGMzZWZlMzU4MTA1M2Q3MGEwNGUwOTlhNTZjNDRmYjU",
+  "commit": {
+   "author": {
+    "name": "Alejandro Hernandez Cordero",
+    "email": "ahcorde@gmail.com",
+    "date": "2026-11-03T11:35:17Z"
+   },
+   "committer": {
+    "name": "Alejandro Hernandez Cordero",
+    "email": "ahcorde@gmail.com",
+    "date": "2026-11-03T11:35:17Z"
+   },
+   "message": "Changelog\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+   "tree": {
+    "sha": "0b3662611f74e040f4181eb3c728b3730c649c04",
+    "url": "https://api.github.com/repos/ros2/rclpy/git/trees/0b3662611f74e040f4181eb3c728b3730c649c04"
+   },
+   "url": "https://api.github.com/repos/ros2/rclpy/git/commits/11102e2f8c3efe3581053d70a04e099a56c44fb5",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\niQGzBAABCgAdFiEEpj2WZs9ysrG3GRdo2JW9m1AYO70FAmrpxvUACgkQ2JW9m1AY\nO72QPQv/QyjMQBDWcdJlKzxPWD/wpS7p2Awx8KPTPtVZkCBD1cmeVZa8+vcQnU5/\nyJSPrzkDcd5q78gzaXEHq5mmb4O/X1sinGCTlnK/fTBnCtqCuKv8fGMWgFJ0hY5Y\nk+tYahVGyGIWpzYwbpiOfDwuARAYmQfK7+ZsxIbHt5JS2O5M5lZ68wUUV5aDL0Z3\nnA/qGGTZm3P1ert6fOYzwJnVLHnY2Q5Usu0bp7qDFIIkRsFdFdP0v5CR84OmFtJ4\nUd2gIyixjwdiVneEDc62kTpyX3z9+s68bcTf1/SFlCpj9PPtkOjbH6KKXwCkghIo\nNYmZ0WzHaDb0RknFTmShFne0xKwtGJ8paFZ1a3w6Ohy02clk2U2eh4rygRXp74QM\nOlSUMgB7/twuF/yNJhDkCl+ikXRZ14tlD07b06vp8Q9tjxXish5Q7tiGeSnkcovS\n3rrlyApNrqDXVmMDw4Ydmo23UpkmQxBq+5+M2LD20a1PB+ASIAftPLRQatUYcJVi\nyyUYpt9S\n=Rbsc\n-----END PGP SIGNATURE-----",
+    "payload": "tree 0b3662611f74e040f4181eb3c728b3730c649c04\nparent 65da061bcac1345c91861690d8a46ebc624a395f\nauthor Alejandro Hernandez Cordero <ahcorde@gmail.com> 1793705717 +0100\ncommitter Alejandro Hernandez Cordero <ahcorde@gmail.com> 1793705717 +0100\n\nChangelog\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\n",
+    "verified_at": "2026-11-03T11:35:23Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclpy/commits/11102e2f8c3efe3581053d70a04e099a56c44fb5",
+  "html_url": "https://github.com/ros2/rclpy/commit/11102e2f8c3efe3581053d70a04e099a56c44fb5",
+  "comments_url": "https://api.github.com/repos/ros2/rclpy/commits/11102e2f8c3efe3581053d70a04e099a56c44fb5/comments",
+  "author": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "65da061bcac1345c91861690d8a46ebc624a395f",
+    "url": "https://api.github.com/repos/ros2/rclpy/commits/65da061bcac1345c91861690d8a46ebc624a395f",
+    "html_url": "https://github.com/ros2/rclpy/commit/65da061bcac1345c91861690d8a46ebc624a395f"
+   }
+  ]
+ },
+ {
+  "sha": "65da061bcac1345c91861690d8a46ebc624a395f",
+  "node_id": "C_kwDOAsXFmdoAKDY1ZGEwNjFiY2FjMTM0NWM5MTg2MTY5MGQ4YTQ2ZWJjNjI0YTM5NWY",
+  "commit": {
+   "author": {
+    "name": "Chris Lalancette",
+    "email": "clalancette@gmail.com",
+    "date": "2026-11-02T22:14:41Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-02T22:14:41Z"
+   },
+   "message": "Remove custom ament_cppcheck usage. (#1757)\n\nament_cppcheck has been effectively dead since 2022, when it was disabled for\nthe 2.x versions having very long scan times.  We haven't seemed to miss it\nin the intervening 4 years, so I think it is time to stop using it at all.\nRemove the custom ament_cppcheck setup in this repository.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>",
+   "tree": {
+    "sha": "3659e0a43d4c790853753e288d2c3e6e43475a97",
+    "url": "https://api.github.com/repos/ros2/rclpy/git/trees/3659e0a43d4c790853753e288d2c3e6e43475a97"
+   },
+   "url": "https://api.github.com/repos/ros2/rclpy/git/commits/65da061bcac1345c91861690d8a46ebc624a395f",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6QtRCRC1aQ7uu5UhlAAAwdYQAF1nTDDlOThDFK4UQUtYZuR9\np64FGGnmen3ZTx5hPOEXkaj7H9w5gpQfIfDKhRDzbd3QzYCOhr7tn+wk2bJ7r8CO\nfR5tzwzIgFDYAboUfNdwXl9XQsATwbiNrD7jk7tMlD52nRE/6b6rnh5v2FSbnLLh\nVYmDMRDhrEzv130LML5elu+vtPLCRXGrzZ05GRmqmTAF7oOBobuFQiftZj71Mt6I\nSMwj2aC1OnbwqeChGs8SOcwsihr85oKqarr9fD/Ccuf+OWFLeehZUIRkNczewpcs\nrSHUddh9MHrYScQDX4EhZjdRursVEE1OfEHmt1cM6Ji+ik0Iju1FyVjhdTka8vTo\nvB/snpRGivhovQ+93MiIYk8VPMMicNRBg3CmN/rtfJWjOj9qdvdn/tmwEyRVKkTj\nE9Jip8eJ52DzilCi9JRCtikuJn3neZv6EEvxDmPnnNHhTxzxwc8R7ePsTPBAPAcv\nz93aAEAy/xJZznaTuUeLPSh/sWeOgj/RhfWOXy+WLxP3SUspHopod5b2jvOOQMzj\nA1htD0ikGjg87r+yuB85cFPHFT8WVoImxmykx3lWgcUCkA1rtUONZup4b/AisWDv\nE9/rFcHb8YCExKzZEf6odRdXkXmApWvafYyFaXgLepqR2prgIqYAnKYDU0MyAy5M\nS5sx26EFfbwv3I+rZ4qT\n=1zeC\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 3659e0a43d4c790853753e288d2c3e6e43475a97\nparent f69e0c2df624deb540f4163177e0c345b0c78a9e\nauthor Chris Lalancette <clalancette@gmail.com> 1793657681 -0500\ncommitter GitHub <noreply@github.com> 1793657681 -0500\n\nRemove custom ament_cppcheck usage. (#1757)\n\nament_cppcheck has been effectively dead since 2022, when it was disabled for\nthe 2.x versions having very long scan times.  We haven't seemed to miss it\nin the intervening 4 years, so I think it is time to stop using it at all.\nRemove the custom ament_cppcheck setup in this repository.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>",
+    "verified_at": "2026-11-02T22:14:41Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclpy/commits/65da061bcac1345c91861690d8a46ebc624a395f",
+  "html_url": "https://github.com/ros2/rclpy/commit/65da061bcac1345c91861690d8a46ebc624a395f",
+  "comments_url": "https://api.github.com/repos/ros2/rclpy/commits/65da061bcac1345c91861690d8a46ebc624a395f/comments",
+  "author": {
+   "login": "clalancette",
+   "id": 163000,
+   "node_id": "MDQ6VXNlcjE2MzAwMA==",
+   "avatar_url": "https://avatars.githubusercontent.com/u/163000?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/clalancette",
+   "html_url": "https://github.com/clalancette",
+   "followers_url": "https://api.github.com/users/clalancette/followers",
+   "following_url": "https://api.github.com/users/clalancette/following{/other_user}",
+   "gists_url": "https://api.github.com/users/clalancette/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/clalancette/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/clalancette/subscriptions",
+   "organizations_url": "https://api.github.com/users/clalancette/orgs",
+   "repos_url": "https://api.github.com/users/clalancette/repos",
+   "events_url": "https://api.github.com/users/clalancette/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/clalancette/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "f69e0c2df624deb540f4163177e0c345b0c78a9e",
+    "url": "https://api.github.com/repos/ros2/rclpy/commits/f69e0c2df624deb540f4163177e0c345b0c78a9e",
+    "html_url": "https://github.com/ros2/rclpy/commit/f69e0c2df624deb540f4163177e0c345b0c78a9e"
+   }
+  ]
+ }
+]

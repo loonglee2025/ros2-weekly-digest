@@ -1,0 +1,166 @@
+[
+ {
+  "sha": "4c06c8931e5f635b204add93a76fa332ef313321",
+  "node_id": "C_kwDOATWz_9oAKDRjMDZjODkzMWU1ZjYzNWIyMDRhZGQ5M2E3NmZhMzMyZWYzMTMzMjE",
+  "commit": {
+   "author": {
+    "name": "Amr Elsheshtawy",
+    "email": "96791769+amrelsh@users.noreply.github.com",
+    "date": "2026-11-05T07:49:06Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-05T07:49:06Z"
+   },
+   "message": "Fix FTBFS against OpenSSL 4.0 (#6487)\n\nOpenSSL 4.0's stricter typing breaks rfc2818_verification (pulled in by\n<asio/ssl.hpp> on older Asio) and the PKI code storing\nX509_get_subject_name() in a non-const pointer. Include only the\nasio/ssl headers actually used and make the subject name pointer const.\n\nFixes #6432\n\nSigned-off-by: Amr Elsheshtawy <amr.elsheshtawy@canonical.com>",
+   "tree": {
+    "sha": "3444a7dccba053a74094aec34659992e935ec54b",
+    "url": "https://api.github.com/repos/eProsima/Fast-DDS/git/trees/3444a7dccba053a74094aec34659992e935ec54b"
+   },
+   "url": "https://api.github.com/repos/eProsima/Fast-DDS/git/commits/4c06c8931e5f635b204add93a76fa332ef313321",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq7DTyCRC1aQ7uu5UhlAAAgQAQAE7hlXaJuBgIIylO88RpOS9S\nAF2kU2l2B87XN7fm+IzzaUc4wAn47rQZUYl/XWY8Sma2WqAxxvmff4kioBxyoZj3\nXi643SGVrgO6xPmMgdTqiRf/11Qm5aqDEFPIk/cUNw22G+W0lPhs3XSQqFmAJzF/\nq37T3GCAuixIxfIda3jgUUwQMk7FNtQ8ohQNHJJRoulcKxD/krBCxjZ4kP7fqtJQ\nIY/irNgXjvTq6f10LW+gEPDQPIX/tS/rQuQKq9CZWcKwfTGVLwdGY/SY8OCz+njn\nUZC2x4a5a5ZN7sq8zAar4WA9F3M9yw4SsArvNOJsyIrGfwoH2DTWjls9op8Aa40/\noN9+Mj68UaOHJK1OHdm4GsWpcbRTtPc3Vnvka+NAnJk37/0OCycnnJuVDlrreMwq\neU3E7zR5gLexj/d+EEgEwvfvjTfimsc5zGb2LtEdPJqwTdkBHxT6U+H5vJFiIj1l\n+FIV/WRFrK1BDBUkJYnhXPDJnu3/DgBKm3wQTdTlsLorSVci1fmEmEGFpA8OLBUM\nhH94RRmozk34ecdeGm1esyZVWPfbHEa2isYgiasSPCnilHSw0+3jNfE16RpXC+uH\n5RRWMek1T0eMC7SILSt7SY5L68KKbGYOdA/hC0WzhCejj2tzcjTQa+R0CvM7s+ig\nGeu/JjIAJHeuRprgpt+r\n=6RKK\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 3444a7dccba053a74094aec34659992e935ec54b\nparent 451ab08317077482ab6b989eee07f301ac08bb57\nauthor Amr Elsheshtawy <96791769+amrelsh@users.noreply.github.com> 1793864946 +0200\ncommitter GitHub <noreply@github.com> 1793864946 +0100\n\nFix FTBFS against OpenSSL 4.0 (#6487)\n\nOpenSSL 4.0's stricter typing breaks rfc2818_verification (pulled in by\n<asio/ssl.hpp> on older Asio) and the PKI code storing\nX509_get_subject_name() in a non-const pointer. Include only the\nasio/ssl headers actually used and make the subject name pointer const.\n\nFixes #6432\n\nSigned-off-by: Amr Elsheshtawy <amr.elsheshtawy@canonical.com>",
+    "verified_at": "2026-11-05T07:49:07Z"
+   }
+  },
+  "url": "https://api.github.com/repos/eProsima/Fast-DDS/commits/4c06c8931e5f635b204add93a76fa332ef313321",
+  "html_url": "https://github.com/eProsima/Fast-DDS/commit/4c06c8931e5f635b204add93a76fa332ef313321",
+  "comments_url": "https://api.github.com/repos/eProsima/Fast-DDS/commits/4c06c8931e5f635b204add93a76fa332ef313321/comments",
+  "author": {
+   "login": "amrelsh",
+   "id": 96791769,
+   "node_id": "U_kgDOBcTs2Q",
+   "avatar_url": "https://avatars.githubusercontent.com/u/96791769?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/amrelsh",
+   "html_url": "https://github.com/amrelsh",
+   "followers_url": "https://api.github.com/users/amrelsh/followers",
+   "following_url": "https://api.github.com/users/amrelsh/following{/other_user}",
+   "gists_url": "https://api.github.com/users/amrelsh/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/amrelsh/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/amrelsh/subscriptions",
+   "organizations_url": "https://api.github.com/users/amrelsh/orgs",
+   "repos_url": "https://api.github.com/users/amrelsh/repos",
+   "events_url": "https://api.github.com/users/amrelsh/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/amrelsh/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "451ab08317077482ab6b989eee07f301ac08bb57",
+    "url": "https://api.github.com/repos/eProsima/Fast-DDS/commits/451ab08317077482ab6b989eee07f301ac08bb57",
+    "html_url": "https://github.com/eProsima/Fast-DDS/commit/451ab08317077482ab6b989eee07f301ac08bb57"
+   }
+  ]
+ },
+ {
+  "sha": "451ab08317077482ab6b989eee07f301ac08bb57",
+  "node_id": "C_kwDOATWz_9oAKDQ1MWFiMDgzMTcwNzc0ODJhYjZiOTg5ZWVlMDdmMzAxYWMwOGJiNTc",
+  "commit": {
+   "author": {
+    "name": "Zakaria Talbi Lalmi",
+    "email": "zakariatalbi@eprosima.com",
+    "date": "2026-10-14T09:12:46Z"
+   },
+   "committer": {
+    "name": "Miguel Company",
+    "email": "miguelcompany@eprosima.com",
+    "date": "2026-11-04T11:37:54Z"
+   },
+   "message": "Fix GHSA-4r2x-mjm7-r285 and GHSA-vx4x-38rc-27w8\nThis commit fixes GHSA-4r2x-mjm7-r285 by unmatching a participant once its permissions grant expires,\nand GHSA-vx4x-38rc-27w8 by correctly handling escaped characters when comparing distinguished names.\n\nThis is a squashed commit of a privately reviewed branch.\n\nSigned-off-by: Zakaria Talbi Lalmi <zakariatalbi@eprosima.com>\nReviewed-by: Emilio Cuesta <emiliocuesta@eprosima.com>",
+   "tree": {
+    "sha": "4d64f76fc65e5ffcc9a14effb5c06240a74fc067",
+    "url": "https://api.github.com/repos/eProsima/Fast-DDS/git/trees/4d64f76fc65e5ffcc9a14effb5c06240a74fc067"
+   },
+   "url": "https://api.github.com/repos/eProsima/Fast-DDS/git/commits/451ab08317077482ab6b989eee07f301ac08bb57",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\niQIzBAABCAAdFiEE4KjixLARi34L3QQwoZULmVyx4vAFAmrrGRkACgkQoZULmVyx\n4vBA/BAAj9WMqot7MvA8F0HTnRZZhVs6CdFW6mhi1tCxWUN/biFFHI0asAbLuR3H\nxkfmo+EZxpcq2XppqGo8fKQnK9s3mY++PSIjs3uz+gTN2RNu61OcyPTjKB0lVEQw\nCLAYsegueVyZmUKHq6R6o+Tq42+EkArnIgNGkPE2IV3VzldRnprGbYD05TW/ymtW\nT/cx+3EZ6IORgE/IYOfd69xJnPwWzV9y+uEovBfgaQVOt+91clNAXHnqaY2WVBWS\nDs2PdpwWo5EZE6OnPPsBEwH7958//iiL10kEBU2mSL+OO22pqOtUxki8qpp4zROP\n3W0YtD7H3hrKfTJ2S3VYwV+n2Hwxyae/Mj/72wf4YtGz6/9Pb/hOlVtL1kGLhDvZ\nKGSaLraGaOZj3O7HJuTVDAoZufWCqffp4oigWmtUwvqEj0B7gvpwuie6uQzPN4rY\nL57SSVHHcJOGRTkKrRr4zkUnJSkw25Y+oU3YJfPLv0Ii9IGmR9hgLjsbsT8D8wFb\nF5/KLkbB9w39LEg/oezflbehXV1g5giz457W9gRA1dfMKHR5EonNVn/qfcX/kbKs\noLCVbWL6IGkNeRgiVFuiHbZ1rQ2zRTaNMiHlFt+jldIBRVIeJJ5QYJbOjqrWzUV+\nYDEKa1qC1Ml7kcdp58J19MOYMegAqEYr4rO4DeqepBHMKW4MkI4=\n=6BEN\n-----END PGP SIGNATURE-----",
+    "payload": "tree 4d64f76fc65e5ffcc9a14effb5c06240a74fc067\nparent b9e087308b4ef02f2c8c8982abaf8286166f8457\nauthor Zakaria Talbi Lalmi <zakariatalbi@eprosima.com> 1791969166 +0200\ncommitter Miguel Company <miguelcompany@eprosima.com> 1793792274 +0100\n\nFix GHSA-4r2x-mjm7-r285 and GHSA-vx4x-38rc-27w8\nThis commit fixes GHSA-4r2x-mjm7-r285 by unmatching a participant once its permissions grant expires,\nand GHSA-vx4x-38rc-27w8 by correctly handling escaped characters when comparing distinguished names.\n\nThis is a squashed commit of a privately reviewed branch.\n\nSigned-off-by: Zakaria Talbi Lalmi <zakariatalbi@eprosima.com>\nReviewed-by: Emilio Cuesta <emiliocuesta@eprosima.com>\n",
+    "verified_at": "2026-11-04T11:38:11Z"
+   }
+  },
+  "url": "https://api.github.com/repos/eProsima/Fast-DDS/commits/451ab08317077482ab6b989eee07f301ac08bb57",
+  "html_url": "https://github.com/eProsima/Fast-DDS/commit/451ab08317077482ab6b989eee07f301ac08bb57",
+  "comments_url": "https://api.github.com/repos/eProsima/Fast-DDS/commits/451ab08317077482ab6b989eee07f301ac08bb57/comments",
+  "author": {
+   "login": "ZakariaTalbi",
+   "id": 129870492,
+   "node_id": "U_kgDOB72qnA",
+   "avatar_url": "https://avatars.githubusercontent.com/u/129870492?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ZakariaTalbi",
+   "html_url": "https://github.com/ZakariaTalbi",
+   "followers_url": "https://api.github.com/users/ZakariaTalbi/followers",
+   "following_url": "https://api.github.com/users/ZakariaTalbi/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ZakariaTalbi/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ZakariaTalbi/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ZakariaTalbi/subscriptions",
+   "organizations_url": "https://api.github.com/users/ZakariaTalbi/orgs",
+   "repos_url": "https://api.github.com/users/ZakariaTalbi/repos",
+   "events_url": "https://api.github.com/users/ZakariaTalbi/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ZakariaTalbi/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "MiguelCompany",
+   "id": 36661117,
+   "node_id": "MDQ6VXNlcjM2NjYxMTE3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/36661117?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/MiguelCompany",
+   "html_url": "https://github.com/MiguelCompany",
+   "followers_url": "https://api.github.com/users/MiguelCompany/followers",
+   "following_url": "https://api.github.com/users/MiguelCompany/following{/other_user}",
+   "gists_url": "https://api.github.com/users/MiguelCompany/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/MiguelCompany/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/MiguelCompany/subscriptions",
+   "organizations_url": "https://api.github.com/users/MiguelCompany/orgs",
+   "repos_url": "https://api.github.com/users/MiguelCompany/repos",
+   "events_url": "https://api.github.com/users/MiguelCompany/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/MiguelCompany/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "b9e087308b4ef02f2c8c8982abaf8286166f8457",
+    "url": "https://api.github.com/repos/eProsima/Fast-DDS/commits/b9e087308b4ef02f2c8c8982abaf8286166f8457",
+    "html_url": "https://github.com/eProsima/Fast-DDS/commit/b9e087308b4ef02f2c8c8982abaf8286166f8457"
+   }
+  ]
+ }
+]

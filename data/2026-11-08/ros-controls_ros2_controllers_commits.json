@@ -1,0 +1,494 @@
+[
+ {
+  "sha": "c8d26930ff87bc819db1452af1d45da5bfa3d50d",
+  "node_id": "C_kwDOBiM5X9oAKGM4ZDI2OTMwZmY4N2JjODE5ZGIxNDUyYWYxZDQ1ZGE1YmZhM2Q1MGQ",
+  "commit": {
+   "author": {
+    "name": "Christoph Fr\u00f6hlich",
+    "email": "christophfroehlich@users.noreply.github.com",
+    "date": "2026-11-05T18:10:16Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-05T18:10:16Z"
+   },
+   "message": "fix(docs): Add missing info in release and migration rst (#2745)",
+   "tree": {
+    "sha": "a3009de4ba3c9eccfeefbb31d1e5cb2a66daa7ed",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/trees/a3009de4ba3c9eccfeefbb31d1e5cb2a66daa7ed"
+   },
+   "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/commits/c8d26930ff87bc819db1452af1d45da5bfa3d50d",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq7MaICRC1aQ7uu5UhlAAAUDUQACyTG/+oE2NLfnkUE5VwEwqO\nY6CEl3aW734OTS7N2Oe1d+Nsl3F8nD1a4QSGbmciUF+b73CC8EIqDAFUscp26RLZ\noH326sHRGNOZMMT2CX3C3DBz8dvESnGUPhCPhjtxPyKYsowR758znc48HKlc9VuG\nJ0dBamzU0ueV5fCLwhJszjrzEokUWjCDeA7nFUrutuMKEvew/2WOaBZGt4SY9TDI\noDh6rvQbn0tSnWuuuA6qV1eEA19ishZugoRCGSnZgCdzHLf3Iwq8pXNdq7+Xipg1\nB2NkHVfBKO15x+M4vH53+eLDbCXf+yIg3vvvh3Ez+lGbpe0w6PBQBixX4TRuK9Ih\nrEun/JkyJW/wH2yG2I0fCxO9VBL1ROviGj7rodW2RtPxI09YbB1JefW3oedMHqIG\n0qSkgYa1t9Z92DtYZ2TlrDVQyh5SKIfixhjoYAon/r0rgmvPhcHy0vgVJMvXHL/+\nzty+QLjpc3p81sd8MqT3K5o8BQdDCFq/gWrobGcp8qKmvIZ9+d1m9W9bXsZEYb7e\n0WgZgXbA9fZS5fy8vxdMBETr8UlsdsdCaDgPX8Um13+A4tn4tQtFz8Bdqq2HO5XW\nPXRFHI2FLf/VEEoaIRv1qK87iJ8wbyZf9rCiZOxsKEazuqSyaEvF2KSixjSiE+An\nYJoNG6RLNgOXQD2VhbV6\n=wXQt\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree a3009de4ba3c9eccfeefbb31d1e5cb2a66daa7ed\nparent 251aac7f93abc02b3017ff66041543e858a18539\nauthor Christoph Fr\u00f6hlich <christophfroehlich@users.noreply.github.com> 1793902216 +0100\ncommitter GitHub <noreply@github.com> 1793902216 +0100\n\nfix(docs): Add missing info in release and migration rst (#2745)",
+    "verified_at": "2026-11-05T18:10:16Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/c8d26930ff87bc819db1452af1d45da5bfa3d50d",
+  "html_url": "https://github.com/ros-controls/ros2_controllers/commit/c8d26930ff87bc819db1452af1d45da5bfa3d50d",
+  "comments_url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/c8d26930ff87bc819db1452af1d45da5bfa3d50d/comments",
+  "author": {
+   "login": "christophfroehlich",
+   "id": 3367244,
+   "node_id": "MDQ6VXNlcjMzNjcyNDQ=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3367244?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophfroehlich",
+   "html_url": "https://github.com/christophfroehlich",
+   "followers_url": "https://api.github.com/users/christophfroehlich/followers",
+   "following_url": "https://api.github.com/users/christophfroehlich/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophfroehlich/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophfroehlich/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophfroehlich/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophfroehlich/orgs",
+   "repos_url": "https://api.github.com/users/christophfroehlich/repos",
+   "events_url": "https://api.github.com/users/christophfroehlich/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophfroehlich/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "251aac7f93abc02b3017ff66041543e858a18539",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/251aac7f93abc02b3017ff66041543e858a18539",
+    "html_url": "https://github.com/ros-controls/ros2_controllers/commit/251aac7f93abc02b3017ff66041543e858a18539"
+   }
+  ]
+ },
+ {
+  "sha": "251aac7f93abc02b3017ff66041543e858a18539",
+  "node_id": "C_kwDOBiM5X9oAKDI1MWFhYzdmOTNhYmMwMmIzMDE3ZmY2NjA0MTU0M2U4NThhMTg1Mzk",
+  "commit": {
+   "author": {
+    "name": "Christoph Fr\u00f6hlich",
+    "email": "christophfroehlich@users.noreply.github.com",
+    "date": "2026-11-04T21:16:57Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-04T21:16:57Z"
+   },
+   "message": "[CI] Exclude kinematics_interface_pinocchio from humble compatibility build (#2733)",
+   "tree": {
+    "sha": "50c595fea1fedca8b49d811d89baef538bb96322",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/trees/50c595fea1fedca8b49d811d89baef538bb96322"
+   },
+   "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/commits/251aac7f93abc02b3017ff66041543e858a18539",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq66DJCRC1aQ7uu5UhlAAAVa0QACbDxEOz6iR3M6d9SzziodAP\nlNXKiorT/+UKhx21GkXFYuTz7/3cFg7EPLNZ7ngMh+plZ6GmbfHOQZbCGOc50HT4\nrjb3pQVn+J21kWwXgKRNWpKxU84YOtayv3nEANmNPS/LZ+8d8f4zsLPnPiYqA58d\nGjQnkT/sDoWVTXpqSOj61ysyfjalj5pCaFGBE8j8zm1efFfeN3pxr4iP0Ow/Q2Lx\n1ZHMn1nBoNhBTGutLlJNTU4r/PrmSiKCiqp/QY5urbJsHXs5/9gepJKYqMww/iZz\nxBVoUk5sijAPa8hkOQ+TDO14IjUILqIj79kUCNmBfRBoEnEyxu2q9J09pN22kEck\nKfRqLb2kEzHEsLH+i8FwHgeqQninOq4EvCyI4pcYkRoHwcZFlxMCwq2cuJbwxeLy\nd3Z13Pl7DdiR15vSaUGaJddL5dVsKBiiS7lkAQqGn33OY4fGCt4FO9nHYgQbUBdx\neBNZFoUKAUv4/PaA+pQ6em91EJsKNrJW9YjRjSNx9guPkgwtuxneRR2TP6gDO5eg\nt8DgHxhW3nonfZAm2MLycgYIPf9cSGRJR8xNlY8bHrjTap+DzDxfDBSqx8N3Ne2p\nuFqv254JwWuChk1mBRPZ4RB//AkFkgRxqn075VBrAe/G6MgTpwcr6H74atOI5ZJr\nAuzl0ljXaxCirloW+7Zx\n=nswu\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 50c595fea1fedca8b49d811d89baef538bb96322\nparent 04b74a6f6a98920e97de4b5bc163ccb900839b95\nauthor Christoph Fr\u00f6hlich <christophfroehlich@users.noreply.github.com> 1793827017 +0100\ncommitter GitHub <noreply@github.com> 1793827017 +0100\n\n[CI] Exclude kinematics_interface_pinocchio from humble compatibility build (#2733)",
+    "verified_at": "2026-11-04T21:16:58Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/251aac7f93abc02b3017ff66041543e858a18539",
+  "html_url": "https://github.com/ros-controls/ros2_controllers/commit/251aac7f93abc02b3017ff66041543e858a18539",
+  "comments_url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/251aac7f93abc02b3017ff66041543e858a18539/comments",
+  "author": {
+   "login": "christophfroehlich",
+   "id": 3367244,
+   "node_id": "MDQ6VXNlcjMzNjcyNDQ=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3367244?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophfroehlich",
+   "html_url": "https://github.com/christophfroehlich",
+   "followers_url": "https://api.github.com/users/christophfroehlich/followers",
+   "following_url": "https://api.github.com/users/christophfroehlich/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophfroehlich/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophfroehlich/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophfroehlich/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophfroehlich/orgs",
+   "repos_url": "https://api.github.com/users/christophfroehlich/repos",
+   "events_url": "https://api.github.com/users/christophfroehlich/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophfroehlich/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "04b74a6f6a98920e97de4b5bc163ccb900839b95",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/04b74a6f6a98920e97de4b5bc163ccb900839b95",
+    "html_url": "https://github.com/ros-controls/ros2_controllers/commit/04b74a6f6a98920e97de4b5bc163ccb900839b95"
+   }
+  ]
+ },
+ {
+  "sha": "04b74a6f6a98920e97de4b5bc163ccb900839b95",
+  "node_id": "C_kwDOBiM5X9oAKDA0Yjc0YTZmNmE5ODkyMGU5N2RlNGI1YmMxNjNjY2I5MDA4MzliOTU",
+  "commit": {
+   "author": {
+    "name": "Christoph Froehlich",
+    "email": "christoph.froehlich@ait.ac.at",
+    "date": "2026-11-04T20:36:37Z"
+   },
+   "committer": {
+    "name": "Christoph Froehlich",
+    "email": "christoph.froehlich@ait.ac.at",
+    "date": "2026-11-04T20:36:37Z"
+   },
+   "message": "6.10.1",
+   "tree": {
+    "sha": "76d671081686e76bda0604f6ef6241696323be0f",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/trees/76d671081686e76bda0604f6ef6241696323be0f"
+   },
+   "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/commits/04b74a6f6a98920e97de4b5bc163ccb900839b95",
+   "comment_count": 0,
+   "verification": {
+    "verified": false,
+    "reason": "unsigned",
+    "signature": null,
+    "payload": null,
+    "verified_at": null
+   }
+  },
+  "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/04b74a6f6a98920e97de4b5bc163ccb900839b95",
+  "html_url": "https://github.com/ros-controls/ros2_controllers/commit/04b74a6f6a98920e97de4b5bc163ccb900839b95",
+  "comments_url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/04b74a6f6a98920e97de4b5bc163ccb900839b95/comments",
+  "author": {
+   "login": "christophfroehlich",
+   "id": 3367244,
+   "node_id": "MDQ6VXNlcjMzNjcyNDQ=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3367244?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophfroehlich",
+   "html_url": "https://github.com/christophfroehlich",
+   "followers_url": "https://api.github.com/users/christophfroehlich/followers",
+   "following_url": "https://api.github.com/users/christophfroehlich/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophfroehlich/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophfroehlich/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophfroehlich/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophfroehlich/orgs",
+   "repos_url": "https://api.github.com/users/christophfroehlich/repos",
+   "events_url": "https://api.github.com/users/christophfroehlich/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophfroehlich/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "christophfroehlich",
+   "id": 3367244,
+   "node_id": "MDQ6VXNlcjMzNjcyNDQ=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3367244?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophfroehlich",
+   "html_url": "https://github.com/christophfroehlich",
+   "followers_url": "https://api.github.com/users/christophfroehlich/followers",
+   "following_url": "https://api.github.com/users/christophfroehlich/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophfroehlich/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophfroehlich/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophfroehlich/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophfroehlich/orgs",
+   "repos_url": "https://api.github.com/users/christophfroehlich/repos",
+   "events_url": "https://api.github.com/users/christophfroehlich/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophfroehlich/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "9d3f11705b387c17b4ec3b1dfdedb6c11b6fe437",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/9d3f11705b387c17b4ec3b1dfdedb6c11b6fe437",
+    "html_url": "https://github.com/ros-controls/ros2_controllers/commit/9d3f11705b387c17b4ec3b1dfdedb6c11b6fe437"
+   }
+  ]
+ },
+ {
+  "sha": "9d3f11705b387c17b4ec3b1dfdedb6c11b6fe437",
+  "node_id": "C_kwDOBiM5X9oAKDlkM2YxMTcwNWIzODdjMTdiNGVjM2IxZGZkZWRiNmMxMWI2ZmU0Mzc",
+  "commit": {
+   "author": {
+    "name": "Christoph Froehlich",
+    "email": "christoph.froehlich@ait.ac.at",
+    "date": "2026-11-04T20:36:26Z"
+   },
+   "committer": {
+    "name": "Christoph Froehlich",
+    "email": "christoph.froehlich@ait.ac.at",
+    "date": "2026-11-04T20:36:26Z"
+   },
+   "message": "Update changelogs",
+   "tree": {
+    "sha": "9ba9e4b693a1477c90f561fd9d2b920d84235149",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/trees/9ba9e4b693a1477c90f561fd9d2b920d84235149"
+   },
+   "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/commits/9d3f11705b387c17b4ec3b1dfdedb6c11b6fe437",
+   "comment_count": 0,
+   "verification": {
+    "verified": false,
+    "reason": "unsigned",
+    "signature": null,
+    "payload": null,
+    "verified_at": null
+   }
+  },
+  "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/9d3f11705b387c17b4ec3b1dfdedb6c11b6fe437",
+  "html_url": "https://github.com/ros-controls/ros2_controllers/commit/9d3f11705b387c17b4ec3b1dfdedb6c11b6fe437",
+  "comments_url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/9d3f11705b387c17b4ec3b1dfdedb6c11b6fe437/comments",
+  "author": {
+   "login": "christophfroehlich",
+   "id": 3367244,
+   "node_id": "MDQ6VXNlcjMzNjcyNDQ=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3367244?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophfroehlich",
+   "html_url": "https://github.com/christophfroehlich",
+   "followers_url": "https://api.github.com/users/christophfroehlich/followers",
+   "following_url": "https://api.github.com/users/christophfroehlich/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophfroehlich/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophfroehlich/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophfroehlich/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophfroehlich/orgs",
+   "repos_url": "https://api.github.com/users/christophfroehlich/repos",
+   "events_url": "https://api.github.com/users/christophfroehlich/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophfroehlich/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "christophfroehlich",
+   "id": 3367244,
+   "node_id": "MDQ6VXNlcjMzNjcyNDQ=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3367244?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophfroehlich",
+   "html_url": "https://github.com/christophfroehlich",
+   "followers_url": "https://api.github.com/users/christophfroehlich/followers",
+   "following_url": "https://api.github.com/users/christophfroehlich/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophfroehlich/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophfroehlich/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophfroehlich/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophfroehlich/orgs",
+   "repos_url": "https://api.github.com/users/christophfroehlich/repos",
+   "events_url": "https://api.github.com/users/christophfroehlich/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophfroehlich/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "d679c7b856c0be40ca2a66a60058be7b5cfcbb74",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/d679c7b856c0be40ca2a66a60058be7b5cfcbb74",
+    "html_url": "https://github.com/ros-controls/ros2_controllers/commit/d679c7b856c0be40ca2a66a60058be7b5cfcbb74"
+   }
+  ]
+ },
+ {
+  "sha": "d679c7b856c0be40ca2a66a60058be7b5cfcbb74",
+  "node_id": "C_kwDOBiM5X9oAKGQ2NzljN2I4NTZjMGJlNDBjYTJhNjZhNjAwNThiZTdiNWNmY2JiNzQ",
+  "commit": {
+   "author": {
+    "name": "Luke Pitt",
+    "email": "LuAPi@users.noreply.github.com",
+    "date": "2026-11-04T01:44:37Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-04T01:44:37Z"
+   },
+   "message": "Fix memory access crashes in joint trajectory controller (#2705)\n\nCo-authored-by: Sai Kishor Kothakota <sai.kishor@pal-robotics.com>",
+   "tree": {
+    "sha": "da16a8793387e634df039ecc25db865b5701deb5",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/trees/da16a8793387e634df039ecc25db865b5701deb5"
+   },
+   "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/commits/d679c7b856c0be40ca2a66a60058be7b5cfcbb74",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6o4FCRC1aQ7uu5UhlAAASmoQAC1axEN9xA8sFi4rulsnXRcg\nSB62XshfUARIiYdJoZzLr1zfWQ9yUnZzdxWLTOcNwK/7+aAXeVifeDktgDjUFT51\ndA3AR0FNP/y5yuvvu5io21b6USgoHdDoxUtTt/WKsS3kubDRXPhvLebKMZmyZAxV\nII3Ct/lS5y7MAEtD9zmwtra5vTNicrxxO4BKdAq50EIymXTnxcyHn0zUc/uKUYl6\nma9POALyNZWHORz3OfG2NAAWLR0lGC9MoFwpKEdfxTtOfFYQ0+z5pB0BEePu/PdA\nm6VXcSZoV3mXyuei9ADVbROF/LrGR/n1KOcfwa6earfn3PdJoSl3WCxWSmSAizp7\n1qfpyF+QolwgJQ11WUzScvFd/TrI50y8bqGKSCQhT0oEmtp0KiAGZekndvQPU/xF\n3FEpmrDnB3mdPo+uSOI1KXU46rp9sAFCddRpb8MKBVGa+AqLRte2amg4+hk7Kv0g\naUsD6cRlDf5eg2IueyHPXS1amCcqyzvmH0jlsIf95+ZVeJa1xwy5m83Nm1vezu9w\n6vq/M5RsC7fsutzjoyD+FpOmmfv7dTmrEizgV7fr9uavPU6ddTN1n8LiLiiu21pF\n49kF2Dm/f+gWsaDO0/6ASSfj4pXJlnXNbFVuVPy/5toeoIqC8/uQqANhjVXbdrQ7\nvYG8/WhI0ZdjDklLWqX9\n=7eK0\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree da16a8793387e634df039ecc25db865b5701deb5\nparent 0809b4859d615a923b35b35ac8c6ba459709f77c\nauthor Luke Pitt <LuAPi@users.noreply.github.com> 1793756677 +0000\ncommitter GitHub <noreply@github.com> 1793756677 +0530\n\nFix memory access crashes in joint trajectory controller (#2705)\n\nCo-authored-by: Sai Kishor Kothakota <sai.kishor@pal-robotics.com>",
+    "verified_at": "2026-11-04T01:44:38Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/d679c7b856c0be40ca2a66a60058be7b5cfcbb74",
+  "html_url": "https://github.com/ros-controls/ros2_controllers/commit/d679c7b856c0be40ca2a66a60058be7b5cfcbb74",
+  "comments_url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/d679c7b856c0be40ca2a66a60058be7b5cfcbb74/comments",
+  "author": {
+   "login": "LuAPi",
+   "id": 915316,
+   "node_id": "MDQ6VXNlcjkxNTMxNg==",
+   "avatar_url": "https://avatars.githubusercontent.com/u/915316?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/LuAPi",
+   "html_url": "https://github.com/LuAPi",
+   "followers_url": "https://api.github.com/users/LuAPi/followers",
+   "following_url": "https://api.github.com/users/LuAPi/following{/other_user}",
+   "gists_url": "https://api.github.com/users/LuAPi/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/LuAPi/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/LuAPi/subscriptions",
+   "organizations_url": "https://api.github.com/users/LuAPi/orgs",
+   "repos_url": "https://api.github.com/users/LuAPi/repos",
+   "events_url": "https://api.github.com/users/LuAPi/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/LuAPi/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "0809b4859d615a923b35b35ac8c6ba459709f77c",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/0809b4859d615a923b35b35ac8c6ba459709f77c",
+    "html_url": "https://github.com/ros-controls/ros2_controllers/commit/0809b4859d615a923b35b35ac8c6ba459709f77c"
+   }
+  ]
+ },
+ {
+  "sha": "0809b4859d615a923b35b35ac8c6ba459709f77c",
+  "node_id": "C_kwDOBiM5X9oAKDA4MDliNDg1OWQ2MTVhOTIzYjM1YjM1YWM4YzZiYTQ1OTcwOWY3N2M",
+  "commit": {
+   "author": {
+    "name": "Dennis Lanov",
+    "email": "155569926+dlanov@users.noreply.github.com",
+    "date": "2026-11-03T21:14:10Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-03T21:14:10Z"
+   },
+   "message": "rqt-jtc: reuse shared rqt node (#2558)",
+   "tree": {
+    "sha": "252797cb91c538e43c3069577d4a2cb7e01099ef",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/trees/252797cb91c538e43c3069577d4a2cb7e01099ef"
+   },
+   "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/commits/0809b4859d615a923b35b35ac8c6ba459709f77c",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6k6iCRC1aQ7uu5UhlAAAN1MQACu93Ip9B7WGkMXUyEwjyYVw\ncajrJYXh4/v2s6M/51i9krFMs9mg8e2c4JZsTZusC1Eef+u4RLplWQfjjiVSma//\nt/LPEYmTPBnSBWcZ37lWdEghdDwuktnowzKVL8nNssDD2IM/5hrowqbhXZHQXxRI\n1ee3DjO/LTWb0IlQQO+HxoVzeebUn82KyliWIAAYdxBfpZ3BmPwG+dN9D5c2yBVR\nM5bUxlga0Tinar02v2LLtzE+DmI+BXYQAqoYHmbtzxOheSLIV+OWhCJPbE4MWt9i\nlmFMVZzwIhiBJb6S0dMKBQ6jh/UhxVJQ4v7DmSJQe1ZlIDE9dqLYuf4ufMrCayDJ\njFj9rTc3qvrV7SUD+UF0AbuPC2trxVipVkw7O/jKcrGKpqdTsf9anG/fE9ciL1CH\npFxeWqMmS62W3sPqhuM+aSCm7Or6XhJeOe6MYWLW7EpObwUpGtBqlGqCJoRDjaBm\n4o4QEmacrSR5U4klvkiFWDotjZEtRiC4XYEsb3DSNfC7lmpO118X7KqcOhpR6ljE\nWuO5EGLsJsi4nwK+K87s28bS+U9iGFe0T43AMJupz/z6b9j/E5IW/cN0lEqj78mA\nmOra/01D/OIIcZh7rH5NHMsUyHNlgV+aVBW4iKal6ssqh6GMA+8xLEu1i/l+6ek3\nNpP5lRJHL2am7m9n1dpr\n=KMxR\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 252797cb91c538e43c3069577d4a2cb7e01099ef\nparent 5f7878d8e9ea20cf04a6c04d83e1de45dc9c3a0b\nauthor Dennis Lanov <155569926+dlanov@users.noreply.github.com> 1793740450 -0600\ncommitter GitHub <noreply@github.com> 1793740450 +0100\n\nrqt-jtc: reuse shared rqt node (#2558)",
+    "verified_at": "2026-11-03T21:14:11Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/0809b4859d615a923b35b35ac8c6ba459709f77c",
+  "html_url": "https://github.com/ros-controls/ros2_controllers/commit/0809b4859d615a923b35b35ac8c6ba459709f77c",
+  "comments_url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/0809b4859d615a923b35b35ac8c6ba459709f77c/comments",
+  "author": {
+   "login": "dlanov",
+   "id": 155569926,
+   "node_id": "U_kgDOCUXPBg",
+   "avatar_url": "https://avatars.githubusercontent.com/u/155569926?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/dlanov",
+   "html_url": "https://github.com/dlanov",
+   "followers_url": "https://api.github.com/users/dlanov/followers",
+   "following_url": "https://api.github.com/users/dlanov/following{/other_user}",
+   "gists_url": "https://api.github.com/users/dlanov/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/dlanov/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/dlanov/subscriptions",
+   "organizations_url": "https://api.github.com/users/dlanov/orgs",
+   "repos_url": "https://api.github.com/users/dlanov/repos",
+   "events_url": "https://api.github.com/users/dlanov/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/dlanov/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "5f7878d8e9ea20cf04a6c04d83e1de45dc9c3a0b",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/5f7878d8e9ea20cf04a6c04d83e1de45dc9c3a0b",
+    "html_url": "https://github.com/ros-controls/ros2_controllers/commit/5f7878d8e9ea20cf04a6c04d83e1de45dc9c3a0b"
+   }
+  ]
+ }
+]

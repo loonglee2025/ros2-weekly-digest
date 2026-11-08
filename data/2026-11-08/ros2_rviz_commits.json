@@ -1,0 +1,84 @@
+[
+ {
+  "sha": "4018d0eb0a84899439850700faf94b1bb36e5483",
+  "node_id": "C_kwDOBhA3xtoAKDQwMThkMGViMGE4NDg5OTQzOTg1MDcwMGZhZjk0YjFiYjM2ZTU0ODM",
+  "commit": {
+   "author": {
+    "name": "Alejandro Hern\u00e1ndez Cordero",
+    "email": "alejandro@openrobotics.org",
+    "date": "2026-11-02T14:27:58Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-02T14:27:58Z"
+   },
+   "message": "const ref params and std::move (#1862)\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+   "tree": {
+    "sha": "e243a0c1d477ab677cd05a600822c22f44aa595f",
+    "url": "https://api.github.com/repos/ros2/rviz/git/trees/e243a0c1d477ab677cd05a600822c22f44aa595f"
+   },
+   "url": "https://api.github.com/repos/ros2/rviz/git/commits/4018d0eb0a84899439850700faf94b1bb36e5483",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6J3uCRC1aQ7uu5UhlAAA02AQAFF9rjijvW1LcQ9vTIqYA6KX\nJRbZGck0ksl00p0Cx/rDWLSnFhUjQgD6KIq+0dWijFhvGv1y4IE8f19o6cDPFk6j\nY6FkSKIEKUpKvqhe/Ns9J44ymV1sWnL4HyQRuEh2pWPQqiRlvx3Ww5+5mXy5SQdX\nac14l5hmjHUsiyuZ2ESKoQPX4VzPaN0KMgp6UF+cKz8EClrXyGY9mgZcZSMNoxkQ\ngzNR9f5hIRRZLYJeyPrrJjAQfFLdccMImawZi/ecHlCOe3yDCzuwoZWCrdJL9BWw\n2/yL7wQdrQErYkGbWyJCNJMKaxC0J5Fg03exSObOXv4EKuy068TKkdAmi9Qc0F1+\nyK0V3Gj+t8LK2eEtS7CVt2syCdnckxS8oeQEHEFLL7xmDVICJ5FW1S36HhsIVuci\n3DbvAWZVamULmKix7Hs5JLISoGVBJlpdXknH4Ydm2arvsvbz1tGn/95Z9scHz/dh\nHdOH3kTI3IsjQGN1r755Vc2eld1HcpsAXhlJCyuYQL6HwOsBzBd7M752wLx1VOnf\nMgC+abE+gj4Nq9gcDdmnRhPA8FPtOR2VQ3taK9vEcmToJMZUrTTrLu1tozUXjlqj\ndxqw7/GtuoLu5J4eSA83PmZ6fTBkA8slxIz3FuoK+kJ+m9VA7lIwFH3b1bwAmDH6\nYajOVo6Hba4fF7y3/Ez2\n=9Xg5\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree e243a0c1d477ab677cd05a600822c22f44aa595f\nparent 3756da1f1ee5f2c1e71fc073fb02f39fde0b0bf4\nauthor Alejandro Hern\u00e1ndez Cordero <alejandro@openrobotics.org> 1793629678 +0100\ncommitter GitHub <noreply@github.com> 1793629678 +0100\n\nconst ref params and std::move (#1862)\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+    "verified_at": "2026-11-02T14:27:58Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rviz/commits/4018d0eb0a84899439850700faf94b1bb36e5483",
+  "html_url": "https://github.com/ros2/rviz/commit/4018d0eb0a84899439850700faf94b1bb36e5483",
+  "comments_url": "https://api.github.com/repos/ros2/rviz/commits/4018d0eb0a84899439850700faf94b1bb36e5483/comments",
+  "author": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "3756da1f1ee5f2c1e71fc073fb02f39fde0b0bf4",
+    "url": "https://api.github.com/repos/ros2/rviz/commits/3756da1f1ee5f2c1e71fc073fb02f39fde0b0bf4",
+    "html_url": "https://github.com/ros2/rviz/commit/3756da1f1ee5f2c1e71fc073fb02f39fde0b0bf4"
+   }
+  ]
+ }
+]

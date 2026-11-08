@@ -1,0 +1,494 @@
+[
+ {
+  "sha": "06b05496fdc991cec30f580633855b3ed47c4954",
+  "node_id": "C_kwDOAh58LNoAKDA2YjA1NDk2ZmRjOTkxY2VjMzBmNTgwNjMzODU1YjNlZDQ3YzQ5NTQ",
+  "commit": {
+   "author": {
+    "name": "Maurice Alexander Purnawan",
+    "email": "mauricepurnawan@gmail.com",
+    "date": "2026-11-05T23:39:09Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-05T23:39:09Z"
+   },
+   "message": "Fail serialized takes of messages received through a buffer backend (#966)\n\nSamples on the accelerated DataReader were never taken, so they kept the wait\nset triggered and the executor busy-looped. Take the sample and fail, as its\nbytes contain a buffer descriptor.\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "21c6a1ceda2ab0b2a5417e81d7493616024f6142",
+    "url": "https://api.github.com/repos/ros2/rmw_fastrtps/git/trees/21c6a1ceda2ab0b2a5417e81d7493616024f6142"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_fastrtps/git/commits/06b05496fdc991cec30f580633855b3ed47c4954",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq7ROdCRC1aQ7uu5UhlAAA/cUQAKww7gdp5DgbqIHrz9g0WFR8\nDRVR7BV6iv6I7Cs1d5hFKLhw/YkRENYCYtiWGDClEAlIbs9OGbat8IHSBRyaDaZm\nTzT0jsT/Fi6n9S3Fs1yIIidq58umOuIpLXAzm1ugL+mR4GL/2XaoIATo+AWlpZCL\nYNNQIpE6QTEX6KRHCFaNK0PDbf6oZ91o9ytsOCylE2xUTdfqzC63U2AVF7QaSZaY\noLWRcOhpNFHrmNuBJg8tCqsYaZO05JtD3TWX+QjsREFA1q3251OiCQ5VICp7Q2pl\nIoMdmQXl1d6HlhIrkVxxeqNlmtXbdR38UUwbVd8U1Bcq3metzV0gevSyXXGfCF2k\nCqKfHbzHDxsQEfS2NuRy6mpNEVapW8699923pMuOXxTUzeLpa8o/FrMINGaYjigk\nc91JzHKmDn17PNjaDUo4Ff/MLMrUGMaCmXLXugJw05zTuefjYNeRHXGou5E+VAkt\nA2kLKkuYaPrmkAReHIWVY20hZdVRz5E7IEEG/BDWlkkl91UJ/YM3BXgUtNyVQdr/\ns7VIYz+e4VnIAzGHBOsdF+/Ol+NWWiTr0lIIoj/lIjfLywpTJUh0ASKCeD9lA47t\n+ZH1LyBeoHClSAlyKzhVc/H6n37GcvY8LbzoD7/i4wy9hzZDUGqG2XEtXos2u5Q4\nnx3m+cATiY3pYdXLPX/I\n=J3Ds\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 21c6a1ceda2ab0b2a5417e81d7493616024f6142\nparent 5e77f10eb86661f8b6aa231552105b8716dd859f\nauthor Maurice Alexander Purnawan <mauricepurnawan@gmail.com> 1793921949 +0800\ncommitter GitHub <noreply@github.com> 1793921949 +0100\n\nFail serialized takes of messages received through a buffer backend (#966)\n\nSamples on the accelerated DataReader were never taken, so they kept the wait\nset triggered and the executor busy-looped. Take the sample and fail, as its\nbytes contain a buffer descriptor.\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "verified_at": "2026-11-05T23:39:09Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/06b05496fdc991cec30f580633855b3ed47c4954",
+  "html_url": "https://github.com/ros2/rmw_fastrtps/commit/06b05496fdc991cec30f580633855b3ed47c4954",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/06b05496fdc991cec30f580633855b3ed47c4954/comments",
+  "author": {
+   "login": "mini-1235",
+   "id": 58433591,
+   "node_id": "MDQ6VXNlcjU4NDMzNTkx",
+   "avatar_url": "https://avatars.githubusercontent.com/u/58433591?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mini-1235",
+   "html_url": "https://github.com/mini-1235",
+   "followers_url": "https://api.github.com/users/mini-1235/followers",
+   "following_url": "https://api.github.com/users/mini-1235/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mini-1235/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mini-1235/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mini-1235/subscriptions",
+   "organizations_url": "https://api.github.com/users/mini-1235/orgs",
+   "repos_url": "https://api.github.com/users/mini-1235/repos",
+   "events_url": "https://api.github.com/users/mini-1235/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mini-1235/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "5e77f10eb86661f8b6aa231552105b8716dd859f",
+    "url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/5e77f10eb86661f8b6aa231552105b8716dd859f",
+    "html_url": "https://github.com/ros2/rmw_fastrtps/commit/5e77f10eb86661f8b6aa231552105b8716dd859f"
+   }
+  ]
+ },
+ {
+  "sha": "5e77f10eb86661f8b6aa231552105b8716dd859f",
+  "node_id": "C_kwDOAh58LNoAKDVlNzdmMTBlYjg2NjYxZjhiNmFhMjMxNTUyMTA1Yjg3MTZkZDg1OWY",
+  "commit": {
+   "author": {
+    "name": "Michael Carroll",
+    "email": "mjcarroll.oss@gmail.com",
+    "date": "2026-11-05T08:37:17Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-05T08:37:17Z"
+   },
+   "message": "Wait for the client's response reader before dropping a service response (#956)\n\nsend_response waits for the response writer to match the client's response\nreader, which is discovered independently of the request. It only waited the\nwriter's max_blocking_time, 100 ms by default, and dropped the response with\n\"client will not receive response\" if the reader had not matched by then,\nleaving the client waiting forever.\n\nWait up to 10 seconds instead, and wake as soon as the reader matches or the\nclient's endpoints go away. endpoint_erase_if_exists did not notify the\ncondition variable, so a client that left would not have released the wait.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "tree": {
+    "sha": "e3f65e358f9a12241359cb6daa5c2efcca0058d5",
+    "url": "https://api.github.com/repos/ros2/rmw_fastrtps/git/trees/e3f65e358f9a12241359cb6daa5c2efcca0058d5"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_fastrtps/git/commits/5e77f10eb86661f8b6aa231552105b8716dd859f",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq7EA9CRC1aQ7uu5UhlAAAsJwQAFkc/NMkP8l2i5aiR1Y/HfbU\nj3lYcRtr1GEvOQ6Ac+RxFpogbdKWWQ/tkxdIyZQx54GSUtJKy0CN+QKOhIg6G9vq\ny7DDWAdYv2/3pv3vG07TetNZWsuTrOGKkFOmjyr3D1zcrCDuRpa9Qnk6XQcL1qrA\ng31s/OuPjs9Aot9NLAG8zhEVDB5TQEguSCO1uRuhL/qwtoApTfUmJzwxywVc/G2R\n3gcv72O28MxoYgvvYWzbsAukTgEALLMIx8i9WxOD+xmKuL4jIe0tbkjlvWpR6C5a\nKZ6vINVXa3HWxGgfBz3rIQ1Or4wuZQ2olDTppikb08zkN4pubJ9Pgv3nziGoKSwD\nw30T/6Y5R00nBp7PTFFpUzkvNZkv+yIDRZAg0Jl81n+4oXKZwY/7Z77McmjqP1di\n1LbECoXUhyKMnE5iLPaLSoDAviEragxmN7ri7GyfwRd3e+ruTXhGgyGegKXwmGQ2\ncfkFeuIkqmjHbD4N072Oai6xzA4AXvWM/RHCXI8DpRiJjeLtwursU9iNVXO6GoYV\nniweIb5u0nlbiDFFli0rA1/TjWpxnOOXn/I/wYFJbchD6aJxylG2t790mW+TYdoV\nToaSEPmQHPilq7cHIVtYjxk03xUvpKo8/503+l53mcapiyQgHnkPkzeXe6kMwWNF\nfY9TLKjl/uPNpL007RCO\n=XCUv\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree e3f65e358f9a12241359cb6daa5c2efcca0058d5\nparent 6b8d764645502cea25d51e18e68783c6ab68e1e4\nauthor Michael Carroll <mjcarroll.oss@gmail.com> 1793867837 -0600\ncommitter GitHub <noreply@github.com> 1793867837 +0100\n\nWait for the client's response reader before dropping a service response (#956)\n\nsend_response waits for the response writer to match the client's response\nreader, which is discovered independently of the request. It only waited the\nwriter's max_blocking_time, 100 ms by default, and dropped the response with\n\"client will not receive response\" if the reader had not matched by then,\nleaving the client waiting forever.\n\nWait up to 10 seconds instead, and wake as soon as the reader matches or the\nclient's endpoints go away. endpoint_erase_if_exists did not notify the\ncondition variable, so a client that left would not have released the wait.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+    "verified_at": "2026-11-05T08:37:17Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/5e77f10eb86661f8b6aa231552105b8716dd859f",
+  "html_url": "https://github.com/ros2/rmw_fastrtps/commit/5e77f10eb86661f8b6aa231552105b8716dd859f",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/5e77f10eb86661f8b6aa231552105b8716dd859f/comments",
+  "author": {
+   "login": "mjcarroll",
+   "id": 279701,
+   "node_id": "MDQ6VXNlcjI3OTcwMQ==",
+   "avatar_url": "https://avatars.githubusercontent.com/u/279701?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mjcarroll",
+   "html_url": "https://github.com/mjcarroll",
+   "followers_url": "https://api.github.com/users/mjcarroll/followers",
+   "following_url": "https://api.github.com/users/mjcarroll/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mjcarroll/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mjcarroll/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mjcarroll/subscriptions",
+   "organizations_url": "https://api.github.com/users/mjcarroll/orgs",
+   "repos_url": "https://api.github.com/users/mjcarroll/repos",
+   "events_url": "https://api.github.com/users/mjcarroll/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mjcarroll/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "6b8d764645502cea25d51e18e68783c6ab68e1e4",
+    "url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/6b8d764645502cea25d51e18e68783c6ab68e1e4",
+    "html_url": "https://github.com/ros2/rmw_fastrtps/commit/6b8d764645502cea25d51e18e68783c6ab68e1e4"
+   }
+  ]
+ },
+ {
+  "sha": "6b8d764645502cea25d51e18e68783c6ab68e1e4",
+  "node_id": "C_kwDOAh58LNoAKDZiOGQ3NjQ2NDU1MDJjZWEyNWQ1MWUxOGU2ODc4M2M2YWI2OGUxZTQ",
+  "commit": {
+   "author": {
+    "name": "Maurice Alexander Purnawan",
+    "email": "mauricepurnawan@gmail.com",
+    "date": "2026-11-03T20:45:38Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-03T20:45:38Z"
+   },
+   "message": "Wait on the buffer channel DataWriters in wait_for_all_acked (#953)\n\nFixes #952.\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "ab286965cc0125c6c61d1178f7ea3a004972263a",
+    "url": "https://api.github.com/repos/ros2/rmw_fastrtps/git/trees/ab286965cc0125c6c61d1178f7ea3a004972263a"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_fastrtps/git/commits/6b8d764645502cea25d51e18e68783c6ab68e1e4",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6kfyCRC1aQ7uu5UhlAAAEyIQAB+g7+mQ6BEAQSamD2cRnlHk\nGuPHE5qJG5P9O4/nuag40asRcpgdhDwxJ5Z6uaptvOvLlmd4/Bo34o2L41bg6Qdv\nLZFjOITKEmID4BcHRiiafct6BhWVYXG6nfTGbAq1HBisWe+Hl0bJElSXYXXn899c\nV+V39Coi7y1fbnJi2GhiDRAMrUm0zmGUQKGnsukw0/tyEVgf4hxP7KTvKYIgrLRE\n9Rgc1Xv2Gst9lXnO/iNBll9ISc5KA1cYD+LAd+ggWw5zGb7Xb+QNvWTaB2DoWoVd\nxHcEIYCyI2KrV++6Bv7PL9b3Wq2XtZy9nBoxrQw6HziXQBdxjdKRvyggxmnliKZ0\niyHnr1o4vYm1GhyP2EETa2unB8EO2xSSCv7Wx675rA2TTSN8lsKvatuM+L3vHRLH\nPxnYebhlhb+Gtkp12xHt5lsRqypbDogO84lyWtOYVtwdAOKZl8jJIztZzo1oqOJO\nVUHE0LRa10Emn+ULiQsjtczGpso2OxwbUibm83xqFYDDcuI+oY7O5XKLpE6e1dw0\nNwijWSSVPHRv1V3cgcMQhE4I7gc/g//AFBOtx4pybZIljKyqtPE9ijbzs++iYTTH\nwXbu9XT2P9BphQua92kQgsjdOmpztg1uXYtk5MQwGxO9aGPhRHYiWVD8Vm43pZsV\nJfIGh+txcKIlmbhzLmP4\n=Safx\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree ab286965cc0125c6c61d1178f7ea3a004972263a\nparent 935ab24e0392f564cfc6cf0764d3aeaa250cf7f7\nauthor Maurice Alexander Purnawan <mauricepurnawan@gmail.com> 1793738738 +0800\ncommitter GitHub <noreply@github.com> 1793738738 +0100\n\nWait on the buffer channel DataWriters in wait_for_all_acked (#953)\n\nFixes #952.\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "verified_at": "2026-11-03T20:45:39Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/6b8d764645502cea25d51e18e68783c6ab68e1e4",
+  "html_url": "https://github.com/ros2/rmw_fastrtps/commit/6b8d764645502cea25d51e18e68783c6ab68e1e4",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/6b8d764645502cea25d51e18e68783c6ab68e1e4/comments",
+  "author": {
+   "login": "mini-1235",
+   "id": 58433591,
+   "node_id": "MDQ6VXNlcjU4NDMzNTkx",
+   "avatar_url": "https://avatars.githubusercontent.com/u/58433591?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mini-1235",
+   "html_url": "https://github.com/mini-1235",
+   "followers_url": "https://api.github.com/users/mini-1235/followers",
+   "following_url": "https://api.github.com/users/mini-1235/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mini-1235/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mini-1235/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mini-1235/subscriptions",
+   "organizations_url": "https://api.github.com/users/mini-1235/orgs",
+   "repos_url": "https://api.github.com/users/mini-1235/repos",
+   "events_url": "https://api.github.com/users/mini-1235/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mini-1235/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "935ab24e0392f564cfc6cf0764d3aeaa250cf7f7",
+    "url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/935ab24e0392f564cfc6cf0764d3aeaa250cf7f7",
+    "html_url": "https://github.com/ros2/rmw_fastrtps/commit/935ab24e0392f564cfc6cf0764d3aeaa250cf7f7"
+   }
+  ]
+ },
+ {
+  "sha": "935ab24e0392f564cfc6cf0764d3aeaa250cf7f7",
+  "node_id": "C_kwDOAh58LNoAKDkzNWFiMjRlMDM5MmY1NjRjZmM2Y2YwNzY0ZDNhZWFhMjUwY2Y3Zjc",
+  "commit": {
+   "author": {
+    "name": "Alejandro Hernandez Cordero",
+    "email": "ahcorde@gmail.com",
+    "date": "2026-11-03T12:00:25Z"
+   },
+   "committer": {
+    "name": "Alejandro Hernandez Cordero",
+    "email": "ahcorde@gmail.com",
+    "date": "2026-11-03T12:00:25Z"
+   },
+   "message": "9.6.1",
+   "tree": {
+    "sha": "3ecee98b6afede89050e1865316830369fe924a2",
+    "url": "https://api.github.com/repos/ros2/rmw_fastrtps/git/trees/3ecee98b6afede89050e1865316830369fe924a2"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_fastrtps/git/commits/935ab24e0392f564cfc6cf0764d3aeaa250cf7f7",
+   "comment_count": 0,
+   "verification": {
+    "verified": false,
+    "reason": "unsigned",
+    "signature": null,
+    "payload": null,
+    "verified_at": null
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/935ab24e0392f564cfc6cf0764d3aeaa250cf7f7",
+  "html_url": "https://github.com/ros2/rmw_fastrtps/commit/935ab24e0392f564cfc6cf0764d3aeaa250cf7f7",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/935ab24e0392f564cfc6cf0764d3aeaa250cf7f7/comments",
+  "author": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "87f6bc9a8bb53f48746258a35d323e2b310ae6e9",
+    "url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/87f6bc9a8bb53f48746258a35d323e2b310ae6e9",
+    "html_url": "https://github.com/ros2/rmw_fastrtps/commit/87f6bc9a8bb53f48746258a35d323e2b310ae6e9"
+   }
+  ]
+ },
+ {
+  "sha": "87f6bc9a8bb53f48746258a35d323e2b310ae6e9",
+  "node_id": "C_kwDOAh58LNoAKDg3ZjZiYzlhOGJiNTNmNDg3NDYyNThhMzVkMzIzZTJiMzEwYWU2ZTk",
+  "commit": {
+   "author": {
+    "name": "Alejandro Hernandez Cordero",
+    "email": "ahcorde@gmail.com",
+    "date": "2026-11-03T12:00:22Z"
+   },
+   "committer": {
+    "name": "Alejandro Hernandez Cordero",
+    "email": "ahcorde@gmail.com",
+    "date": "2026-11-03T12:00:22Z"
+   },
+   "message": "Changelog\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+   "tree": {
+    "sha": "eccaf12c5c6b29641ff709b2df9da82241e6be7c",
+    "url": "https://api.github.com/repos/ros2/rmw_fastrtps/git/trees/eccaf12c5c6b29641ff709b2df9da82241e6be7c"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_fastrtps/git/commits/87f6bc9a8bb53f48746258a35d323e2b310ae6e9",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\niQGzBAABCgAdFiEEpj2WZs9ysrG3GRdo2JW9m1AYO70FAmrpzNYACgkQ2JW9m1AY\nO73ATAwAuLAT0tx5cRXMXtgWleelhTMGDMxRtpJLiOzWhs+1LWwAHeplj9C8PZfb\nhURDHKz/rc46G+3nEgBOSldRu7qzWSSwLmFG20NYiAlJhlN6nsw//IXVjvlvIIR1\n7h0TB7GVPyrR0JavtIxDkqvJ36PoyECejKJlcpA6Vc2CZ+QeH3ZItcCyMSNkeVlO\nf00i5Yxuah4HYI7dg5sXNetSBixDCbzS3a3x82hoLJllabvIhtYDldEsHryJgHu6\ndjOuh1FDGnQMJ2Nk3I04D6pdllizr/hygzVV+Og+A1fXrLdUxBmxxxxMedgg/nWn\n/PwvkGb7Y0/R/Q3IWkfydScpm8YCk5rd03gnBECwoTCDBAEGtx5pr11y8Gkn72LX\n/Zvqn9xygziqnv8uohV+0zm8ZiJAc3T2KAy6i4s6hMXZl38HHKbEU3UV8H9+S8+N\nGIRM7cYFLePlTRfNaxKsL8BNsLASVeE/qrua7Jl0h844FG1jaXPJZ2w95JOZB3Sx\nEK/7kpl+\n=quD2\n-----END PGP SIGNATURE-----",
+    "payload": "tree eccaf12c5c6b29641ff709b2df9da82241e6be7c\nparent 71571f570af8b26d33029f342daf98e4965eaa22\nauthor Alejandro Hernandez Cordero <ahcorde@gmail.com> 1793707222 +0100\ncommitter Alejandro Hernandez Cordero <ahcorde@gmail.com> 1793707222 +0100\n\nChangelog\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\n",
+    "verified_at": "2026-11-03T12:00:28Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/87f6bc9a8bb53f48746258a35d323e2b310ae6e9",
+  "html_url": "https://github.com/ros2/rmw_fastrtps/commit/87f6bc9a8bb53f48746258a35d323e2b310ae6e9",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/87f6bc9a8bb53f48746258a35d323e2b310ae6e9/comments",
+  "author": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "71571f570af8b26d33029f342daf98e4965eaa22",
+    "url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/71571f570af8b26d33029f342daf98e4965eaa22",
+    "html_url": "https://github.com/ros2/rmw_fastrtps/commit/71571f570af8b26d33029f342daf98e4965eaa22"
+   }
+  ]
+ },
+ {
+  "sha": "71571f570af8b26d33029f342daf98e4965eaa22",
+  "node_id": "C_kwDOAh58LNoAKDcxNTcxZjU3MGFmOGIyNmQzMzAyOWYzNDJkYWY5OGU0OTY1ZWFhMjI",
+  "commit": {
+   "author": {
+    "name": "Maurice Alexander Purnawan",
+    "email": "mauricepurnawan@gmail.com",
+    "date": "2026-11-02T14:28:53Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-02T14:28:53Z"
+   },
+   "message": "Report the written length in rmw_serialize (#964)\n\nThe size estimate is an upper bound for a non-CPU Buffer, so report the\nnumber of bytes written instead.\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "2d3fc4ff1dfd27e6c395737d302b3b3c13a5b3c5",
+    "url": "https://api.github.com/repos/ros2/rmw_fastrtps/git/trees/2d3fc4ff1dfd27e6c395737d302b3b3c13a5b3c5"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_fastrtps/git/commits/71571f570af8b26d33029f342daf98e4965eaa22",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq6J4lCRC1aQ7uu5UhlAAAhgMQAB2+4NBFZWKtWUY1Xc/b7x+o\nA2cPUMbIdvGOEvsxjKWJH46x0fAizDxITc1z6lnXM22idwhP/LDC2jhNLTDt93dM\nPqdGk+df3Iw2L7TWqaHQmgPBV1UjbuLw5lSZlSPQF3XKi4yUmmoPZMRpewU408i3\nYpjggkzqQUKZ3caLxxwI6IQlHRqQ5cfONuIumKrPCxY4GTm6gdKbFyBUb9cWEbaN\nVbbXTas+dl3mgrt0Ur5RoueFiFaCqVuiX8hnc9A7JUAcLS2ml3lXDIvPA9QMOMEz\nP7pyZ7dRiDqmtn87XcMyB0xy8n2QQ+hoXU6OLtRJ7LnL0gQ8zHocBwTMhxbnjzm0\na2PQb2w9EYMeYlOTYXU65+p8LjpCtoOIe++lzMSMMkZ5VhKyHCmqxKgnVU7rR2Ks\n1p4SAe13/5aqyVBvViOLfpg0EXK6fBLCF+Wn/kR88cFoCevOkP1RFF8+QFg2a7zU\ngGJAtLpempyb/eGjhcXfViuRUi2N/+cQQ86MOnH3mC9bonqCAmOsZotzSbQne8Zx\nO/3ePjBCWTUz+QF+EiBuGaSLuJxe45ouy90ndrk0JX8RB2m+Q6W6CZNk1bGseLM1\nkk9/yhQrWZI2WCS3zhQua24vrNDbI+CJcHRfs0xaUipF0nq+61OoGvng1Ph/XIZb\nHa1iWakND+g5PpDKc2Yd\n=fdzE\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 2d3fc4ff1dfd27e6c395737d302b3b3c13a5b3c5\nparent 0047afb9f4f793090d1185fc0a8cdaebe67a79f5\nauthor Maurice Alexander Purnawan <mauricepurnawan@gmail.com> 1793629733 +0800\ncommitter GitHub <noreply@github.com> 1793629733 +0100\n\nReport the written length in rmw_serialize (#964)\n\nThe size estimate is an upper bound for a non-CPU Buffer, so report the\nnumber of bytes written instead.\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "verified_at": "2026-11-02T14:28:54Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/71571f570af8b26d33029f342daf98e4965eaa22",
+  "html_url": "https://github.com/ros2/rmw_fastrtps/commit/71571f570af8b26d33029f342daf98e4965eaa22",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/71571f570af8b26d33029f342daf98e4965eaa22/comments",
+  "author": {
+   "login": "mini-1235",
+   "id": 58433591,
+   "node_id": "MDQ6VXNlcjU4NDMzNTkx",
+   "avatar_url": "https://avatars.githubusercontent.com/u/58433591?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mini-1235",
+   "html_url": "https://github.com/mini-1235",
+   "followers_url": "https://api.github.com/users/mini-1235/followers",
+   "following_url": "https://api.github.com/users/mini-1235/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mini-1235/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mini-1235/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mini-1235/subscriptions",
+   "organizations_url": "https://api.github.com/users/mini-1235/orgs",
+   "repos_url": "https://api.github.com/users/mini-1235/repos",
+   "events_url": "https://api.github.com/users/mini-1235/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mini-1235/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "0047afb9f4f793090d1185fc0a8cdaebe67a79f5",
+    "url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/0047afb9f4f793090d1185fc0a8cdaebe67a79f5",
+    "html_url": "https://github.com/ros2/rmw_fastrtps/commit/0047afb9f4f793090d1185fc0a8cdaebe67a79f5"
+   }
+  ]
+ }
+]
