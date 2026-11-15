@@ -1,0 +1,84 @@
+[
+ {
+  "sha": "743d8fe2ab144b0872936aede991f56ba5c05c9d",
+  "node_id": "C_kwDOAe-vztoAKDc0M2Q4ZmUyYWIxNDRiMDg3MjkzNmFlZGU5OTFmNTZiYTVjMDVjOWQ",
+  "commit": {
+   "author": {
+    "name": "Rahul Seervi",
+    "email": "156231451+Rahul-cs50@users.noreply.github.com",
+    "date": "2026-11-10T23:31:40Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-10T23:31:40Z"
+   },
+   "message": "Fix equals and not-equals substitutions comparing against '' in the frontend (#1061)\n\nThe XML and YAML frontends parse an empty argument, like the '' in\n$(equals $(var test) ''), into an empty list of substitutions.\nEqualsSubstitution.__init__ does not treat an empty list as a\nsubstitution, so it stringifies it to '[]'. As a result an empty value\ncompared unequal to '', and the literal value '[]' compared equal to it.\n\nPass an empty argument from parse() on as an empty string. This also\nfixes not-equals, which inherits parse().\n\nFixes #1060\n\nSigned-off-by: Rahul-cs50 <rahulseervi.dev@gmail.com>",
+   "tree": {
+    "sha": "b45e2ee82f7d6f0a1983f0c28db51bd28896bb50",
+    "url": "https://api.github.com/repos/ros2/launch/git/trees/b45e2ee82f7d6f0a1983f0c28db51bd28896bb50"
+   },
+   "url": "https://api.github.com/repos/ros2/launch/git/commits/743d8fe2ab144b0872936aede991f56ba5c05c9d",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq86lcCRC1aQ7uu5UhlAAAQJ8QAJRqkQXQEowiW900j/KkXEPx\nP4c4c+s4zlJ3hgL9MXQxmgg2cZ3YbbF/oSkru9V9mVGMzCXQlSCgXkD+cAa/LjP5\njIdFhOxCmUNMhXhei/Pp1l+R5CFEYduXRpkNcebe6KEZal166HfdhsCa/XW20+gr\nH7RPUMKnR32GgNgwpnIYlhoOanu5KWYdI4654iQEcJnGjDCJLa2lVlP/CmuVKubd\nvWTUD4gRzuRGYmEMN6/t3ggp4qdCLuiCBUg4iGrQZRQE7+ym3DjSsEigp1aNjLg4\nGyAWCvNUUAiBjCeA7E3+SK96YEIwizTTKqDNt0IrhFwhQfYzBA/5D2dOyxhh9cVl\nVW2dVm5uvJN7NgQOdKtsIqKTTMkCO/TfTymwORGK8EriZstQfFu0ZnugIEMx3Zpj\n4MC1hUDPqUhkOIxDVjQoKI/yFli5kakuH00F8T9V7CZR71rzHwchDgiNoSUvr5xk\nSZOQtuCllopAzuKt6OjbWPpNBHH5fgrFV4F5VqaSw9q51Vb3iIXMdiZwdAAim/4/\nEntvSeD0LZHuYWFM+jV1lKeQitXpZ6JzrkEYwZ5puBDvll0J9E9EkkbGAS7dpAZW\nWiNQaC3z0koJClvZSEpulJ4X7MT9vEvJS+XWJ/lgLJtvQkwn6qqMLklXnB83T2Ti\nivcnEJ5pqy4oW5RN8hsU\n=2I57\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree b45e2ee82f7d6f0a1983f0c28db51bd28896bb50\nparent 71a5734f25891ed0892c27f487c37062d4960450\nauthor Rahul Seervi <156231451+Rahul-cs50@users.noreply.github.com> 1794353500 +0530\ncommitter GitHub <noreply@github.com> 1794353500 +0100\n\nFix equals and not-equals substitutions comparing against '' in the frontend (#1061)\n\nThe XML and YAML frontends parse an empty argument, like the '' in\n$(equals $(var test) ''), into an empty list of substitutions.\nEqualsSubstitution.__init__ does not treat an empty list as a\nsubstitution, so it stringifies it to '[]'. As a result an empty value\ncompared unequal to '', and the literal value '[]' compared equal to it.\n\nPass an empty argument from parse() on as an empty string. This also\nfixes not-equals, which inherits parse().\n\nFixes #1060\n\nSigned-off-by: Rahul-cs50 <rahulseervi.dev@gmail.com>",
+    "verified_at": "2026-11-10T23:31:41Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/launch/commits/743d8fe2ab144b0872936aede991f56ba5c05c9d",
+  "html_url": "https://github.com/ros2/launch/commit/743d8fe2ab144b0872936aede991f56ba5c05c9d",
+  "comments_url": "https://api.github.com/repos/ros2/launch/commits/743d8fe2ab144b0872936aede991f56ba5c05c9d/comments",
+  "author": {
+   "login": "Rahul-cs50",
+   "id": 156231451,
+   "node_id": "U_kgDOCU_nGw",
+   "avatar_url": "https://avatars.githubusercontent.com/u/156231451?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Rahul-cs50",
+   "html_url": "https://github.com/Rahul-cs50",
+   "followers_url": "https://api.github.com/users/Rahul-cs50/followers",
+   "following_url": "https://api.github.com/users/Rahul-cs50/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Rahul-cs50/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Rahul-cs50/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Rahul-cs50/subscriptions",
+   "organizations_url": "https://api.github.com/users/Rahul-cs50/orgs",
+   "repos_url": "https://api.github.com/users/Rahul-cs50/repos",
+   "events_url": "https://api.github.com/users/Rahul-cs50/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Rahul-cs50/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "71a5734f25891ed0892c27f487c37062d4960450",
+    "url": "https://api.github.com/repos/ros2/launch/commits/71a5734f25891ed0892c27f487c37062d4960450",
+    "html_url": "https://github.com/ros2/launch/commit/71a5734f25891ed0892c27f487c37062d4960450"
+   }
+  ]
+ }
+]

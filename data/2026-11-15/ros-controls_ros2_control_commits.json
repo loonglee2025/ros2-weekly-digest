@@ -1,0 +1,248 @@
+[
+ {
+  "sha": "139077cd892a5745c25cc9c29bdaab231e1cb043",
+  "node_id": "C_kwDOBiM5UdoAKDEzOTA3N2NkODkyYTU3NDVjMjVjYzljMjliZGFhYjIzMWUxY2IwNDM",
+  "commit": {
+   "author": {
+    "name": "Mark Finean",
+    "email": "33692727+mfinean@users.noreply.github.com",
+    "date": "2026-11-11T12:35:48Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-11T12:35:48Z"
+   },
+   "message": "Fix stack overflow when chained controllers claim each other's interfaces (#3699)",
+   "tree": {
+    "sha": "b21df744d065c81a78a69e56711af51e5d83d9ca",
+    "url": "https://api.github.com/repos/ros-controls/ros2_control/git/trees/b21df744d065c81a78a69e56711af51e5d83d9ca"
+   },
+   "url": "https://api.github.com/repos/ros-controls/ros2_control/git/commits/139077cd892a5745c25cc9c29bdaab231e1cb043",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq9GEkCRC1aQ7uu5UhlAAAmTUQAJdo7XQbioHdCDckzRRHTASo\nXvz6SGNzIPXHg9McIlx6y/Sq1tmm8wcVV5qwvo7Teh+sQWXT8KV3O8wZlqjm3JHO\nX+B9KzfgcS+gmTTZ1doHvM+FY//64/NzdjlBRcFL6lIX0vfagE/+7hj2vjOVvcUM\nvHHJ23TbB6D0AjbzeizGhGbMuV6pjNDOESn2XQibMYOoDzCJquezFD3eUuwBcDf+\niiYDSuQpVwN1+1Sr6MocZHP8omvOp26XH6s6OFaUjHH2rJ/Sog0by4wjAKsacfZv\nKCBYA/TI/W2RlSku5Y2YkdHeVf+6OHZY9dgnS+1vE0ue0SNNRwxNWnMd4/GJPn1Y\nlZAWufRS2NDXOAkHwd16EakB+q91UFJ+onBAVBO5O9Sa17QzXzyXbEoZY8wEzYzD\nroo2roIMxsjM6ZRnNqHcm3b5UUI2DSvOsT+lH0gBbPJgZ3I5cycqI01LJ3HyCa9k\ndvDZ0UksHKSRjWIKcpQ6WmA1mm/dbVmjxLkem0kbYcKhxSfggDYqWE5jnyAjHWhK\n/VTjA0WqAt4qvg5CQ+FzXxItP2PiieEmxIrHDQnyWaTwrnT34Llg17W0A5LXUn7C\nUJQh2YOd/QKb19V2pgq7HruaiY6VFT+p/VXtkxqvOAjmdpI7fOIec7pthXgAzV6N\nKw92MpTidKL0BtUuhKiQ\n=FD6v\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree b21df744d065c81a78a69e56711af51e5d83d9ca\nparent e7362c6bcd27ed3db55f2f552665ac2e0ec896ac\nauthor Mark Finean <33692727+mfinean@users.noreply.github.com> 1794400548 +0000\ncommitter GitHub <noreply@github.com> 1794400548 +0530\n\nFix stack overflow when chained controllers claim each other's interfaces (#3699)",
+    "verified_at": "2026-11-11T12:35:48Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-controls/ros2_control/commits/139077cd892a5745c25cc9c29bdaab231e1cb043",
+  "html_url": "https://github.com/ros-controls/ros2_control/commit/139077cd892a5745c25cc9c29bdaab231e1cb043",
+  "comments_url": "https://api.github.com/repos/ros-controls/ros2_control/commits/139077cd892a5745c25cc9c29bdaab231e1cb043/comments",
+  "author": {
+   "login": "mfinean",
+   "id": 33692727,
+   "node_id": "MDQ6VXNlcjMzNjkyNzI3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/33692727?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mfinean",
+   "html_url": "https://github.com/mfinean",
+   "followers_url": "https://api.github.com/users/mfinean/followers",
+   "following_url": "https://api.github.com/users/mfinean/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mfinean/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mfinean/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mfinean/subscriptions",
+   "organizations_url": "https://api.github.com/users/mfinean/orgs",
+   "repos_url": "https://api.github.com/users/mfinean/repos",
+   "events_url": "https://api.github.com/users/mfinean/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mfinean/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "e7362c6bcd27ed3db55f2f552665ac2e0ec896ac",
+    "url": "https://api.github.com/repos/ros-controls/ros2_control/commits/e7362c6bcd27ed3db55f2f552665ac2e0ec896ac",
+    "html_url": "https://github.com/ros-controls/ros2_control/commit/e7362c6bcd27ed3db55f2f552665ac2e0ec896ac"
+   }
+  ]
+ },
+ {
+  "sha": "e7362c6bcd27ed3db55f2f552665ac2e0ec896ac",
+  "node_id": "C_kwDOBiM5UdoAKGU3MzYyYzZiY2QyN2VkM2RiNTVmMmY1NTI2NjVhYzJlMGVjODk2YWM",
+  "commit": {
+   "author": {
+    "name": "Sai Kishor Kothakota",
+    "email": "sai.kishor@pal-robotics.com",
+    "date": "2026-11-10T12:58:58Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-10T12:58:58Z"
+   },
+   "message": "Resolve the clocks once per cycle in the controller manager update loop (#3754)",
+   "tree": {
+    "sha": "a7f2473ae8d7368374a46e1ea3e479af7d72615b",
+    "url": "https://api.github.com/repos/ros-controls/ros2_control/git/trees/a7f2473ae8d7368374a46e1ea3e479af7d72615b"
+   },
+   "url": "https://api.github.com/repos/ros-controls/ros2_control/git/commits/e7362c6bcd27ed3db55f2f552665ac2e0ec896ac",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq8xUSCRC1aQ7uu5UhlAAANnwQAHuvYQtPqS/iyZ+xkyGvyR7+\newAjlPWU6MrlHzo5Vtt9DW3Drmud7PoGEqALqPdXNh9WtGIxaA8VOQo72Z1ggLQf\nCtv9DB6qPCpQcVryYaPqNhs0K5XrYT163/n351qijV+2sGwyE38qWhicM4/8QIUg\nwE1yViL03nw7WG6+0mm9kepFovwUgA+DNYs5DSdtwpvRd5QHEHFnhK8OJeYptsBA\nFuZKcVQdQUVGHsVf9Fe2qwtLSAMKZCoTanndl2oP11dh2bcY/p12sqRnBo4Rk8jE\nNBCrka0x/VmfELDvI/QtfuFbHflHxC8MUuGqL+FKVDlNeYaRSzOvPs98siDbU2Va\nb79oBQoBFwVSFdWpmzIo+2kJSg0QSGNmfGqsWfq+fqnChnKXUSJR85bJq+X9YtHP\n1ALQc3usKklwlHIx4XFgXpIIYDpI4uCXSftMVmnJk9J3UauMSfhkyGyrGz1lb0lp\nZsfdID/+NFNURdbcmELXbbS3+b/1k5nN6eDWPakq9raswcKvceFfAqiN5A8b9FIj\nwlcg5MXE3AtJicAu3y8Sw1Tn79wcWV3mTzBN2qXTzvBfZGUsAI8uDKG6gC8Eqz7l\nYdXILv/g+W3BWey6sAEqqHVU+kbGShBF00XUMV7/jtIXFmDBTKwkcKU1Wi1rxjoP\n+6IWP3wQ9haAAV7Biv/D\n=KkDb\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree a7f2473ae8d7368374a46e1ea3e479af7d72615b\nparent cafc22a2761c445f19648ef5d527644e904ab6f4\nauthor Sai Kishor Kothakota <sai.kishor@pal-robotics.com> 1794315538 +0530\ncommitter GitHub <noreply@github.com> 1794315538 +0000\n\nResolve the clocks once per cycle in the controller manager update loop (#3754)",
+    "verified_at": "2026-11-10T12:58:59Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-controls/ros2_control/commits/e7362c6bcd27ed3db55f2f552665ac2e0ec896ac",
+  "html_url": "https://github.com/ros-controls/ros2_control/commit/e7362c6bcd27ed3db55f2f552665ac2e0ec896ac",
+  "comments_url": "https://api.github.com/repos/ros-controls/ros2_control/commits/e7362c6bcd27ed3db55f2f552665ac2e0ec896ac/comments",
+  "author": {
+   "login": "saikishor",
+   "id": 10082428,
+   "node_id": "MDQ6VXNlcjEwMDgyNDI4",
+   "avatar_url": "https://avatars.githubusercontent.com/u/10082428?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/saikishor",
+   "html_url": "https://github.com/saikishor",
+   "followers_url": "https://api.github.com/users/saikishor/followers",
+   "following_url": "https://api.github.com/users/saikishor/following{/other_user}",
+   "gists_url": "https://api.github.com/users/saikishor/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/saikishor/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/saikishor/subscriptions",
+   "organizations_url": "https://api.github.com/users/saikishor/orgs",
+   "repos_url": "https://api.github.com/users/saikishor/repos",
+   "events_url": "https://api.github.com/users/saikishor/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/saikishor/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "cafc22a2761c445f19648ef5d527644e904ab6f4",
+    "url": "https://api.github.com/repos/ros-controls/ros2_control/commits/cafc22a2761c445f19648ef5d527644e904ab6f4",
+    "html_url": "https://github.com/ros-controls/ros2_control/commit/cafc22a2761c445f19648ef5d527644e904ab6f4"
+   }
+  ]
+ },
+ {
+  "sha": "cafc22a2761c445f19648ef5d527644e904ab6f4",
+  "node_id": "C_kwDOBiM5UdoAKGNhZmMyMmEyNzYxYzQ0NWYxOTY0OGVmNWQ1Mjc2NDRlOTA0YWI2ZjQ",
+  "commit": {
+   "author": {
+    "name": "Sai Kishor Kothakota",
+    "email": "sai.kishor@pal-robotics.com",
+    "date": "2026-11-10T07:35:37Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-10T07:35:37Z"
+   },
+   "message": "Remove libstatistics_collector dependency (#3772)",
+   "tree": {
+    "sha": "f5e18691ed505d3e8183f1ed3daaefad4d7b13b5",
+    "url": "https://api.github.com/repos/ros-controls/ros2_control/git/trees/f5e18691ed505d3e8183f1ed3daaefad4d7b13b5"
+   },
+   "url": "https://api.github.com/repos/ros-controls/ros2_control/git/commits/cafc22a2761c445f19648ef5d527644e904ab6f4",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq8slJCRC1aQ7uu5UhlAAAkRIQAI+InBG8YY0l5O24rXDuyBgM\n9g8ilrs6JbeggVcmm0Csm9WIoPCeNTvAqPm6be6twnseKrhDHujTEDURRBUq2SLN\niVcSSVTjoseZTKFFncYcJpT7Ch5aMm4wyqhZBn3LPoy51thyQuQgNh9AWsJ3tn7i\npz8azGxZi2FuSSuOQbcN/ZsjLUcppYPL6amoe8aryqMcMvKwUc1XP6y1AnI/GU7r\nHZQytpoECkGlq6Mier6t/pLns4MUXqCwh6T+eRTU1oBN3QhsaRU1DGka21ABiI45\nznGY/2taDi6haXoD1AYZ5GQIMtvLJ5zHWDFbnz2IxAVyIi9ZgKNMl/SOddBT5zVk\nVYXm6Sm6QLoepZyIHtuEdLwcPDjNhUOlpBxtghLWHVISB+pHdaxCol+4HYUgOAJI\n5qLy9ALWum4S76p1NwFtwia+BNKT+HbpvSG4O8duS4gllfVW71t07ILARAzpYPas\nKfKlKgue8IC1bOHFo5EBj653ROuDNHJyXiTYgAJnbgKPERG7ZE90lE1XrrOg2HoS\nCKZREdqcTRbTuImPec0LXDJMKAAEzkw2Wi6Rj8UuVT7dsKY4difiPw4wt3AAWwtI\nWP0o4e/wlQJUTJuCht51Q34A3jf7qedgdF/AaJ6m6MKJFGIu67Wy97/aeAqMu/RZ\nUB3tdqAA9PBEvLTvoufh\n=H+aG\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree f5e18691ed505d3e8183f1ed3daaefad4d7b13b5\nparent 33c6d025530b53acacdcab8927f359e4f311e260\nauthor Sai Kishor Kothakota <sai.kishor@pal-robotics.com> 1794296137 +0530\ncommitter GitHub <noreply@github.com> 1794296137 +0100\n\nRemove libstatistics_collector dependency (#3772)",
+    "verified_at": "2026-11-10T07:35:38Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-controls/ros2_control/commits/cafc22a2761c445f19648ef5d527644e904ab6f4",
+  "html_url": "https://github.com/ros-controls/ros2_control/commit/cafc22a2761c445f19648ef5d527644e904ab6f4",
+  "comments_url": "https://api.github.com/repos/ros-controls/ros2_control/commits/cafc22a2761c445f19648ef5d527644e904ab6f4/comments",
+  "author": {
+   "login": "saikishor",
+   "id": 10082428,
+   "node_id": "MDQ6VXNlcjEwMDgyNDI4",
+   "avatar_url": "https://avatars.githubusercontent.com/u/10082428?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/saikishor",
+   "html_url": "https://github.com/saikishor",
+   "followers_url": "https://api.github.com/users/saikishor/followers",
+   "following_url": "https://api.github.com/users/saikishor/following{/other_user}",
+   "gists_url": "https://api.github.com/users/saikishor/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/saikishor/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/saikishor/subscriptions",
+   "organizations_url": "https://api.github.com/users/saikishor/orgs",
+   "repos_url": "https://api.github.com/users/saikishor/repos",
+   "events_url": "https://api.github.com/users/saikishor/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/saikishor/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "33c6d025530b53acacdcab8927f359e4f311e260",
+    "url": "https://api.github.com/repos/ros-controls/ros2_control/commits/33c6d025530b53acacdcab8927f359e4f311e260",
+    "html_url": "https://github.com/ros-controls/ros2_control/commit/33c6d025530b53acacdcab8927f359e4f311e260"
+   }
+  ]
+ }
+]

@@ -1,0 +1,248 @@
+[
+ {
+  "sha": "3b4966787cc897a6287c3a6242b22a1dac874007",
+  "node_id": "C_kwDOATWz_9oAKDNiNDk2Njc4N2NjODk3YTYyODdjM2E2MjQyYjIyYTFkYWM4NzQwMDc",
+  "commit": {
+   "author": {
+    "name": "Carlos Ferreira Gonz\u00e1lez",
+    "email": "carlosferreira@eprosima.com",
+    "date": "2026-11-06T09:13:07Z"
+   },
+   "committer": {
+    "name": "Miguel Company",
+    "email": "miguelcompany@eprosima.com",
+    "date": "2026-11-12T13:43:09Z"
+   },
+   "message": "Fix several CVEs in TypeLookup service\n\nThis commit fixes several data races, missbehaviours and the following GHSA:\n* GHSA-6prg-7f44-f36j\n* GHSA-m6f5-9h75-494p\n* GHSA-p8f8-79c6-vgvg\n* GHSA-3m58-hxq8-985j\n\nThis is a squashed commit of a privately reviewed branch.\n\nSigned-off-by: Carlos Ferreira Gonz\u00e1lez <carlosferreira@eprosima.com>\nReviewed-by: Zakaria Talbi Lalmi <zakariatalbi@eprosima.com>",
+   "tree": {
+    "sha": "df287a7ababfc74f926f3e154f1f8791929ad0c1",
+    "url": "https://api.github.com/repos/eProsima/Fast-DDS/git/trees/df287a7ababfc74f926f3e154f1f8791929ad0c1"
+   },
+   "url": "https://api.github.com/repos/eProsima/Fast-DDS/git/commits/3b4966787cc897a6287c3a6242b22a1dac874007",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\niQIzBAABCAAdFiEE4KjixLARi34L3QQwoZULmVyx4vAFAmr1wm0ACgkQoZULmVyx\n4vAU9g/9F2UGkKdA6m6dERfUVYVjSqeDZaWHCE9qLTWjKW6fVUBL7rAIAOHZ6P4p\nly3Vd4V6OVZC1QIQz4/EbP4mdBHGrxF1cBeqmR/Sv77BIMcEHBI4xmAbdv6sKKoV\nTBcRuV7knEjy3oq/l+0S+whBQi4AsEQzdF49bDMVspvq7IltR8ONJ1ezTOEmiW70\nzE3CRfdEZosg3rHo32h3v4E4yWNy5nApNsQXMqEciwf1JzbazP1v+AmO6nb+SDDg\nxq54KfhrquTmzyfFaFhq1aIQeIp5JUBcVhb9Lb/2iFkx0yF57aAWRUbuHz9dihCu\n9+vPuvDVm7Lg8DR+K3TAdltRJYnHEzckH9rZzzFfUWzZl6WiZ/pO6k4GPJD/pTZ/\nZ8U9nzuRoWhSmvUNXw3F2vtpYs6e/o1Y+vE+jx2DBO3u6NpRsiMw46gl1jDZDMzm\ntRWYLmsOcBBNjHhAXl584ZLzOCmuqdOfvOEUVfIc0egyOGSX/Qc2QbiFTzRNxIUN\netjW/0INBy8/4V5EyE6v7gdXIe9vRF0AV3jFvysfdfwi2KAKOzmtZzi07WGihBJB\nHKKNxPKmsbKdYP+gMav6w7QR/dvCmzIT1r6UpB4m5p1tDxj4/G2l4I0kQYnIM8Od\nmwjWt3VTgbKn7hLHro3O2YxzZUepL0k2Wj2MNKJXSivPMDTK/HI=\n=X0Ks\n-----END PGP SIGNATURE-----",
+    "payload": "tree df287a7ababfc74f926f3e154f1f8791929ad0c1\nparent 11a4dbb53d515e41d2dcd6f76dcf7ca073b6650c\nauthor Carlos Ferreira Gonz\u00e1lez <carlosferreira@eprosima.com> 1793956387 +0100\ncommitter Miguel Company <miguelcompany@eprosima.com> 1794490989 +0100\n\nFix several CVEs in TypeLookup service\n\nThis commit fixes several data races, missbehaviours and the following GHSA:\n* GHSA-6prg-7f44-f36j\n* GHSA-m6f5-9h75-494p\n* GHSA-p8f8-79c6-vgvg\n* GHSA-3m58-hxq8-985j\n\nThis is a squashed commit of a privately reviewed branch.\n\nSigned-off-by: Carlos Ferreira Gonz\u00e1lez <carlosferreira@eprosima.com>\nReviewed-by: Zakaria Talbi Lalmi <zakariatalbi@eprosima.com>\n",
+    "verified_at": "2026-11-12T13:43:25Z"
+   }
+  },
+  "url": "https://api.github.com/repos/eProsima/Fast-DDS/commits/3b4966787cc897a6287c3a6242b22a1dac874007",
+  "html_url": "https://github.com/eProsima/Fast-DDS/commit/3b4966787cc897a6287c3a6242b22a1dac874007",
+  "comments_url": "https://api.github.com/repos/eProsima/Fast-DDS/commits/3b4966787cc897a6287c3a6242b22a1dac874007/comments",
+  "author": {
+   "login": "cferreiragonz",
+   "id": 76408085,
+   "node_id": "MDQ6VXNlcjc2NDA4MDg1",
+   "avatar_url": "https://avatars.githubusercontent.com/u/76408085?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/cferreiragonz",
+   "html_url": "https://github.com/cferreiragonz",
+   "followers_url": "https://api.github.com/users/cferreiragonz/followers",
+   "following_url": "https://api.github.com/users/cferreiragonz/following{/other_user}",
+   "gists_url": "https://api.github.com/users/cferreiragonz/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/cferreiragonz/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/cferreiragonz/subscriptions",
+   "organizations_url": "https://api.github.com/users/cferreiragonz/orgs",
+   "repos_url": "https://api.github.com/users/cferreiragonz/repos",
+   "events_url": "https://api.github.com/users/cferreiragonz/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/cferreiragonz/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "MiguelCompany",
+   "id": 36661117,
+   "node_id": "MDQ6VXNlcjM2NjYxMTE3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/36661117?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/MiguelCompany",
+   "html_url": "https://github.com/MiguelCompany",
+   "followers_url": "https://api.github.com/users/MiguelCompany/followers",
+   "following_url": "https://api.github.com/users/MiguelCompany/following{/other_user}",
+   "gists_url": "https://api.github.com/users/MiguelCompany/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/MiguelCompany/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/MiguelCompany/subscriptions",
+   "organizations_url": "https://api.github.com/users/MiguelCompany/orgs",
+   "repos_url": "https://api.github.com/users/MiguelCompany/repos",
+   "events_url": "https://api.github.com/users/MiguelCompany/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/MiguelCompany/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "11a4dbb53d515e41d2dcd6f76dcf7ca073b6650c",
+    "url": "https://api.github.com/repos/eProsima/Fast-DDS/commits/11a4dbb53d515e41d2dcd6f76dcf7ca073b6650c",
+    "html_url": "https://github.com/eProsima/Fast-DDS/commit/11a4dbb53d515e41d2dcd6f76dcf7ca073b6650c"
+   }
+  ]
+ },
+ {
+  "sha": "11a4dbb53d515e41d2dcd6f76dcf7ca073b6650c",
+  "node_id": "C_kwDOATWz_9oAKDExYTRkYmI1M2Q1MTVlNDFkMmRjZDZmNzZkY2Y3Y2EwNzNiNjY1MGM",
+  "commit": {
+   "author": {
+    "name": "devin huang",
+    "email": "akahuang666@gmail.com",
+    "date": "2026-11-12T10:05:35Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-12T10:05:35Z"
+   },
+   "message": "Include OpenSSL version header before version checks (#6618)\n\n* fix: include OpenSSL version header before check (#6597)\n\nSigned-off-by: devin huang <akahuang666@gmail.com>\n\n* [#6597] Include OpenSSL version header before version check\n\nSigned-off-by: devin huang <akahuang666@gmail.com>\n\n---------\n\nSigned-off-by: devin huang <akahuang666@gmail.com>",
+   "tree": {
+    "sha": "c0660cdc5637c182bde51bf0a51c17721bed0932",
+    "url": "https://api.github.com/repos/eProsima/Fast-DDS/git/trees/c0660cdc5637c182bde51bf0a51c17721bed0932"
+   },
+   "url": "https://api.github.com/repos/eProsima/Fast-DDS/git/commits/11a4dbb53d515e41d2dcd6f76dcf7ca073b6650c",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq9Y9vCRC1aQ7uu5UhlAAAGSkQAJ+commfXJYbjADhBLwlTULV\nHZXfFc8CYoe+I3+0YQoqfBT6ZaiFVP5TpovYxZOwQ6ypa8NwMWyuZ572j2RYeDT1\nQML2yXR+sPHzYauviE304I+9GSBXfiUK0AfgIgacNytTihezZwh/xYwD3T5C8lYE\no3rjZ63tALJVr9l5lWVuOPfru6NlYnlAwYJMWpqLmBkJ+3aS+1YenJ1NV5Nb0yju\nbHNg46jvb3PRm7oslC/li75l/7Y+wo9mY4YhElEy0mYi2sJTeb9doO9r/Z0YW4DU\nOCXqOGI7plrqCMTk1pWBLQ2jA7L2Q59K45rZ+/ACHhjpyNZPmb2jwqihkhCAUvkN\noMp+BOxmIOvS/v3pymK14bc6N4edQ8YlHkzU61+51t0LLaNXv9LpW/aNCoXsdmpp\nKwBSe3EatVmposRzGRHDi45XegIggBG4Ugh+JEdIAOus7odzqwymrLOriRClt2ta\nsd7kT0K676qtDYpZwR+TiwjkOI4HOfRX9N5TCpGIgB0U0LYwp/cebC48nxw5R4RC\nJ9xfl1RsGRwsL1rjwnzuIkLHn5rPrMdeX709VJ6IBpiX2lH/1MYg+ScBraMqGCUJ\n79O6RPcV5Pp/Af4Z01sXnIfz3qKDGlfPDzTO49DjnH4BCBmYHtB9tkM/x5Nx0pyl\n0Rr2pCAvyX4X2uFU0CZr\n=igqa\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree c0660cdc5637c182bde51bf0a51c17721bed0932\nparent cf92048fd49fbcf9ee38c39660387e510b070e55\nauthor devin huang <akahuang666@gmail.com> 1794477935 +0800\ncommitter GitHub <noreply@github.com> 1794477935 +0100\n\nInclude OpenSSL version header before version checks (#6618)\n\n* fix: include OpenSSL version header before check (#6597)\n\nSigned-off-by: devin huang <akahuang666@gmail.com>\n\n* [#6597] Include OpenSSL version header before version check\n\nSigned-off-by: devin huang <akahuang666@gmail.com>\n\n---------\n\nSigned-off-by: devin huang <akahuang666@gmail.com>",
+    "verified_at": "2026-11-12T10:05:36Z"
+   }
+  },
+  "url": "https://api.github.com/repos/eProsima/Fast-DDS/commits/11a4dbb53d515e41d2dcd6f76dcf7ca073b6650c",
+  "html_url": "https://github.com/eProsima/Fast-DDS/commit/11a4dbb53d515e41d2dcd6f76dcf7ca073b6650c",
+  "comments_url": "https://api.github.com/repos/eProsima/Fast-DDS/commits/11a4dbb53d515e41d2dcd6f76dcf7ca073b6650c/comments",
+  "author": {
+   "login": "devinhuang2001",
+   "id": 290318189,
+   "node_id": "U_kgDOEU3nbQ",
+   "avatar_url": "https://avatars.githubusercontent.com/u/290318189?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/devinhuang2001",
+   "html_url": "https://github.com/devinhuang2001",
+   "followers_url": "https://api.github.com/users/devinhuang2001/followers",
+   "following_url": "https://api.github.com/users/devinhuang2001/following{/other_user}",
+   "gists_url": "https://api.github.com/users/devinhuang2001/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/devinhuang2001/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/devinhuang2001/subscriptions",
+   "organizations_url": "https://api.github.com/users/devinhuang2001/orgs",
+   "repos_url": "https://api.github.com/users/devinhuang2001/repos",
+   "events_url": "https://api.github.com/users/devinhuang2001/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/devinhuang2001/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "cf92048fd49fbcf9ee38c39660387e510b070e55",
+    "url": "https://api.github.com/repos/eProsima/Fast-DDS/commits/cf92048fd49fbcf9ee38c39660387e510b070e55",
+    "html_url": "https://github.com/eProsima/Fast-DDS/commit/cf92048fd49fbcf9ee38c39660387e510b070e55"
+   }
+  ]
+ },
+ {
+  "sha": "cf92048fd49fbcf9ee38c39660387e510b070e55",
+  "node_id": "C_kwDOATWz_9oAKGNmOTIwNDhmZDQ5ZmJjZjllZTM4YzM5NjYwMzg3ZTUxMGIwNzBlNTU",
+  "commit": {
+   "author": {
+    "name": "Maurice Alexander Purnawan",
+    "email": "mauricepurnawan@gmail.com",
+    "date": "2026-11-11T07:33:38Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-11T07:33:38Z"
+   },
+   "message": "Keep room in ReaderHistory for missing changes (#6616)\n\nReaderHistory::received_change ignored unknown_missing_changes_up_to, so a\nreliable reader could fill its history with changes received ahead of a\nmissing one. The repaired change could then never be stored and the reader\nstalled. Apply the same check DataReaderHistory already does.\n\nAdd the blackbox test\nRTPSReaderTests.reliable_reader_history_full_of_future_changes.\n\nSigned-off-by: mini-1235 <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "7b386f41d88d2922de1c0c67bcaca87c504f2511",
+    "url": "https://api.github.com/repos/eProsima/Fast-DDS/git/trees/7b386f41d88d2922de1c0c67bcaca87c504f2511"
+   },
+   "url": "https://api.github.com/repos/eProsima/Fast-DDS/git/commits/cf92048fd49fbcf9ee38c39660387e510b070e55",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq9BpSCRC1aQ7uu5UhlAAAo7AQAGz8Rv8NnyEsGQshiU9HEDx7\nUXlcXiyUj1t2U3cfJvjCbO0MEYXRDZ1jiFJqTJPsPddy612yK86wPePfkc34YEbb\n8phQbnprEqkLtGGmg4g5onS/x6F2/MIQwLfYAbpr9XiFT9D4MPeyMx9Ed7fK7LJW\n3FE8XmJ8wNkoJ551KS+sr+0s5bywI+n8+FLxJKTEx9NPy48edEcsb58oFq5CBVng\nrejGNg9kp/TxqiCbZ//xk/ci7sFO1iYDABC/VeLvbHoD+X/s0VMQpoTJvrBUCeXm\ncnT0bn3MppFX0nJPQDFUf9V0aD/q1nX3HECYhdayzr5kBG6e+cEWADYkAiJJi9Yo\nBrK78gLWbprcOZY6wAKhIW9bh7gntOVT5bmNJkvSlrFhSsM/oxuY7ebHzk2Y26AH\nXk+NdKwsukuZwgIZb5Lgr0301L39WcZqB0IpeVbIdNeP0895Rbv/m9eiOlEXpaZb\nYg2EIarNc0R/MZjx7bnNYksq6l5EhTSQ0TPza31EeBEOah/gfktZVZF2zL4gNECO\nupPm5R5PNGSnea1CJ3B4jUhBuY9+Ka6kWPI4ajNN+EdskzSUoqJY+Gj41HTb3VF8\nvlmgIdqbvnZYqMDjl9J4PpUP90ZGXXNmB5NNG1f+SxhHIxjbIH8OIKYDZifdhsix\nXGwLEdRvj3qTNVJTJv7N\n=TswE\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 7b386f41d88d2922de1c0c67bcaca87c504f2511\nparent 4c06c8931e5f635b204add93a76fa332ef313321\nauthor Maurice Alexander Purnawan <mauricepurnawan@gmail.com> 1794382418 +0800\ncommitter GitHub <noreply@github.com> 1794382418 +0100\n\nKeep room in ReaderHistory for missing changes (#6616)\n\nReaderHistory::received_change ignored unknown_missing_changes_up_to, so a\nreliable reader could fill its history with changes received ahead of a\nmissing one. The repaired change could then never be stored and the reader\nstalled. Apply the same check DataReaderHistory already does.\n\nAdd the blackbox test\nRTPSReaderTests.reliable_reader_history_full_of_future_changes.\n\nSigned-off-by: mini-1235 <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "verified_at": "2026-11-11T07:33:39Z"
+   }
+  },
+  "url": "https://api.github.com/repos/eProsima/Fast-DDS/commits/cf92048fd49fbcf9ee38c39660387e510b070e55",
+  "html_url": "https://github.com/eProsima/Fast-DDS/commit/cf92048fd49fbcf9ee38c39660387e510b070e55",
+  "comments_url": "https://api.github.com/repos/eProsima/Fast-DDS/commits/cf92048fd49fbcf9ee38c39660387e510b070e55/comments",
+  "author": {
+   "login": "mini-1235",
+   "id": 58433591,
+   "node_id": "MDQ6VXNlcjU4NDMzNTkx",
+   "avatar_url": "https://avatars.githubusercontent.com/u/58433591?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mini-1235",
+   "html_url": "https://github.com/mini-1235",
+   "followers_url": "https://api.github.com/users/mini-1235/followers",
+   "following_url": "https://api.github.com/users/mini-1235/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mini-1235/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mini-1235/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mini-1235/subscriptions",
+   "organizations_url": "https://api.github.com/users/mini-1235/orgs",
+   "repos_url": "https://api.github.com/users/mini-1235/repos",
+   "events_url": "https://api.github.com/users/mini-1235/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mini-1235/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "4c06c8931e5f635b204add93a76fa332ef313321",
+    "url": "https://api.github.com/repos/eProsima/Fast-DDS/commits/4c06c8931e5f635b204add93a76fa332ef313321",
+    "html_url": "https://github.com/eProsima/Fast-DDS/commit/4c06c8931e5f635b204add93a76fa332ef313321"
+   }
+  ]
+ }
+]

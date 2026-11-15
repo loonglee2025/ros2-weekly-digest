@@ -1,0 +1,84 @@
+[
+ {
+  "sha": "254072b22ff58aa7aee20535c144b32a3c707697",
+  "node_id": "C_kwDOBZO9q9oAKDI1NDA3MmIyMmZmNThhYTdhZWUyMDUzNWMxNDRiMzJhM2M3MDc2OTc",
+  "commit": {
+   "author": {
+    "name": "Michael Carroll",
+    "email": "mjcarroll.oss@gmail.com",
+    "date": "2026-11-09T16:41:48Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-09T16:41:48Z"
+   },
+   "message": "Accept CDR encapsulation padding bits in test_echo_raw (#1353)\n\nThe two least significant bits of the CDR encapsulation options field\nmay encode the number of trailing padding bytes (DDS-XTypes).\nrmw_connextdds sets them (0x0002 for a std_msgs/String 'hello'), so\naccept 0-3 in that position instead of requiring 0x0000.\n\nFixes #1352\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "tree": {
+    "sha": "d0c5442e7ab7ecab61adc76e498b9b8beb2a648c",
+    "url": "https://api.github.com/repos/ros2/ros2cli/git/trees/d0c5442e7ab7ecab61adc76e498b9b8beb2a648c"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2cli/git/commits/254072b22ff58aa7aee20535c144b32a3c707697",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq8ffMCRC1aQ7uu5UhlAAA0cQQAFkqfyQKj1lSpyem48LQTRPp\ncTE94/Mr71CEAv0nZEg7bayj29fYfLThSIoYxGZYmq8/jRj48f3Pdzu2ntbp4fQ1\n3eAtkVdKhpJIB4Wzyev91c0NiFifXpIqzCzyTd/+G7xRP8Z3SryKGBPn4oUhUALi\nUMsimpCbAAaYrau6rKl2z1e2f7OFPFUnaJF6NFDDGF3igTt7hasbsIxoSkyN4Z4X\nQnXEvu66dCw6e48xoxGsDAdkwBRqki29ZRzoqUVP1z/MhFHf6DxXDrScdcYikmeB\nR3Iwu7U/pjiUDLj2TX96kK5kezxrgtkWEO1Y/LyII0Frg7Ps5XXXUK9swgYrEO9u\niaqCuHdAb6qUutxpUbJUnAwhd8HZwhLLCxnc9w7pDcWcQpGyBEpOoy/qc7Zfn1Kz\nzrwei6fjj5pOuQUvT3GMbLhBBc8W+vrL4StZeSjDpmhkzQh/zxGwXV+rF0EAlyl9\nTjbCJvb5ebJDijJZRy2XxlDQdJPTdjOzf/LytFA+XaVYGO0ozUm5rqHCVGWNIhj7\nIFCWGkCcSG7PKeRBFkROnTQ109zR7PW2FRqw2h2mVaXgW9aWnoEIRyvCWIdac5vF\noMAM5LNIsr3hYfTkpyJy/Og35wMzxaUiubrqpkAoYEjv8zGFat4WGSKuQAuUPnki\nRpF+8Sj10hCDsb2eOr/h\n=vyg/\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree d0c5442e7ab7ecab61adc76e498b9b8beb2a648c\nparent 9b4fdf261aa38962c47a4032c1c90015b57c8ff2\nauthor Michael Carroll <mjcarroll.oss@gmail.com> 1794242508 -0600\ncommitter GitHub <noreply@github.com> 1794242508 -0600\n\nAccept CDR encapsulation padding bits in test_echo_raw (#1353)\n\nThe two least significant bits of the CDR encapsulation options field\nmay encode the number of trailing padding bytes (DDS-XTypes).\nrmw_connextdds sets them (0x0002 for a std_msgs/String 'hello'), so\naccept 0-3 in that position instead of requiring 0x0000.\n\nFixes #1352\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+    "verified_at": "2026-11-09T16:41:48Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2cli/commits/254072b22ff58aa7aee20535c144b32a3c707697",
+  "html_url": "https://github.com/ros2/ros2cli/commit/254072b22ff58aa7aee20535c144b32a3c707697",
+  "comments_url": "https://api.github.com/repos/ros2/ros2cli/commits/254072b22ff58aa7aee20535c144b32a3c707697/comments",
+  "author": {
+   "login": "mjcarroll",
+   "id": 279701,
+   "node_id": "MDQ6VXNlcjI3OTcwMQ==",
+   "avatar_url": "https://avatars.githubusercontent.com/u/279701?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mjcarroll",
+   "html_url": "https://github.com/mjcarroll",
+   "followers_url": "https://api.github.com/users/mjcarroll/followers",
+   "following_url": "https://api.github.com/users/mjcarroll/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mjcarroll/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mjcarroll/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mjcarroll/subscriptions",
+   "organizations_url": "https://api.github.com/users/mjcarroll/orgs",
+   "repos_url": "https://api.github.com/users/mjcarroll/repos",
+   "events_url": "https://api.github.com/users/mjcarroll/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mjcarroll/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "9b4fdf261aa38962c47a4032c1c90015b57c8ff2",
+    "url": "https://api.github.com/repos/ros2/ros2cli/commits/9b4fdf261aa38962c47a4032c1c90015b57c8ff2",
+    "html_url": "https://github.com/ros2/ros2cli/commit/9b4fdf261aa38962c47a4032c1c90015b57c8ff2"
+   }
+  ]
+ }
+]

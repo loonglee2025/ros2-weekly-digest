@@ -1,0 +1,986 @@
+[
+ {
+  "sha": "0445cc056f217a4c3181f8dd6fb72e18f6e327a2",
+  "node_id": "C_kwDOCBF7SNoAKDA0NDVjYzA1NmYyMTdhNGMzMTgxZjhkZDZmYjcyZTE4ZjZlMzI3YTI",
+  "commit": {
+   "author": {
+    "name": "Fumiya Ohnishi",
+    "email": "fumiyaonishi1016@gmail.com",
+    "date": "2026-11-13T18:59:25Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-13T18:59:25Z"
+   },
+   "message": "Update DWPP citation to the published RAS article (#6786)\n\nSigned-off-by: Decwest <fumiyaonishi1016@gmail.com>",
+   "tree": {
+    "sha": "3cd7951cc4eee6e4f7e0cfbebaaf42c948315f14",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/3cd7951cc4eee6e4f7e0cfbebaaf42c948315f14"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/0445cc056f217a4c3181f8dd6fb72e18f6e327a2",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq914NCRC1aQ7uu5UhlAAAD3IQALF6ItC5lmLm1MuWeyRXBGqf\nHLrF0k6CT5DqfvGU1cvap2TCGJ3Y3iaiA7k5f8a13/84yJr4gKxrVgGzEJBZgeJ5\nQnftljdJANBIT1B9FhHOtNYKXlSQec8PCAXCyxWM46OdiHFrJdXUjJ7q0CPW/Pwt\nXRcbg7ho+Ae6zXmBVtvHMbGJjNwj1E05ymd4/xXKyDc2s6TA6VPKbrBMqxpIAw4M\ns3v+WoqzTGyY4k9eqB658+Em26I/sQb3RF8zwlpAXcxSbO4Sx5RI9vJCwVbdu2S8\nAL0YqQuLin7wBtKS6zt2QVqoUhWr59YRVyKnZRrqDkldYcTk0tkxOlrQUFeO7F9v\nU7uXa5bkJc2KWF/W0iAudV6LHHIlg6L1HkaIQeQ6b0+gDb865VG2SkhvAiupSLBm\nI9T6sLemxwFTSHZs2VwqOObL4IWhwJZC2sqCXuu0h65GecSpHMUMX18D1aBRrgDG\nkq677s+tYmXeLMBjImrHSGH2OnY+ycE6oOK50iK9VF55oEfjjVUdN3QOJGrqfT6f\noCAMK+8g+Pe6EWrUVv4YZAkyz16sH/FKKHBTpYyGjzqugflCLcJltLj/k0Ar+GPq\nmiVaL3JV4t6YXGfDsVkhON7rjweyfCotFqkdP9jjk04z4pZS8+QgQu7BPdPy4CBz\n+CCuN4UzOW7zslvd4m7S\n=kDS9\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 3cd7951cc4eee6e4f7e0cfbebaaf42c948315f14\nparent 4c015756151f303012a42505ef54c41d5078ec5c\nauthor Fumiya Ohnishi <fumiyaonishi1016@gmail.com> 1794596365 +0900\ncommitter GitHub <noreply@github.com> 1794596365 -0800\n\nUpdate DWPP citation to the published RAS article (#6786)\n\nSigned-off-by: Decwest <fumiyaonishi1016@gmail.com>",
+    "verified_at": "2026-11-13T18:59:25Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/0445cc056f217a4c3181f8dd6fb72e18f6e327a2",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/0445cc056f217a4c3181f8dd6fb72e18f6e327a2",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/0445cc056f217a4c3181f8dd6fb72e18f6e327a2/comments",
+  "author": {
+   "login": "decwest",
+   "id": 47899069,
+   "node_id": "MDQ6VXNlcjQ3ODk5MDY5",
+   "avatar_url": "https://avatars.githubusercontent.com/u/47899069?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/decwest",
+   "html_url": "https://github.com/decwest",
+   "followers_url": "https://api.github.com/users/decwest/followers",
+   "following_url": "https://api.github.com/users/decwest/following{/other_user}",
+   "gists_url": "https://api.github.com/users/decwest/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/decwest/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/decwest/subscriptions",
+   "organizations_url": "https://api.github.com/users/decwest/orgs",
+   "repos_url": "https://api.github.com/users/decwest/repos",
+   "events_url": "https://api.github.com/users/decwest/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/decwest/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "4c015756151f303012a42505ef54c41d5078ec5c",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/4c015756151f303012a42505ef54c41d5078ec5c",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/4c015756151f303012a42505ef54c41d5078ec5c"
+   }
+  ]
+ },
+ {
+  "sha": "4c015756151f303012a42505ef54c41d5078ec5c",
+  "node_id": "C_kwDOCBF7SNoAKDRjMDE1NzU2MTUxZjMwMzAxMmE0MjUwNWVmNTRjNDFkNTA3OGVjNWM",
+  "commit": {
+   "author": {
+    "name": "Anilam3328",
+    "email": "melody3328@qq.com",
+    "date": "2026-11-12T20:12:58Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-12T20:12:58Z"
+   },
+   "message": "[MPPI] Apply dynamic updates of shared parameters to every reader (#6775)\n\n* [MPPI] Apply dynamic updates of shared parameters to every reader\n\nParametersHandler kept a single dynamic callback per parameter name, so\nonly the first object to read a parameter saw its runtime updates. The\nOptimizer reads vx_max, vx_min and vy_max before the critics are loaded,\nso ConstraintCritic and OmniConstraintCritic kept the old velocity limits\nafter a dynamic update. CriticManager likewise missed updates of\nvisualize, which MPPIController reads first.\n\nKeep one callback per setting for each parameter. A callback added with\naddParamCallback() still replaces the others, as CostCritic relies on to\nnormalize its weight. PathAngleCritic now reads vx_min into a member, as a\ncallback on the former local would write to a destroyed variable.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: Anilam <melody3328@qq.com>\n\n* [MPPI] Resolve PathAngleCritic mode from the current vx_min\n\nvx_min was only used during initialize() to fall back from no directional\npreference to forward preference, so changing it at runtime had no effect.\nResolve the mode on every score() call instead, and drop the comment on\nthe parameter callback map.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nSigned-off-by: Anilam <melody3328@qq.com>\n\n* Update nav2_mppi_controller/src/critics/path_angle_critic.cpp\n\nCo-authored-by: Steve Macenski <stevenmacenski@gmail.com>\nSigned-off-by: Anilam3328 <melody3328@qq.com>\n\n---------\n\nSigned-off-by: Anilam <melody3328@qq.com>\nSigned-off-by: Anilam3328 <melody3328@qq.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: Steve Macenski <stevenmacenski@gmail.com>",
+   "tree": {
+    "sha": "5458a7f7b1b50e55c90c77805051809149a39cd2",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/5458a7f7b1b50e55c90c77805051809149a39cd2"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/4c015756151f303012a42505ef54c41d5078ec5c",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq9h3KCRC1aQ7uu5UhlAAA1FAQAK3Wu1NMvDqURN7CgM1cv9il\noqPvMiu+iNX02I0Lzjn3fjEd3D0XpuImWD2piNFWn5a/pA/mA0U24B4wa1pMEuMO\nre9eYubTHpoKF9Ysx7Nh6h0qjDXhf0Npf25WW7be9/xcmBFHW33TH35/97VUguKE\nxu3kPQooVlGRwaW2Dm84AneSESoX1obAUfjRxdV9VneQtypyndp1fSRnDCs3rf79\nS8n/QOYpUpaPhI0i/BO+7cejzulQtRrNMG+4OsWlazXAwOhYdbkJNzue8puXet16\niXHR0l5Dq8kCwExxjSg/XFmizASH6NOVoHEKRSvCoaMC7WKD+QCsdse35zTmgSQL\nBLBi9ZpJiiHvH7wXQXjbjxeDE44W448C5H0KLWQhrh+m3f8Wg6oCDB0XUVT1RJgJ\n+a+NKu83GrKhC433QFrppoZXnCOXKwTekovzRgsnqsNcHRFpf9MbT0ug+SjWvjsQ\nm5U8zQx6BqrHfZbYCZKvCBYrk0FOnDnmT92pu1rcQq9PpwIMERk0nRD/ZvVT5zzG\nuUKL79xaMZvdaXZ+DFWy7KEAObRjBw0Dsp3tzumDfzQuS3ToZHS9mHhKYSW0TNHc\nNEvmhu+OiBts43AxT0/ZD7F0UUs05U/TwOo8e23basZn1uH/dfKvmfOuJAJa/UGh\nypIWm0FtLopiztSWSZqL\n=q/Oq\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 5458a7f7b1b50e55c90c77805051809149a39cd2\nparent 057746f136f495a7f0384b47b14373d170b60591\nauthor Anilam3328 <melody3328@qq.com> 1794514378 +0800\ncommitter GitHub <noreply@github.com> 1794514378 -0800\n\n[MPPI] Apply dynamic updates of shared parameters to every reader (#6775)\n\n* [MPPI] Apply dynamic updates of shared parameters to every reader\n\nParametersHandler kept a single dynamic callback per parameter name, so\nonly the first object to read a parameter saw its runtime updates. The\nOptimizer reads vx_max, vx_min and vy_max before the critics are loaded,\nso ConstraintCritic and OmniConstraintCritic kept the old velocity limits\nafter a dynamic update. CriticManager likewise missed updates of\nvisualize, which MPPIController reads first.\n\nKeep one callback per setting for each parameter. A callback added with\naddParamCallback() still replaces the others, as CostCritic relies on to\nnormalize its weight. PathAngleCritic now reads vx_min into a member, as a\ncallback on the former local would write to a destroyed variable.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: Anilam <melody3328@qq.com>\n\n* [MPPI] Resolve PathAngleCritic mode from the current vx_min\n\nvx_min was only used during initialize() to fall back from no directional\npreference to forward preference, so changing it at runtime had no effect.\nResolve the mode on every score() call instead, and drop the comment on\nthe parameter callback map.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nSigned-off-by: Anilam <melody3328@qq.com>\n\n* Update nav2_mppi_controller/src/critics/path_angle_critic.cpp\n\nCo-authored-by: Steve Macenski <stevenmacenski@gmail.com>\nSigned-off-by: Anilam3328 <melody3328@qq.com>\n\n---------\n\nSigned-off-by: Anilam <melody3328@qq.com>\nSigned-off-by: Anilam3328 <melody3328@qq.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: Steve Macenski <stevenmacenski@gmail.com>",
+    "verified_at": "2026-11-12T20:12:58Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/4c015756151f303012a42505ef54c41d5078ec5c",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/4c015756151f303012a42505ef54c41d5078ec5c",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/4c015756151f303012a42505ef54c41d5078ec5c/comments",
+  "author": {
+   "login": "lolium3328",
+   "id": 180074080,
+   "node_id": "U_kgDOCru2YA",
+   "avatar_url": "https://avatars.githubusercontent.com/u/180074080?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/lolium3328",
+   "html_url": "https://github.com/lolium3328",
+   "followers_url": "https://api.github.com/users/lolium3328/followers",
+   "following_url": "https://api.github.com/users/lolium3328/following{/other_user}",
+   "gists_url": "https://api.github.com/users/lolium3328/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/lolium3328/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/lolium3328/subscriptions",
+   "organizations_url": "https://api.github.com/users/lolium3328/orgs",
+   "repos_url": "https://api.github.com/users/lolium3328/repos",
+   "events_url": "https://api.github.com/users/lolium3328/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/lolium3328/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "057746f136f495a7f0384b47b14373d170b60591",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/057746f136f495a7f0384b47b14373d170b60591",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/057746f136f495a7f0384b47b14373d170b60591"
+   }
+  ]
+ },
+ {
+  "sha": "057746f136f495a7f0384b47b14373d170b60591",
+  "node_id": "C_kwDOCBF7SNoAKDA1Nzc0NmYxMzZmNDk1YTdmMDM4NGI0N2IxNDM3M2QxNzBiNjA1OTE",
+  "commit": {
+   "author": {
+    "name": "Rahul Seervi",
+    "email": "156231451+Rahul-cs50@users.noreply.github.com",
+    "date": "2026-11-12T18:53:37Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-12T18:53:37Z"
+   },
+   "message": "Lock the range message buffer when the layer clears it (#6769)\n\n* Lock the range message buffer when the layer clears it\n\nRangeSensorLayer::activate() and deactivate() cleared range_msgs_buffer_\nwithout holding range_message_mutex_, so a lifecycle transition could free\nlist nodes while the subscription callback was appending to the buffer or\nthe map update thread was copying it.\n\nFixes #6766\n\nSigned-off-by: Rahul-cs50 <rahulseervi.dev@gmail.com>\n\n* Remove the buffer clearing test\n\nSigned-off-by: Rahul-cs50 <rahulseervi.dev@gmail.com>\n\n---------\n\nSigned-off-by: Rahul-cs50 <rahulseervi.dev@gmail.com>",
+   "tree": {
+    "sha": "11345452c0d960d6d14bfb63016d6ac6bd095a13",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/11345452c0d960d6d14bfb63016d6ac6bd095a13"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/057746f136f495a7f0384b47b14373d170b60591",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq9gsyCRC1aQ7uu5UhlAAAu2gQAAw53GDEy6p9QJRiZ9tPFU2J\nPH63hqLmI08tlGv8XH/N6URb1CTvTQez2/TtokcBDSdAPzlu1as1mii9g2GorxwM\nqctdUegZXl11FVNuDDiYdFvc/jw+JxANluuPlCO3mT1BX3nVmud3skexdJVhVXNP\nTOhS2uAPJYaYWy4ZdDF9PDxqiJflMJAqPpusnZqUbr9RjKMtoU6Ta81iwYPgDO1H\nxTWQPxNk7buxS+GtCPn7upccREA3e04gPOXPgdl7Bl27SgxUT+s6KKstOTSo32Is\nM/lw16w/Jc27hZq7b7DOTxvfZtw8BYAufubY+oEEum9pZEoTcBxdgHg8lD2THJ9e\nOuuLB9EozTOUGySS2w/sUSiZ+3vU/1PHNkP0Z1Yt3ntx0MfaRn54CBqMwnnX+Cb7\neBr/TJd4cIF8flN2hen0IyF+7VzVCJLX2F/9xsEdUuoqPuevvIUl3FhwY9gCZXj3\na9ywfYhK/paHvNS/LVD5jGYqiHYYBLBfj68n89zBnPwGwtTFcyj7YEm3nIqog1kX\n34Vn2/sITrtIFbK6s69ypO72cO/v6jCcbCuhhyayXnQxzXO6SMHFCzh94vimZpZ4\nwWIfjO9maU0oM4CF2ezZ0hSTp9XIh8soPY2yZ/8BT6VmCXbtnqQQlnwTLJZJ6pLZ\niqF/mNGTm1winwUzL6TK\n=Kilj\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 11345452c0d960d6d14bfb63016d6ac6bd095a13\nparent a45e9f7af1d667df6f0de250d56e6f57516339e7\nauthor Rahul Seervi <156231451+Rahul-cs50@users.noreply.github.com> 1794509617 +0530\ncommitter GitHub <noreply@github.com> 1794509617 -0800\n\nLock the range message buffer when the layer clears it (#6769)\n\n* Lock the range message buffer when the layer clears it\n\nRangeSensorLayer::activate() and deactivate() cleared range_msgs_buffer_\nwithout holding range_message_mutex_, so a lifecycle transition could free\nlist nodes while the subscription callback was appending to the buffer or\nthe map update thread was copying it.\n\nFixes #6766\n\nSigned-off-by: Rahul-cs50 <rahulseervi.dev@gmail.com>\n\n* Remove the buffer clearing test\n\nSigned-off-by: Rahul-cs50 <rahulseervi.dev@gmail.com>\n\n---------\n\nSigned-off-by: Rahul-cs50 <rahulseervi.dev@gmail.com>",
+    "verified_at": "2026-11-12T18:53:38Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/057746f136f495a7f0384b47b14373d170b60591",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/057746f136f495a7f0384b47b14373d170b60591",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/057746f136f495a7f0384b47b14373d170b60591/comments",
+  "author": {
+   "login": "Rahul-cs50",
+   "id": 156231451,
+   "node_id": "U_kgDOCU_nGw",
+   "avatar_url": "https://avatars.githubusercontent.com/u/156231451?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Rahul-cs50",
+   "html_url": "https://github.com/Rahul-cs50",
+   "followers_url": "https://api.github.com/users/Rahul-cs50/followers",
+   "following_url": "https://api.github.com/users/Rahul-cs50/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Rahul-cs50/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Rahul-cs50/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Rahul-cs50/subscriptions",
+   "organizations_url": "https://api.github.com/users/Rahul-cs50/orgs",
+   "repos_url": "https://api.github.com/users/Rahul-cs50/repos",
+   "events_url": "https://api.github.com/users/Rahul-cs50/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Rahul-cs50/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "a45e9f7af1d667df6f0de250d56e6f57516339e7",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/a45e9f7af1d667df6f0de250d56e6f57516339e7",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/a45e9f7af1d667df6f0de250d56e6f57516339e7"
+   }
+  ]
+ },
+ {
+  "sha": "a45e9f7af1d667df6f0de250d56e6f57516339e7",
+  "node_id": "C_kwDOCBF7SNoAKGE0NWU5ZjdhZjFkNjY3ZGY2ZjBkZTI1MGQ1NmU2ZjU3NTE2MzM5ZTc",
+  "commit": {
+   "author": {
+    "name": "Nisarg Panchal",
+    "email": "71684502+Nisarg236@users.noreply.github.com",
+    "date": "2026-11-11T16:58:15Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-11T16:58:15Z"
+   },
+   "message": "fix[DWB]: throws incorrect error codes (#6772)\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>",
+   "tree": {
+    "sha": "ed5451afd9b2938b32ce4acb3f19e9e1d904b243",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/ed5451afd9b2938b32ce4acb3f19e9e1d904b243"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/a45e9f7af1d667df6f0de250d56e6f57516339e7",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq9J6nCRC1aQ7uu5UhlAAAxm8QAGF//YyyjmhkiBjxEsDNacbM\nzQ/yoSbEeaHbPjcY//J/fhjqaygUDgq37YryJOBl4sXiWDLhgjsAmMHezeP2oagO\n2hIoWm8mjtkqZsOnTW8RPFFb5vHdCj4DxBz+2+Iz37tPuCzrxBOnhmbF2umM9zll\nVH9hXD2L80pk/+mZiv3G0CJmft6NKbGTXPN4hqDVbxFU1Mht02Wuz6IuOv64h+Ll\n2gVKkjKl8FXmGkiwcAT3Ti0pHJfLg+n6Bugy0VSCKklYNIy5nGPsebzad651Imms\nWD4nUt0AK1+Q267oMywRYXXCxbWhwC9xCaKpcpMvWqdFaddqpkmLbRgi/oyBfL4S\n0hbJVD+3UmasNzyHyy212mLY5UttXunJqqdistx7nJsweOzoEkWHkPs2D7K1MUPp\ngsA6zNyZiP02+k7wFAkwnjiWhGkHwvt4pZuOfp0pSuCi+kiAMxtNC2A/NMFvuwKV\nNgpx8JyGMaBLKmeE0jl6hNub+38jxgWHwrpuiMhizhFxLVmbAnL1kNtvkO66OPov\nOi0fx3czWx8xfwFZgxGZXKievEKOP4lQ0fsLXkoIYo22resGXD5SHrhk6J/p0rBD\nM0YyrE5yULjSaxU9uKGR2tmx1LgWyLvD3/deC29w9KuBpfas9YQgSWVs9qy2eG8D\nlpy6kW7ROxGwXUuevte/\n=/MNi\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree ed5451afd9b2938b32ce4acb3f19e9e1d904b243\nparent 6b4fe56c6990441aaeb01c6c976c4df13ba6054b\nauthor Nisarg Panchal <71684502+Nisarg236@users.noreply.github.com> 1794416295 +0900\ncommitter GitHub <noreply@github.com> 1794416295 -0800\n\nfix[DWB]: throws incorrect error codes (#6772)\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>",
+    "verified_at": "2026-11-11T16:58:15Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/a45e9f7af1d667df6f0de250d56e6f57516339e7",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/a45e9f7af1d667df6f0de250d56e6f57516339e7",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/a45e9f7af1d667df6f0de250d56e6f57516339e7/comments",
+  "author": {
+   "login": "Nisarg236",
+   "id": 71684502,
+   "node_id": "MDQ6VXNlcjcxNjg0NTAy",
+   "avatar_url": "https://avatars.githubusercontent.com/u/71684502?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Nisarg236",
+   "html_url": "https://github.com/Nisarg236",
+   "followers_url": "https://api.github.com/users/Nisarg236/followers",
+   "following_url": "https://api.github.com/users/Nisarg236/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Nisarg236/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Nisarg236/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Nisarg236/subscriptions",
+   "organizations_url": "https://api.github.com/users/Nisarg236/orgs",
+   "repos_url": "https://api.github.com/users/Nisarg236/repos",
+   "events_url": "https://api.github.com/users/Nisarg236/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Nisarg236/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "6b4fe56c6990441aaeb01c6c976c4df13ba6054b",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/6b4fe56c6990441aaeb01c6c976c4df13ba6054b",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/6b4fe56c6990441aaeb01c6c976c4df13ba6054b"
+   }
+  ]
+ },
+ {
+  "sha": "6b4fe56c6990441aaeb01c6c976c4df13ba6054b",
+  "node_id": "C_kwDOCBF7SNoAKDZiNGZlNTZjNjk5MDQ0MWFhZWIwMWM2Yzk3NmM0ZGYxM2JhNjA1NGI",
+  "commit": {
+   "author": {
+    "name": "Marco Bassa",
+    "email": "bassamarco91@gmail.com",
+    "date": "2026-11-11T00:40:14Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-11T00:40:14Z"
+   },
+   "message": "Adding option to reset recovery node after a specified distance (#6652)\n\n* Adding option to recovery node for resetting after a specified distance\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Evaluating only the distance traversed by the main action to reset RecoveryNode\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Adding retry_count output port to recovery node\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Fixing global frame input port and reset distance reset on input error for recovery node\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* workaround for GCC 15 false positive on new btcpp library version\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n---------\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>",
+   "tree": {
+    "sha": "525bbf8a2b147c974e026e86cbbb7b011dabf735",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/525bbf8a2b147c974e026e86cbbb7b011dabf735"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/6b4fe56c6990441aaeb01c6c976c4df13ba6054b",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq87luCRC1aQ7uu5UhlAAALckQAECnIps8q+BcNTpz1SizoWLr\nYmQcNDXH2Wb7WNnOgc9Q1Wqor6/4JHTM809T66RjYrCiDkRNKaJnxjMAoiQXIciG\nf2DZmS/0ecpxtyEKlGl5alUPo6n0jyAB+v6PHqBzuZcs3AbpyyLyKEmBdrR9Odpo\ndU+zVUTnFs+cAvJnnUZkF8aJnjpp0ei78g6ZcLeRgW3CQZ6XkMumV0JiUhPc/7lh\nmvvfoQ6MgokfqgwaUMVz9OUD1HQO5PcfrqSz4FV1Sj9iuG5m8y9DYngjSIL+N27C\nT99Vi5nUmf8c5AfU41mgaPmGF20HHPcHuJNpCAlRtDZme1J27gCOKKzkZ3KeAdzu\nv01fYezS+D/4mYsOMcbT59YCc10ukVSV4OZE3iAdv95kaqv7uERI1LFzxP2//qBg\nD4l8sCmjln+ryqGrfSotPEDAf8/2uJFOEVRGBZjfa3dmJ70pTT6uwHw+x4dbkq0E\n+cFhKkBbK2P5QPOgV2qM69sjURy4oO4GxzZUVtxPLcm1GW8uh66oP172p8z+GTMO\n682sQJBcjf7G61pyATkuHF7yfHHt0fQjmYhaZjNOE/EoBqf9g5ykYDFqLMqjg9pH\n/5TCfvPyUuzPeiB1l+tMc24WXZIJtD34zEhJRXmXZu0ip0kCDkpHyD2GgbVGIRK2\nPIxzZqKjipbgzmN2hgbo\n=5dos\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 525bbf8a2b147c974e026e86cbbb7b011dabf735\nparent d4434b434342aa4507c36f252699166bdeeaca95\nauthor Marco Bassa <bassamarco91@gmail.com> 1794357614 +0100\ncommitter GitHub <noreply@github.com> 1794357614 -0800\n\nAdding option to reset recovery node after a specified distance (#6652)\n\n* Adding option to recovery node for resetting after a specified distance\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Evaluating only the distance traversed by the main action to reset RecoveryNode\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Adding retry_count output port to recovery node\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Fixing global frame input port and reset distance reset on input error for recovery node\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* workaround for GCC 15 false positive on new btcpp library version\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n---------\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>",
+    "verified_at": "2026-11-11T00:40:14Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/6b4fe56c6990441aaeb01c6c976c4df13ba6054b",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/6b4fe56c6990441aaeb01c6c976c4df13ba6054b",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/6b4fe56c6990441aaeb01c6c976c4df13ba6054b/comments",
+  "author": {
+   "login": "nirwester",
+   "id": 9111641,
+   "node_id": "MDQ6VXNlcjkxMTE2NDE=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/9111641?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/nirwester",
+   "html_url": "https://github.com/nirwester",
+   "followers_url": "https://api.github.com/users/nirwester/followers",
+   "following_url": "https://api.github.com/users/nirwester/following{/other_user}",
+   "gists_url": "https://api.github.com/users/nirwester/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/nirwester/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/nirwester/subscriptions",
+   "organizations_url": "https://api.github.com/users/nirwester/orgs",
+   "repos_url": "https://api.github.com/users/nirwester/repos",
+   "events_url": "https://api.github.com/users/nirwester/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/nirwester/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "d4434b434342aa4507c36f252699166bdeeaca95",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/d4434b434342aa4507c36f252699166bdeeaca95",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/d4434b434342aa4507c36f252699166bdeeaca95"
+   }
+  ]
+ },
+ {
+  "sha": "d4434b434342aa4507c36f252699166bdeeaca95",
+  "node_id": "C_kwDOCBF7SNoAKGQ0NDM0YjQzNDM0MmFhNDUwN2MzNmYyNTI2OTkxNjZiZGVlYWNhOTU",
+  "commit": {
+   "author": {
+    "name": "Sergey Shchetinkin",
+    "email": "80354188+byoverr@users.noreply.github.com",
+    "date": "2026-11-10T22:30:38Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-10T22:30:38Z"
+   },
+   "message": "[MPPI] Fix NoiseGenerator shutdown hang with regenerate_noises (#6768)\n\n* [MPPI] Fix NoiseGenerator shutdown hang with regenerate_noises\n\nshutdown() set active_ and ready_ without holding noise_lock_, so the\nnotification could be lost if the noise thread had just checked the\npredicate and not yet started waiting. The thread then waited forever\nand join() never returned. Set the flags under the lock, and read\nactive_ under the lock in noiseThread() as well.\n\nAdd a regression test that repeats short lifecycles with\nregenerate_noises enabled and fails if shutdown() does not return.\n\nSigned-off-by: Sergey Shchetinkin <80354188+byoverr@users.noreply.github.com>\n\n* [MPPI] Remove NoiseGenerator shutdown regression test\n\nPer review: the fix is kept, the timing-based test is dropped.\n\nSigned-off-by: Sergey Shchetinkin <80354188+byoverr@users.noreply.github.com>\n\n---------\n\nSigned-off-by: Sergey Shchetinkin <80354188+byoverr@users.noreply.github.com>",
+   "tree": {
+    "sha": "c3ba7354515d7e43a30c27a231d708692d7a9379",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/c3ba7354515d7e43a30c27a231d708692d7a9379"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/d4434b434342aa4507c36f252699166bdeeaca95",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq85sOCRC1aQ7uu5UhlAAAhPgQAHsoIRVwaNqyXaqO9p7y1+zn\nzaa4W1k7E1tio02zhscKJapJcFA9gCdCT/hJNAgqYwU8Wv9FS2HS5n/hEphSu1eo\nrH6CuBp7MYjsJEszG9YbLJ/mH6gdfORrFabacehZkTdMWYK5mt7IpuEWVcgIRqxh\n4VokrNershnnosNOJxDtWq27jY3eI7+dCHEODBSKfDpvZSz7Bo/5gzgdUCKj4Og5\n1S/t6nhv9gkrwe5H1dhlvN9tKsbcMB3OFcjGTh31lQ/sgTe9p9M0LZH+k1tdafDG\n6/Q+MLLMsTioHgZiP44Eww78il0P5GSyRSenySfdecxQtSW/GF2pIuF393XyDCor\nesaNgDYQWEXdMRac0kYjzkf+07tKo2QEHaA+pIcgbglY7xtR0RFSnxAwIS+RAv1d\nGaXEPcuNlVdcPotq6iIFM8B5Fm/WNnFPOXc6CU4FeCigu0B19Vx+Xc5EVV6cNVRS\ndbmqIO4ftl7HiE2FgxmP0xno8/TyvCeIqk9jt+j27qba3ghdfRSoLz2rRoIsPLjN\nS4DCEGOp70m7Bn8QRdNVRasOdzSvdKt/0TFqHLyfc11AKg07iIW/c+I9h3LEA/Yd\njdzX10pF6E9pdh3o2eoO9ZFVBe1NJhlYz4h4HzS+v+NJP2nMUCh0mlXW1Va0Xtk6\nnmtOkQh4HA7XOQZ+abeF\n=xUXM\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree c3ba7354515d7e43a30c27a231d708692d7a9379\nparent 3b7ec4355be91ab32da850e9a77382300c1ca560\nauthor Sergey Shchetinkin <80354188+byoverr@users.noreply.github.com> 1794349838 +0300\ncommitter GitHub <noreply@github.com> 1794349838 -0800\n\n[MPPI] Fix NoiseGenerator shutdown hang with regenerate_noises (#6768)\n\n* [MPPI] Fix NoiseGenerator shutdown hang with regenerate_noises\n\nshutdown() set active_ and ready_ without holding noise_lock_, so the\nnotification could be lost if the noise thread had just checked the\npredicate and not yet started waiting. The thread then waited forever\nand join() never returned. Set the flags under the lock, and read\nactive_ under the lock in noiseThread() as well.\n\nAdd a regression test that repeats short lifecycles with\nregenerate_noises enabled and fails if shutdown() does not return.\n\nSigned-off-by: Sergey Shchetinkin <80354188+byoverr@users.noreply.github.com>\n\n* [MPPI] Remove NoiseGenerator shutdown regression test\n\nPer review: the fix is kept, the timing-based test is dropped.\n\nSigned-off-by: Sergey Shchetinkin <80354188+byoverr@users.noreply.github.com>\n\n---------\n\nSigned-off-by: Sergey Shchetinkin <80354188+byoverr@users.noreply.github.com>",
+    "verified_at": "2026-11-10T22:30:38Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/d4434b434342aa4507c36f252699166bdeeaca95",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/d4434b434342aa4507c36f252699166bdeeaca95",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/d4434b434342aa4507c36f252699166bdeeaca95/comments",
+  "author": {
+   "login": "byoverr",
+   "id": 80354188,
+   "node_id": "MDQ6VXNlcjgwMzU0MTg4",
+   "avatar_url": "https://avatars.githubusercontent.com/u/80354188?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/byoverr",
+   "html_url": "https://github.com/byoverr",
+   "followers_url": "https://api.github.com/users/byoverr/followers",
+   "following_url": "https://api.github.com/users/byoverr/following{/other_user}",
+   "gists_url": "https://api.github.com/users/byoverr/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/byoverr/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/byoverr/subscriptions",
+   "organizations_url": "https://api.github.com/users/byoverr/orgs",
+   "repos_url": "https://api.github.com/users/byoverr/repos",
+   "events_url": "https://api.github.com/users/byoverr/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/byoverr/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "3b7ec4355be91ab32da850e9a77382300c1ca560",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/3b7ec4355be91ab32da850e9a77382300c1ca560",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/3b7ec4355be91ab32da850e9a77382300c1ca560"
+   }
+  ]
+ },
+ {
+  "sha": "3b7ec4355be91ab32da850e9a77382300c1ca560",
+  "node_id": "C_kwDOCBF7SNoAKDNiN2VjNDM1NWJlOTFhYjMyZGE4NTBlOWE3NzM4MjMwMGMxY2E1NjA",
+  "commit": {
+   "author": {
+    "name": "dependabot[bot]",
+    "email": "49699333+dependabot[bot]@users.noreply.github.com",
+    "date": "2026-11-10T00:34:49Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-10T00:34:49Z"
+   },
+   "message": "\ud83d\udee0\ufe0f Bump docker/login-action from 4.7.0 to 4.8.0 (#6765)\n\nBumps [docker/login-action](https://github.com/docker/login-action) from 4.7.0 to 4.8.0.\n- [Release notes](https://github.com/docker/login-action/releases)\n- [Commits](https://github.com/docker/login-action/compare/v4.7.0...v4.8.0)\n\n---\nupdated-dependencies:\n- dependency-name: docker/login-action\n  dependency-version: 4.8.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+   "tree": {
+    "sha": "1fbe03b95bd49e85e7fdbb6caae09a545ee1330c",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/1fbe03b95bd49e85e7fdbb6caae09a545ee1330c"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/3b7ec4355be91ab32da850e9a77382300c1ca560",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq8mapCRC1aQ7uu5UhlAAAQfcQAKXsTo08h6L8MujiADNkCW/8\nEnKslLE2Thn1nab6AXMyzj9CJF04X3/Q3A9pTEOfgxLn3rXxha9Bg/40pZvNwDjy\nyV/sP8hDVxXJeZPrzRg56LSkdBwT32764fB29I8zaz6CiE5NPwdAk5boJSNY2UcG\nUca3S4riWfMqM98XT+aODVUbC+BuSdJ9sDj3CxXdVtfUfHN3meujfhzInq0KNid7\nN+moOB1TuxkbHkJfqMojxsoJz/BfFPWH8Zn6AsR/ELC8frNTRNq8I+j+6rKuNtsh\nT1HmFs81YFfRUG/78hQNAQ8zlz+XZQRfyUwyBorlS5FfUtchNqIkXUdl7HfOL48x\npJrbO7feYSViNuIFuPh6Sy6pbjX1pdrN8nGDdhR3P/KZGIQuROKtsvRKsNR+U0it\n8aB8Q2bZbAvP5GxWXuY4XsGtBBsDp5d6BIeJnT3Gg/ueQWG5wCkyHV/TldPYGJ4d\nDrx20g+PnON+flh30TvNsccYf7JmsdcO8vjpqPl8w7VvjLnyHhPDYa8y79x98LLD\n46olBV7UoDH7EP65IwLkR1+XUL0jv24pAccn/WvhO6qVNI7iswbo8kXcXgjEBnnP\nfUWLqrx3KwxBNggO6gMchwr6o96oZ1sISMv1nIWBzmCO7ZoqwnuJrpTxp20WY9Tv\nLYZUq/CIjmsV9r6+96gL\n=8SKy\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 1fbe03b95bd49e85e7fdbb6caae09a545ee1330c\nparent f9c876180fa81f3c00c555658cd3f1022b2a1cb2\nauthor dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> 1794270889 -0800\ncommitter GitHub <noreply@github.com> 1794270889 -0800\n\n\ud83d\udee0\ufe0f Bump docker/login-action from 4.7.0 to 4.8.0 (#6765)\n\nBumps [docker/login-action](https://github.com/docker/login-action) from 4.7.0 to 4.8.0.\n- [Release notes](https://github.com/docker/login-action/releases)\n- [Commits](https://github.com/docker/login-action/compare/v4.7.0...v4.8.0)\n\n---\nupdated-dependencies:\n- dependency-name: docker/login-action\n  dependency-version: 4.8.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+    "verified_at": "2026-11-10T00:34:50Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/3b7ec4355be91ab32da850e9a77382300c1ca560",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/3b7ec4355be91ab32da850e9a77382300c1ca560",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/3b7ec4355be91ab32da850e9a77382300c1ca560/comments",
+  "author": {
+   "login": "dependabot[bot]",
+   "id": 49699333,
+   "node_id": "MDM6Qm90NDk2OTkzMzM=",
+   "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/dependabot%5Bbot%5D",
+   "html_url": "https://github.com/apps/dependabot",
+   "followers_url": "https://api.github.com/users/dependabot%5Bbot%5D/followers",
+   "following_url": "https://api.github.com/users/dependabot%5Bbot%5D/following{/other_user}",
+   "gists_url": "https://api.github.com/users/dependabot%5Bbot%5D/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/dependabot%5Bbot%5D/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/dependabot%5Bbot%5D/subscriptions",
+   "organizations_url": "https://api.github.com/users/dependabot%5Bbot%5D/orgs",
+   "repos_url": "https://api.github.com/users/dependabot%5Bbot%5D/repos",
+   "events_url": "https://api.github.com/users/dependabot%5Bbot%5D/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/dependabot%5Bbot%5D/received_events",
+   "type": "Bot",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "f9c876180fa81f3c00c555658cd3f1022b2a1cb2",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/f9c876180fa81f3c00c555658cd3f1022b2a1cb2",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/f9c876180fa81f3c00c555658cd3f1022b2a1cb2"
+   }
+  ]
+ },
+ {
+  "sha": "f9c876180fa81f3c00c555658cd3f1022b2a1cb2",
+  "node_id": "C_kwDOCBF7SNoAKGY5Yzg3NjE4MGZhODFmM2MwMGM1NTU2NThjZDNmMTAyMmIyYTFjYjI",
+  "commit": {
+   "author": {
+    "name": "Adi Vardi",
+    "email": "57910756+adivardi@users.noreply.github.com",
+    "date": "2026-11-09T20:39:29Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-09T20:39:29Z"
+   },
+   "message": "MPPI: Reduce computation time, add OpenMP support to CostCritic (#6228)\n\n* fix typo\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* CostCritic: get collision only once\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* early exit if center is in collision\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* CostCritic: check collisions backwards\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* Clamp exponential arguments\n\nThe clamp (min(80 * temperature)) caps all exp() arguments at -80, where the value is already ~1e-35, slightly above float32's smallest fraction of ~1.2e-38.\nThis eliminates potential underflows &= slow paths in the exp implementation.\nThis reduces computation by ~6x, from 2000-300us to ~400us\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* Add noalias to matrix multiplication\n\nLet's Eigen know there is no aliasing, very small optimization\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* CostCritic: Add OpenMP with 4 threads\n\nReduces computation time from 18-20ms to 5ms\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* Add flag to disable/enable openMP & a param to set no. of threads\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* break long line\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* fix nav2 linter errors\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* Revert \"Add noalias to matrix multiplication\"\n\nThis reverts commit f998f89d7ccc4cc1de5ba2a3284b1d00f81cd809.\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* [nav2_mppi_controller] CostCritic: accumulate trajectory cost in a local\n\nCo-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* avoid data race on trajectories_in_collision with OpenMP\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* Add new param to readme\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* rm unused compile options\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* Update nav2_mppi_controller/src/critics/cost_critic.cpp\n\nSigned-off-by: Adi Vardi <57910756+adivardi@users.noreply.github.com>\n\n---------\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\nSigned-off-by: Adi Vardi <57910756+adivardi@users.noreply.github.com>\nCo-authored-by: Claude Opus 5.5 (1M context) <noreply@anthropic.com>",
+   "tree": {
+    "sha": "81d13571dcca9b110239a8cf3cff816519b2abc5",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/81d13571dcca9b110239a8cf3cff816519b2abc5"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/f9c876180fa81f3c00c555658cd3f1022b2a1cb2",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq8i+BCRC1aQ7uu5UhlAAARqgQAI7CJiaafUG4uK7jwiejTXCZ\nk8RGARa3nqEy4clWdCn8Ck9nlgZPGEsPtaubBaQda+k6xvMVQ2PwB0tMM5aziW9Y\nijlny2th0mNXamuzflTjSqXYL4TwNSMD0R8mur0x6D+q5hMzAuj8aHtv5jZw1rkt\nxNw/jMTJFC9xsnIRlLPBncI9c/LQqQ8Tms2K0G4DLQWYg/bZHWGFvKXhaCNSMA5n\naJF4JwWvYWgZ0uALdIb0GK4dH6v+jPfzUFpF4SG5u4WSpI2ERcxyQM6cnIyTC+7w\n2ASwLjqNKGIBId9iBynN5wrt5zZJcU/ryt52gmmLp9z7/yHB7/LRzNlxyvcXZxK6\nvLdiYk1puib5OTFPA5BjR81WVpHptcpomAaqi4IPlGi3nJ3NrO0tqlH9CzNG+bh4\nRKRvinlq4wmQtQ5nVRR15Vd3p5IFtgpgsU5xU5AiwDTUe2HQvwdur/MpYU17xA9K\nWAOYlaHlcp6LYsFgmQDSk0VcMYDLpswKcA+c+ICkoQbCUkPFdHeM4a3xteCZ1zaP\nFsSytkLAFXxXCoPdjV0gza7nW4Tc6td+emuhgHtwxYKS7WRe0W/of3X/8P5puD4b\n8GLw/jVNk3re6WpDdJBFpK3y3CdArlx3X84+iTxoqbn6jGsS1SRo2SVSPLcxB9pw\npfnYPc61zy2gGKGfqgn4\n=iv+W\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 81d13571dcca9b110239a8cf3cff816519b2abc5\nparent 4728d39e28d8d0dbbd23b63ff2de1ae251167492\nauthor Adi Vardi <57910756+adivardi@users.noreply.github.com> 1794256769 +0100\ncommitter GitHub <noreply@github.com> 1794256769 -0800\n\nMPPI: Reduce computation time, add OpenMP support to CostCritic (#6228)\n\n* fix typo\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* CostCritic: get collision only once\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* early exit if center is in collision\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* CostCritic: check collisions backwards\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* Clamp exponential arguments\n\nThe clamp (min(80 * temperature)) caps all exp() arguments at -80, where the value is already ~1e-35, slightly above float32's smallest fraction of ~1.2e-38.\nThis eliminates potential underflows &= slow paths in the exp implementation.\nThis reduces computation by ~6x, from 2000-300us to ~400us\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* Add noalias to matrix multiplication\n\nLet's Eigen know there is no aliasing, very small optimization\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* CostCritic: Add OpenMP with 4 threads\n\nReduces computation time from 18-20ms to 5ms\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* Add flag to disable/enable openMP & a param to set no. of threads\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* break long line\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* fix nav2 linter errors\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* Revert \"Add noalias to matrix multiplication\"\n\nThis reverts commit f998f89d7ccc4cc1de5ba2a3284b1d00f81cd809.\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* [nav2_mppi_controller] CostCritic: accumulate trajectory cost in a local\n\nCo-Authored-By: Claude Opus 5.5 (1M context) <noreply@anthropic.com>\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* avoid data race on trajectories_in_collision with OpenMP\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* Add new param to readme\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* rm unused compile options\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\n\n* Update nav2_mppi_controller/src/critics/cost_critic.cpp\n\nSigned-off-by: Adi Vardi <57910756+adivardi@users.noreply.github.com>\n\n---------\n\nSigned-off-by: Adi Vardi <adi.vardi@enway.ai>\nSigned-off-by: Adi Vardi <57910756+adivardi@users.noreply.github.com>\nCo-authored-by: Claude Opus 5.5 (1M context) <noreply@anthropic.com>",
+    "verified_at": "2026-11-09T20:39:29Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/f9c876180fa81f3c00c555658cd3f1022b2a1cb2",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/f9c876180fa81f3c00c555658cd3f1022b2a1cb2",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/f9c876180fa81f3c00c555658cd3f1022b2a1cb2/comments",
+  "author": {
+   "login": "adivardi",
+   "id": 57910756,
+   "node_id": "MDQ6VXNlcjU3OTEwNzU2",
+   "avatar_url": "https://avatars.githubusercontent.com/u/57910756?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/adivardi",
+   "html_url": "https://github.com/adivardi",
+   "followers_url": "https://api.github.com/users/adivardi/followers",
+   "following_url": "https://api.github.com/users/adivardi/following{/other_user}",
+   "gists_url": "https://api.github.com/users/adivardi/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/adivardi/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/adivardi/subscriptions",
+   "organizations_url": "https://api.github.com/users/adivardi/orgs",
+   "repos_url": "https://api.github.com/users/adivardi/repos",
+   "events_url": "https://api.github.com/users/adivardi/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/adivardi/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "4728d39e28d8d0dbbd23b63ff2de1ae251167492",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/4728d39e28d8d0dbbd23b63ff2de1ae251167492",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/4728d39e28d8d0dbbd23b63ff2de1ae251167492"
+   }
+  ]
+ },
+ {
+  "sha": "4728d39e28d8d0dbbd23b63ff2de1ae251167492",
+  "node_id": "C_kwDOCBF7SNoAKDQ3MjhkMzllMjhkOGQwZGJiZDIzYjYzZmYyZGUxYWUyNTExNjc0OTI",
+  "commit": {
+   "author": {
+    "name": "Nisarg Panchal",
+    "email": "71684502+Nisarg236@users.noreply.github.com",
+    "date": "2026-11-09T20:25:40Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-09T20:25:40Z"
+   },
+   "message": "fix[smac]: use goal heading in isZoneValid (#6749)\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>",
+   "tree": {
+    "sha": "f711136c016ab4a1c55bbb38276e61b1c924d69f",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/f711136c016ab4a1c55bbb38276e61b1c924d69f"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/4728d39e28d8d0dbbd23b63ff2de1ae251167492",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq8ixECRC1aQ7uu5UhlAAAyVwQAEvOlA8Smx1JR3gROxXgrE3n\nYYwHTmlQ1jDsSuxFfJ/bD2pNO3Kd+AGJZ3yabFznM30TjqMYuWPaekGt5dwzIddu\nAgW0qdX83rtKEDynl+Ntb+733bYbCKYhuYpgAfde/nkndciAEzBgWx72UvIhzfUZ\n4JoLm8Gz9qSNm2bUCZ5BpiHVx4nzs+E0rLqce27162eIRYck6OELD3ArFGOoFmoK\ns9j6x6xZy2g56H2PpHdAZZg1Sz0w6Y5hJ7jh+vD2Eum36s0jtgUA/4jOwM8LnegF\nEfZ8L5u28cFOssJrM3pfD+Cfw8IaRTV+/h4STwggsckehqx3ue9h/UFLLUgRB2aI\na+Z2pCYDFDRa0CdmcdrnvEL7JWdulrN7gbJnzO+3MPwB+VLnAS3hGPuzyCyjFqel\nenHD7UdlUY2VEaPxWff4NHoHnZ9ClurrLkG3K2sfSuy/GVo+je++WKjVUXuA6N6+\ndj4sI3qDu8mdskjJDIh2AuIATqGKtcdZE9RWc0pWjeI8qVsHSNIFdyBkslPNmIpC\nEhkVNnr+CuMTZ9vd5xTvepKjHfCvm5YK3uFvC1Mkzsz9K9qevGEseROoGJToDFBK\nIR1mtrkQqAaXkGjoSWS+kg8UOYVf9zVFiz1ggpfhyb/8Agw/q/X03EXD+sKmZcRk\nJm8/+/EF54M6PXU3Ih3E\n=uC4I\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree f711136c016ab4a1c55bbb38276e61b1c924d69f\nparent 05871738689e9358bfe44d6b2732fb80be3d9612\nauthor Nisarg Panchal <71684502+Nisarg236@users.noreply.github.com> 1794255940 +0900\ncommitter GitHub <noreply@github.com> 1794255940 -0800\n\nfix[smac]: use goal heading in isZoneValid (#6749)\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>",
+    "verified_at": "2026-11-09T20:25:41Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/4728d39e28d8d0dbbd23b63ff2de1ae251167492",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/4728d39e28d8d0dbbd23b63ff2de1ae251167492",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/4728d39e28d8d0dbbd23b63ff2de1ae251167492/comments",
+  "author": {
+   "login": "Nisarg236",
+   "id": 71684502,
+   "node_id": "MDQ6VXNlcjcxNjg0NTAy",
+   "avatar_url": "https://avatars.githubusercontent.com/u/71684502?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Nisarg236",
+   "html_url": "https://github.com/Nisarg236",
+   "followers_url": "https://api.github.com/users/Nisarg236/followers",
+   "following_url": "https://api.github.com/users/Nisarg236/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Nisarg236/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Nisarg236/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Nisarg236/subscriptions",
+   "organizations_url": "https://api.github.com/users/Nisarg236/orgs",
+   "repos_url": "https://api.github.com/users/Nisarg236/repos",
+   "events_url": "https://api.github.com/users/Nisarg236/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Nisarg236/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "05871738689e9358bfe44d6b2732fb80be3d9612",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/05871738689e9358bfe44d6b2732fb80be3d9612",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/05871738689e9358bfe44d6b2732fb80be3d9612"
+   }
+  ]
+ },
+ {
+  "sha": "05871738689e9358bfe44d6b2732fb80be3d9612",
+  "node_id": "C_kwDOCBF7SNoAKDA1ODcxNzM4Njg5ZTkzNThiZmU0NGQ2YjI3MzJmYjgwYmUzZDk2MTI",
+  "commit": {
+   "author": {
+    "name": "Nisarg Panchal",
+    "email": "71684502+Nisarg236@users.noreply.github.com",
+    "date": "2026-11-09T20:18:16Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-09T20:18:16Z"
+   },
+   "message": "fix: NavFn worldToMap and plan through cell centers for Navfn, Smac2D (#6695)\n\n* Use costmap worldToMap for the NavFn start cell\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* remove navfn::worldtomap and add offset in maptoworld\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* fix tests\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* fix tests\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* revert unneeded change\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* failing test\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* Apply Steve's suggestion and make smac2D plan at cell centers\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* check for same cell\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* revert smac changes\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* failing test\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* smac2d changes\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* Update nav2_smac_planner/include/nav2_smac_planner/node_2d.hpp\n\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\n\n* Update nav2_smac_planner/src/node_2d.cpp\n\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\n\n* Update nav2_smac_planner/include/nav2_smac_planner/a_star_impl.hpp\n\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\n\n* Reposition comments in node_2d.cpp for clarity\n\nMoved comments to clarify the purpose of the node representation in the pathfinding algorithm.\n\nSigned-off-by: Nisarg Panchal <71684502+Nisarg236@users.noreply.github.com>\n\n---------\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\nSigned-off-by: Nisarg Panchal <71684502+Nisarg236@users.noreply.github.com>\nCo-authored-by: Steve Macenski <stevenmacenski@gmail.com>",
+   "tree": {
+    "sha": "9fc9d3aaf3e6efe5dc8b4a0497e3c1a09791ead2",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/9fc9d3aaf3e6efe5dc8b4a0497e3c1a09791ead2"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/05871738689e9358bfe44d6b2732fb80be3d9612",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq8iqICRC1aQ7uu5UhlAAAYGYQACowHE5A7IH+qeIirbBflx5x\nR+FIhqc50VYKRcy9hcjNiuy/0BHpiBoINIWLKK7TeG16i12L+ymkVHb8+OhubvNm\nwpY+L8iJNZ7MtkI9/Kc9C4rUXxV4G+bib3zgfconcwe4rG5iIS8AE9HxRkGtq56H\nC7fYufjBFbfPRKnrSc6RzDvB4jbHZSKVM2DlbIYeIiZ0PT8iZqMEUQZchg/iHjqO\nb3TiTP1hsMTz/6XUWzqmUaIURTjVmkPGZ3yIJMxri8rim9FGRBDj/BzMvrB7BDHu\nl17SQ4THtj7vB0tSFSM16Vzy8vmszf+2Fl80M86lz3pW9wKyEVPYLobICiwjENdr\n49z2BeN7CCTf1jDpbvwnt79q+h9AwFcFaJtI27dHFLOs6QemAnLmFyleZiFNUPsn\nSAZxJX/FMrz9L++DlraNvkIxOLNvBQb0tz177o/1YWb4cnAJq37PIscInP+OuOTZ\nDxxyyR70pP7O9Sy2yz01xGbXmD/wYAkhWTflRxto124mtIWI/6AEqah1NlsS+BgM\nI223Buq7k4qn+dLYdHlh+i0l5KMvN3ZbFvNNZlvZqlInX5UonmDrq3W/IRECJRHe\nZKuOquULiax3vYkqPt4JihJPG8RMoVJcwUfIAhpEMPBUdrKEskpxMRKVBKTlobUv\ns6iC33tGvcBXDfIpnz8h\n=7Oga\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 9fc9d3aaf3e6efe5dc8b4a0497e3c1a09791ead2\nparent 59c4b54590c09cf25176b48b09eb3b878e72c50c\nauthor Nisarg Panchal <71684502+Nisarg236@users.noreply.github.com> 1794255496 +0900\ncommitter GitHub <noreply@github.com> 1794255496 -0800\n\nfix: NavFn worldToMap and plan through cell centers for Navfn, Smac2D (#6695)\n\n* Use costmap worldToMap for the NavFn start cell\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* remove navfn::worldtomap and add offset in maptoworld\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* fix tests\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* fix tests\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* revert unneeded change\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* failing test\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* Apply Steve's suggestion and make smac2D plan at cell centers\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* check for same cell\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* revert smac changes\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* failing test\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* smac2d changes\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* Update nav2_smac_planner/include/nav2_smac_planner/node_2d.hpp\n\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\n\n* Update nav2_smac_planner/src/node_2d.cpp\n\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\n\n* Update nav2_smac_planner/include/nav2_smac_planner/a_star_impl.hpp\n\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\n\n* Reposition comments in node_2d.cpp for clarity\n\nMoved comments to clarify the purpose of the node representation in the pathfinding algorithm.\n\nSigned-off-by: Nisarg Panchal <71684502+Nisarg236@users.noreply.github.com>\n\n---------\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\nSigned-off-by: Nisarg Panchal <71684502+Nisarg236@users.noreply.github.com>\nCo-authored-by: Steve Macenski <stevenmacenski@gmail.com>",
+    "verified_at": "2026-11-09T20:18:17Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/05871738689e9358bfe44d6b2732fb80be3d9612",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/05871738689e9358bfe44d6b2732fb80be3d9612",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/05871738689e9358bfe44d6b2732fb80be3d9612/comments",
+  "author": {
+   "login": "Nisarg236",
+   "id": 71684502,
+   "node_id": "MDQ6VXNlcjcxNjg0NTAy",
+   "avatar_url": "https://avatars.githubusercontent.com/u/71684502?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Nisarg236",
+   "html_url": "https://github.com/Nisarg236",
+   "followers_url": "https://api.github.com/users/Nisarg236/followers",
+   "following_url": "https://api.github.com/users/Nisarg236/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Nisarg236/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Nisarg236/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Nisarg236/subscriptions",
+   "organizations_url": "https://api.github.com/users/Nisarg236/orgs",
+   "repos_url": "https://api.github.com/users/Nisarg236/repos",
+   "events_url": "https://api.github.com/users/Nisarg236/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Nisarg236/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "59c4b54590c09cf25176b48b09eb3b878e72c50c",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/59c4b54590c09cf25176b48b09eb3b878e72c50c",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/59c4b54590c09cf25176b48b09eb3b878e72c50c"
+   }
+  ]
+ },
+ {
+  "sha": "59c4b54590c09cf25176b48b09eb3b878e72c50c",
+  "node_id": "C_kwDOCBF7SNoAKDU5YzRiNTQ1OTBjMDljZjI1MTc2YjQ4YjA5ZWIzYjg3OGU3MmM1MGM",
+  "commit": {
+   "author": {
+    "name": "blessedefe4real",
+    "email": "blessedefe4real@gmail.com",
+    "date": "2026-11-09T20:07:15Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-09T20:07:15Z"
+   },
+   "message": "BasicNavigator.lifecycleStartup: wait for the STARTUP request to finish (#6752)\n\nThe loop checked 'if not future:', but an rclpy Future is always truthy,\nso it broke out after a single 0.1 s spin. lifecycleStartup() returned\nbefore the lifecycle manager had answered, and the fallback that publishes\nthe initial pose while startup is pending never ran.\n\nCheck future.done() instead, and add a test with a lifecycle manager that\ntakes a second to answer.\n\nSigned-off-by: blessedefe4real <234967906+blessedefe4real@users.noreply.github.com>\nCo-authored-by: blessedefe4real <234967906+blessedefe4real@users.noreply.github.com>",
+   "tree": {
+    "sha": "791eed3b447c7d4a59c557e9cbdf8adf1b2f7948",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/791eed3b447c7d4a59c557e9cbdf8adf1b2f7948"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/59c4b54590c09cf25176b48b09eb3b878e72c50c",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq8ifzCRC1aQ7uu5UhlAAAwhwQADKs/iv4jex2uDPKmAK1lAes\nCqUbwcK7a0CqYWHDH3B74ejP/bKXYxysoPI+ilY8ceq1MRbwOsHTAQRQ6C51COgj\no17gRz7RL7Pn37zzuA8/Jfn0wpJf7ybjXZlAdbGd6ib377yFN6K2DFVmO6nVm85K\nTUlUVQAOGhbcuzivSTHQE270XF21/9tl87kL9ZRgPznofrteIpXrt++WFS+JHU7D\nWh4BDF2+rxCwAZHt96L7/bTqIW5BZPYgqf1mJfZzjPxR3NwKUXv8eF5spMGpp7Ze\nSd8E7bM8omeEoOr0U1LvsPXoT5E7c6BvlGPYS+ylrKBoWsCg6Q0iVZ0P7mXmhEsR\nykSPrcJysqxKTczETMKRLLYapso1lijXan8wPLuR1h/NI7QqxVm8exi9yRLZpw20\nNEgMXTei77f1amce0bhatp5HqMp5Cg94tJMtPJW+Cg0sPlX8UU/qVRdtsOC76a+g\nhdmcOGI1+wI3Ht6cVW1sn3hgDfViDmIAPNAsaP8u2M5vXcUjhjel/Ip++RToLkuJ\nvPpQSgIj7kxhyBYl6c6hOwGdqGcFzTciodWUngELCfdnHhpvUDLIGmkYAcyJn5D3\nSabRfdBzAHCD9yG485AxaFdjvByXh/hm03aTASEcydBEBxfbL9c4krG4k2r/PGFP\nlPpv3bGqbvJec8EMEsQQ\n=BdSR\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 791eed3b447c7d4a59c557e9cbdf8adf1b2f7948\nparent a34d21af3922b60e50f7f51e72633759084ecf13\nauthor blessedefe4real <blessedefe4real@gmail.com> 1794254835 +0000\ncommitter GitHub <noreply@github.com> 1794254835 -0800\n\nBasicNavigator.lifecycleStartup: wait for the STARTUP request to finish (#6752)\n\nThe loop checked 'if not future:', but an rclpy Future is always truthy,\nso it broke out after a single 0.1 s spin. lifecycleStartup() returned\nbefore the lifecycle manager had answered, and the fallback that publishes\nthe initial pose while startup is pending never ran.\n\nCheck future.done() instead, and add a test with a lifecycle manager that\ntakes a second to answer.\n\nSigned-off-by: blessedefe4real <234967906+blessedefe4real@users.noreply.github.com>\nCo-authored-by: blessedefe4real <234967906+blessedefe4real@users.noreply.github.com>",
+    "verified_at": "2026-11-09T20:07:15Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/59c4b54590c09cf25176b48b09eb3b878e72c50c",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/59c4b54590c09cf25176b48b09eb3b878e72c50c",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/59c4b54590c09cf25176b48b09eb3b878e72c50c/comments",
+  "author": {
+   "login": "blessedefe4real",
+   "id": 234967906,
+   "node_id": "U_kgDODgFTYg",
+   "avatar_url": "https://avatars.githubusercontent.com/u/234967906?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/blessedefe4real",
+   "html_url": "https://github.com/blessedefe4real",
+   "followers_url": "https://api.github.com/users/blessedefe4real/followers",
+   "following_url": "https://api.github.com/users/blessedefe4real/following{/other_user}",
+   "gists_url": "https://api.github.com/users/blessedefe4real/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/blessedefe4real/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/blessedefe4real/subscriptions",
+   "organizations_url": "https://api.github.com/users/blessedefe4real/orgs",
+   "repos_url": "https://api.github.com/users/blessedefe4real/repos",
+   "events_url": "https://api.github.com/users/blessedefe4real/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/blessedefe4real/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "a34d21af3922b60e50f7f51e72633759084ecf13",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/a34d21af3922b60e50f7f51e72633759084ecf13",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/a34d21af3922b60e50f7f51e72633759084ecf13"
+   }
+  ]
+ },
+ {
+  "sha": "a34d21af3922b60e50f7f51e72633759084ecf13",
+  "node_id": "C_kwDOCBF7SNoAKGEzNGQyMWFmMzkyMmI2MGU1MGY3ZjUxZTcyNjMzNzU5MDg0ZWNmMTM",
+  "commit": {
+   "author": {
+    "name": "blessedefe4real",
+    "email": "blessedefe4real@gmail.com",
+    "date": "2026-11-09T19:56:30Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-09T19:56:30Z"
+   },
+   "message": "DistanceController: read distance port each time the node starts (#6750)\n\nThe distance input was only read in the constructor. When it is remapped\nto a blackboard entry that is set after the tree is created, getInput\nfailed and the default 1.0 m was used for the life of the tree, and later\nchanges to the entry were ignored.\n\nRead it in an initialize() step when the node goes from idle to running,\nas RateController, DistanceTraveled and the other nodes already do.\n\nSigned-off-by: blessedefe4real <234967906+blessedefe4real@users.noreply.github.com>\nCo-authored-by: blessedefe4real <234967906+blessedefe4real@users.noreply.github.com>",
+   "tree": {
+    "sha": "ad300977f69092c30b7097de5c90cdadcf769e6b",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/ad300977f69092c30b7097de5c90cdadcf769e6b"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/a34d21af3922b60e50f7f51e72633759084ecf13",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq8iVuCRC1aQ7uu5UhlAAAYKYQAGaE2b0DhzifEdsW79EO3nJf\n6xoyXsN2IUuxA2Z0FmvQsRw8kIn4h+Wodutrbojb1kmnmbvpx+jK7uPQM6mrgiFH\nn/Tok8mtOJ2wtzJnmYD3KR4cw+q0KXf+kxA3p1dElOZ66FqSLnGZCAF3mz8JXh8+\njrenIZfl8s0EBp7x18/DcEWDCZy7DoWhIn4bX0dDzSrJbHW/YbPVw1/WyAbc72bV\nbr1Sr5D86SLldcWuxVNwC/jbAbafasjy1JhBzYyMgDYxeSuQuHNPQdSMaANZTif8\nXgZovVlhVdt+EaETZKwTW/K8IdMULwrHAxL+hXLCxvC+2cNALAtO2lmXYx15GbUJ\nXA3OlgdP+/A6KoAUvizrRucULrxytmO3uEqbPtYIh/rkFtZ7SPeY219oyqfo5D7m\nnGhrigSNnzkPiKGOvk2CA4HyWKGrvUM+uIVF2XoTF5fLi3cRDVX5XGQd76+/H3iG\nd3s72SnSkgTfCVkbrP4WHYAeIdgjp9PiJtKCeHY/D0pBGZtIN1JexsYS9ukas1gu\nJFxxTkdA9WyJUUI2JassajFZXOgxJwYYKY7SG8Pdv2OH/RaeHd+AiHTMppyHXXK7\novyKql8f2fsUk8ajWteTB/8qokJ/UJ7MnxecJrpe+h59OfYCAcdzxEjU+ApZTO/S\nnb/r1QTsQ8x+M/0fygv4\n=7VzM\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree ad300977f69092c30b7097de5c90cdadcf769e6b\nparent 35d920348c447babf02889d82812993f3967298a\nauthor blessedefe4real <blessedefe4real@gmail.com> 1794254190 +0000\ncommitter GitHub <noreply@github.com> 1794254190 -0800\n\nDistanceController: read distance port each time the node starts (#6750)\n\nThe distance input was only read in the constructor. When it is remapped\nto a blackboard entry that is set after the tree is created, getInput\nfailed and the default 1.0 m was used for the life of the tree, and later\nchanges to the entry were ignored.\n\nRead it in an initialize() step when the node goes from idle to running,\nas RateController, DistanceTraveled and the other nodes already do.\n\nSigned-off-by: blessedefe4real <234967906+blessedefe4real@users.noreply.github.com>\nCo-authored-by: blessedefe4real <234967906+blessedefe4real@users.noreply.github.com>",
+    "verified_at": "2026-11-09T19:56:30Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/a34d21af3922b60e50f7f51e72633759084ecf13",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/a34d21af3922b60e50f7f51e72633759084ecf13",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/a34d21af3922b60e50f7f51e72633759084ecf13/comments",
+  "author": {
+   "login": "blessedefe4real",
+   "id": 234967906,
+   "node_id": "U_kgDODgFTYg",
+   "avatar_url": "https://avatars.githubusercontent.com/u/234967906?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/blessedefe4real",
+   "html_url": "https://github.com/blessedefe4real",
+   "followers_url": "https://api.github.com/users/blessedefe4real/followers",
+   "following_url": "https://api.github.com/users/blessedefe4real/following{/other_user}",
+   "gists_url": "https://api.github.com/users/blessedefe4real/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/blessedefe4real/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/blessedefe4real/subscriptions",
+   "organizations_url": "https://api.github.com/users/blessedefe4real/orgs",
+   "repos_url": "https://api.github.com/users/blessedefe4real/repos",
+   "events_url": "https://api.github.com/users/blessedefe4real/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/blessedefe4real/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "35d920348c447babf02889d82812993f3967298a",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/35d920348c447babf02889d82812993f3967298a",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/35d920348c447babf02889d82812993f3967298a"
+   }
+  ]
+ }
+]

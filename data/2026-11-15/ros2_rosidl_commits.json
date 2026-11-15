@@ -1,0 +1,84 @@
+[
+ {
+  "sha": "b58428d6f647e4d16cd5f23d806a6d13274e6e50",
+  "node_id": "C_kwDOAUvaeNoAKGI1ODQyOGQ2ZjY0N2U0ZDE2Y2Q1ZjIzZDgwNmE2ZDEzMjc0ZTZlNTA",
+  "commit": {
+   "author": {
+    "name": "Robolightning",
+    "email": "89173189+Robolightning@users.noreply.github.com",
+    "date": "2026-11-10T00:34:44Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-10T00:34:44Z"
+   },
+   "message": "Use POSIX IDL keys for type-description tuples on Windows (#1023)\n\nSigned-off-by: Robolightning <irobolightning@gmail.com>",
+   "tree": {
+    "sha": "e9404348ad108fb3d6238f70550fe08488a2f04f",
+    "url": "https://api.github.com/repos/ros2/rosidl/git/trees/e9404348ad108fb3d6238f70550fe08488a2f04f"
+   },
+   "url": "https://api.github.com/repos/ros2/rosidl/git/commits/b58428d6f647e4d16cd5f23d806a6d13274e6e50",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq8makCRC1aQ7uu5UhlAAAwNwQABcoIBbVDxrDt2kqR6U6o9LK\nbU+Gw0ZEzpUy8BZFdyEycfBjAQyYtiPyqBSVzxpbyyaqG+ssYQaejUmU6+hAjNHG\n8vvrKGyuTSxPYO7fj5izRo8JgATTrmO2Sif2I6/yiam7Xo3Em41zgyn/TK5LQSo4\n/RintwriY/pBptB4x0w1Qx2gvqlExrYGg1/I1mf+32uWj8qfhq18ygxFQ8COhz3A\nFZY9osSlUisucURXXnWW+AbVisCOmxgOgxSnO1TXVbiaUsx2OZGxa/4Ie3MgbLDx\ntSQ4Q+Zz2ij59NBLILDIL13s8vGer8Tg2wxgiStTPCNWpSnEL9U7LmreH9qrbAoy\niRUKME7fwOI2ZSJyu725+gPH4Ow9ccPHkCdIycRZz0Qu7OO8NfI8LeIgcCYspAru\n6+C5VLkncc/q0TNqzmKFF5ZgzTVgsd2i1+3NRdMFHRBF9bSJDx1hnQiNXF7CYGLl\nCO1fgphYkNNwWtJ65fT+v3j5h41InofbR8WyvOwhAjIQCchyz87aq+taiu9ANzU/\nBVxvePoBTOiFvlwoHZNh+Jd4HfzzWs6vwV+6CanqEX+9WaYfqJBvAFQ6ziYPcWXp\nEWX878RG1nrtm9BMb/ePXgkcn5d21uHwvV6ra4H5cEn9ET0h/Sa3BAHdLM0TUMMP\njYXx6yFXlykJr+dsW3sG\n=EuMI\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree e9404348ad108fb3d6238f70550fe08488a2f04f\nparent fb7429f80de26ccffc13daf6e3d361589e661c52\nauthor Robolightning <89173189+Robolightning@users.noreply.github.com> 1794270884 +0700\ncommitter GitHub <noreply@github.com> 1794270884 -0800\n\nUse POSIX IDL keys for type-description tuples on Windows (#1023)\n\nSigned-off-by: Robolightning <irobolightning@gmail.com>",
+    "verified_at": "2026-11-10T00:34:45Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rosidl/commits/b58428d6f647e4d16cd5f23d806a6d13274e6e50",
+  "html_url": "https://github.com/ros2/rosidl/commit/b58428d6f647e4d16cd5f23d806a6d13274e6e50",
+  "comments_url": "https://api.github.com/repos/ros2/rosidl/commits/b58428d6f647e4d16cd5f23d806a6d13274e6e50/comments",
+  "author": {
+   "login": "Robolightning",
+   "id": 89173189,
+   "node_id": "MDQ6VXNlcjg5MTczMTg5",
+   "avatar_url": "https://avatars.githubusercontent.com/u/89173189?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Robolightning",
+   "html_url": "https://github.com/Robolightning",
+   "followers_url": "https://api.github.com/users/Robolightning/followers",
+   "following_url": "https://api.github.com/users/Robolightning/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Robolightning/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Robolightning/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Robolightning/subscriptions",
+   "organizations_url": "https://api.github.com/users/Robolightning/orgs",
+   "repos_url": "https://api.github.com/users/Robolightning/repos",
+   "events_url": "https://api.github.com/users/Robolightning/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Robolightning/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "fb7429f80de26ccffc13daf6e3d361589e661c52",
+    "url": "https://api.github.com/repos/ros2/rosidl/commits/fb7429f80de26ccffc13daf6e3d361589e661c52",
+    "html_url": "https://github.com/ros2/rosidl/commit/fb7429f80de26ccffc13daf6e3d361589e661c52"
+   }
+  ]
+ }
+]

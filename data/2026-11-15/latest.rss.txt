@@ -1,0 +1,156 @@
+Title: Open Robotics Discourse - Latest topics
+
+URL Source: https://discourse.ros.org/latest.rss
+
+Final URL: https://discourse.openrobotics.org/latest.rss
+
+Markdown Content:
+### [Dynamic Footprint for Nav2](https://discourse.openrobotics.org/t/dynamic-footprint-for-nav2/59805)
+
+[https://discourse.openrobotics.org/t/dynamic-footprint-for-nav2/59805](https://discourse.openrobotics.org/t/dynamic-footprint-for-nav2/59805)  
+Sun, 15 Nov 2026 15:53:23 +0000
+
+### [MOCAP4ROS2 2.0.0 released: one interface for OptiTrack, Vicon, Qualisys and Gazebo, new tools and website](https://discourse.openrobotics.org/t/mocap4ros2-2-0-0-released-one-interface-for-optitrack-vicon-qualisys-and-gazebo-new-tools-and-website/59801)
+
+[https://discourse.openrobotics.org/t/mocap4ros2-2-0-0-released-one-interface-for-optitrack-vicon-qualisys-and-gazebo-new-tools-and-website/59801](https://discourse.openrobotics.org/t/mocap4ros2-2-0-0-released-one-interface-for-optitrack-vicon-qualisys-and-gazebo-new-tools-and-website/59801)  
+Sun, 15 Nov 2026 08:19:17 +0000
+
+### [ROS News for the Week of November 9th, 2026](https://discourse.openrobotics.org/t/ros-news-for-the-week-of-november-9th-2026/59767)
+
+[https://discourse.openrobotics.org/t/ros-news-for-the-week-of-november-9th-2026/59767](https://discourse.openrobotics.org/t/ros-news-for-the-week-of-november-9th-2026/59767)  
+Fri, 13 Nov 2026 19:35:01 +0000
+
+### [Sharing an open-source 3D spatial sensing ecosystem for HM-LD1 dToF LiDAR (ROS 1/ROS 2, Jetson, Android, & Demos)](https://discourse.openrobotics.org/t/sharing-an-open-source-3d-spatial-sensing-ecosystem-for-hm-ld1-dtof-lidar-ros-1-ros-2-jetson-android-demos/59765)
+
+[https://discourse.openrobotics.org/t/sharing-an-open-source-3d-spatial-sensing-ecosystem-for-hm-ld1-dtof-lidar-ros-1-ros-2-jetson-android-demos/59765](https://discourse.openrobotics.org/t/sharing-an-open-source-3d-spatial-sensing-ecosystem-for-hm-ld1-dtof-lidar-ros-1-ros-2-jetson-android-demos/59765)  
+Fri, 13 Nov 2026 16:54:23 +0000
+
+### [High-Precision Polarimetric 3D Depth Camera (P100R) for Advanced Robotics, AGV Navigation, and Anti-Reflective Obstacle Avoidance](https://discourse.openrobotics.org/t/high-precision-polarimetric-3d-depth-camera-p100r-for-advanced-robotics-agv-navigation-and-anti-reflective-obstacle-avoidance/59761)
+
+[https://discourse.openrobotics.org/t/high-precision-polarimetric-3d-depth-camera-p100r-for-advanced-robotics-agv-navigation-and-anti-reflective-obstacle-avoidance/59761](https://discourse.openrobotics.org/t/high-precision-polarimetric-3d-depth-camera-p100r-for-advanced-robotics-agv-navigation-and-anti-reflective-obstacle-avoidance/59761)  
+Fri, 13 Nov 2026 16:47:05 +0000
+
+### [Introducing POSIM (Project DAVE ported to ROS 2 Lyrical / Gazebo Jetty) and WWW-POSIM (web and desktop application for Windows, Linux and macOS)](https://discourse.openrobotics.org/t/introducing-posim-project-dave-ported-to-ros-2-lyrical-gazebo-jetty-and-www-posim-web-and-desktop-application-for-windows-linux-and-macos/59759)
+
+[https://discourse.openrobotics.org/t/introducing-posim-project-dave-ported-to-ros-2-lyrical-gazebo-jetty-and-www-posim-web-and-desktop-application-for-windows-linux-and-macos/59759](https://discourse.openrobotics.org/t/introducing-posim-project-dave-ported-to-ros-2-lyrical-gazebo-jetty-and-www-posim-web-and-desktop-application-for-windows-linux-and-macos/59759)  
+Fri, 13 Nov 2026 16:46:44 +0000
+
+### [Ros2ebpf: topic/service rates and drop indicators for every ROS 2 process on a host, via eBPF, no rebuild or restart](https://discourse.openrobotics.org/t/ros2ebpf-topic-service-rates-and-drop-indicators-for-every-ros-2-process-on-a-host-via-ebpf-no-rebuild-or-restart/59744)
+
+[https://discourse.openrobotics.org/t/ros2ebpf-topic-service-rates-and-drop-indicators-for-every-ros-2-process-on-a-host-via-ebpf-no-rebuild-or-restart/59744](https://discourse.openrobotics.org/t/ros2ebpf-topic-service-rates-and-drop-indicators-for-every-ros-2-process-on-a-host-via-ebpf-no-rebuild-or-restart/59744)  
+Fri, 13 Nov 2026 04:54:37 +0000
+
+### [PLEM drive layer v0.11.0: EtherCAT CiA 402 drives under ros2_control on Jetson AGX Orin (Jazzy)](https://discourse.openrobotics.org/t/plem-drive-layer-v0-11-0-ethercat-cia-402-drives-under-ros2-control-on-jetson-agx-orin-jazzy/59740)
+
+[https://discourse.openrobotics.org/t/plem-drive-layer-v0-11-0-ethercat-cia-402-drives-under-ros2-control-on-jetson-agx-orin-jazzy/59740](https://discourse.openrobotics.org/t/plem-drive-layer-v0-11-0-ethercat-cia-402-drives-under-ros2-control-on-jetson-agx-orin-jazzy/59740)  
+Thu, 12 Nov 2026 21:24:39 +0000
+
+### [Seeking Technical Co-Founders | General-Purpose Construction Robotics (Immediate Deployable Pipeline)](https://discourse.openrobotics.org/t/seeking-technical-co-founders-general-purpose-construction-robotics-immediate-deployable-pipeline/59732)
+
+[https://discourse.openrobotics.org/t/seeking-technical-co-founders-general-purpose-construction-robotics-immediate-deployable-pipeline/59732](https://discourse.openrobotics.org/t/seeking-technical-co-founders-general-purpose-construction-robotics-immediate-deployable-pipeline/59732)  
+Thu, 12 Nov 2026 16:37:27 +0000
+
+### [Building a 15.5g Monocular VIO Module (RoboBaton Neo): Hardware Sync, 0.6W Power, and EuRoC Benchmarks](https://discourse.openrobotics.org/t/building-a-15-5g-monocular-vio-module-robobaton-neo-hardware-sync-0-6w-power-and-euroc-benchmarks/59731)
+
+[https://discourse.openrobotics.org/t/building-a-15-5g-monocular-vio-module-robobaton-neo-hardware-sync-0-6w-power-and-euroc-benchmarks/59731](https://discourse.openrobotics.org/t/building-a-15-5g-monocular-vio-module-robobaton-neo-hardware-sync-0-6w-power-and-euroc-benchmarks/59731)  
+Thu, 12 Nov 2026 16:37:07 +0000
+
+### [Follow-up meeting on REP 0157: Monday, 16 November 2026](https://discourse.openrobotics.org/t/follow-up-meeting-on-rep-0157-monday-16-november-2026/59725)
+
+[https://discourse.openrobotics.org/t/follow-up-meeting-on-rep-0157-monday-16-november-2026/59725](https://discourse.openrobotics.org/t/follow-up-meeting-on-rep-0157-monday-16-november-2026/59725)  
+Thu, 12 Nov 2026 07:30:53 +0000
+
+### [Preparing for Humble sync 2026-11-16](https://discourse.openrobotics.org/t/preparing-for-humble-sync-2026-11-16/59720)
+
+[https://discourse.openrobotics.org/t/preparing-for-humble-sync-2026-11-16/59720](https://discourse.openrobotics.org/t/preparing-for-humble-sync-2026-11-16/59720)  
+Wed, 11 Nov 2026 18:48:56 +0000
+
+### [This Week at Open Robotics Headquarters (2026-11-02)](https://discourse.openrobotics.org/t/this-week-at-open-robotics-headquarters-2026-11-02/59716)
+
+[https://discourse.openrobotics.org/t/this-week-at-open-robotics-headquarters-2026-11-02/59716](https://discourse.openrobotics.org/t/this-week-at-open-robotics-headquarters-2026-11-02/59716)  
+Wed, 11 Nov 2026 16:26:43 +0000
+
+### [Preparing for Jazzy Sync 2026-11-13](https://discourse.openrobotics.org/t/preparing-for-jazzy-sync-2026-11-13/59709)
+
+[https://discourse.openrobotics.org/t/preparing-for-jazzy-sync-2026-11-13/59709](https://discourse.openrobotics.org/t/preparing-for-jazzy-sync-2026-11-13/59709)  
+Wed, 11 Nov 2026 07:22:09 +0000
+
+### [Gazebo PMC Meeting Minutes 2026-11-09](https://discourse.openrobotics.org/t/gazebo-pmc-meeting-minutes-2026-11-09/59702)
+
+[https://discourse.openrobotics.org/t/gazebo-pmc-meeting-minutes-2026-11-09/59702](https://discourse.openrobotics.org/t/gazebo-pmc-meeting-minutes-2026-11-09/59702)  
+Wed, 11 Nov 2026 03:16:13 +0000
+
+### [Introducing spot_basic: A simpler interface for Spot in ROS 2](https://discourse.openrobotics.org/t/introducing-spot-basic-a-simpler-interface-for-spot-in-ros-2/59696)
+
+[https://discourse.openrobotics.org/t/introducing-spot-basic-a-simpler-interface-for-spot-in-ros-2/59696](https://discourse.openrobotics.org/t/introducing-spot-basic-a-simpler-interface-for-spot-in-ros-2/59696)  
+Tue, 10 Nov 2026 21:25:39 +0000
+
+### [Open-source ROS 2 client bridge for pre-motor human intent telemetry (SI Module 01)](https://discourse.openrobotics.org/t/open-source-ros-2-client-bridge-for-pre-motor-human-intent-telemetry-si-module-01/59695)
+
+[https://discourse.openrobotics.org/t/open-source-ros-2-client-bridge-for-pre-motor-human-intent-telemetry-si-module-01/59695](https://discourse.openrobotics.org/t/open-source-ros-2-client-bridge-for-pre-motor-human-intent-telemetry-si-module-01/59695)  
+Tue, 10 Nov 2026 19:16:29 +0000
+
+### [Access your ROS 2 graph anywhere in the world with LiveKit Portal for ROS 2](https://discourse.openrobotics.org/t/access-your-ros-2-graph-anywhere-in-the-world-with-livekit-portal-for-ros-2/59694)
+
+[https://discourse.openrobotics.org/t/access-your-ros-2-graph-anywhere-in-the-world-with-livekit-portal-for-ros-2/59694](https://discourse.openrobotics.org/t/access-your-ros-2-graph-anywhere-in-the-world-with-livekit-portal-for-ros-2/59694)  
+Tue, 10 Nov 2026 18:27:30 +0000
+
+### [Improved write performance for mcap/rosbag2](https://discourse.openrobotics.org/t/improved-write-performance-for-mcap-rosbag2/59691)
+
+[https://discourse.openrobotics.org/t/improved-write-performance-for-mcap-rosbag2/59691](https://discourse.openrobotics.org/t/improved-write-performance-for-mcap-rosbag2/59691)  
+Tue, 10 Nov 2026 16:19:47 +0000
+
+### [Building a Long-Range DIY FPV Drone for Aerial Photography](https://discourse.openrobotics.org/t/building-a-long-range-diy-fpv-drone-for-aerial-photography/59689)
+
+[https://discourse.openrobotics.org/t/building-a-long-range-diy-fpv-drone-for-aerial-photography/59689](https://discourse.openrobotics.org/t/building-a-long-range-diy-fpv-drone-for-aerial-photography/59689)  
+Tue, 10 Nov 2026 15:58:25 +0000
+
+### [Robotics Prototyping Engineer, Real2Sim](https://discourse.openrobotics.org/t/robotics-prototyping-engineer-real2sim/59687)
+
+[https://discourse.openrobotics.org/t/robotics-prototyping-engineer-real2sim/59687](https://discourse.openrobotics.org/t/robotics-prototyping-engineer-real2sim/59687)  
+Tue, 10 Nov 2026 15:57:07 +0000
+
+### [Founding robotics lead - London](https://discourse.openrobotics.org/t/founding-robotics-lead-london/59686)
+
+[https://discourse.openrobotics.org/t/founding-robotics-lead-london/59686](https://discourse.openrobotics.org/t/founding-robotics-lead-london/59686)  
+Tue, 10 Nov 2026 15:56:52 +0000
+
+### [OSRF adopts an updated policy on use of genAI/LLM tools in contributions](https://discourse.openrobotics.org/t/osrf-adopts-an-updated-policy-on-use-of-genai-llm-tools-in-contributions/59685)
+
+[https://discourse.openrobotics.org/t/osrf-adopts-an-updated-policy-on-use-of-genai-llm-tools-in-contributions/59685](https://discourse.openrobotics.org/t/osrf-adopts-an-updated-policy-on-use-of-genai-llm-tools-in-contributions/59685)  
+Tue, 10 Nov 2026 15:18:04 +0000
+
+### [TC-PEBRAS is hosting a video competition! $250 awards, 3 min videos, due Dec 12, 2026](https://discourse.openrobotics.org/t/tc-pebras-is-hosting-a-video-competition-250-awards-3-min-videos-due-dec-12-2026/59667)
+
+[https://discourse.openrobotics.org/t/tc-pebras-is-hosting-a-video-competition-250-awards-3-min-videos-due-dec-12-2026/59667](https://discourse.openrobotics.org/t/tc-pebras-is-hosting-a-video-competition-250-awards-3-min-videos-due-dec-12-2026/59667)  
+Mon, 09 Nov 2026 20:25:26 +0000
+
+### [Senior ROS2 & Python Developer — Shyld AI | Up to $30/hr](https://discourse.openrobotics.org/t/senior-ros2-python-developer-shyld-ai-up-to-30-hr/59662)
+
+[https://discourse.openrobotics.org/t/senior-ros2-python-developer-shyld-ai-up-to-30-hr/59662](https://discourse.openrobotics.org/t/senior-ros2-python-developer-shyld-ai-up-to-30-hr/59662)  
+Mon, 09 Nov 2026 17:11:16 +0000
+
+### [Corebrum OS — A Linux desktop for ROS 2, AI agents, and Physical AI 🤖](https://discourse.openrobotics.org/t/corebrum-os-a-linux-desktop-for-ros-2-ai-agents-and-physical-ai/59657)
+
+[https://discourse.openrobotics.org/t/corebrum-os-a-linux-desktop-for-ros-2-ai-agents-and-physical-ai/59657](https://discourse.openrobotics.org/t/corebrum-os-a-linux-desktop-for-ros-2-ai-agents-and-physical-ai/59657)  
+Mon, 09 Nov 2026 15:22:01 +0000
+
+### [Spatial Math Python 1.1.19 released](https://discourse.openrobotics.org/t/spatial-math-python-1-1-19-released/59655)
+
+[https://discourse.openrobotics.org/t/spatial-math-python-1-1-19-released/59655](https://discourse.openrobotics.org/t/spatial-math-python-1-1-19-released/59655)  
+Mon, 09 Nov 2026 14:35:49 +0000
+
+### [StrataSLAM: open-source multi-floor SLAM for ROS 2 (stairs, elevators, ramps, identical floors)](https://discourse.openrobotics.org/t/strataslam-open-source-multi-floor-slam-for-ros-2-stairs-elevators-ramps-identical-floors/59649)
+
+[https://discourse.openrobotics.org/t/strataslam-open-source-multi-floor-slam-for-ros-2-stairs-elevators-ramps-identical-floors/59649](https://discourse.openrobotics.org/t/strataslam-open-source-multi-floor-slam-for-ros-2-stairs-elevators-ramps-identical-floors/59649)  
+Mon, 09 Nov 2026 08:43:47 +0000
+
+### [Observer: An Open Experiment in Interest-Driven Artificial World Modeling](https://discourse.openrobotics.org/t/observer-an-open-experiment-in-interest-driven-artificial-world-modeling/59642)
+
+[https://discourse.openrobotics.org/t/observer-an-open-experiment-in-interest-driven-artificial-world-modeling/59642](https://discourse.openrobotics.org/t/observer-an-open-experiment-in-interest-driven-artificial-world-modeling/59642)  
+Sun, 08 Nov 2026 23:52:47 +0000
+
+### [How do robotics teams handle perception failures and training data?](https://discourse.openrobotics.org/t/how-do-robotics-teams-handle-perception-failures-and-training-data/59640)
+
+[https://discourse.openrobotics.org/t/how-do-robotics-teams-handle-perception-failures-and-training-data/59640](https://discourse.openrobotics.org/t/how-do-robotics-teams-handle-perception-failures-and-training-data/59640)  
+Sun, 08 Nov 2026 23:51:45 +0000

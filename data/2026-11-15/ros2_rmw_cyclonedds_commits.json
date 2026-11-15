@@ -1,0 +1,84 @@
+[
+ {
+  "sha": "13fc15678f520eb93a8923f533fd9603e065a5a9",
+  "node_id": "C_kwDOCFxtptoAKDEzZmMxNTY3OGY1MjBlYjkzYTg5MjNmNTMzZmQ5NjAzZTA2NWE1YTk",
+  "commit": {
+   "author": {
+    "name": "Michael Carroll",
+    "email": "mjcarroll.oss@gmail.com",
+    "date": "2026-11-09T22:08:16Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-09T22:08:16Z"
+   },
+   "message": "Add local endpoints to the graph cache synchronously (#626)\n\n* Add local endpoints to the graph cache synchronously\n\nPublishers and subscriptions created by this context were only added to\nthe graph cache by the discovery thread, when it processed the\ncorresponding DCPSPublication/DCPSSubscription builtin-topic sample. A\ngraph query made right after rmw_create_publisher/subscription returned\n(count_publishers, get_publishers_info_by_topic, ...) could therefore\nmiss the new endpoint, and likewise still see one that had just been\ndestroyed. The other RMW implementations update the graph cache before\ncreate returns.\n\nAdd the endpoint to the graph cache directly in rmw_create_publisher and\nrmw_create_subscription, using the same conversion as the discovery\nthread (factored out into add_endpoint_to_graph_cache), and remove it in\nrmw_destroy_publisher/subscription. GraphCache::add_entity and\nremove_entity tolerate duplicates, so the later updates from the\ndiscovery thread are harmless.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>\n\n* Trim graph cache comments\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>\n\n---------\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "tree": {
+    "sha": "f6a29c9175b2de90040fba6ad32ead1da2fe1e64",
+    "url": "https://api.github.com/repos/ros2/rmw_cyclonedds/git/trees/f6a29c9175b2de90040fba6ad32ead1da2fe1e64"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_cyclonedds/git/commits/13fc15678f520eb93a8923f533fd9603e065a5a9",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq8kRQCRC1aQ7uu5UhlAAASScQAB3NsTUsJdh1x0MtMmCKeozj\nmvlpVZnQhg7NikqFV6Es1GT/FKTvsldrAxPPtOfhaMxIomTvCWKkTK6rejen2DpI\ncJD0zpV6r67rsElsDZHq60hJHQjMSp9ulCuQm1/bn+jMs6/RSvi4cqn6vSK1ceGb\nzdMDErNqrgV4vXrsozjkV44nxBwOrqR9JmdwE7R2f883+qu92ugB2q+GxU/yjD/F\npH4jWSAomwtSWM7gQC1snuEDe3PsA3z9r3HfqhUPRLjgHeABO3/M2bl37QtAeH3t\nizVoJ1C1mg0OybLmz8BVeLjqJeeGId3uoe+Z9PPiUYp4rUugFqDuvZj8sYkImhhv\ni7ZARmGS6DisRo6kliscS0yAZojQTnxQjmf1UED5kP8ymrtJCL3ZuOZSdzHk+rp8\nRuezb71vrniaSQjMoe97H4xRxSVeYBTf8OH2Z+4PLYKvH5MafNApNor0y1D4VkjH\nH6uJeuQjiy4789SJQ3CJDrJlihIPEYmx7FtC7ZJ2XTfUjD14zqiLjVPGMLBiejC1\nKbY7WZJ7cBLhY6JPlJud2551EOswji4ZECmZPCepXuPuh45dy/1n76KZZrW/pKr3\nlEAenYpJUH+aKzVpDngCdDyFMfUuS6HF3lyFLwZTewByacmVV7OFTOY/MdhyEPgD\n734c+goAOpPy/sEsaO7H\n=XeUk\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree f6a29c9175b2de90040fba6ad32ead1da2fe1e64\nparent 5fd1b9c00ab37c8af1784c57e14b515e589a300d\nauthor Michael Carroll <mjcarroll.oss@gmail.com> 1794262096 -0600\ncommitter GitHub <noreply@github.com> 1794262096 -0600\n\nAdd local endpoints to the graph cache synchronously (#626)\n\n* Add local endpoints to the graph cache synchronously\n\nPublishers and subscriptions created by this context were only added to\nthe graph cache by the discovery thread, when it processed the\ncorresponding DCPSPublication/DCPSSubscription builtin-topic sample. A\ngraph query made right after rmw_create_publisher/subscription returned\n(count_publishers, get_publishers_info_by_topic, ...) could therefore\nmiss the new endpoint, and likewise still see one that had just been\ndestroyed. The other RMW implementations update the graph cache before\ncreate returns.\n\nAdd the endpoint to the graph cache directly in rmw_create_publisher and\nrmw_create_subscription, using the same conversion as the discovery\nthread (factored out into add_endpoint_to_graph_cache), and remove it in\nrmw_destroy_publisher/subscription. GraphCache::add_entity and\nremove_entity tolerate duplicates, so the later updates from the\ndiscovery thread are harmless.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>\n\n* Trim graph cache comments\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>\n\n---------\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+    "verified_at": "2026-11-09T22:08:16Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_cyclonedds/commits/13fc15678f520eb93a8923f533fd9603e065a5a9",
+  "html_url": "https://github.com/ros2/rmw_cyclonedds/commit/13fc15678f520eb93a8923f533fd9603e065a5a9",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_cyclonedds/commits/13fc15678f520eb93a8923f533fd9603e065a5a9/comments",
+  "author": {
+   "login": "mjcarroll",
+   "id": 279701,
+   "node_id": "MDQ6VXNlcjI3OTcwMQ==",
+   "avatar_url": "https://avatars.githubusercontent.com/u/279701?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mjcarroll",
+   "html_url": "https://github.com/mjcarroll",
+   "followers_url": "https://api.github.com/users/mjcarroll/followers",
+   "following_url": "https://api.github.com/users/mjcarroll/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mjcarroll/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mjcarroll/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mjcarroll/subscriptions",
+   "organizations_url": "https://api.github.com/users/mjcarroll/orgs",
+   "repos_url": "https://api.github.com/users/mjcarroll/repos",
+   "events_url": "https://api.github.com/users/mjcarroll/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mjcarroll/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "5fd1b9c00ab37c8af1784c57e14b515e589a300d",
+    "url": "https://api.github.com/repos/ros2/rmw_cyclonedds/commits/5fd1b9c00ab37c8af1784c57e14b515e589a300d",
+    "html_url": "https://github.com/ros2/rmw_cyclonedds/commit/5fd1b9c00ab37c8af1784c57e14b515e589a300d"
+   }
+  ]
+ }
+]

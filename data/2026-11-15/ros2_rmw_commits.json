@@ -1,0 +1,84 @@
+[
+ {
+  "sha": "52f946e1cbb4fda6df0776902d45ba892f9e612e",
+  "node_id": "C_kwDOAVrxp9oAKDUyZjk0NmUxY2JiNGZkYTZkZjA3NzY5MDJkNDViYTg5MmY5ZTYxMmU",
+  "commit": {
+   "author": {
+    "name": "Michael Carroll",
+    "email": "mjcarroll.oss@gmail.com",
+    "date": "2026-11-10T13:57:14Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-10T13:57:14Z"
+   },
+   "message": "Fix memory leaks in discovery options and service endpoint info tests (#438)\n\ncopy_equal and copy_invalid_args never finalized their discovery\noptions, and set_gids/set_qos_profiles called a setter twice without\nfreeing the first value (the setters don't free a previous value).\nFound with LeakSanitizer.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "tree": {
+    "sha": "441f433c0d22f9efef399a6a6ca684ea804dc630",
+    "url": "https://api.github.com/repos/ros2/rmw/git/trees/441f433c0d22f9efef399a6a6ca684ea804dc630"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw/git/commits/52f946e1cbb4fda6df0776902d45ba892f9e612e",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq8yK6CRC1aQ7uu5UhlAAAFO0QAEef2IuK96LR8u6L8RXHFeKP\n+WYpoduwor0mYKEbX4vm84PJKjDY1DDHdwySUydtNZZ6G9uUHHNtaacHIS8zJP/V\nHODdnCw0nvOrQ3a+PttGIMNPbDLRv4+I3NHXdFKrQqGgdtKZw7AWsAIu7l7wE73q\nPLx5ovS1OyzyKBUCTArOUspj4cxhLvgV4PV21Al5p2cVqL6wFWukJcDvqMEzWgAC\nB0sooO9Ad/EJ7t4SraYrMeXMjUMxW/3XNLbRLkcKnmkgXzrPR3zHP989QlBqSitk\nq00XeiazJwKpDIJ7R0K6maIM0XcuLVQD48bgMR9Lv0HSHcpDE+PRwiByC6Llf1qC\nx3JNQZEWp8KZZCfrnW+O20SrMnKosM1DhPEiActwBAwYfNNvGPJ914luLg/a5ZpH\nCQVB5tDgZy3Y9ecHihvF2/dSA+oGkpzrh5KbVO2bhMs1WAMJSUrdFqAM63vDm1Ze\nOE9SAWWOfy7Vi3GlAC5C9jnNuei4NCNKz+9CFrm09M7TTiYjZuKnLffLhAoXmEZp\nEF8+paZxaLWrtgHVFsLJOF9Hagr+ADBktlj4bAQy5Nr1A0YWHFT16ZaB+j+Wv4rn\nZEEfxiuZ7oz/CJV+KeQ5OxjwiXceIEUFxk7Sro7eRIALNhEy14Ky/Pa3SlMM29WC\nXGbGbQym4kHCCfDVau+s\n=UC3A\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 441f433c0d22f9efef399a6a6ca684ea804dc630\nparent 0932be49fb6b3c9a8f3de82cf894bb628d7af59c\nauthor Michael Carroll <mjcarroll.oss@gmail.com> 1794319034 -0600\ncommitter GitHub <noreply@github.com> 1794319034 -0600\n\nFix memory leaks in discovery options and service endpoint info tests (#438)\n\ncopy_equal and copy_invalid_args never finalized their discovery\noptions, and set_gids/set_qos_profiles called a setter twice without\nfreeing the first value (the setters don't free a previous value).\nFound with LeakSanitizer.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+    "verified_at": "2026-11-10T13:57:15Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw/commits/52f946e1cbb4fda6df0776902d45ba892f9e612e",
+  "html_url": "https://github.com/ros2/rmw/commit/52f946e1cbb4fda6df0776902d45ba892f9e612e",
+  "comments_url": "https://api.github.com/repos/ros2/rmw/commits/52f946e1cbb4fda6df0776902d45ba892f9e612e/comments",
+  "author": {
+   "login": "mjcarroll",
+   "id": 279701,
+   "node_id": "MDQ6VXNlcjI3OTcwMQ==",
+   "avatar_url": "https://avatars.githubusercontent.com/u/279701?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mjcarroll",
+   "html_url": "https://github.com/mjcarroll",
+   "followers_url": "https://api.github.com/users/mjcarroll/followers",
+   "following_url": "https://api.github.com/users/mjcarroll/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mjcarroll/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mjcarroll/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mjcarroll/subscriptions",
+   "organizations_url": "https://api.github.com/users/mjcarroll/orgs",
+   "repos_url": "https://api.github.com/users/mjcarroll/repos",
+   "events_url": "https://api.github.com/users/mjcarroll/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mjcarroll/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "0932be49fb6b3c9a8f3de82cf894bb628d7af59c",
+    "url": "https://api.github.com/repos/ros2/rmw/commits/0932be49fb6b3c9a8f3de82cf894bb628d7af59c",
+    "html_url": "https://github.com/ros2/rmw/commit/0932be49fb6b3c9a8f3de82cf894bb628d7af59c"
+   }
+  ]
+ }
+]

@@ -1,0 +1,84 @@
+[
+ {
+  "sha": "8b4a13dbb1f667f8d1f4e72ed2761188e1295993",
+  "node_id": "C_kwDOBNtYFdoAKDhiNGExM2RiYjFmNjY3ZjhkMWY0ZTcyZWQyNzYxMTg4ZTEyOTU5OTM",
+  "commit": {
+   "author": {
+    "name": "Michael Carroll",
+    "email": "mjcarroll.oss@gmail.com",
+    "date": "2026-11-09T17:13:53Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-09T17:13:53Z"
+   },
+   "message": "Make fault injection messages opt-in via RCUTILS_FAULT_INJECTION_VERBOSE (#611)\n\n* Make fault injection messages opt-in via RCUTILS_FAULT_INJECTION_VERBOSE\n\nRCUTILS_FAULT_INJECTION_MAYBE_RETURN_ERROR and RCUTILS_FAULT_INJECTION_MAYBE_FAIL\nunconditionally printed \"<file>:<line> Injecting fault and ...\" to stdout for\nevery injected fault. Fault injection tests inject thousands of faults, so this\nproduced ~10k lines per CI run (rcl_action, rcl, rcl_lifecycle, ...).\n\nOnly print when RCUTILS_FAULT_INJECTION_VERBOSE=1, so the message is still\navailable for finding which injection point fired when debugging a crash.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>\n\n* Simplify: fold verbose check and printf into _rcutils_fault_injection_log\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>\n\n---------\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "tree": {
+    "sha": "00475521f50e5450ad3d3c87b7a14b62419414bc",
+    "url": "https://api.github.com/repos/ros2/rcutils/git/trees/00475521f50e5450ad3d3c87b7a14b62419414bc"
+   },
+   "url": "https://api.github.com/repos/ros2/rcutils/git/commits/8b4a13dbb1f667f8d1f4e72ed2761188e1295993",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq8f9RCRC1aQ7uu5UhlAAA+JoQAIdmlwfv35hAERvcjqiaTZ7N\no1vxEUq/wCSCeGW8j/qHQ0KWaQQ/mIszqA++xNxbsx0vD0+xFif43grLa6M2snh1\nzgMvDFNUxP+9i4BMmoBTfV9WTI6+I1w9ujwnDUxExnl/0ME2HI0Zi5XT4l1cNcrp\nsd9ImHcJJri3A6nC0FvMWL4MvMwBkxws5JRpBe9kFwIKZ6m9HGVnFfW9lhqwkJ3/\niasGMaSzEaQpX4bcrFbiVfo+ZohM7QawvKn6AmnyTlsJgIY0ljhhEQk7C8UjEWPx\ntnMknbqldSKTRa4Je+z9g8F69w9WncL7T528nMaOSdqmmYtGabFih5UW7ZPZpUhr\neEcF3dCxsDcsXVgBhHxfaWeL+mZfu0pSaNFvyukw/8T5Rn2cE3+0dfEwZygY1q/h\nnijO8KfM0zq1wnqvlaBs38easOXZDProNCTEzFz1SX8SI706GRR4pXHklhAPhlZl\naoTqRiezrMwWiqJRCheiwRFpearLo+CC7uBJGx+IJrR2NimxwqkT7beVT1zUzBXi\nxYCNHLQ80EUuIk4Eh1kCg1lhVpxgNAfYpv+Ad30DVPfrn+3H6vem+nyXZtWvVHoA\nNcDsoglwe7PNQ5ycv0/flzV678edNn/9milFW4hXUZPYTx1KDTb1Mz2no3J4Ydyl\niX19I/wCb5638pxzu3Sf\n=rzGq\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 00475521f50e5450ad3d3c87b7a14b62419414bc\nparent 49411f067281a590f2a245aa085e060cf7d3bda5\nauthor Michael Carroll <mjcarroll.oss@gmail.com> 1794244433 -0600\ncommitter GitHub <noreply@github.com> 1794244433 -0600\n\nMake fault injection messages opt-in via RCUTILS_FAULT_INJECTION_VERBOSE (#611)\n\n* Make fault injection messages opt-in via RCUTILS_FAULT_INJECTION_VERBOSE\n\nRCUTILS_FAULT_INJECTION_MAYBE_RETURN_ERROR and RCUTILS_FAULT_INJECTION_MAYBE_FAIL\nunconditionally printed \"<file>:<line> Injecting fault and ...\" to stdout for\nevery injected fault. Fault injection tests inject thousands of faults, so this\nproduced ~10k lines per CI run (rcl_action, rcl, rcl_lifecycle, ...).\n\nOnly print when RCUTILS_FAULT_INJECTION_VERBOSE=1, so the message is still\navailable for finding which injection point fired when debugging a crash.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>\n\n* Simplify: fold verbose check and printf into _rcutils_fault_injection_log\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>\n\n---------\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+    "verified_at": "2026-11-09T17:13:54Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rcutils/commits/8b4a13dbb1f667f8d1f4e72ed2761188e1295993",
+  "html_url": "https://github.com/ros2/rcutils/commit/8b4a13dbb1f667f8d1f4e72ed2761188e1295993",
+  "comments_url": "https://api.github.com/repos/ros2/rcutils/commits/8b4a13dbb1f667f8d1f4e72ed2761188e1295993/comments",
+  "author": {
+   "login": "mjcarroll",
+   "id": 279701,
+   "node_id": "MDQ6VXNlcjI3OTcwMQ==",
+   "avatar_url": "https://avatars.githubusercontent.com/u/279701?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mjcarroll",
+   "html_url": "https://github.com/mjcarroll",
+   "followers_url": "https://api.github.com/users/mjcarroll/followers",
+   "following_url": "https://api.github.com/users/mjcarroll/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mjcarroll/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mjcarroll/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mjcarroll/subscriptions",
+   "organizations_url": "https://api.github.com/users/mjcarroll/orgs",
+   "repos_url": "https://api.github.com/users/mjcarroll/repos",
+   "events_url": "https://api.github.com/users/mjcarroll/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mjcarroll/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "49411f067281a590f2a245aa085e060cf7d3bda5",
+    "url": "https://api.github.com/repos/ros2/rcutils/commits/49411f067281a590f2a245aa085e060cf7d3bda5",
+    "html_url": "https://github.com/ros2/rcutils/commit/49411f067281a590f2a245aa085e060cf7d3bda5"
+   }
+  ]
+ }
+]

@@ -1,0 +1,166 @@
+[
+ {
+  "sha": "917c1240535e18fe2201c20326eae26e1e477e5b",
+  "node_id": "C_kwDOAVrxtdoAKDkxN2MxMjQwNTM1ZTE4ZmUyMjAxYzIwMzI2ZWFlMjZlMWU0NzdlNWI",
+  "commit": {
+   "author": {
+    "name": "Michael Carroll",
+    "email": "mjcarroll.oss@gmail.com",
+    "date": "2026-11-11T13:54:27Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-11T13:54:27Z"
+   },
+   "message": "Fix MultiThreadedExecutor busy wait on busy callback groups (#3395)\n\nIf an entity becomes ready while its mutually exclusive callback group is\nexecuting in another thread, the idle executor threads skipped it in\nget_next_ready_executable() but kept it in their wait set. Level-triggered\nentities (e.g. a subscription with queued data, or a waitable that\nre-triggers its guard condition) then woke the wait set immediately, so the\nidle threads busy waited until the callback group was released.\n\nbuild_entities_collection() already excludes callback groups that cannot be\ntaken from, but nothing requested a rebuild when this happened. Request a\nrebuild whenever a ready entity is skipped because of its callback group;\nthe group is added back by the rebuild that follows the interrupt guard\ncondition triggered once the group is released.\n\nThis was the cause of the flaky TestBusyWaiting/MultiThreadedExecutor.test_spin\nfailures in nightly_linux_repeated. Adds a deterministic regression test.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "tree": {
+    "sha": "a28ed0fdb5c98ce5214905bcd788e7ccad706fa7",
+    "url": "https://api.github.com/repos/ros2/rclcpp/git/trees/a28ed0fdb5c98ce5214905bcd788e7ccad706fa7"
+   },
+   "url": "https://api.github.com/repos/ros2/rclcpp/git/commits/917c1240535e18fe2201c20326eae26e1e477e5b",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq9HOTCRC1aQ7uu5UhlAAAP1AQAKlb8ipceGzwtufe4g4ha9oA\nertGSk7y+lvy8R5SqKPspVvcjfMVwbTPoj2Oki4EiCXmoBd2taU1mQq0KDDa+e2Y\n52brnCHHDAJu5ZMNpN1lp9MwDDs045H0GwxpBCymTat8ymRh+9TykEJmHI3Pu9y1\neTFVSSFZAAn7Pmou1pO2K7BPl+0A+7j7ibM403pU1IcBtKry4PG90L93WU7QoaNh\n2h0XvkrDLow7c/VenUZMcHssX5vDp3CMXyNp5er1ogtlJzASbpI83ZN0GZbbClnA\nj6J67CVpoaDPc4q3OahyVG7gvsVZV2cNXNogRojkIYq32nfsnth2DIOiKIRmKwtv\nZyH6CkrMSsXWMbYQmQjTeyJHYaAyYkoY7iuphkI4cAlPjj+WR9TljnOUtNQC+FQz\njuFK18oW1XMUyFWp6ymoE7EoVQST0faRk99Jhh4iNBaZRku7+4JqFTTQ5A6eOIWK\nYBwD909SgDvSNWfMiyxyrOpyuQgpNK6KqNUwzqdj6iMwmMW/L5FbK2l7PKheoSXZ\nf+pUS5ZzqQG2/YfoMbFsc1N2OBzGWkxNyEm2qDSuKo4LgeTY8Rv9WA+97H+eRAjP\nZjqj3m1fzIUoTc50qURe9w1oj4HWcDfamDYvby1jUptoXdUt/v6mD7yq59tlqxym\ncvqXoeCDMFXo3qUsG2Ig\n=q6iJ\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree a28ed0fdb5c98ce5214905bcd788e7ccad706fa7\nparent ae09d1b9db287e3be0ae56ba75b31b53e9dc5b20\nauthor Michael Carroll <mjcarroll.oss@gmail.com> 1794405267 -0600\ncommitter GitHub <noreply@github.com> 1794405267 +0100\n\nFix MultiThreadedExecutor busy wait on busy callback groups (#3395)\n\nIf an entity becomes ready while its mutually exclusive callback group is\nexecuting in another thread, the idle executor threads skipped it in\nget_next_ready_executable() but kept it in their wait set. Level-triggered\nentities (e.g. a subscription with queued data, or a waitable that\nre-triggers its guard condition) then woke the wait set immediately, so the\nidle threads busy waited until the callback group was released.\n\nbuild_entities_collection() already excludes callback groups that cannot be\ntaken from, but nothing requested a rebuild when this happened. Request a\nrebuild whenever a ready entity is skipped because of its callback group;\nthe group is added back by the rebuild that follows the interrupt guard\ncondition triggered once the group is released.\n\nThis was the cause of the flaky TestBusyWaiting/MultiThreadedExecutor.test_spin\nfailures in nightly_linux_repeated. Adds a deterministic regression test.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+    "verified_at": "2026-11-11T13:54:28Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclcpp/commits/917c1240535e18fe2201c20326eae26e1e477e5b",
+  "html_url": "https://github.com/ros2/rclcpp/commit/917c1240535e18fe2201c20326eae26e1e477e5b",
+  "comments_url": "https://api.github.com/repos/ros2/rclcpp/commits/917c1240535e18fe2201c20326eae26e1e477e5b/comments",
+  "author": {
+   "login": "mjcarroll",
+   "id": 279701,
+   "node_id": "MDQ6VXNlcjI3OTcwMQ==",
+   "avatar_url": "https://avatars.githubusercontent.com/u/279701?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mjcarroll",
+   "html_url": "https://github.com/mjcarroll",
+   "followers_url": "https://api.github.com/users/mjcarroll/followers",
+   "following_url": "https://api.github.com/users/mjcarroll/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mjcarroll/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mjcarroll/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mjcarroll/subscriptions",
+   "organizations_url": "https://api.github.com/users/mjcarroll/orgs",
+   "repos_url": "https://api.github.com/users/mjcarroll/repos",
+   "events_url": "https://api.github.com/users/mjcarroll/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mjcarroll/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "ae09d1b9db287e3be0ae56ba75b31b53e9dc5b20",
+    "url": "https://api.github.com/repos/ros2/rclcpp/commits/ae09d1b9db287e3be0ae56ba75b31b53e9dc5b20",
+    "html_url": "https://github.com/ros2/rclcpp/commit/ae09d1b9db287e3be0ae56ba75b31b53e9dc5b20"
+   }
+  ]
+ },
+ {
+  "sha": "ae09d1b9db287e3be0ae56ba75b31b53e9dc5b20",
+  "node_id": "C_kwDOAVrxtdoAKGFlMDlkMWI5ZGIyODdlM2JlMGFlNTZiYTc1YjMxYjUzZTlkYzViMjA",
+  "commit": {
+   "author": {
+    "name": "yadunund",
+    "email": "yadunund@openrobotics.org",
+    "date": "2026-11-09T22:46:15Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-09T22:46:15Z"
+   },
+   "message": "Re-key EventsCBGExecutor timers when rcl reschedules them (#3344)\n\nrcl moves next_call_time of a ROS time timer when the clock jumps\nback by more than one period and when ROS time is activated or\ndeactivated, without calling the on reset callback. TimerQueue keyed\nits running timers by a copy of next_call_time taken when the timer\nwas added, fired or reset, so after such a jump the timer thread slept\nuntil the stale deadline: a /clock jump from 1000 s back to 900 s\nsilenced a 100 ms timer for 100 s of simulated time, and a timer that\nwas created before use_sim_time was enabled never fired again.\n\nRegister rcl's schedule change callback on every ROS time timer. It\nruns inside the clock jump callback with the clock mutex held, which\nthe timer thread takes while holding its wait mutex, so it only flags\nthe timer; the timer thread re-keys flagged timers before it computes\nits next wakeup, and the flag is part of its wait predicate.\n\nSigned-off-by: Yadunund Vijay <yadunund@gmail.com>\nSigned-off-by: Alejandro Hern\u00e1ndez Cordero <ahcorde@gmail.com>\nCo-authored-by: Alejandro Hern\u00e1ndez Cordero <ahcorde@gmail.com>",
+   "tree": {
+    "sha": "c8b8eee67d60eb0a545c698da99a3f6b7d4001bd",
+    "url": "https://api.github.com/repos/ros2/rclcpp/git/trees/c8b8eee67d60eb0a545c698da99a3f6b7d4001bd"
+   },
+   "url": "https://api.github.com/repos/ros2/rclcpp/git/commits/ae09d1b9db287e3be0ae56ba75b31b53e9dc5b20",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq8k03CRC1aQ7uu5UhlAAAJk4QAGbPRONmigjcUJ1DrVhChXNM\niPWU+losfD2mZNzABCGbNwaquqY6Z6mB7fi1lHdW/ngdyVpLVb0aOcntUEzzDDFu\n0laB/iMieg6vpdNd2UajdLSVP95KhYsQhXiYesoC+iQqbD2DWmgPcEHB5llFD7oU\nUyXO8Xdndf03K3UPe/Aq5PUpxCscOMBkqA36aoZHKqkoJvSdt2z1lgHikrxchyKr\nQf19T9E58TAw3uqxtGhxh7gOvCsl93NaDwF3Me0+t2dqUzP11iRiEgvmEyprLC1o\ndf8jP6ITsdsJeAcWyV+KPzxi9FnuaakitEk52wF2zGhSfjdcdYnOT8iVURQBvYT4\n2iMy+vAc7JAXsD8nQICH37Uh5kl3Sqy4gsohw+1K6BRYqa1Fo5MrnJ0fb+yxYE1l\nxDMgBpCmXQ3BzaJhePBt5fqp/pNWboU7O/AFsB+CPRL93EtcPcOt7/fu3464eqfs\niTfs/B0q24TgkRqV5aDom1z3cOnUcKzeuK4Q17aujCp52fO1K49WTZbrCJ4X0ooA\nhYDJGd1dCHTMywgIeIhfcFx+T2+orc86YrHtFylqDAYbj+LYKTr2iGkdCpgEINEl\nbb+ZYxs2GH4F2ZKl277nB+ZZWEmGRmr7F5tnNToVe+CYjljlOlhBBMKGTvK3L6sH\noVXbCvCakxwTjtPqieIP\n=VFgX\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree c8b8eee67d60eb0a545c698da99a3f6b7d4001bd\nparent 4038c03e1f82982efcb17d5be12a3bf5e5e4cd46\nauthor yadunund <yadunund@openrobotics.org> 1794264375 -0800\ncommitter GitHub <noreply@github.com> 1794264375 -0800\n\nRe-key EventsCBGExecutor timers when rcl reschedules them (#3344)\n\nrcl moves next_call_time of a ROS time timer when the clock jumps\nback by more than one period and when ROS time is activated or\ndeactivated, without calling the on reset callback. TimerQueue keyed\nits running timers by a copy of next_call_time taken when the timer\nwas added, fired or reset, so after such a jump the timer thread slept\nuntil the stale deadline: a /clock jump from 1000 s back to 900 s\nsilenced a 100 ms timer for 100 s of simulated time, and a timer that\nwas created before use_sim_time was enabled never fired again.\n\nRegister rcl's schedule change callback on every ROS time timer. It\nruns inside the clock jump callback with the clock mutex held, which\nthe timer thread takes while holding its wait mutex, so it only flags\nthe timer; the timer thread re-keys flagged timers before it computes\nits next wakeup, and the flag is part of its wait predicate.\n\nSigned-off-by: Yadunund Vijay <yadunund@gmail.com>\nSigned-off-by: Alejandro Hern\u00e1ndez Cordero <ahcorde@gmail.com>\nCo-authored-by: Alejandro Hern\u00e1ndez Cordero <ahcorde@gmail.com>",
+    "verified_at": "2026-11-09T22:46:15Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclcpp/commits/ae09d1b9db287e3be0ae56ba75b31b53e9dc5b20",
+  "html_url": "https://github.com/ros2/rclcpp/commit/ae09d1b9db287e3be0ae56ba75b31b53e9dc5b20",
+  "comments_url": "https://api.github.com/repos/ros2/rclcpp/commits/ae09d1b9db287e3be0ae56ba75b31b53e9dc5b20/comments",
+  "author": {
+   "login": "Yadunund",
+   "id": 13482049,
+   "node_id": "MDQ6VXNlcjEzNDgyMDQ5",
+   "avatar_url": "https://avatars.githubusercontent.com/u/13482049?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Yadunund",
+   "html_url": "https://github.com/Yadunund",
+   "followers_url": "https://api.github.com/users/Yadunund/followers",
+   "following_url": "https://api.github.com/users/Yadunund/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Yadunund/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Yadunund/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Yadunund/subscriptions",
+   "organizations_url": "https://api.github.com/users/Yadunund/orgs",
+   "repos_url": "https://api.github.com/users/Yadunund/repos",
+   "events_url": "https://api.github.com/users/Yadunund/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Yadunund/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "4038c03e1f82982efcb17d5be12a3bf5e5e4cd46",
+    "url": "https://api.github.com/repos/ros2/rclcpp/commits/4038c03e1f82982efcb17d5be12a3bf5e5e4cd46",
+    "html_url": "https://github.com/ros2/rclcpp/commit/4038c03e1f82982efcb17d5be12a3bf5e5e4cd46"
+   }
+  ]
+ }
+]

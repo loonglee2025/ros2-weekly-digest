@@ -1,0 +1,494 @@
+[
+ {
+  "sha": "604ccdbf285029d965fe96d40784c05dace66da1",
+  "node_id": "C_kwDOD0AxsdoAKDYwNGNjZGJmMjg1MDI5ZDk2NWZlOTZkNDA3ODRjMDVkYWNlNjZkYTE",
+  "commit": {
+   "author": {
+    "name": "Jose Luis Rivero",
+    "email": "jrivero@honurobotics.com",
+    "date": "2026-11-12T15:06:59Z"
+   },
+   "committer": {
+    "name": "Jose Luis Rivero",
+    "email": "jrivero@honurobotics.com",
+    "date": "2026-11-13T09:21:32Z"
+   },
+   "message": "Use selectedColor in the Light editor ColorDialogs\n\nThe Qt 6 QtQuick.Dialogs ColorDialog has no `color` property; the\nchosen color is `selectedColor`. Light.qml in the component inspector\neditor still reads `.color`, left over from the Qt 5 port. Pressing OK\nin the specular or diffuse color dialog throws \"TypeError: Cannot read\nproperty 'r' of undefined\" before sendLight() runs, so the light color\ndoes not change.\n\nSame fix as gazebosim/gz-gui#814.\n\nAssisted-By: Claude Opus 5.5\nSigned-off-by: Jose Luis Rivero <jrivero@honurobotics.com>",
+   "tree": {
+    "sha": "54a01fe55ef0549cc40dcb7248cf59bd7b79d292",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/54a01fe55ef0549cc40dcb7248cf59bd7b79d292"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/604ccdbf285029d965fe96d40784c05dace66da1",
+   "comment_count": 0,
+   "verification": {
+    "verified": false,
+    "reason": "unsigned",
+    "signature": null,
+    "payload": null,
+    "verified_at": null
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/604ccdbf285029d965fe96d40784c05dace66da1",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/604ccdbf285029d965fe96d40784c05dace66da1",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/604ccdbf285029d965fe96d40784c05dace66da1/comments",
+  "author": {
+   "login": "j-rivero",
+   "id": 2098802,
+   "node_id": "MDQ6VXNlcjIwOTg4MDI=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/2098802?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/j-rivero",
+   "html_url": "https://github.com/j-rivero",
+   "followers_url": "https://api.github.com/users/j-rivero/followers",
+   "following_url": "https://api.github.com/users/j-rivero/following{/other_user}",
+   "gists_url": "https://api.github.com/users/j-rivero/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/j-rivero/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/j-rivero/subscriptions",
+   "organizations_url": "https://api.github.com/users/j-rivero/orgs",
+   "repos_url": "https://api.github.com/users/j-rivero/repos",
+   "events_url": "https://api.github.com/users/j-rivero/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/j-rivero/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "j-rivero",
+   "id": 2098802,
+   "node_id": "MDQ6VXNlcjIwOTg4MDI=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/2098802?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/j-rivero",
+   "html_url": "https://github.com/j-rivero",
+   "followers_url": "https://api.github.com/users/j-rivero/followers",
+   "following_url": "https://api.github.com/users/j-rivero/following{/other_user}",
+   "gists_url": "https://api.github.com/users/j-rivero/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/j-rivero/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/j-rivero/subscriptions",
+   "organizations_url": "https://api.github.com/users/j-rivero/orgs",
+   "repos_url": "https://api.github.com/users/j-rivero/repos",
+   "events_url": "https://api.github.com/users/j-rivero/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/j-rivero/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "67269afa7ab9687ef76ee288bb4109206a575d45",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/67269afa7ab9687ef76ee288bb4109206a575d45",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/67269afa7ab9687ef76ee288bb4109206a575d45"
+   }
+  ]
+ },
+ {
+  "sha": "67269afa7ab9687ef76ee288bb4109206a575d45",
+  "node_id": "C_kwDOD0AxsdoAKDY3MjY5YWZhN2FiOTY4N2VmNzZlZTI4OGJiNDEwOTIwNmE1NzVkNDU",
+  "commit": {
+   "author": {
+    "name": "Akhmad",
+    "email": "142459419+firuzakhmad@users.noreply.github.com",
+    "date": "2026-11-13T01:02:27Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-13T01:02:27Z"
+   },
+   "message": "Use EcmScope in air_pressure and air_speed tests (#4186)\n\nAssisted-by: Claude Opus 5.5\n\nSigned-off-by: Ali Akhmad Firuz Akhmad <firuzakhmad@gmail.com>",
+   "tree": {
+    "sha": "ba0de42f1eff9b1d0aeaca6a007ab663f08b0301",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/ba0de42f1eff9b1d0aeaca6a007ab663f08b0301"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/67269afa7ab9687ef76ee288bb4109206a575d45",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq9mGjCRC1aQ7uu5UhlAAAR8sQABAbWe7jKvh+kM1fuPibpCO1\np96n0bWwNxDgrMNalkwT1pigyEd+5O9Pu+qkVj9R/DyHe+FAi8MF3HqxXNd9IHSf\nchOxI1nihrkuhdZe4U6SPy3TbI6eghHauzpk8q0nLpYarSA9vgNgr3fSX1Baay8L\nFzS7fhyoaJ1dnVw8/CPwOsYn1EUTiNMjqKXMq0W9auE1rDtw9bPF3iE65sgZFkKd\nygbI8+wSmQQPRK8Cu/2yRyZgbpujZP4kbLvTMF1wIqj3mOMyd87rJGykw6SBtgcp\n6icnWHv5Afy8WF6DxgxgPv26ZKKpBTPpwU8U9Fz3bk67weW4tWZ0pXJSyMRWzLUd\nDrFU/93FxKIN0D82lpUrkn6lNQIiw6xBRfVqyyucKN5n2nMzCcuQLbbdFKkFmYsC\neSQz2XuJp1OPuwunVSHcQmu4/RcjJ0+t0r3msb+uKaA/xsjfea+eEGBmkIu3Rre8\nTz1ubM1Zxn9uF6waRpEahl3zpiA2yyLrDC/NS0K70C1Es0Gp2rd0SrHHgBgxuGyf\nNTXoxSL3OxgfbaGtOCVqv5XXzIVcI38wDryNi8cGq2wKlHVi5+qy/GY/0J4pBUy7\nI+h8bC0fz9viZvoSiCeuNH87ghKbiVzHnCpakUrYsl7wiAEEFWW9mT8elwdsqtHx\nHKn8ZCGZmxzGAmDS8elV\n=IvGk\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree ba0de42f1eff9b1d0aeaca6a007ab663f08b0301\nparent 041bc725cef3a04e868f333ff41369188aa500f6\nauthor Akhmad <142459419+firuzakhmad@users.noreply.github.com> 1794531747 -0800\ncommitter GitHub <noreply@github.com> 1794531747 +0100\n\nUse EcmScope in air_pressure and air_speed tests (#4186)\n\nAssisted-by: Claude Opus 5.5\n\nSigned-off-by: Ali Akhmad Firuz Akhmad <firuzakhmad@gmail.com>",
+    "verified_at": "2026-11-13T01:02:27Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/67269afa7ab9687ef76ee288bb4109206a575d45",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/67269afa7ab9687ef76ee288bb4109206a575d45",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/67269afa7ab9687ef76ee288bb4109206a575d45/comments",
+  "author": {
+   "login": "firuzakhmad",
+   "id": 142459419,
+   "node_id": "U_kgDOCH3CGw",
+   "avatar_url": "https://avatars.githubusercontent.com/u/142459419?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/firuzakhmad",
+   "html_url": "https://github.com/firuzakhmad",
+   "followers_url": "https://api.github.com/users/firuzakhmad/followers",
+   "following_url": "https://api.github.com/users/firuzakhmad/following{/other_user}",
+   "gists_url": "https://api.github.com/users/firuzakhmad/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/firuzakhmad/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/firuzakhmad/subscriptions",
+   "organizations_url": "https://api.github.com/users/firuzakhmad/orgs",
+   "repos_url": "https://api.github.com/users/firuzakhmad/repos",
+   "events_url": "https://api.github.com/users/firuzakhmad/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/firuzakhmad/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "041bc725cef3a04e868f333ff41369188aa500f6",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/041bc725cef3a04e868f333ff41369188aa500f6",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/041bc725cef3a04e868f333ff41369188aa500f6"
+   }
+  ]
+ },
+ {
+  "sha": "041bc725cef3a04e868f333ff41369188aa500f6",
+  "node_id": "C_kwDOD0AxsdoAKDA0MWJjNzI1Y2VmM2EwNGU4NjhmMzMzZmY0MTM2OTE4OGFhNTAwZjY",
+  "commit": {
+   "author": {
+    "name": "Davide Faconti",
+    "email": "davide.faconti@gmail.com",
+    "date": "2026-11-13T00:16:29Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-13T00:16:29Z"
+   },
+   "message": "Sensors: continue without global illumination when the engine has no VCT (#4199)\n\nScene::CreateGlobalIlluminationVct() returns null on every render engine\nexcept ogre2 (ogre, filament, ...). The sensors system dereferenced it\nunconditionally, so a world with <global_illumination type=\"vct\"> run with\nanother server render engine segfaulted in the rendering thread. Warn and\ndisable GI instead.\n\nAssisted-by: Claude Opus 5.5\n\nClaude-Session: https://claude.ai/code/session_01ME1hnMnA45pNAYU7LAASSV\n\nSigned-off-by: Davide Faconti <davide.faconti@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "a16e661d6bc99ad7c7c295a9e6d140b8d926c724",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/a16e661d6bc99ad7c7c295a9e6d140b8d926c724"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/041bc725cef3a04e868f333ff41369188aa500f6",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq9lbdCRC1aQ7uu5UhlAAAyooQAD+rCuwbNHKxpHYKbaXS6ygd\nnCWcki2JRQhDQZYm0CcDaJVJzyTLU3ORcfS/XFQ5LFYn9PJx22PvCctdeuXX1mcf\n+o6sBztHqeA894QL8DsXr2+sU/yhiTc5jBu58tHGiqV/vXycf+V2lRXBfpr+6qOc\nkKF9FwwN3t8KOJY3DXThP4E31xQBOXWWIkRcNpcKPgbZIc4Vo6TTh/lWOLHR41+Q\nD4xTRt1a7u9Wc9/NxVKBqux8ZRmEc7U1BWziYJmhDvuHnI9Sd9h0JDNJEmLjgIB+\n3soyo4KJb9XQaTpDi/lzuZX8CnsHlpmSsRWrPDtmcxzVvygbxP3Kh5ukrxoQeAG8\ngTPMc6lLubaUZnZ389UpnqBR4OQGLdSumsVTSZ5Rx7cWFncJmJNxHSTWBJqMkHKG\nnvqeSbxtLY+Mlzc/bDc0TUZkbTqF89Hnaj7HYKaoBeggWEDjKLTuPFLH1BxYKSXq\neOiunqhXcSRgE6c42NO6od7N7SKEmEcC6CD2bKuQsM72BUH7LLveGilFwW4E2/qz\nY3TIWSxwc33DEzsNr9vi7BTWPPsqko8b8r7TErOUFNW/zchnQEfDAEbGoKJvobos\nnyIzfUcHLz27Yph6zt3KNwJaq+L5d9e2fQlzO1/Nw5mGryBbQWMVWNKhIHZ+tWA4\nwj/x8VxVskflQWc+swM7\n=RXRZ\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree a16e661d6bc99ad7c7c295a9e6d140b8d926c724\nparent ac6e992d12b9e11b94f22d3f871ade3f0057a150\nauthor Davide Faconti <davide.faconti@gmail.com> 1794528989 +0100\ncommitter GitHub <noreply@github.com> 1794528989 +0100\n\nSensors: continue without global illumination when the engine has no VCT (#4199)\n\nScene::CreateGlobalIlluminationVct() returns null on every render engine\nexcept ogre2 (ogre, filament, ...). The sensors system dereferenced it\nunconditionally, so a world with <global_illumination type=\"vct\"> run with\nanother server render engine segfaulted in the rendering thread. Warn and\ndisable GI instead.\n\nAssisted-by: Claude Opus 5.5\n\nClaude-Session: https://claude.ai/code/session_01ME1hnMnA45pNAYU7LAASSV\n\nSigned-off-by: Davide Faconti <davide.faconti@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "verified_at": "2026-11-13T00:16:29Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/041bc725cef3a04e868f333ff41369188aa500f6",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/041bc725cef3a04e868f333ff41369188aa500f6",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/041bc725cef3a04e868f333ff41369188aa500f6/comments",
+  "author": {
+   "login": "facontidavide",
+   "id": 2822888,
+   "node_id": "MDQ6VXNlcjI4MjI4ODg=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/2822888?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/facontidavide",
+   "html_url": "https://github.com/facontidavide",
+   "followers_url": "https://api.github.com/users/facontidavide/followers",
+   "following_url": "https://api.github.com/users/facontidavide/following{/other_user}",
+   "gists_url": "https://api.github.com/users/facontidavide/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/facontidavide/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/facontidavide/subscriptions",
+   "organizations_url": "https://api.github.com/users/facontidavide/orgs",
+   "repos_url": "https://api.github.com/users/facontidavide/repos",
+   "events_url": "https://api.github.com/users/facontidavide/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/facontidavide/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "ac6e992d12b9e11b94f22d3f871ade3f0057a150",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/ac6e992d12b9e11b94f22d3f871ade3f0057a150",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/ac6e992d12b9e11b94f22d3f871ade3f0057a150"
+   }
+  ]
+ },
+ {
+  "sha": "ac6e992d12b9e11b94f22d3f871ade3f0057a150",
+  "node_id": "C_kwDOD0AxsdoAKGFjNmU5OTJkMTJiOWUxMWI5NGYyMmQzZjg3MWFkZTNmMDA1N2ExNTA",
+  "commit": {
+   "author": {
+    "name": "Mohammad Sohail Shaikh",
+    "email": "122166523+sohailshk@users.noreply.github.com",
+    "date": "2026-11-12T23:48:08Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-12T23:48:08Z"
+   },
+   "message": "Apply the particle scatter ratio field in SceneManager (#4190)\n\nThe scatter ratio used to be passed in the message header. When it got its own particle_scatter_ratio field, Conversions.cc was updated to fill it, but SceneManager::UpdateParticleEmitter still only read the header key. The <particle_scatter_ratio> SDF value was therefore ignored and every emitter used the rendering default of 0.65.\n\nRead the dedicated field and keep the header lookup as a fallback for older messages. Adds a SceneManager integration test that checks the ratio on creation, on update, and that an update without the field leaves it unchanged.\n\nFixes #3253\n\n\nAssisted-by: Claude Code (Claude Sonnet 5.5, Anthropic)\n\nSigned-off-by: sohailshk <122166523+sohailshk@users.noreply.github.com>",
+   "tree": {
+    "sha": "cb6b3ca29dfc4d6992f66b1227b019ddb0b22a49",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/cb6b3ca29dfc4d6992f66b1227b019ddb0b22a49"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/ac6e992d12b9e11b94f22d3f871ade3f0057a150",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq9lA4CRC1aQ7uu5UhlAAAzIsQAC4yx3o1m1H36Y57vVv2KXYv\n5y+Em8Dx8xHQD/07MWG88aRVfqksMPWDlENx6zXNDY4kEmheQ8smFDWlr/RfBwnZ\nbMd0GTz2prRtrG4r/38huQcp4d70DAKwN5y4mIiDU+j2DvdUfmPdfVYZ17asv0hE\nMgk4Sz2+WoBWzrtCzqWyZOgylURpoTh/yMvLkkx4ppnAoWiyc2Ol4rafTxKlXh2z\ne/yYN/dA7TnOq26jXJwFOJmwWdzrF9MBqGkwvLo4LwLrn/4SMvXVWa0mKxzy39NC\nqFEdqXd4JPVDscqOW1dEIJHf9FaJGVzd0+CTTwYhFU+AxSB0nuKIw9BFuUwCcgra\nXHTU+JZg0Lj62UCLZXuyhAAjDsALxkniTRAIHDCA3LMssmqa6yAgaoSXtxCn8MI2\nJhV2kcacssyLqfvRTsPDCExhWqE/h0FOmZOqwC7qkYvWhWeNPNG1eOwdv695hk9F\nu2IoikpLMVw7wIAKsJ8AYgKdvWK6tRVxF2hGuK3s/4++2FBQUiAaWS6uhqC4fnlZ\nQSlA9ptvXMQ1xubER/zA57xsXDIulR0VQ/Vdc/w3mSnOTTyuaclpnf8oHSnpblt8\nZn8gpaQJ0w3GVR6jWhJj5LBdekPF6YD7xZNs83XL3AAdtsam/8DdUxuNv9Oq8zw1\n6q9s3LfSrbpUrJqznEyb\n=tyGd\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree cb6b3ca29dfc4d6992f66b1227b019ddb0b22a49\nparent de7dd3c71e4f7abfbd68e58d8f4970b5763625fa\nauthor Mohammad Sohail Shaikh <122166523+sohailshk@users.noreply.github.com> 1794527288 +0530\ncommitter GitHub <noreply@github.com> 1794527288 -0800\n\nApply the particle scatter ratio field in SceneManager (#4190)\n\nThe scatter ratio used to be passed in the message header. When it got its own particle_scatter_ratio field, Conversions.cc was updated to fill it, but SceneManager::UpdateParticleEmitter still only read the header key. The <particle_scatter_ratio> SDF value was therefore ignored and every emitter used the rendering default of 0.65.\n\nRead the dedicated field and keep the header lookup as a fallback for older messages. Adds a SceneManager integration test that checks the ratio on creation, on update, and that an update without the field leaves it unchanged.\n\nFixes #3253\n\n\nAssisted-by: Claude Code (Claude Sonnet 5.5, Anthropic)\n\nSigned-off-by: sohailshk <122166523+sohailshk@users.noreply.github.com>",
+    "verified_at": "2026-11-12T23:48:09Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/ac6e992d12b9e11b94f22d3f871ade3f0057a150",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/ac6e992d12b9e11b94f22d3f871ade3f0057a150",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/ac6e992d12b9e11b94f22d3f871ade3f0057a150/comments",
+  "author": {
+   "login": "sohailshk",
+   "id": 122166523,
+   "node_id": "U_kgDOB0gc-w",
+   "avatar_url": "https://avatars.githubusercontent.com/u/122166523?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/sohailshk",
+   "html_url": "https://github.com/sohailshk",
+   "followers_url": "https://api.github.com/users/sohailshk/followers",
+   "following_url": "https://api.github.com/users/sohailshk/following{/other_user}",
+   "gists_url": "https://api.github.com/users/sohailshk/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/sohailshk/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/sohailshk/subscriptions",
+   "organizations_url": "https://api.github.com/users/sohailshk/orgs",
+   "repos_url": "https://api.github.com/users/sohailshk/repos",
+   "events_url": "https://api.github.com/users/sohailshk/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/sohailshk/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "de7dd3c71e4f7abfbd68e58d8f4970b5763625fa",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/de7dd3c71e4f7abfbd68e58d8f4970b5763625fa",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/de7dd3c71e4f7abfbd68e58d8f4970b5763625fa"
+   }
+  ]
+ },
+ {
+  "sha": "de7dd3c71e4f7abfbd68e58d8f4970b5763625fa",
+  "node_id": "C_kwDOD0AxsdoAKGRlN2RkM2M3MWU0ZjdhYmZiZDY4ZTU4ZDhmNDk3MGI1NzYzNjI1ZmE",
+  "commit": {
+   "author": {
+    "name": "Carlos Ag\u00fcero",
+    "email": "caguero@honurobotics.com",
+    "date": "2026-11-11T05:02:06Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-11T05:02:06Z"
+   },
+   "message": "Run the Resolute CI tests with Zenoh too (#4085)\n\nAssisted-by: Claude Opus 5.5 <noreply@anthropic.com>\n\nSigned-off-by: Carlos Ag\u00fcero <caguero@honurobotics.com>\nCo-authored-by: Luca Della Vedova <lucadv@intrinsic.ai>",
+   "tree": {
+    "sha": "4357d6c14a2e1785aec51037cd6575f09aad0dda",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/4357d6c14a2e1785aec51037cd6575f09aad0dda"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/de7dd3c71e4f7abfbd68e58d8f4970b5763625fa",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq8/bOCRC1aQ7uu5UhlAAAyq0QAI23La76eB5PJDg2QVdWFneV\notKGdM8DcrA/hHfE0p1YsiEmX6261nXwWbxvGUQ3NWovpkRZ66zwgWx/tBrTJpyc\nCGogaA/AsH4cb3HfKHUijAHp35H28wyN86SiAXnwqwjYIBG+PtC+aLqEZ7pkbSpv\nzqvJ+WoCCqQEOfyWmdCqFvgBYnKDQivCoSUzYHnRQB7ljiU8qkPNl1yk4XfjEaRA\nwD9x9sHXEv9t4YE4ds+wIuEMeBuZR1bzN/PRz8zpIKWGEU3PT2Bg4Q7SIKapP26j\nW/P3SffjCRNSvfiSD7wd5mRbDx5PgsYCYftEbPDyg/IQsKQub5URA98gE3cVhK5t\na6B5FcyA98WMuoB+fcXl5RWwkMkl3j8UUfOI6dDertHCQw3+qQiftSXL+Tz2WEse\nCHJGGhJmJ06gOir8sYbTW9RyWKVim9iQZURl/Ik1Mropdn2Z7gnRw3NRZr3f1Mn4\nKf/YD/Ze22fZfyGKNB0s4S3wP48p2DiZyG5k8k2kpQDzKgSyxBTk4+K/1RP9uLHq\neioad2LAtSigI0yqQUpWUrwOT5CQODb1Fg3E70SeTOJM85EUj+c7jGJlo+PwmVCG\naBOM+VBSCJFvQiu49Ap+uN55BAiWytgG2mIwFNlUSIjSQaaZJpfl2FNJYHlfThj0\nK54mFBokRB+XQdFJKV84\n=xLOf\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 4357d6c14a2e1785aec51037cd6575f09aad0dda\nparent 606577d9bda678073676fc36eed4175e4424fef2\nauthor Carlos Ag\u00fcero <caguero@honurobotics.com> 1794373326 +0100\ncommitter GitHub <noreply@github.com> 1794373326 -0600\n\nRun the Resolute CI tests with Zenoh too (#4085)\n\nAssisted-by: Claude Opus 5.5 <noreply@anthropic.com>\n\nSigned-off-by: Carlos Ag\u00fcero <caguero@honurobotics.com>\nCo-authored-by: Luca Della Vedova <lucadv@intrinsic.ai>",
+    "verified_at": "2026-11-11T05:02:06Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/de7dd3c71e4f7abfbd68e58d8f4970b5763625fa",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/de7dd3c71e4f7abfbd68e58d8f4970b5763625fa",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/de7dd3c71e4f7abfbd68e58d8f4970b5763625fa/comments",
+  "author": {
+   "login": "caguero",
+   "id": 1440739,
+   "node_id": "MDQ6VXNlcjE0NDA3Mzk=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1440739?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/caguero",
+   "html_url": "https://github.com/caguero",
+   "followers_url": "https://api.github.com/users/caguero/followers",
+   "following_url": "https://api.github.com/users/caguero/following{/other_user}",
+   "gists_url": "https://api.github.com/users/caguero/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/caguero/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/caguero/subscriptions",
+   "organizations_url": "https://api.github.com/users/caguero/orgs",
+   "repos_url": "https://api.github.com/users/caguero/repos",
+   "events_url": "https://api.github.com/users/caguero/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/caguero/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "606577d9bda678073676fc36eed4175e4424fef2",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/606577d9bda678073676fc36eed4175e4424fef2",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/606577d9bda678073676fc36eed4175e4424fef2"
+   }
+  ]
+ },
+ {
+  "sha": "606577d9bda678073676fc36eed4175e4424fef2",
+  "node_id": "C_kwDOD0AxsdoAKDYwNjU3N2Q5YmRhNjc4MDczNjc2ZmMzNmVlZDQxNzVlNDQyNGZlZjI",
+  "commit": {
+   "author": {
+    "name": "Addisu Z. Taddese",
+    "email": "addisuzt@intrinsic.ai",
+    "date": "2026-11-11T04:49:20Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-11T04:49:20Z"
+   },
+   "message": "Fix missing top-level entities in EntityTree initialization (#4189)\n\n* Add unit test for initial EntityTree population\n\n* Fix missing top-level entities in EntityTree initialization\n\nMove the world-child parentEntity check after the Each<components::Name> loop so that top-level entities visited before the world entity are still recognized as children of the world.\n\n---------\n\nSigned-off-by: Addisu Z. Taddese <addisuzt@intrinsic.ai>",
+   "tree": {
+    "sha": "d5fb6260dcdb15109ff5bb6e7f4846926a9017dd",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/d5fb6260dcdb15109ff5bb6e7f4846926a9017dd"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/606577d9bda678073676fc36eed4175e4424fef2",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq8/PQCRC1aQ7uu5UhlAAAMVoQAF+cOe9D/41BM91MuSd/kHsO\nlYdCO/0a90AyqS4rjfyisV+w3fnJoimRAYAcO3JykIZ1FhvnZb2Nj3rmYTreBqTW\nvg2A1Vk7YpphEUArpk7Ad13sy1s+fYbmNuMh4DNIvH0+dXQa2V7WlxihUhH6oajT\nrO4xHrdhh2VtK/ZyiuEPnh9C467uE39LI7QoGV0GwxRSEUb76LT711jD8P9PxKnG\noWUUZdOwRni17cXzHtqJhxQ3J6truDJqR8xZKK0OeqbXCw8PGINt7wRkjPZUftnK\nNlatHJm/QgNA4LDWrxXP/w+vtNqR2nIelNACu2/b/BjlMzkULRAP6PA0PV5yD3O5\nIQp6ecuZfc+EVIGHe1jIRIOJn8BgMB+jQ+YA+QpvcvZhhrdRpABb97GvahY3RxEi\nRJSkLg2qDosP31GKHMR8wJh+lxbipnSsj5kGytO8ii7Mprnq+vAHvFt5i4VL0AwD\n7pV9H4xUnS6QexB2AuSHuagOUOgtzJ04Pa88OvGQNH+FLKbgcbyKqSrEq/IIKMC6\nPfvjXu0o3Yg0j/XvaJ1uB3nHUCh95m3g+1LUhtVo+sNPZPwIjFzdmSepw2i53LCh\nDBxsUlaPTFkZO1K6wN9gGGUL+qs8TR63L6/M70RTZX7f8dXY4SRwky9zVu/47z7M\nSmBn+lyNreng+Ej7hqwj\n=BF1q\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree d5fb6260dcdb15109ff5bb6e7f4846926a9017dd\nparent 0197aaadd8ee18b81bd069d73e902475f44a3fdb\nauthor Addisu Z. Taddese <addisuzt@intrinsic.ai> 1794372560 -0500\ncommitter GitHub <noreply@github.com> 1794372560 -0600\n\nFix missing top-level entities in EntityTree initialization (#4189)\n\n* Add unit test for initial EntityTree population\n\n* Fix missing top-level entities in EntityTree initialization\n\nMove the world-child parentEntity check after the Each<components::Name> loop so that top-level entities visited before the world entity are still recognized as children of the world.\n\n---------\n\nSigned-off-by: Addisu Z. Taddese <addisuzt@intrinsic.ai>",
+    "verified_at": "2026-11-11T04:49:20Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/606577d9bda678073676fc36eed4175e4424fef2",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/606577d9bda678073676fc36eed4175e4424fef2",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/606577d9bda678073676fc36eed4175e4424fef2/comments",
+  "author": {
+   "login": "azeey",
+   "id": 206116,
+   "node_id": "MDQ6VXNlcjIwNjExNg==",
+   "avatar_url": "https://avatars.githubusercontent.com/u/206116?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/azeey",
+   "html_url": "https://github.com/azeey",
+   "followers_url": "https://api.github.com/users/azeey/followers",
+   "following_url": "https://api.github.com/users/azeey/following{/other_user}",
+   "gists_url": "https://api.github.com/users/azeey/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/azeey/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/azeey/subscriptions",
+   "organizations_url": "https://api.github.com/users/azeey/orgs",
+   "repos_url": "https://api.github.com/users/azeey/repos",
+   "events_url": "https://api.github.com/users/azeey/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/azeey/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "0197aaadd8ee18b81bd069d73e902475f44a3fdb",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/0197aaadd8ee18b81bd069d73e902475f44a3fdb",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/0197aaadd8ee18b81bd069d73e902475f44a3fdb"
+   }
+  ]
+ }
+]

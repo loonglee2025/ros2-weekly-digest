@@ -1,0 +1,84 @@
+[
+ {
+  "sha": "23ac40e9eb5cecffea81c149219590d33518ce67",
+  "node_id": "C_kwDOEIN-tNoAKDIzYWM0MGU5ZWI1Y2VjZmZlYTgxYzE0OTIxOTU5MGQzMzUxOGNlNjc",
+  "commit": {
+   "author": {
+    "name": "Yuyuan Yuan",
+    "email": "az6980522@gmail.com",
+    "date": "2026-11-12T17:06:57Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-12T17:06:57Z"
+   },
+   "message": "Stamp one sequence number per buffer-aware publication (#1079)\n\n* fix(rmw_zenoh_cpp): stamp one sequence number per publication\n\npublish_buffer_aware() took the next sequence number for every\nendpoint copy. A subscriber only sees its own copy, so with two or\nmore endpoints it saw a gap on every message and reported lost\nmessages that were delivered.\n\nTake one number per publication and stamp every copy with it.\n\nSigned-off-by: yuanyuyuan <az6980522@gmail.com>\n\n* test(rmw_zenoh_cpp): pin one sequence number per publication\n\nDeclare liveliness tokens that announce a backend named \"fake\", so\nthat the publisher creates a per-subscriber endpoint for each of them\nwithout a GPU. Plain Zenoh subscribers record the attachment of every\ncopy of a publication.\n\nCheck that all copies of one publication carry the same sequence\nnumber and that consecutive publications advance it by one.\n\nSigned-off-by: yuanyuyuan <az6980522@gmail.com>\n\n* refactor(rmw_zenoh_cpp): shorten sequence number comment and test\n\nThe comment states what the code guarantees and no longer describes the defect. The test parses liveliness tokens by segment instead of by substring.\n\n* fix(publisher): allocate sequence on first put\n\n---------\n\nSigned-off-by: yuanyuyuan <az6980522@gmail.com>",
+   "tree": {
+    "sha": "f8aae2e2ea26cf667676d0023e67c97bb9352ba6",
+    "url": "https://api.github.com/repos/ros2/rmw_zenoh/git/trees/f8aae2e2ea26cf667676d0023e67c97bb9352ba6"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_zenoh/git/commits/23ac40e9eb5cecffea81c149219590d33518ce67",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq9fIxCRC1aQ7uu5UhlAAAg0gQABvtcQHsSyNxofbFtShXvSmy\nHTY46l814d6+7GHZTisbzcBAhmpsflE1ajNVxDLVqv6sh/EOmCTU7r6nhlzV1P9+\np61ZI9EmVvTTFomuUJu8m4KSogOQks7SlbPNq2I0lp5HnGy6JLJoJr8uMmm5M+P3\nOyGiiylEImCBoHZWA1F0uLwOQrIE6zAiv77CdkGbmpZYx6l5VL+3ssyqqcFsLY8e\n17ScrsYuMTk0fklwMaXYjVI1OuvgixeodwACxZpvDUVIbvpihIu4U2MgjPXirg89\nBQcWct4SJ8e+Hhg6uS1WYLWjifmIdD6xHCdJOcHEhLWzCFOYZj/RKkTooUDA+aRB\neHfnNCjrcE0xu6V6jo7wynvqoIWQ/jjpwZLAAAtUR9W4BoSVD2PDtxeWQ+rKNsSx\nJ8TWb68ca6cAPlrDpTqv9fd+YHr6I00LYYRD+xXWPOi1rpn3aG0UBRdwIo7KOKOU\npfkpU8504oeMFKt7XD3Hh4sVgFts+mdzGE/VwxRWjqmzeUfiasAd469RO42Y8xx0\n77cROAvkBpXlyCOws+9YWiMRgdK+3YHitC7j/WlywPVdoD5ENf18KuASYTWpSypN\nsAnO+WUMEgvQ8g78A3YVg9ncafs+P5sDH5BSZ+gtyOVXpOVbVaQ81+TV4HgHU01I\nk6gowzj01FMS0N7Cixn/\n=blQO\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree f8aae2e2ea26cf667676d0023e67c97bb9352ba6\nparent 4ce65216eed316103f8a76c97e3bebe5a0b47dee\nauthor Yuyuan Yuan <az6980522@gmail.com> 1794503217 +0800\ncommitter GitHub <noreply@github.com> 1794503217 +0800\n\nStamp one sequence number per buffer-aware publication (#1079)\n\n* fix(rmw_zenoh_cpp): stamp one sequence number per publication\n\npublish_buffer_aware() took the next sequence number for every\nendpoint copy. A subscriber only sees its own copy, so with two or\nmore endpoints it saw a gap on every message and reported lost\nmessages that were delivered.\n\nTake one number per publication and stamp every copy with it.\n\nSigned-off-by: yuanyuyuan <az6980522@gmail.com>\n\n* test(rmw_zenoh_cpp): pin one sequence number per publication\n\nDeclare liveliness tokens that announce a backend named \"fake\", so\nthat the publisher creates a per-subscriber endpoint for each of them\nwithout a GPU. Plain Zenoh subscribers record the attachment of every\ncopy of a publication.\n\nCheck that all copies of one publication carry the same sequence\nnumber and that consecutive publications advance it by one.\n\nSigned-off-by: yuanyuyuan <az6980522@gmail.com>\n\n* refactor(rmw_zenoh_cpp): shorten sequence number comment and test\n\nThe comment states what the code guarantees and no longer describes the defect. The test parses liveliness tokens by segment instead of by substring.\n\n* fix(publisher): allocate sequence on first put\n\n---------\n\nSigned-off-by: yuanyuyuan <az6980522@gmail.com>",
+    "verified_at": "2026-11-12T17:06:57Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/23ac40e9eb5cecffea81c149219590d33518ce67",
+  "html_url": "https://github.com/ros2/rmw_zenoh/commit/23ac40e9eb5cecffea81c149219590d33518ce67",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/23ac40e9eb5cecffea81c149219590d33518ce67/comments",
+  "author": {
+   "login": "YuanYuYuan",
+   "id": 10692887,
+   "node_id": "MDQ6VXNlcjEwNjkyODg3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/10692887?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/YuanYuYuan",
+   "html_url": "https://github.com/YuanYuYuan",
+   "followers_url": "https://api.github.com/users/YuanYuYuan/followers",
+   "following_url": "https://api.github.com/users/YuanYuYuan/following{/other_user}",
+   "gists_url": "https://api.github.com/users/YuanYuYuan/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/YuanYuYuan/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/YuanYuYuan/subscriptions",
+   "organizations_url": "https://api.github.com/users/YuanYuYuan/orgs",
+   "repos_url": "https://api.github.com/users/YuanYuYuan/repos",
+   "events_url": "https://api.github.com/users/YuanYuYuan/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/YuanYuYuan/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "4ce65216eed316103f8a76c97e3bebe5a0b47dee",
+    "url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/4ce65216eed316103f8a76c97e3bebe5a0b47dee",
+    "html_url": "https://github.com/ros2/rmw_zenoh/commit/4ce65216eed316103f8a76c97e3bebe5a0b47dee"
+   }
+  ]
+ }
+]
