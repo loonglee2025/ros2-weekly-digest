@@ -1,0 +1,248 @@
+[
+ {
+  "sha": "e25c2eaa0f82f7d1a180bc34799867473b5fffba",
+  "node_id": "C_kwDOBhA3xtoAKGUyNWMyZWFhMGY4MmY3ZDFhMTgwYmMzNDc5OTg2NzQ3M2I1ZmZmYmE",
+  "commit": {
+   "author": {
+    "name": "Akhmad",
+    "email": "142459419+firuzakhmad@users.noreply.github.com",
+    "date": "2026-11-20T19:54:13Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-20T19:54:13Z"
+   },
+   "message": "Fix out of bounds write in MockSelectionRenderer and add selection tests (#1928)\n\nRelated to #1371\n\nSigned-off-by: Akhmad <firuzakhmad@gmail.com>",
+   "tree": {
+    "sha": "7fbd9b781dace596d72af97e3ff0f887193b59bb",
+    "url": "https://api.github.com/repos/ros2/rviz/git/trees/7fbd9b781dace596d72af97e3ff0f887193b59bb"
+   },
+   "url": "https://api.github.com/repos/ros2/rviz/git/commits/e25c2eaa0f82f7d1a180bc34799867473b5fffba",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrAKVlCRC1aQ7uu5UhlAAAx8QQALIBm58Md6PU6qtpFmgjGbtx\nFSL98+hSXYSGjby20Lw/UyV+tepPLbWW7wmtOlQ0BmESsi6LeYq+IYk7tFzuwJeW\n3YP53ay20DO5DarbsevNpZl2RY5PFZm5cgKlthM2wyZHboGQAF3nn9kx0Ypeqa4q\nTiKOEtYB6UnpmCLvUc5k7ybRNr8gBx0sKZKwSz/wjZ+dhAVxAnGwzHvVwfJLs+co\n/el5H9pasxROWKnal7VVvdgCfRMlsxi3LP1MJy29dEDMXfEbZaAFji6JD8dYY3Fn\nYYdHnr3kcN1DompB4ch+/Qr6xp2boc5BZe9bd9busD/YRlLIEX049ZfXtf5iARga\nizdU2HAwfyHtwVyR8rS2EsCZ2psFwIRk3hEJ4YimoD88WWMo+2qZpqJ8ENRDGyhW\nOWmnPVsd8RkJsq+8vWu3rA40KHlTkJg1bhnnSumiVG+Arn9Zl6yPJ/OnpRn1ORZP\nwnGCiEZ2fyf+7SU5UcnsYQY/mgIZeZptldtzQXQIQvKDcAgpJMi4y1M/ZgM/b4m0\nvWsYY/GdquWkGS0JdJQ4oF5cmI340lN8gXIn34j+IdiOoR0mQHjRHUR1895pb9E4\nkWFqq8q06a7owyrifhxvlpqNxk6pkPOnEIJV8PXqUer8ArzhJYORMtqDBjjqne70\nCRcRcooPUEqPGAybQUU+\n=UrrO\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 7fbd9b781dace596d72af97e3ff0f887193b59bb\nparent 1c67a00327b52d63c966375f3f208e896ac6da8e\nauthor Akhmad <142459419+firuzakhmad@users.noreply.github.com> 1795204453 -0800\ncommitter GitHub <noreply@github.com> 1795204453 +0100\n\nFix out of bounds write in MockSelectionRenderer and add selection tests (#1928)\n\nRelated to #1371\n\nSigned-off-by: Akhmad <firuzakhmad@gmail.com>",
+    "verified_at": "2026-11-20T19:54:13Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rviz/commits/e25c2eaa0f82f7d1a180bc34799867473b5fffba",
+  "html_url": "https://github.com/ros2/rviz/commit/e25c2eaa0f82f7d1a180bc34799867473b5fffba",
+  "comments_url": "https://api.github.com/repos/ros2/rviz/commits/e25c2eaa0f82f7d1a180bc34799867473b5fffba/comments",
+  "author": {
+   "login": "firuzakhmad",
+   "id": 142459419,
+   "node_id": "U_kgDOCH3CGw",
+   "avatar_url": "https://avatars.githubusercontent.com/u/142459419?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/firuzakhmad",
+   "html_url": "https://github.com/firuzakhmad",
+   "followers_url": "https://api.github.com/users/firuzakhmad/followers",
+   "following_url": "https://api.github.com/users/firuzakhmad/following{/other_user}",
+   "gists_url": "https://api.github.com/users/firuzakhmad/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/firuzakhmad/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/firuzakhmad/subscriptions",
+   "organizations_url": "https://api.github.com/users/firuzakhmad/orgs",
+   "repos_url": "https://api.github.com/users/firuzakhmad/repos",
+   "events_url": "https://api.github.com/users/firuzakhmad/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/firuzakhmad/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "1c67a00327b52d63c966375f3f208e896ac6da8e",
+    "url": "https://api.github.com/repos/ros2/rviz/commits/1c67a00327b52d63c966375f3f208e896ac6da8e",
+    "html_url": "https://github.com/ros2/rviz/commit/1c67a00327b52d63c966375f3f208e896ac6da8e"
+   }
+  ]
+ },
+ {
+  "sha": "1c67a00327b52d63c966375f3f208e896ac6da8e",
+  "node_id": "C_kwDOBhA3xtoAKDFjNjdhMDAzMjdiNTJkNjNjOTY2Mzc1ZjNmMjA4ZTg5NmFjNmRhOGU",
+  "commit": {
+   "author": {
+    "name": "Alejandro Hern\u00e1ndez Cordero",
+    "email": "alejandro@openrobotics.org",
+    "date": "2026-11-17T15:55:10Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-17T15:55:10Z"
+   },
+   "message": "addPoints(vector&&) overload (#1863)\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+   "tree": {
+    "sha": "8f2c587614bc2b34bf5159c945c8b68d39dc2bbf",
+    "url": "https://api.github.com/repos/ros2/rviz/git/trees/8f2c587614bc2b34bf5159c945c8b68d39dc2bbf"
+   },
+   "url": "https://api.github.com/repos/ros2/rviz/git/commits/1c67a00327b52d63c966375f3f208e896ac6da8e",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/HjeCRC1aQ7uu5UhlAAA3Z4QAHEIoYWw3dmwi1F46jk94pZE\nVVluXnVmlko1M0a8HW5EsFUcXpoiIpK5h5eJp6k+HAhCtR6/kMQhOJtOYXynqOuZ\nPaK2Eja/hahBlUUGkEeKxrHxHlqNFQZhR3amSVDptdi4HVWsVOnrND7CrAte6EtX\nU7Y51nzU/Btbgaxll5qBZkQx9JkATmFH84Yzh2NKX1vlEQ7953F1/2UPJf9r3pIL\nSdlJx7ZQLy9rkd/miNBPUWWoWZuDuU6Fxl5v8tfK24APWR5JCfFqfXS4mV4fBNaq\nT55PXVI9o4OBQUbFHIG4EClXfUARatieWcTyrjO+kQbg3YaF2bWPlVCp5NabRBYO\nMcy/0bV9hIPO9uwnkzNAx02zwhUU1qrCODj4JOIrq/6gslGmD9a6P9DMFW4S1MlQ\nYdvh4adJe99vsRho6BdU/EM+TKu8D7wNpNo8xRjoUZVzIzUZq/3BnIkaJpEQn4dW\nHGz5v7RfvZF++w0GUyInsLdYZP88MLbrR8FcEuHoPmwR1xLNf2w3PJlcd5gcql6X\n5WQ61kcCVjH1RFT5HZKvqZ5UCWXezVuewN1vZre9EEA3md/Hr0I993159NZc4OL/\ncbFC4YoZnkrqQrpHIMd17BXu0jSihT4dbcgdrqbSQmlBx/W/ov3Tq4nkvZSRhYRb\nDaQLjw+delgOARpG7/aZ\n=b9rg\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 8f2c587614bc2b34bf5159c945c8b68d39dc2bbf\nparent 524de1090721c0f908f743bfaa8a175d91627d5f\nauthor Alejandro Hern\u00e1ndez Cordero <alejandro@openrobotics.org> 1794930910 +0100\ncommitter GitHub <noreply@github.com> 1794930910 +0100\n\naddPoints(vector&&) overload (#1863)\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+    "verified_at": "2026-11-17T15:55:10Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rviz/commits/1c67a00327b52d63c966375f3f208e896ac6da8e",
+  "html_url": "https://github.com/ros2/rviz/commit/1c67a00327b52d63c966375f3f208e896ac6da8e",
+  "comments_url": "https://api.github.com/repos/ros2/rviz/commits/1c67a00327b52d63c966375f3f208e896ac6da8e/comments",
+  "author": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "524de1090721c0f908f743bfaa8a175d91627d5f",
+    "url": "https://api.github.com/repos/ros2/rviz/commits/524de1090721c0f908f743bfaa8a175d91627d5f",
+    "html_url": "https://github.com/ros2/rviz/commit/524de1090721c0f908f743bfaa8a175d91627d5f"
+   }
+  ]
+ },
+ {
+  "sha": "524de1090721c0f908f743bfaa8a175d91627d5f",
+  "node_id": "C_kwDOBhA3xtoAKDUyNGRlMTA5MDcyMWMwZjkwOGY3NDNiZmFhOGExNzVkOTE2MjdkNWY",
+  "commit": {
+   "author": {
+    "name": "LucaKro",
+    "email": "90992250+LucaKro@users.noreply.github.com",
+    "date": "2026-11-16T14:51:52Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-16T14:51:52Z"
+   },
+   "message": "Fix index buffer overflow for meshes with more than 65535 faces and 16 bit indices (#1914)",
+   "tree": {
+    "sha": "bd95c7ef2b7adfa6c9f88e24b3949d4d3bd49f28",
+    "url": "https://api.github.com/repos/ros2/rviz/git/trees/bd95c7ef2b7adfa6c9f88e24b3949d4d3bd49f28"
+   },
+   "url": "https://api.github.com/repos/ros2/rviz/git/commits/524de1090721c0f908f743bfaa8a175d91627d5f",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+xiICRC1aQ7uu5UhlAAAJz4QAE9U3/zk7ip2AtGE6BTGGUpd\nHrsluAjn576g+ELUaHs3ss1PXkUhaK1YGi7f8iTktqtQ6BT7qUT7/iaeurYa1JLI\nAdUPfaMOgKBXjAuQxuUdJpYc+GGPWzk0J8P+JepUYdhj3QjphTk8qgsvbJ96AQXE\nboeqLPc4/CytGVHJoN3EuU5PPhW2jHnIcDvYAAVHlQqU0oSDEiaz4Iy1NylwupUF\nUri9emJjk6cHIzJqpz1rzs46c7DzP5CDKsw/JN8bdnDxDCnyi5tPN3kS2gA+++3d\nTH4dPgMTI5jkvZH2vTTM35Gy0CEv7UiSI8wtSLb+PlCDcTkKiX0MfprNKnjHNOYT\nI7SDeZvqZTsycBw1TCDEyGbFJ61jersdZzDSKVbGaK3Eqnnk9SLiXlm+qipZwfnl\nqNe2DmAJzvTIgL9QWaAYl/CNkTuCs2+aCtLK95cba4q8DEa71wUQCEU4dclqVMKv\nFU5GJmn0VRTfJrFZeem0EgwCZNJ44B3wMLzb0qUZDwSfnUG8p3dhI2LwqEhEfiFv\ndYOZdc5VWaUVyoz3eHhQNQsGSkm+x/W0zFx56pFk5o45wD43nlHkdfmfXCoBeOuj\nXTnoiw6tCWzlCYBJvRvuJUhyV+hKyTeTxrq+/D5c/BKM9mtHz73G0yGztzNlvytl\n+owQYiTrAFy4dwJug7UG\n=MFH2\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree bd95c7ef2b7adfa6c9f88e24b3949d4d3bd49f28\nparent 4018d0eb0a84899439850700faf94b1bb36e5483\nauthor LucaKro <90992250+LucaKro@users.noreply.github.com> 1794840712 +0100\ncommitter GitHub <noreply@github.com> 1794840712 +0100\n\nFix index buffer overflow for meshes with more than 65535 faces and 16 bit indices (#1914)",
+    "verified_at": "2026-11-16T14:51:52Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rviz/commits/524de1090721c0f908f743bfaa8a175d91627d5f",
+  "html_url": "https://github.com/ros2/rviz/commit/524de1090721c0f908f743bfaa8a175d91627d5f",
+  "comments_url": "https://api.github.com/repos/ros2/rviz/commits/524de1090721c0f908f743bfaa8a175d91627d5f/comments",
+  "author": {
+   "login": "LucaKro",
+   "id": 90992250,
+   "node_id": "MDQ6VXNlcjkwOTkyMjUw",
+   "avatar_url": "https://avatars.githubusercontent.com/u/90992250?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/LucaKro",
+   "html_url": "https://github.com/LucaKro",
+   "followers_url": "https://api.github.com/users/LucaKro/followers",
+   "following_url": "https://api.github.com/users/LucaKro/following{/other_user}",
+   "gists_url": "https://api.github.com/users/LucaKro/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/LucaKro/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/LucaKro/subscriptions",
+   "organizations_url": "https://api.github.com/users/LucaKro/orgs",
+   "repos_url": "https://api.github.com/users/LucaKro/repos",
+   "events_url": "https://api.github.com/users/LucaKro/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/LucaKro/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "4018d0eb0a84899439850700faf94b1bb36e5483",
+    "url": "https://api.github.com/repos/ros2/rviz/commits/4018d0eb0a84899439850700faf94b1bb36e5483",
+    "html_url": "https://github.com/ros2/rviz/commit/4018d0eb0a84899439850700faf94b1bb36e5483"
+   }
+  ]
+ }
+]

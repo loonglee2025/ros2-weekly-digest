@@ -1,0 +1,166 @@
+[
+ {
+  "sha": "fdbb05401126718babbc1a0b3f0c1897fb8da14e",
+  "node_id": "C_kwDOAsXFmdoAKGZkYmIwNTQwMTEyNjcxOGJhYmJjMWEwYjNmMGMxODk3ZmI4ZGExNGU",
+  "commit": {
+   "author": {
+    "name": "tobdub",
+    "email": "tobias.dubois@gmail.com",
+    "date": "2026-11-16T18:17:46Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-16T18:17:46Z"
+   },
+   "message": "Finalize the type description service's rcl service (#1760)\n\nrcl_node_type_description_service_init() leaves rcl_service_fini() to the\ncaller, but the service was held with the default deleter and never\nfinalized. It lingered in the ROS graph after destroy_node() and could keep\nmiddleware threads alive until exit, crashing after the middleware library\nwas unloaded. Use the same deleter as other services.\n\nSigned-off-by: Tobias Dubois <tobias@levtek.io>",
+   "tree": {
+    "sha": "e9e7617eb5f7a1f95f3e274eb16737aa8dae5fe1",
+    "url": "https://api.github.com/repos/ros2/rclpy/git/trees/e9e7617eb5f7a1f95f3e274eb16737aa8dae5fe1"
+   },
+   "url": "https://api.github.com/repos/ros2/rclpy/git/commits/fdbb05401126718babbc1a0b3f0c1897fb8da14e",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+0jKCRC1aQ7uu5UhlAAAhpoQAFf4nAQvA25HJ5FxSPFT9ZEn\nnNvYcXO/1VGrbf06n4vhwwy4DJJ+F5Z0O858nq3ckgorHlOECErBHA45SsjVZHR+\ncpYFXge1wqf4PxjK/Kdbp6Mv4Ey74fUa7++kfNL6aLAu1/+uoX+2bLvziReNOlVi\nKDogCLKivt4JVNys3hUDltYrBxdZOmUUa4RMhaWvM3ws7xXwX7RfdxQZHYPmu7l0\ncrA8K0wpHVEt0yCYCMs1ue8wrhP0JJ3JpYR3XLbGeYWG/t3pj6e60v8nNckytXLt\n3Vyb/PLHyCQguZoItb8nmxjBqUQJpCMh3P7JbvxCuMrjMaFWVH4JtC3MmCUl9+m5\nuEycajdtn+1ScvKOPx2XcMYEcX7JbX5G2KxGGX4z5m3VTo8glVbqLIlQA/qLILq5\nDFJF75YjiPHog3Va0lYdZ+VlRgzjjODkW4EkH9ZyBDmWW09tmPNh1/Sg5dqrZCrM\nwujHLkBkKAerLJy2aoTOmAa9gPJJ1acgEcOZI8AkgwuuTzbDTi8oAAzcxjeOT4Xc\ncrbY3hIp4cE+dQovDIZMTKa/gh2v7ZXeJiCy1zjJlalzBCqjfrOJlpoZCuClIHTd\nKZoOUQ3vseq93lEC3SHZ5iuNUvtHH/jApehq1QjLoBkEHhZORXrij7jasatH6hfs\n2DggcgM+y8gAXwS8YwSe\n=um/K\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree e9e7617eb5f7a1f95f3e274eb16737aa8dae5fe1\nparent 12735a21632e63134c5ff3ebd36cc52ed6a5bd7e\nauthor tobdub <tobias.dubois@gmail.com> 1794853066 +0100\ncommitter GitHub <noreply@github.com> 1794853066 +0100\n\nFinalize the type description service's rcl service (#1760)\n\nrcl_node_type_description_service_init() leaves rcl_service_fini() to the\ncaller, but the service was held with the default deleter and never\nfinalized. It lingered in the ROS graph after destroy_node() and could keep\nmiddleware threads alive until exit, crashing after the middleware library\nwas unloaded. Use the same deleter as other services.\n\nSigned-off-by: Tobias Dubois <tobias@levtek.io>",
+    "verified_at": "2026-11-16T18:17:47Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclpy/commits/fdbb05401126718babbc1a0b3f0c1897fb8da14e",
+  "html_url": "https://github.com/ros2/rclpy/commit/fdbb05401126718babbc1a0b3f0c1897fb8da14e",
+  "comments_url": "https://api.github.com/repos/ros2/rclpy/commits/fdbb05401126718babbc1a0b3f0c1897fb8da14e/comments",
+  "author": {
+   "login": "tobdub",
+   "id": 15280768,
+   "node_id": "MDQ6VXNlcjE1MjgwNzY4",
+   "avatar_url": "https://avatars.githubusercontent.com/u/15280768?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/tobdub",
+   "html_url": "https://github.com/tobdub",
+   "followers_url": "https://api.github.com/users/tobdub/followers",
+   "following_url": "https://api.github.com/users/tobdub/following{/other_user}",
+   "gists_url": "https://api.github.com/users/tobdub/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/tobdub/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/tobdub/subscriptions",
+   "organizations_url": "https://api.github.com/users/tobdub/orgs",
+   "repos_url": "https://api.github.com/users/tobdub/repos",
+   "events_url": "https://api.github.com/users/tobdub/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/tobdub/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "12735a21632e63134c5ff3ebd36cc52ed6a5bd7e",
+    "url": "https://api.github.com/repos/ros2/rclpy/commits/12735a21632e63134c5ff3ebd36cc52ed6a5bd7e",
+    "html_url": "https://github.com/ros2/rclpy/commit/12735a21632e63134c5ff3ebd36cc52ed6a5bd7e"
+   }
+  ]
+ },
+ {
+  "sha": "12735a21632e63134c5ff3ebd36cc52ed6a5bd7e",
+  "node_id": "C_kwDOAsXFmdoAKDEyNzM1YTIxNjMyZTYzMTM0YzVmZjNlYmQzNmNjNTJlZDZhNWJkN2U",
+  "commit": {
+   "author": {
+    "name": "Maurice Alexander Purnawan",
+    "email": "mauricepurnawan@gmail.com",
+    "date": "2026-11-16T12:33:09Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-16T12:33:09Z"
+   },
+   "message": "Shut down contexts before waking executors on SIGINT/SIGTERM (#1764)\n\nThe deferred signal handler triggered the SIGINT guard conditions before\ncalling shutdown_contexts(). An executor woken by the guard condition could\ncheck context.ok() before the shutdown happened, see it still true, and go\nback into an infinite wait, so rclpy.spin() never returned. This is hit\nreliably with rmw_zenoh_cpp for SingleThreadedExecutor and\nMultiThreadedExecutor.\n\nShut the contexts down first, then trigger the guard conditions, matching the\norder already used for invoke_callbacks() and in rclcpp. This also resolves\nthe TODO questioning this order, so remove it.\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "5a22d54235df90a9adb025e763cb39b5363a0314",
+    "url": "https://api.github.com/repos/ros2/rclpy/git/trees/5a22d54235df90a9adb025e763cb39b5363a0314"
+   },
+   "url": "https://api.github.com/repos/ros2/rclpy/git/commits/12735a21632e63134c5ff3ebd36cc52ed6a5bd7e",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+vgFCRC1aQ7uu5UhlAAARjoQAKohVyXVTm0UqEO59Z0ReRai\n7wfCjXb+ywgliN50IofMPFUXTsliTsiUSV7k1+Sdu5W9pnVkm/d7uLYpNonoVkra\n8aDSs5vmEVPyxjd/VjsQAmCSkUx0X3AyvVcHmOs0+ggEznySQhI6ML5HZ46J/i57\n9+t8aZEYmwl/PWwkiVnRZl69GesAPgrs7ijtjYPKg1qR28P1jfMehI61pcPQv6Nw\n6j3cLPwjq0nB8/GWGnhYiNggO08DZM28R9Zu8p693BIvxsTuJwXFDX5oT+hkCsO5\nYKcy/GwOGyb2k5TC3yucT7y83GFZlD00z9RV3O6iG47Hpd90Vgwtf64lf7ma0AuK\nKihM0FBtoq1xTa1qK1Ho1lEm/nu0yq9hePqbrluSHnOEA38axzLAglmrs8kxMvev\nToA9ETyx0Um1sczwl696d9nqdrz8ghGWC1nOxE3A1SW0Um/eY74bQ79b/F/KNJBJ\n6qMzvrIzOxhwAsDfzetsgo7zU3McbfCzU72I8wJsSjOp+ZxRCiAF1mJhr9KzZbO/\nivp1d4KsnePtyhYsXDcUAAX8Xpnml0r/caoyvZwCENbnGnUTQMWSpMpKFzAb5NaW\n8/Bn9k7u9vTTJ8Gb7q5FByvkVZ15rnBOwZf8V2whbc5Bx8IIfD5UGj7kWIJL2kgw\nd6W2Hyre7W85JpYWpX0k\n=+Z5u\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 5a22d54235df90a9adb025e763cb39b5363a0314\nparent 5cc4d94e40ccf95c6aceb4b1da9ec74a03f2d037\nauthor Maurice Alexander Purnawan <mauricepurnawan@gmail.com> 1794832389 +0700\ncommitter GitHub <noreply@github.com> 1794832389 +0100\n\nShut down contexts before waking executors on SIGINT/SIGTERM (#1764)\n\nThe deferred signal handler triggered the SIGINT guard conditions before\ncalling shutdown_contexts(). An executor woken by the guard condition could\ncheck context.ok() before the shutdown happened, see it still true, and go\nback into an infinite wait, so rclpy.spin() never returned. This is hit\nreliably with rmw_zenoh_cpp for SingleThreadedExecutor and\nMultiThreadedExecutor.\n\nShut the contexts down first, then trigger the guard conditions, matching the\norder already used for invoke_callbacks() and in rclcpp. This also resolves\nthe TODO questioning this order, so remove it.\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "verified_at": "2026-11-16T12:33:09Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclpy/commits/12735a21632e63134c5ff3ebd36cc52ed6a5bd7e",
+  "html_url": "https://github.com/ros2/rclpy/commit/12735a21632e63134c5ff3ebd36cc52ed6a5bd7e",
+  "comments_url": "https://api.github.com/repos/ros2/rclpy/commits/12735a21632e63134c5ff3ebd36cc52ed6a5bd7e/comments",
+  "author": {
+   "login": "mini-1235",
+   "id": 58433591,
+   "node_id": "MDQ6VXNlcjU4NDMzNTkx",
+   "avatar_url": "https://avatars.githubusercontent.com/u/58433591?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mini-1235",
+   "html_url": "https://github.com/mini-1235",
+   "followers_url": "https://api.github.com/users/mini-1235/followers",
+   "following_url": "https://api.github.com/users/mini-1235/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mini-1235/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mini-1235/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mini-1235/subscriptions",
+   "organizations_url": "https://api.github.com/users/mini-1235/orgs",
+   "repos_url": "https://api.github.com/users/mini-1235/repos",
+   "events_url": "https://api.github.com/users/mini-1235/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mini-1235/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "5cc4d94e40ccf95c6aceb4b1da9ec74a03f2d037",
+    "url": "https://api.github.com/repos/ros2/rclpy/commits/5cc4d94e40ccf95c6aceb4b1da9ec74a03f2d037",
+    "html_url": "https://github.com/ros2/rclpy/commit/5cc4d94e40ccf95c6aceb4b1da9ec74a03f2d037"
+   }
+  ]
+ }
+]

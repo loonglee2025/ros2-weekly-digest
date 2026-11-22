@@ -1,0 +1,248 @@
+[
+ {
+  "sha": "9154e826e8ce2e6229c07f1334dd559f2bb20166",
+  "node_id": "C_kwDOBRLSVtoAKDkxNTRlODI2ZThjZTJlNjIyOWMwN2YxMzM0ZGQ1NTlmMmJiMjAxNjY",
+  "commit": {
+   "author": {
+    "name": "Chris Lalancette",
+    "email": "clalancette@gmail.com",
+    "date": "2026-11-22T13:22:32Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-22T13:22:32Z"
+   },
+   "message": "Add missing launch_xml dependency to examples_tf2_py (#1019)\n\nexamples_tf2_py installs an XML launch file, so it needs launch_xml at\nruntime.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "f61409692191598e5b4771ed6dd180c1d813ee73",
+    "url": "https://api.github.com/repos/ros2/geometry2/git/trees/f61409692191598e5b4771ed6dd180c1d813ee73"
+   },
+   "url": "https://api.github.com/repos/ros2/geometry2/git/commits/9154e826e8ce2e6229c07f1334dd559f2bb20166",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrAuyYCRC1aQ7uu5UhlAAApxQQACi0b0uVc4+knWE7gCbL3JXU\nLnuNyNtEsvBnM/T6/xqPQcfDIQWtPXAgqBq43AZqep1ndrgC3poMI+0qH8oH6eax\nSp+KUFXBuK/DAeQAElaYNIJU8MqhrSQtbc61kRXyqFu0sqva8TJtla+QztIIGXjq\nfNdo6sGAwj+NLwXv4RAiB6l8izPeMy9ILxGETiQdqryRFVg6D7XZL6jigyviUaL+\n3/JTTF7TliQf8MHMBa4j1aVoq4H1hrD4O55igyi9kS0xylo5G/MjQT+mi7FE8DVJ\nNu5MpG8+oGplnNdlZVOMTWkj/7dzZIqhmYQ0LcftjbNzzJCZs1NfMsDiQb3/V2y6\n8nY+SvXnB3//vggd/j/ODZSAj+u97M+NosuyTNi75/76rAdYXl6cwKtYV4P2QGtl\nCzPd15C7t3wdMQdFzb4ayT9gcQFO++YZZ42WR2Jr/CodX4zRu7tGUNYbYG8ipztf\nNqck/lTrfE9wss6cCbuAxS41gP8zU0jO+nq8V4cOKHhVagEekmasq53ZocHReI4Y\nB1EZqOE1oi49zRkfA7qfr6a6ho0uzawPALbYBfNhVB+y+HfBsATisEG+q4N2wFf8\nGY/miW6gqLtTyabR4Ajl1Rg80/ASPNmlJ9jekcJnpuJeFtWxu1K0SwiWx1nHX021\nVaNEr2utUqOnYI+OTf58\n=l6oS\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree f61409692191598e5b4771ed6dd180c1d813ee73\nparent 388a95801abfed296c04a6f785a5aef7b7b0cc80\nauthor Chris Lalancette <clalancette@gmail.com> 1795353752 -0500\ncommitter GitHub <noreply@github.com> 1795353752 -0500\n\nAdd missing launch_xml dependency to examples_tf2_py (#1019)\n\nexamples_tf2_py installs an XML launch file, so it needs launch_xml at\nruntime.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "verified_at": "2026-11-22T13:22:33Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/geometry2/commits/9154e826e8ce2e6229c07f1334dd559f2bb20166",
+  "html_url": "https://github.com/ros2/geometry2/commit/9154e826e8ce2e6229c07f1334dd559f2bb20166",
+  "comments_url": "https://api.github.com/repos/ros2/geometry2/commits/9154e826e8ce2e6229c07f1334dd559f2bb20166/comments",
+  "author": {
+   "login": "clalancette",
+   "id": 163000,
+   "node_id": "MDQ6VXNlcjE2MzAwMA==",
+   "avatar_url": "https://avatars.githubusercontent.com/u/163000?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/clalancette",
+   "html_url": "https://github.com/clalancette",
+   "followers_url": "https://api.github.com/users/clalancette/followers",
+   "following_url": "https://api.github.com/users/clalancette/following{/other_user}",
+   "gists_url": "https://api.github.com/users/clalancette/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/clalancette/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/clalancette/subscriptions",
+   "organizations_url": "https://api.github.com/users/clalancette/orgs",
+   "repos_url": "https://api.github.com/users/clalancette/repos",
+   "events_url": "https://api.github.com/users/clalancette/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/clalancette/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "388a95801abfed296c04a6f785a5aef7b7b0cc80",
+    "url": "https://api.github.com/repos/ros2/geometry2/commits/388a95801abfed296c04a6f785a5aef7b7b0cc80",
+    "html_url": "https://github.com/ros2/geometry2/commit/388a95801abfed296c04a6f785a5aef7b7b0cc80"
+   }
+  ]
+ },
+ {
+  "sha": "388a95801abfed296c04a6f785a5aef7b7b0cc80",
+  "node_id": "C_kwDOBRLSVtoAKDM4OGE5NTgwMWFiZmVkMjk2YzA0YTZmNzg1YTVhZWY3YjdiMGNjODA",
+  "commit": {
+   "author": {
+    "name": "Michael Carroll",
+    "email": "mjcarroll.oss@gmail.com",
+    "date": "2026-11-20T08:59:57Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-20T08:59:57Z"
+   },
+   "message": "Join the spin thread via RAII in test_static_publisher (#1015)\n\nA failed ASSERT returned before spin_thread.join(), so the joinable std::thread destructor called std::terminate and the test died with SIGABRT instead of failing normally.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "tree": {
+    "sha": "87e871b5859c6bc30cd6f2a9ba064b3ee3fc0b84",
+    "url": "https://api.github.com/repos/ros2/geometry2/git/trees/87e871b5859c6bc30cd6f2a9ba064b3ee3fc0b84"
+   },
+   "url": "https://api.github.com/repos/ros2/geometry2/git/commits/388a95801abfed296c04a6f785a5aef7b7b0cc80",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrAAwNCRC1aQ7uu5UhlAAA+wMQAFdfxZd3tZCrfVUUH8Iw5lL/\nmh8lG9PLy2/6y+j3UZ3zD5axHKuBPgKda9QaeAZ/OXPnlvs4rKVGXh06ChfmHJnh\nWUt+xCArgu39xeRiB6Noxzx+xnOQEhM0Sb7MKR/VpQ/FE18SaDhM3eHnEMxrOLrk\nvjkpjzh2k0fR95QHU2rFRmNA3Q6F0aBpMKjDHEmMfWiyZfVPMM/KMzzh7esGF5nX\nbHHeFARfSXgTXFl1/5Konn9i5oUeg5SOBLRx3ctwMo6CbSxCQO5vvyhBZFcgnfPg\nwsoNUzVN4QUv4Eg9A/7oo0g2AaISnlzHKmUS/24TwrhLDxTgAirFm/GH5g5o4/mN\nnk49YdSWUgcpr4AAT0rvk9lQVpGk4nMTFUMna9E+SLz8sJrqiI4VOLEN1ZqSxSNh\nSJtUhYR9O52Xwd/L2R8eKhqbnJy+lv244dfbKmDuVTZRlsH/bpB3hwTCiLhUg9hY\nkagbfxMVkpGWWUYW8J11Zla+yPfuOEXVUpaJHcTbh4n+46zWYyTK/8zGWxqbTfia\nPYP4rTl1AKHCJ3eF+iAal++FGxp9ObFM6nCv2K00jZ37GxY/T4ZRq3yXtwnY941+\nP9SJO8T2LemybvBFlbK7n4wtmownEKM5DcQRk5aZYbq1wYukomgJBygcKcGvzs/C\no8qEqcxvPWX/GER7IPlY\n=F806\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 87e871b5859c6bc30cd6f2a9ba064b3ee3fc0b84\nparent 00cc810fdc1bf5c8ed182614857ca0cdf5b1a8de\nauthor Michael Carroll <mjcarroll.oss@gmail.com> 1795165197 -0600\ncommitter GitHub <noreply@github.com> 1795165197 +0100\n\nJoin the spin thread via RAII in test_static_publisher (#1015)\n\nA failed ASSERT returned before spin_thread.join(), so the joinable std::thread destructor called std::terminate and the test died with SIGABRT instead of failing normally.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+    "verified_at": "2026-11-20T08:59:57Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/geometry2/commits/388a95801abfed296c04a6f785a5aef7b7b0cc80",
+  "html_url": "https://github.com/ros2/geometry2/commit/388a95801abfed296c04a6f785a5aef7b7b0cc80",
+  "comments_url": "https://api.github.com/repos/ros2/geometry2/commits/388a95801abfed296c04a6f785a5aef7b7b0cc80/comments",
+  "author": {
+   "login": "mjcarroll",
+   "id": 279701,
+   "node_id": "MDQ6VXNlcjI3OTcwMQ==",
+   "avatar_url": "https://avatars.githubusercontent.com/u/279701?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mjcarroll",
+   "html_url": "https://github.com/mjcarroll",
+   "followers_url": "https://api.github.com/users/mjcarroll/followers",
+   "following_url": "https://api.github.com/users/mjcarroll/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mjcarroll/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mjcarroll/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mjcarroll/subscriptions",
+   "organizations_url": "https://api.github.com/users/mjcarroll/orgs",
+   "repos_url": "https://api.github.com/users/mjcarroll/repos",
+   "events_url": "https://api.github.com/users/mjcarroll/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mjcarroll/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "00cc810fdc1bf5c8ed182614857ca0cdf5b1a8de",
+    "url": "https://api.github.com/repos/ros2/geometry2/commits/00cc810fdc1bf5c8ed182614857ca0cdf5b1a8de",
+    "html_url": "https://github.com/ros2/geometry2/commit/00cc810fdc1bf5c8ed182614857ca0cdf5b1a8de"
+   }
+  ]
+ },
+ {
+  "sha": "00cc810fdc1bf5c8ed182614857ca0cdf5b1a8de",
+  "node_id": "C_kwDOBRLSVtoAKDAwY2M4MTBmZGMxYmY1YzhlZDE4MjYxNDg1N2NhMGNkZjViMWE4ZGU",
+  "commit": {
+   "author": {
+    "name": "Rahul Seervi",
+    "email": "156231451+Rahul-cs50@users.noreply.github.com",
+    "date": "2026-11-18T20:14:52Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-18T20:14:52Z"
+   },
+   "message": "Exit StaticTransformListener's spin thread cleanly on shutdown (#1011)\n\nWith spin_thread=True, the dedicated thread did not catch the\nExternalShutdownException that executor.spin() raises when the context\nis shut down, so every rclpy.shutdown() (for example on Ctrl-C) printed\na traceback from that thread and skipped remove_node(). Catch it as\nTransformListener already does.\n\nSigned-off-by: Rahul Seervi <rahulseervi.dev@gmail.com>",
+   "tree": {
+    "sha": "cdaf4c31abe746c836073521e9b6af9151bcda9f",
+    "url": "https://api.github.com/repos/ros2/geometry2/git/trees/cdaf4c31abe746c836073521e9b6af9151bcda9f"
+   },
+   "url": "https://api.github.com/repos/ros2/geometry2/git/commits/00cc810fdc1bf5c8ed182614857ca0cdf5b1a8de",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/gc9CRC1aQ7uu5UhlAAAdUEQAKMlPOBb8VQDTcaQaRAOMLa4\noqBiOu4WYA0JM5VVrJHIk/IT2IYKQBDKCEkQ4IlIZ4ixkIIlIY0hEy8d87aMFKdT\nMqBGZ5lzFqWYMNkqkpxq1Mm/sNsbI/cBRN5pTd1sEd2E2qjQ98K1RNrCmPy9RBHj\nplmyt4bl4DXy50dEieSkbGBJuuW6pnarHsqu1//+hsqhx4hYSE6ycLH2Fow/Fsnl\nYUWf395FIaYZHbdjYXiok4+/EEqsG3UX0sKbKbxy2Q3oBAGs/RR1Rt3X39qB6qZ8\n1TnliZRQ5ZqwqwsIOPoUB05+S2ndQZ/PqePH2dUc/PcBp9C+MWRNTOtXDhylGnhz\nCLkD5oStIpThpxqQVZtoK8I4ZMFlhX1ho/9NpUWaCw0MJHmUjfCPsBZVEkJWWNKJ\nCn0fCttOiOk1B1NNPpxqGq5qRma6yQyybR5r6RZwyxcLv8eNiOQM6rbox6kI0xT8\n26ihF5WTIlzWM+JvOGk57QTLVGJBfYHeLishFlaKtcjQTl7VZ+sA8jxmKPhcExAS\nfUCtwLCfCseA+ogxtrZTsvs8DVbsFOOPuubpq2tePbBytSvCmsZ3655QEZDzZy5k\n0Y9RxSJzJP551aV04nWl+ccBihujDig9p3Hnbf6BEhBnem9Bluh7DcO9MO88fVec\nMWbLo8hECn9wziWJE/GB\n=oWW4\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree cdaf4c31abe746c836073521e9b6af9151bcda9f\nparent 183399c89a45d97f22aa32e0adee709c7af8fd0a\nauthor Rahul Seervi <156231451+Rahul-cs50@users.noreply.github.com> 1795032892 +0530\ncommitter GitHub <noreply@github.com> 1795032892 +0100\n\nExit StaticTransformListener's spin thread cleanly on shutdown (#1011)\n\nWith spin_thread=True, the dedicated thread did not catch the\nExternalShutdownException that executor.spin() raises when the context\nis shut down, so every rclpy.shutdown() (for example on Ctrl-C) printed\na traceback from that thread and skipped remove_node(). Catch it as\nTransformListener already does.\n\nSigned-off-by: Rahul Seervi <rahulseervi.dev@gmail.com>",
+    "verified_at": "2026-11-18T20:14:53Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/geometry2/commits/00cc810fdc1bf5c8ed182614857ca0cdf5b1a8de",
+  "html_url": "https://github.com/ros2/geometry2/commit/00cc810fdc1bf5c8ed182614857ca0cdf5b1a8de",
+  "comments_url": "https://api.github.com/repos/ros2/geometry2/commits/00cc810fdc1bf5c8ed182614857ca0cdf5b1a8de/comments",
+  "author": {
+   "login": "Rahul-cs50",
+   "id": 156231451,
+   "node_id": "U_kgDOCU_nGw",
+   "avatar_url": "https://avatars.githubusercontent.com/u/156231451?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Rahul-cs50",
+   "html_url": "https://github.com/Rahul-cs50",
+   "followers_url": "https://api.github.com/users/Rahul-cs50/followers",
+   "following_url": "https://api.github.com/users/Rahul-cs50/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Rahul-cs50/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Rahul-cs50/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Rahul-cs50/subscriptions",
+   "organizations_url": "https://api.github.com/users/Rahul-cs50/orgs",
+   "repos_url": "https://api.github.com/users/Rahul-cs50/repos",
+   "events_url": "https://api.github.com/users/Rahul-cs50/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Rahul-cs50/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "183399c89a45d97f22aa32e0adee709c7af8fd0a",
+    "url": "https://api.github.com/repos/ros2/geometry2/commits/183399c89a45d97f22aa32e0adee709c7af8fd0a",
+    "html_url": "https://github.com/ros2/geometry2/commit/183399c89a45d97f22aa32e0adee709c7af8fd0a"
+   }
+  ]
+ }
+]

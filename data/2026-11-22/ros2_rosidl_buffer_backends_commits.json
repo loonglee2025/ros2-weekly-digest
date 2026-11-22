@@ -1,0 +1,84 @@
+[
+ {
+  "sha": "a846e42cf4134725725c4adac49dc6cc482a5327",
+  "node_id": "C_kwDOR7GJOtoAKGE4NDZlNDJjZjQxMzQ3MjU3MjVjNGFkYWM0OWRjNmNjNDgyYTUzMjc",
+  "commit": {
+   "author": {
+    "name": "CY Chen",
+    "email": "cyc@nvidia.com",
+    "date": "2026-11-20T20:03:04Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-20T20:03:04Z"
+   },
+   "message": "Update torch_conversions doc for plugin-based changes (#35)\n\nSigned-off-by: CY Chen <cyc@nvidia.com>",
+   "tree": {
+    "sha": "9a655255968f8ccdc4f94c77e5e376ab214a5d1b",
+    "url": "https://api.github.com/repos/ros2/rosidl_buffer_backends/git/trees/9a655255968f8ccdc4f94c77e5e376ab214a5d1b"
+   },
+   "url": "https://api.github.com/repos/ros2/rosidl_buffer_backends/git/commits/a846e42cf4134725725c4adac49dc6cc482a5327",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrAKd4CRC1aQ7uu5UhlAAALscQAIiQs/1hwD1F8oNK67pAMuTX\nowq8LPaKeTKEPKIx2XO+gsZJlHp4oMUbtVaoptzZad0N4E7B9/5QvAtMVm5w6wm4\n4sXnnwoSbU46086rp96zaaupPDtYc++soMKZneh8Ib/W3Mb3rPdPPeJcXcpNeuuW\n6geWwsl1GYgeg/Zg+CvU37KWca1JzWIQIF6y2MS9n1QXqDSL4O0m0bxMkMF70C2M\nN9ojESbUK5i4mJVfvJx7snUywLeGKs4v/v8f8gnDI3+5RwPx8m1dAK3Yn/SOQKYG\niLlgIuxHO/Yy19+4Fgn0srk+7HTFQf6R2/Ye63UTW4RcYE1mQ745ERKaDpkeBrrm\nfUoXkt6d4iou3IMtgAH/k0S/m4Ki7fkwoP9RwycwK1dANvYSv9cR46lDXVcwJ7mR\nA5TMgMSntkcpseIjByKzVJzzrMNbv8E8CeArEEzPQ9+vavFMhBxOS4oTcJ8ZE5xo\nuxeW6aUnJLfeFqs/q5ggdLPbju750Ma35JjslpqLYliQDUNfO+c83kROAiECc4rW\nGZI3LFp906SGXEYx/Kvl78UCl0tOUFuUALrc2t0O4zb7Dle1PTxnmfLVSXJExjoW\noIH6XtOeTAbKfsHZlfrYJVmf4LJWJ7aX3o+89oDvsmRwV84FU780rDbqjXvHBY8Q\n09HdmcswI0EXSsSWp1o/\n=iaLg\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 9a655255968f8ccdc4f94c77e5e376ab214a5d1b\nparent c0c9df3c799d90e539adc901d22649b978c23b21\nauthor CY Chen <cyc@nvidia.com> 1795204984 -0800\ncommitter GitHub <noreply@github.com> 1795204984 -0800\n\nUpdate torch_conversions doc for plugin-based changes (#35)\n\nSigned-off-by: CY Chen <cyc@nvidia.com>",
+    "verified_at": "2026-11-20T20:03:04Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rosidl_buffer_backends/commits/a846e42cf4134725725c4adac49dc6cc482a5327",
+  "html_url": "https://github.com/ros2/rosidl_buffer_backends/commit/a846e42cf4134725725c4adac49dc6cc482a5327",
+  "comments_url": "https://api.github.com/repos/ros2/rosidl_buffer_backends/commits/a846e42cf4134725725c4adac49dc6cc482a5327/comments",
+  "author": {
+   "login": "nvcyc",
+   "id": 75277827,
+   "node_id": "MDQ6VXNlcjc1Mjc3ODI3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/75277827?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/nvcyc",
+   "html_url": "https://github.com/nvcyc",
+   "followers_url": "https://api.github.com/users/nvcyc/followers",
+   "following_url": "https://api.github.com/users/nvcyc/following{/other_user}",
+   "gists_url": "https://api.github.com/users/nvcyc/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/nvcyc/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/nvcyc/subscriptions",
+   "organizations_url": "https://api.github.com/users/nvcyc/orgs",
+   "repos_url": "https://api.github.com/users/nvcyc/repos",
+   "events_url": "https://api.github.com/users/nvcyc/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/nvcyc/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "c0c9df3c799d90e539adc901d22649b978c23b21",
+    "url": "https://api.github.com/repos/ros2/rosidl_buffer_backends/commits/c0c9df3c799d90e539adc901d22649b978c23b21",
+    "html_url": "https://github.com/ros2/rosidl_buffer_backends/commit/c0c9df3c799d90e539adc901d22649b978c23b21"
+   }
+  ]
+ }
+]

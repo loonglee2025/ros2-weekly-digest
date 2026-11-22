@@ -1,0 +1,166 @@
+[
+ {
+  "sha": "91b33be3dedff59777c0164724a5fee7100fed5e",
+  "node_id": "C_kwDOAh58LNoAKDkxYjMzYmUzZGVkZmY1OTc3N2MwMTY0NzI0YTVmZWU3MTAwZmVkNWU",
+  "commit": {
+   "author": {
+    "name": "tobdub",
+    "email": "tobias.dubois@gmail.com",
+    "date": "2026-11-20T15:56:59Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-20T15:56:59Z"
+   },
+   "message": "Fix serialized takes dropping the sample after an ignored one (#975)\n\nTypeSupport::deserialize() reserves the take buffer, which only works\non an empty FastBuffer. When a take loop skipped a sample, for example\na local one with ignore_local_publications, the next sample in that\nloop failed to deserialize, and Fast DDS dropped it. Release the buffer\nbefore reserving it.\n\nGenerated-by: Anthropic Claude Code with Claude Opus 5.5 (claude-opus-5-5)\n\nSigned-off-by: Tobias Dubois <tobias@levtek.io>",
+   "tree": {
+    "sha": "4c72b0b9d19318cc2391d70b9138a3f80eff53ca",
+    "url": "https://api.github.com/repos/ros2/rmw_fastrtps/git/trees/4c72b0b9d19318cc2391d70b9138a3f80eff53ca"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_fastrtps/git/commits/91b33be3dedff59777c0164724a5fee7100fed5e",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrAG3LCRC1aQ7uu5UhlAAAKIAQAAwHjNB/gYHZmMIKHf/J8DGP\nhffEL6Aw6rOhLoHNgQj058qJFjAzt21MK/49Waey7ZqsRm+4PSPejUR4KI36V6w8\nKuWk3mJ3arOcyx8NpFl/QIr8dfrrIZ2D+HIHVv9/x1GQomEyZAiTMm6fZ63uI2Rv\nj/K8KgOUzyM1izxU6LPjpfInZ3if9I3+x27rn8Qii6X2CKCc0rHd2+XYBq65UDt2\nhRuYnuqiFW9+05Jo1T9e6/n0WhGhxwCnUZE373HS92q8D08rOtOvk/vEj33u+/PD\nQ7RdlPcKPgJRT2H+kpPIVW9/9QJxXnUMM0malrsw2cILN1A4rAPmwNEBH95/3qI/\nOdXQAmP9RKjTSVYu0aLEi5l6F7dpmbIBnD172GwFxVP6sk+up8mB6XY7JOlvBzAQ\n9sA40sZojM1A3ey2qQHjT56qpADf6VCMe6lFrSO+uNIQk+zqY8YVIcddSTc3qf0k\nHu5oMC5xtwiHqDMwL2nKmCrRlxrDwi0fh6CnRdx8vKJGVSFiF9DSA3qcgYoxAjQo\nC42q09rrG37aJVqXujEQiU62J6FbzelsSUG/7behgrRoIXIUXo6VJNC80YMgxl9r\nvptAy2xV1S+dGLZToynlvttz+pBAA2KuKPcUy+oRVqABWzLwuv8R06WyXLFIujVP\neVJgmyhOwt6UdvfXWUXL\n=xXe6\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 4c72b0b9d19318cc2391d70b9138a3f80eff53ca\nparent c34b5b2638a65b08001eea6073062e413289d185\nauthor tobdub <tobias.dubois@gmail.com> 1795190219 +0100\ncommitter GitHub <noreply@github.com> 1795190219 +0100\n\nFix serialized takes dropping the sample after an ignored one (#975)\n\nTypeSupport::deserialize() reserves the take buffer, which only works\non an empty FastBuffer. When a take loop skipped a sample, for example\na local one with ignore_local_publications, the next sample in that\nloop failed to deserialize, and Fast DDS dropped it. Release the buffer\nbefore reserving it.\n\nGenerated-by: Anthropic Claude Code with Claude Opus 5.5 (claude-opus-5-5)\n\nSigned-off-by: Tobias Dubois <tobias@levtek.io>",
+    "verified_at": "2026-11-20T15:57:00Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/91b33be3dedff59777c0164724a5fee7100fed5e",
+  "html_url": "https://github.com/ros2/rmw_fastrtps/commit/91b33be3dedff59777c0164724a5fee7100fed5e",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/91b33be3dedff59777c0164724a5fee7100fed5e/comments",
+  "author": {
+   "login": "tobdub",
+   "id": 15280768,
+   "node_id": "MDQ6VXNlcjE1MjgwNzY4",
+   "avatar_url": "https://avatars.githubusercontent.com/u/15280768?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/tobdub",
+   "html_url": "https://github.com/tobdub",
+   "followers_url": "https://api.github.com/users/tobdub/followers",
+   "following_url": "https://api.github.com/users/tobdub/following{/other_user}",
+   "gists_url": "https://api.github.com/users/tobdub/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/tobdub/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/tobdub/subscriptions",
+   "organizations_url": "https://api.github.com/users/tobdub/orgs",
+   "repos_url": "https://api.github.com/users/tobdub/repos",
+   "events_url": "https://api.github.com/users/tobdub/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/tobdub/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "c34b5b2638a65b08001eea6073062e413289d185",
+    "url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/c34b5b2638a65b08001eea6073062e413289d185",
+    "html_url": "https://github.com/ros2/rmw_fastrtps/commit/c34b5b2638a65b08001eea6073062e413289d185"
+   }
+  ]
+ },
+ {
+  "sha": "c34b5b2638a65b08001eea6073062e413289d185",
+  "node_id": "C_kwDOAh58LNoAKGMzNGI1YjI2MzhhNjViMDgwMDFlZWE2MDczMDYyZTQxMzI4OWQxODU",
+  "commit": {
+   "author": {
+    "name": "Maurice Alexander Purnawan",
+    "email": "mauricepurnawan@gmail.com",
+    "date": "2026-11-17T08:42:54Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-17T08:42:54Z"
+   },
+   "message": "Pass the publisher's endpoint info to buffer backends on the accelerated channel (#962)\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: CY Chen <75277827+nvcyc@users.noreply.github.com>",
+   "tree": {
+    "sha": "93b792682731a77082ffe41c6d363dece383157c",
+    "url": "https://api.github.com/repos/ros2/rmw_fastrtps/git/trees/93b792682731a77082ffe41c6d363dece383157c"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_fastrtps/git/commits/c34b5b2638a65b08001eea6073062e413289d185",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/BOOCRC1aQ7uu5UhlAAAS7wQADtG6yABCCLq/0lmg0iBYx1m\nv5oR8BER7z9hF2TF6ligqdAG3XOEnXG9YbIamHAvNsYZD1ue5xSiSIlINVKqb7cN\nzRM5kTDEQYlMny5Poim6Ia19v6mVrJ+6q5oZkfW8SR+oPzGQa9rw3+fjZr7J4Yb6\nk0vnHJ0wAZ5Cw3avkKlyws8pu9b+G82aKdScfkD1lgTWH7gGK02IIw/ucwbWf9Ms\n9TudVHjAwThStPZkOOfhBR5fbV3PKggaW42MEyZpUJgFyYhL3E354CfKiEY/K8Ob\njJLgx/5QEmr+QLq9MHjlnkZKqeF8tQdD09sd5ChwnWfpX990088WkllbSA+L/+zq\ncCzJXOwuAW1XxXiQXPyNNdtzvl9aYIS0+yARuEsqBKRQEsow/PrtxZucDs/lSVqL\nf7DlNtOGov8OkBZFpch3zCFuRG3L5S1bbcJcirVoMgbqlazpGerH/G2wOxavBd8Y\nkMaQEPYaRd0dZ3CPRmhIXQY7LqVqI1nwzgqBVhA1aqyfeD/kAli9qh1POfN9RAQ3\njG9YSEVG1aqrQg2GZDsvvtgjzDshjFKxVhK9Of3lQ9qoCHvtD58bulnZAGcPrO6a\naI+uKdb2hxq9DcKBAr9f5kCbQnzjC2d80XuVumnODsTPBKg5tcbidipoESTQHDug\nm1l31JzVhx7ygs4lkZXh\n=Onhf\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 93b792682731a77082ffe41c6d363dece383157c\nparent 06b05496fdc991cec30f580633855b3ed47c4954\nauthor Maurice Alexander Purnawan <mauricepurnawan@gmail.com> 1794904974 +0700\ncommitter GitHub <noreply@github.com> 1794904974 +0100\n\nPass the publisher's endpoint info to buffer backends on the accelerated channel (#962)\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: CY Chen <75277827+nvcyc@users.noreply.github.com>",
+    "verified_at": "2026-11-17T08:42:54Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/c34b5b2638a65b08001eea6073062e413289d185",
+  "html_url": "https://github.com/ros2/rmw_fastrtps/commit/c34b5b2638a65b08001eea6073062e413289d185",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/c34b5b2638a65b08001eea6073062e413289d185/comments",
+  "author": {
+   "login": "mini-1235",
+   "id": 58433591,
+   "node_id": "MDQ6VXNlcjU4NDMzNTkx",
+   "avatar_url": "https://avatars.githubusercontent.com/u/58433591?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mini-1235",
+   "html_url": "https://github.com/mini-1235",
+   "followers_url": "https://api.github.com/users/mini-1235/followers",
+   "following_url": "https://api.github.com/users/mini-1235/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mini-1235/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mini-1235/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mini-1235/subscriptions",
+   "organizations_url": "https://api.github.com/users/mini-1235/orgs",
+   "repos_url": "https://api.github.com/users/mini-1235/repos",
+   "events_url": "https://api.github.com/users/mini-1235/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mini-1235/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "06b05496fdc991cec30f580633855b3ed47c4954",
+    "url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/06b05496fdc991cec30f580633855b3ed47c4954",
+    "html_url": "https://github.com/ros2/rmw_fastrtps/commit/06b05496fdc991cec30f580633855b3ed47c4954"
+   }
+  ]
+ }
+]

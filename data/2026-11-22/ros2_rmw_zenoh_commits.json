@@ -1,0 +1,330 @@
+[
+ {
+  "sha": "5a2ea3622b25ea430923d3d71bc3379717179481",
+  "node_id": "C_kwDOEIN-tNoAKDVhMmVhMzYyMmIyNWVhNDMwOTIzZDNkNzFiYzMzNzk3MTcxNzk0ODE",
+  "commit": {
+   "author": {
+    "name": "yadunund",
+    "email": "yadunund@gmail.com",
+    "date": "2026-11-21T00:13:11Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-21T00:13:11Z"
+   },
+   "message": "Wake every wait set an entity is attached to (#1110)\n\nFixes #1109.\n\nSigned-off-by: Yadunund Vijay <yadunund@gmail.com>",
+   "tree": {
+    "sha": "3f4064237ef5e0ae127dd63afd646d3796917294",
+    "url": "https://api.github.com/repos/ros2/rmw_zenoh/git/trees/3f4064237ef5e0ae127dd63afd646d3796917294"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_zenoh/git/commits/5a2ea3622b25ea430923d3d71bc3379717179481",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrAOIXCRC1aQ7uu5UhlAAAFSgQAIgpVuctm4WT+t0HXmJ0f7hS\nMZo68iRkUAW/CxoqJpVEKAAEZ9TOKaGmHslfbaIbjcq+eLQmVJ2rFDtuTc8zKj8V\nZIzJvgLKhVAH9kfpUg9Vw5qP9KgZMXDxEjR2VVv7zN2H9lD/dtL7r0dsLtqfeXwm\n/GbQQW77aiuX4vHIgmeq4UfbZDdTvdWI9W9X2p6o/kghTO7hP/SPclrrmeQwNjR3\nTBV+bofcWeHSEM55N2HY+tjaCqzV51cx6gxYvvyBCuCR4WFo1dPI+1D+/1Gv4+i3\nsQsXBQrDhbSFhsst3QyRUiOwcIRBJ21T7KGZA4ONKOGJI/Cv9IF+JOlmFVQzIyhO\nWoXtOolPNA7MmFQDfEbpQCEt5vQ9mmex9APWWC726D2LCayOmVlfYbUBU7hMT+LD\nhoShvPxjT7+veTJk/eWOZxISPAKKwqv9BdvxenxieLla7BKYI5dzp3WeHFNORGja\nbmfBA8acql8lXWEO1xj4wu8XEn1qn4jB2ltPZn123XNcM7vWCMKIq0J0lXURn1BE\nK6PR1YXMZnyZZDJzXcUbSD0sLiNWGgxKMPDuCk545YYWFJRtczF3oEMvV2gQKzJi\nMD4zTNcBTlEbz/p1p1imls59/a0zRQPHNlxt0VRQGEKyqw8kIHOoXCa4HnTu/ki7\nz0y4jGhZTnJzXqlYOQK/\n=vFDB\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 3f4064237ef5e0ae127dd63afd646d3796917294\nparent a21f45028ad835316cda4874befa83c23a98496f\nauthor yadunund <yadunund@gmail.com> 1795219991 -0800\ncommitter GitHub <noreply@github.com> 1795219991 -0800\n\nWake every wait set an entity is attached to (#1110)\n\nFixes #1109.\n\nSigned-off-by: Yadunund Vijay <yadunund@gmail.com>",
+    "verified_at": "2026-11-21T00:13:11Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/5a2ea3622b25ea430923d3d71bc3379717179481",
+  "html_url": "https://github.com/ros2/rmw_zenoh/commit/5a2ea3622b25ea430923d3d71bc3379717179481",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/5a2ea3622b25ea430923d3d71bc3379717179481/comments",
+  "author": {
+   "login": "Yadunund",
+   "id": 13482049,
+   "node_id": "MDQ6VXNlcjEzNDgyMDQ5",
+   "avatar_url": "https://avatars.githubusercontent.com/u/13482049?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Yadunund",
+   "html_url": "https://github.com/Yadunund",
+   "followers_url": "https://api.github.com/users/Yadunund/followers",
+   "following_url": "https://api.github.com/users/Yadunund/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Yadunund/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Yadunund/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Yadunund/subscriptions",
+   "organizations_url": "https://api.github.com/users/Yadunund/orgs",
+   "repos_url": "https://api.github.com/users/Yadunund/repos",
+   "events_url": "https://api.github.com/users/Yadunund/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Yadunund/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "a21f45028ad835316cda4874befa83c23a98496f",
+    "url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/a21f45028ad835316cda4874befa83c23a98496f",
+    "html_url": "https://github.com/ros2/rmw_zenoh/commit/a21f45028ad835316cda4874befa83c23a98496f"
+   }
+  ]
+ },
+ {
+  "sha": "a21f45028ad835316cda4874befa83c23a98496f",
+  "node_id": "C_kwDOEIN-tNoAKGEyMWY0NTAyOGFkODM1MzE2Y2RhNDg3NGJlZmE4M2MyM2E5ODQ5NmY",
+  "commit": {
+   "author": {
+    "name": "Rahul Seervi",
+    "email": "156231451+Rahul-cs50@users.noreply.github.com",
+    "date": "2026-11-20T14:09:45Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-20T14:09:45Z"
+   },
+   "message": "Report a failed session close instead of throwing from rmw_shutdown (#1105)\n\nPass a ZResult to Session::close() so that a close that fails (for\nexample, one that times out) is logged and returned as RMW_RET_ERROR,\ninstead of a zenoh::ZException escaping rmw_shutdown().\n\nFixes #1104\n\nSigned-off-by: Rahul Seervi <rahulseervi.dev@gmail.com>\nSigned-off-by: Rahul-cs50 <rahulseervi.dev@gmail.com>",
+   "tree": {
+    "sha": "02791c15dba4c0315e2d0a1807cccfc6f4b9129b",
+    "url": "https://api.github.com/repos/ros2/rmw_zenoh/git/trees/02791c15dba4c0315e2d0a1807cccfc6f4b9129b"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_zenoh/git/commits/a21f45028ad835316cda4874befa83c23a98496f",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrAFSpCRC1aQ7uu5UhlAAAtysQAJdNJ5ssaxwKgbURWGYyCb2Q\nHAjjFIu2GXzvnAkT4Q9r01HFd23IEFyZxGLDH5uhnNnSj8UW/iR224OwY8fPd946\ne/B+gQnHSbH8rwxfvMX5M6pdsUL/uawx3uCEnVi8zQDvRnSIXnKEnQZWoZCm+I5X\n8aFI4ust2l+OycQCK/vdYtWePZXhhpNe7EMP9LjPL6c/K+Y3njg9gIjPqp59sTAw\nqhAha7AKIC4MUx9vkIYTy95AONdGr+MjPqFvxajL9xZTo+oUKyM+56WjmVN3/wvL\nQWtP9yWafu+3J8y9ktFfnMOTBXcBPtubFuCtk0C6DecjnYVHzDvPBRyTFQYDvYuU\nSo7uyMgpg/n0FHhCOdOUPQCXlcfvzO0oczhoAg7kAa/jeCl7Nu+n294sDUc2sFXa\nrrIP1ajXpOftkZjAkg7LuN0AhHethBAL3ENbzDxtwzi5qEY/PoaffCWgBHa+wSMF\nzkWOKBljfojDJPMoF4m7DHfRV9iXilYzKuvc/h7zd1BUbmhajLiJ7GD4FoqhB35Q\n9kRudByHoIqmqy9fZ+Ui2EpR3+myktgMIja5xPfgA79sY/+wjF6kVthz4IdYjDJY\nteAJS60XaC8Ckq+ULinmtrXDKlXtsccc/DO7Jnk8ACuOC9WLVBgt89hrB+87UQnZ\nhZkIFxsFU9lcPYczhRuE\n=u2BV\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 02791c15dba4c0315e2d0a1807cccfc6f4b9129b\nparent 0df786f7e378c429e780bb3c46d25b9eb6b8c4e8\nauthor Rahul Seervi <156231451+Rahul-cs50@users.noreply.github.com> 1795183785 +0530\ncommitter GitHub <noreply@github.com> 1795183785 +0100\n\nReport a failed session close instead of throwing from rmw_shutdown (#1105)\n\nPass a ZResult to Session::close() so that a close that fails (for\nexample, one that times out) is logged and returned as RMW_RET_ERROR,\ninstead of a zenoh::ZException escaping rmw_shutdown().\n\nFixes #1104\n\nSigned-off-by: Rahul Seervi <rahulseervi.dev@gmail.com>\nSigned-off-by: Rahul-cs50 <rahulseervi.dev@gmail.com>",
+    "verified_at": "2026-11-20T14:09:46Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/a21f45028ad835316cda4874befa83c23a98496f",
+  "html_url": "https://github.com/ros2/rmw_zenoh/commit/a21f45028ad835316cda4874befa83c23a98496f",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/a21f45028ad835316cda4874befa83c23a98496f/comments",
+  "author": {
+   "login": "Rahul-cs50",
+   "id": 156231451,
+   "node_id": "U_kgDOCU_nGw",
+   "avatar_url": "https://avatars.githubusercontent.com/u/156231451?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Rahul-cs50",
+   "html_url": "https://github.com/Rahul-cs50",
+   "followers_url": "https://api.github.com/users/Rahul-cs50/followers",
+   "following_url": "https://api.github.com/users/Rahul-cs50/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Rahul-cs50/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Rahul-cs50/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Rahul-cs50/subscriptions",
+   "organizations_url": "https://api.github.com/users/Rahul-cs50/orgs",
+   "repos_url": "https://api.github.com/users/Rahul-cs50/repos",
+   "events_url": "https://api.github.com/users/Rahul-cs50/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Rahul-cs50/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "0df786f7e378c429e780bb3c46d25b9eb6b8c4e8",
+    "url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/0df786f7e378c429e780bb3c46d25b9eb6b8c4e8",
+    "html_url": "https://github.com/ros2/rmw_zenoh/commit/0df786f7e378c429e780bb3c46d25b9eb6b8c4e8"
+   }
+  ]
+ },
+ {
+  "sha": "0df786f7e378c429e780bb3c46d25b9eb6b8c4e8",
+  "node_id": "C_kwDOEIN-tNoAKDBkZjc4NmY3ZTM3OGM0MjllNzgwYmIzYzQ2ZDI1YjllYjZiOGM0ZTg",
+  "commit": {
+   "author": {
+    "name": "Patrick Roncagliolo",
+    "email": "ronca.pat@gmail.com",
+    "date": "2026-11-17T17:50:38Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-17T17:50:38Z"
+   },
+   "message": "Initialize the QoS profile returned by keyexpr_to_qos() (#1108)\n\n* Initialize the QoS profile returned by keyexpr_to_qos()\n\navoid_ros_namespace_conventions is not encoded in the liveliness token, so\nkeyexpr_to_qos() never assigned it and returned an indeterminate value.\nThat profile is what rmw_get_publishers_info_by_topic() and\nrmw_get_subscriptions_info_by_topic() report for every endpoint.\n\nStart from rmw_qos_profile_unknown, as other RMWs do for discovered\nendpoints, and add a unit test for keyexpr_to_qos().\n\nSigned-off-by: Patrick Roncagliolo <ronca.pat@gmail.com>\n\n* Apply @Yadunund suggestion for Windows compatibility\n\nSigned-off-by: Patrick Roncagliolo <ronca.pat@gmail.com>\n\n* Fix NOINLINE macro definition for GCC compatibility\n\nSigned-off-by: Patrick Roncagliolo <ronca.pat@gmail.com>\n\n---------\n\nSigned-off-by: Patrick Roncagliolo <ronca.pat@gmail.com>",
+   "tree": {
+    "sha": "e28066a07d1cf7fc843bb2261dbb58b335ed634e",
+    "url": "https://api.github.com/repos/ros2/rmw_zenoh/git/trees/e28066a07d1cf7fc843bb2261dbb58b335ed634e"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_zenoh/git/commits/0df786f7e378c429e780bb3c46d25b9eb6b8c4e8",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/JPuCRC1aQ7uu5UhlAAAbaAQAEKnUs6Nv/DpxOo2kLq0H452\nBLPZaCYVuzRRMmoSHzgS4xlNmMknRi4FE2/evQVJeXXVBtVMSFIrXeDMAtzsNjcL\ngCRDgXmpdXty7twqUVPaAdyh/bOsU2HKN37kaX1f/tjeG8t2fyHA2spCbuX9uWSK\nGCneRyVHG0v3eN+tDfI4OsAUWUOBhol5spX6Pwfh/VdV6BBTh0AxM16vF/Ya3v3z\nkbfZETHLF65vdistjoxGsg8gveSgT83okNYnpO/1xU4Zjm16Q/E9sJWAc93kbYuU\nBqwyR1Jn+NUovqMF1TSHdv5u8yPlJ/W5XN1DojvYFfVZnFfAwVggooZ0Pfa/FOTQ\nZWB+USd6mWvBemMign7G2HGdLTmQ9rQXSSGA1OY77EkFS7qVEgv48ggElqr6oVbN\nvZV3J5O8tLHGj+PF0yRRPGShXxbk1cf/22lxn3Efp7Xrr8U8tgW05B/dWAwTzYCS\nMUZTEg2brxIFcypOf7o+IRMxzbwwJEJeEdzdzRGIoeUODjAZahwdkjHc+3s5grtT\nTm1AVqwyIEEYYUidZP/v7HkV9+PzQvoaDnpioxIEz0qlPr0yHMEAipNxUWGqnOBE\nkyyg5gFdl9CWeyGIlUFha84eIY5VLWrigSwIgakZvLlTkXVzqR1s6ntZ8CJweSYL\n6hy6CKY0IwVMCrZqivBb\n=havY\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree e28066a07d1cf7fc843bb2261dbb58b335ed634e\nparent bdbc5c08cac15140983eb00a01008cab3144cfac\nauthor Patrick Roncagliolo <ronca.pat@gmail.com> 1794937838 +0100\ncommitter GitHub <noreply@github.com> 1794937838 -0800\n\nInitialize the QoS profile returned by keyexpr_to_qos() (#1108)\n\n* Initialize the QoS profile returned by keyexpr_to_qos()\n\navoid_ros_namespace_conventions is not encoded in the liveliness token, so\nkeyexpr_to_qos() never assigned it and returned an indeterminate value.\nThat profile is what rmw_get_publishers_info_by_topic() and\nrmw_get_subscriptions_info_by_topic() report for every endpoint.\n\nStart from rmw_qos_profile_unknown, as other RMWs do for discovered\nendpoints, and add a unit test for keyexpr_to_qos().\n\nSigned-off-by: Patrick Roncagliolo <ronca.pat@gmail.com>\n\n* Apply @Yadunund suggestion for Windows compatibility\n\nSigned-off-by: Patrick Roncagliolo <ronca.pat@gmail.com>\n\n* Fix NOINLINE macro definition for GCC compatibility\n\nSigned-off-by: Patrick Roncagliolo <ronca.pat@gmail.com>\n\n---------\n\nSigned-off-by: Patrick Roncagliolo <ronca.pat@gmail.com>",
+    "verified_at": "2026-11-17T17:50:38Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/0df786f7e378c429e780bb3c46d25b9eb6b8c4e8",
+  "html_url": "https://github.com/ros2/rmw_zenoh/commit/0df786f7e378c429e780bb3c46d25b9eb6b8c4e8",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/0df786f7e378c429e780bb3c46d25b9eb6b8c4e8/comments",
+  "author": {
+   "login": "roncapat",
+   "id": 13013812,
+   "node_id": "MDQ6VXNlcjEzMDEzODEy",
+   "avatar_url": "https://avatars.githubusercontent.com/u/13013812?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/roncapat",
+   "html_url": "https://github.com/roncapat",
+   "followers_url": "https://api.github.com/users/roncapat/followers",
+   "following_url": "https://api.github.com/users/roncapat/following{/other_user}",
+   "gists_url": "https://api.github.com/users/roncapat/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/roncapat/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/roncapat/subscriptions",
+   "organizations_url": "https://api.github.com/users/roncapat/orgs",
+   "repos_url": "https://api.github.com/users/roncapat/repos",
+   "events_url": "https://api.github.com/users/roncapat/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/roncapat/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "bdbc5c08cac15140983eb00a01008cab3144cfac",
+    "url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/bdbc5c08cac15140983eb00a01008cab3144cfac",
+    "html_url": "https://github.com/ros2/rmw_zenoh/commit/bdbc5c08cac15140983eb00a01008cab3144cfac"
+   }
+  ]
+ },
+ {
+  "sha": "bdbc5c08cac15140983eb00a01008cab3144cfac",
+  "node_id": "C_kwDOEIN-tNoAKGJkYmM1YzA4Y2FjMTUxNDA5ODNlYjAwYTAxMDA4Y2FiMzE0NGNmYWM",
+  "commit": {
+   "author": {
+    "name": "Michael Carroll",
+    "email": "mjcarroll.oss@gmail.com",
+    "date": "2026-11-16T17:58:22Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-16T17:58:22Z"
+   },
+   "message": "Avoid GCC 14 -Wstringop-overread in sequence number test (#1106)\n\nstd::map<std::vector<uint8_t>, ...> pulls in std::vector's operator<=>,\nwhich GCC 14.3 -O3 -std=c++20 reports as a -Wstringop-overread false\npositive in __builtin_memcmp. The nightly RHEL release job treats any\ncompiler warning as UNSTABLE. Use an explicit lexicographical_compare\ncomparator instead.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "tree": {
+    "sha": "e1f93d6a9f2cef6e9c438cc3465d2489effd9514",
+    "url": "https://api.github.com/repos/ros2/rmw_zenoh/git/trees/e1f93d6a9f2cef6e9c438cc3465d2489effd9514"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_zenoh/git/commits/bdbc5c08cac15140983eb00a01008cab3144cfac",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+0Q+CRC1aQ7uu5UhlAAA7o4QAFd5KHM2uBU/9HPsxcAWu1cB\n80djJRm8xbfS07DqSkn1gYSXarQXHXRLQgFYeCEWyIcieJte9bzOwfpruIkcu8dC\nyhtk9by4isxIDIq6dL+azyixYS1PuY7fXTdbKZjyfrun53Sn2GZNMVqngbvD6DuJ\n2wZ2SG6vIJLSv0el1wGaVMJXW0R40cAoGfyJJ6P+dtMMiG3a2ZmvNdFZez2fIwrz\nnNI0O/jWNmLLNpDcj6oFZkEF8nee1qKGyhumu0CnbZrwNtLOslq3PoKtuilGaPsT\noS1XTP98YsaTOCNo1SEr5mcyqWK2RVIAATSR4mzgP+IoYBDaZcp/S8x29RNzcf94\nYuVy4TWboI18AXiAvP4Tw2Bt+SgxNFdZANgZwHlXbf6Ms9cllCwYN9HApgw9hoKI\nDxABO/m2osbTCr5bKAWozArRhQXN+IRIOSlmr8OPZl89knGhEIH7ODMlz6/oFTFG\np+oKptALD6wd0W7xrnaWqw1lKwNlxQKzqpuc8CTBMBE7/UHfjTnz3MvGivvtzPbR\nu7yTnG6cAKyUyloaRky8NB5Mbn6bAkvIKWCeu4DdYvTuc0CJ1zi1ynSTuz3tuFhd\n0jsynBnKvRu3TiGz8+2mIQtUXjCCi8UeJ1thj5chQ4t+n0xgwwNbj1cPMvl/g9sl\nE6j4tVW3TDNYAv4NBtWd\n=dq5y\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree e1f93d6a9f2cef6e9c438cc3465d2489effd9514\nparent 23ac40e9eb5cecffea81c149219590d33518ce67\nauthor Michael Carroll <mjcarroll.oss@gmail.com> 1794851902 -0600\ncommitter GitHub <noreply@github.com> 1794851902 +0100\n\nAvoid GCC 14 -Wstringop-overread in sequence number test (#1106)\n\nstd::map<std::vector<uint8_t>, ...> pulls in std::vector's operator<=>,\nwhich GCC 14.3 -O3 -std=c++20 reports as a -Wstringop-overread false\npositive in __builtin_memcmp. The nightly RHEL release job treats any\ncompiler warning as UNSTABLE. Use an explicit lexicographical_compare\ncomparator instead.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+    "verified_at": "2026-11-16T17:58:22Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/bdbc5c08cac15140983eb00a01008cab3144cfac",
+  "html_url": "https://github.com/ros2/rmw_zenoh/commit/bdbc5c08cac15140983eb00a01008cab3144cfac",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/bdbc5c08cac15140983eb00a01008cab3144cfac/comments",
+  "author": {
+   "login": "mjcarroll",
+   "id": 279701,
+   "node_id": "MDQ6VXNlcjI3OTcwMQ==",
+   "avatar_url": "https://avatars.githubusercontent.com/u/279701?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mjcarroll",
+   "html_url": "https://github.com/mjcarroll",
+   "followers_url": "https://api.github.com/users/mjcarroll/followers",
+   "following_url": "https://api.github.com/users/mjcarroll/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mjcarroll/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mjcarroll/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mjcarroll/subscriptions",
+   "organizations_url": "https://api.github.com/users/mjcarroll/orgs",
+   "repos_url": "https://api.github.com/users/mjcarroll/repos",
+   "events_url": "https://api.github.com/users/mjcarroll/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mjcarroll/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "23ac40e9eb5cecffea81c149219590d33518ce67",
+    "url": "https://api.github.com/repos/ros2/rmw_zenoh/commits/23ac40e9eb5cecffea81c149219590d33518ce67",
+    "html_url": "https://github.com/ros2/rmw_zenoh/commit/23ac40e9eb5cecffea81c149219590d33518ce67"
+   }
+  ]
+ }
+]

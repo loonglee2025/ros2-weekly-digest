@@ -1,0 +1,1150 @@
+[
+ {
+  "sha": "4c51fa9ede6d2dc01a40facb04746d6ecc5f60b4",
+  "node_id": "C_kwDOD0AxsdoAKDRjNTFmYTllZGU2ZDJkYzAxYTQwZmFjYjA0NzQ2ZDZlY2M1ZjYwYjQ",
+  "commit": {
+   "author": {
+    "name": "Jiayi Cai",
+    "email": "jyc12888@gmail.com",
+    "date": "2026-11-22T14:48:48Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-22T14:48:48Z"
+   },
+   "message": "MecanumDrive: Add namespace support (#4066)\n\nSigned-off-by: C88-YQ <jyc12888@gmail.com>",
+   "tree": {
+    "sha": "3ce763fa6bf9ce8332bd2952e3c5685f3c3eba7c",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/3ce763fa6bf9ce8332bd2952e3c5685f3c3eba7c"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/4c51fa9ede6d2dc01a40facb04746d6ecc5f60b4",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrAwDQCRC1aQ7uu5UhlAAA328QAHB3pcwKkmpI7NPIxz0NGZcj\n4+EXl0BBAN+pFGlTQh4M0GPVedlvkb6ivmT4hzRwMXf34An+wByL9CKZsaO3k9i8\nkU5nr32rVdIrSsG9C9GWay8NKqjWf8GZp4kAwaEp7q/ENoz+kMbqvjyQeQCICKs5\nWjaTWuMqIGL30YIcyZcUtqdzjE49efgY3XyV9SRI+1z+qW81v4DkyysLUFVHLz1C\nVHVArGm7bJAP9mzY5pvsYEbbS3Csu7Qyb8jX6AQTzbk+sfSpB1tHP6atjXeAsYEv\nFRTiW4ZccG3vG3cqbuDwmwDd8ZiCbW/n4XejC9NqA2D/cJJMHD8rJOBOpg2cxJ0E\nUc1Sh0tnu0pXviDLYzSgqAOB9Evvt/sYl7AH6uU0jvdkgHvxF4pYFx7kZh75NKAD\nEoUYNUY6cR/BRp12UIj0SvFeJ6ESETW1/LPyhzbpKrVwDy3+SJAoY1JFe+MrBm0d\nfmncNozkyIWMhot7hBXIupJAIzlY6L/L3mrLTDp/I4BKR9/37/7giL1AFn4JGw09\nix/OmeH52fvyMAav+8OLHh+UTlIPbXEXIOl+6DWSeyxixWzjWwHQB7hBHp2EuCek\n0A3/mlOY95uxFwFrW3xGJ1EqKR73E+ySl6J9nW+oYOuWBQgw9gHv2qbBqGUdvpIK\nB2msJrXFM6hWEAfEiOeZ\n=YUcQ\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 3ce763fa6bf9ce8332bd2952e3c5685f3c3eba7c\nparent d501b264d4fd153c72d8c21559f94c6d45582a7c\nauthor Jiayi Cai <jyc12888@gmail.com> 1795358928 +0800\ncommitter GitHub <noreply@github.com> 1795358928 -0800\n\nMecanumDrive: Add namespace support (#4066)\n\nSigned-off-by: C88-YQ <jyc12888@gmail.com>",
+    "verified_at": "2026-11-22T14:48:49Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/4c51fa9ede6d2dc01a40facb04746d6ecc5f60b4",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/4c51fa9ede6d2dc01a40facb04746d6ecc5f60b4",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/4c51fa9ede6d2dc01a40facb04746d6ecc5f60b4/comments",
+  "author": {
+   "login": "C88-YQ",
+   "id": 126311933,
+   "node_id": "U_kgDOB4dd_Q",
+   "avatar_url": "https://avatars.githubusercontent.com/u/126311933?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/C88-YQ",
+   "html_url": "https://github.com/C88-YQ",
+   "followers_url": "https://api.github.com/users/C88-YQ/followers",
+   "following_url": "https://api.github.com/users/C88-YQ/following{/other_user}",
+   "gists_url": "https://api.github.com/users/C88-YQ/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/C88-YQ/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/C88-YQ/subscriptions",
+   "organizations_url": "https://api.github.com/users/C88-YQ/orgs",
+   "repos_url": "https://api.github.com/users/C88-YQ/repos",
+   "events_url": "https://api.github.com/users/C88-YQ/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/C88-YQ/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "d501b264d4fd153c72d8c21559f94c6d45582a7c",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/d501b264d4fd153c72d8c21559f94c6d45582a7c",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/d501b264d4fd153c72d8c21559f94c6d45582a7c"
+   }
+  ]
+ },
+ {
+  "sha": "d501b264d4fd153c72d8c21559f94c6d45582a7c",
+  "node_id": "C_kwDOD0AxsdoAKGQ1MDFiMjY0ZDRmZDE1M2M3MmQ4YzIxNTU5Zjk0YzZkNDU1ODJhN2M",
+  "commit": {
+   "author": {
+    "name": "Jiayi Cai",
+    "email": "jyc12888@gmail.com",
+    "date": "2026-11-20T05:57:20Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-20T05:57:20Z"
+   },
+   "message": "SpacecraftThrusterModel: Add namespace support (#4214)\n\nSigned-off-by: C88-YQ <jyc12888@gmail.com>",
+   "tree": {
+    "sha": "96354288bc398f6f5ee95198e7e4cdd8db738712",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/96354288bc398f6f5ee95198e7e4cdd8db738712"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/d501b264d4fd153c72d8c21559f94c6d45582a7c",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/+FACRC1aQ7uu5UhlAAAH38QAGNrAXMhAU/aHZTgEgkAQezV\nj6MasRGdDsEp5BEOClxqBfGbfSmoBVNkfL0dJXBFcEDttB5y6wcKG5FIwoxx+hqb\nBWkoI8YgAQZehcw8EqJTYdiFGohdSlCZjw4VXNY9PDgQEiGpq4VTud/dyBW0j0cc\ngyv/vhfTjzNN1hbV5ijaWf7cG726z6CjrLIK40BmygX7sO8IwEXFF8T/qGP3E+IM\nVVmwRpu2oaAh3glsohNn/d2FiBOXEFtDOKOsQSoLnyio0zOBaTDE687Keo/4T9s8\n+4HUtK4S9REvbqN5mDPOMXfBecxD43GMN2S11rnlt/hgERs9Y5sLEO4YSgTHJh05\nXDNUsb8kAT57A9OAiLBIriUashedzkYLwq4rh4u/XpDO7jt+0vGSEGHPTDcqgLDo\nGfmdIvwItri7scrIoYJCc9Qr3YLgJU4Fjsm1sIreT7P/08IyicBS4Iq1IS/S078w\nccyJrzEW43zsf9qJ6JlHQl76IadCrjao90P5llwpU8GqPOSsHpz240Xhy29RmmJh\nNRjOlFVMzEpQvI7V/XsjfKMJFLJbVbDiqYvz7uJRES6EqsJgC7VNZHqW9ttMjjfv\n8hAgkPYikdsXcY7dPnlyfR4caxlks3kI2LswggqgW+GlrMJ5mwYTC8yz90jhSVBN\nrMD0aXE7GzNezYzcMIAa\n=/xCY\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 96354288bc398f6f5ee95198e7e4cdd8db738712\nparent bbde820671528948d939fbb6ad12b613715240a5\nauthor Jiayi Cai <jyc12888@gmail.com> 1795154240 +0800\ncommitter GitHub <noreply@github.com> 1795154240 +0800\n\nSpacecraftThrusterModel: Add namespace support (#4214)\n\nSigned-off-by: C88-YQ <jyc12888@gmail.com>",
+    "verified_at": "2026-11-20T05:57:21Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/d501b264d4fd153c72d8c21559f94c6d45582a7c",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/d501b264d4fd153c72d8c21559f94c6d45582a7c",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/d501b264d4fd153c72d8c21559f94c6d45582a7c/comments",
+  "author": {
+   "login": "C88-YQ",
+   "id": 126311933,
+   "node_id": "U_kgDOB4dd_Q",
+   "avatar_url": "https://avatars.githubusercontent.com/u/126311933?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/C88-YQ",
+   "html_url": "https://github.com/C88-YQ",
+   "followers_url": "https://api.github.com/users/C88-YQ/followers",
+   "following_url": "https://api.github.com/users/C88-YQ/following{/other_user}",
+   "gists_url": "https://api.github.com/users/C88-YQ/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/C88-YQ/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/C88-YQ/subscriptions",
+   "organizations_url": "https://api.github.com/users/C88-YQ/orgs",
+   "repos_url": "https://api.github.com/users/C88-YQ/repos",
+   "events_url": "https://api.github.com/users/C88-YQ/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/C88-YQ/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "bbde820671528948d939fbb6ad12b613715240a5",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/bbde820671528948d939fbb6ad12b613715240a5",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/bbde820671528948d939fbb6ad12b613715240a5"
+   }
+  ]
+ },
+ {
+  "sha": "bbde820671528948d939fbb6ad12b613715240a5",
+  "node_id": "C_kwDOD0AxsdoAKGJiZGU4MjA2NzE1Mjg5NDhkOTM5ZmJiNmFkMTJiNjEzNzE1MjQwYTU",
+  "commit": {
+   "author": {
+    "name": "Jiayi Cai",
+    "email": "jyc12888@gmail.com",
+    "date": "2026-11-20T03:07:05Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-20T03:07:05Z"
+   },
+   "message": "AckermannSteering: Add namespace support (#4136)\n\nSigned-off-by: C88-YQ <jyc12888@gmail.com>\nCo-authored-by: Luca Della Vedova <lucadv@intrinsic.ai>",
+   "tree": {
+    "sha": "5fb65bdfd510f44ef7bf12d632d740ec944bd603",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/5fb65bdfd510f44ef7bf12d632d740ec944bd603"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/bbde820671528948d939fbb6ad12b613715240a5",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/7lZCRC1aQ7uu5UhlAAA/IkQAJYqdKD6gfuvjO+HtWHnbu0O\nBfcxnUD0mpjXYXTZjICaA8ktkfYbxqKHw90MP8KCrDa6qDsQ7hYSUXodgewN1fAb\nacKWYxjrF3r55imoTcUmGFbAZATSCHezDK0Gt9WQKI0/xEE0qq8FImgASRUOx0vk\nJF8dfEDEIBdZndEnwgaE6X+zmu1K0nEKUnYcDB2kd6DZs8TlEMTcKihk9eh5xWGa\nlFzlv/azrgBgQ11mmWlJh/K9E0zNbf1F6HMdDSH/NdmtxdlQzWjGFa971+BHqvd/\nNiUyX8O4fHKrocnqsIc+Odmh08l/RP+FIbZpHGByFijVHlENZsyCNP8tV7rKcqoJ\nT8CQsBLb7GzRkr9h+BXkf4Who9zfFQ2ZR08WUhQojruhGB7pmOcGf3xU5UyCJoHX\nuUDD9R0T+wHtA0TDyrYUYSEnoE6m+KApy2oTkNrNjstbuVqlLggm9Ra2kaygVuWV\nN+MyYsJB5xiPNSVkn8S1OM42k4UYAYDqjLeIYWph34vg4SnOuzBMuWfW5FeAUPoT\njZpk9voGTJc/7w6nJ7P9JrGAW8zY8KWnY8HrPrQWRFXgMVn6xaAZzB0nXpY1LtVj\n/57obhWZG/ScSMg/n9MxFQV+E81WljFru/us+8/m5XK615K0YAQ7CATVZyIFhrXE\ntq5+2d+bAANWuXZPd0Tv\n=ka3w\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 5fb65bdfd510f44ef7bf12d632d740ec944bd603\nparent 1d34da4eff4ed763543a4bbbcfef3ef56070bdbc\nauthor Jiayi Cai <jyc12888@gmail.com> 1795144025 +0800\ncommitter GitHub <noreply@github.com> 1795144025 -0800\n\nAckermannSteering: Add namespace support (#4136)\n\nSigned-off-by: C88-YQ <jyc12888@gmail.com>\nCo-authored-by: Luca Della Vedova <lucadv@intrinsic.ai>",
+    "verified_at": "2026-11-20T03:07:06Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/bbde820671528948d939fbb6ad12b613715240a5",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/bbde820671528948d939fbb6ad12b613715240a5",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/bbde820671528948d939fbb6ad12b613715240a5/comments",
+  "author": {
+   "login": "C88-YQ",
+   "id": 126311933,
+   "node_id": "U_kgDOB4dd_Q",
+   "avatar_url": "https://avatars.githubusercontent.com/u/126311933?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/C88-YQ",
+   "html_url": "https://github.com/C88-YQ",
+   "followers_url": "https://api.github.com/users/C88-YQ/followers",
+   "following_url": "https://api.github.com/users/C88-YQ/following{/other_user}",
+   "gists_url": "https://api.github.com/users/C88-YQ/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/C88-YQ/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/C88-YQ/subscriptions",
+   "organizations_url": "https://api.github.com/users/C88-YQ/orgs",
+   "repos_url": "https://api.github.com/users/C88-YQ/repos",
+   "events_url": "https://api.github.com/users/C88-YQ/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/C88-YQ/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "1d34da4eff4ed763543a4bbbcfef3ef56070bdbc",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/1d34da4eff4ed763543a4bbbcfef3ef56070bdbc",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/1d34da4eff4ed763543a4bbbcfef3ef56070bdbc"
+   }
+  ]
+ },
+ {
+  "sha": "1d34da4eff4ed763543a4bbbcfef3ef56070bdbc",
+  "node_id": "C_kwDOD0AxsdoAKDFkMzRkYTRlZmY0ZWQ3NjM1NDNhNGJiYmNmZWYzZWY1NjA3MGJkYmM",
+  "commit": {
+   "author": {
+    "name": "Jack Liang",
+    "email": "130693642+Jackmeson1@users.noreply.github.com",
+    "date": "2026-11-20T02:31:46Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-20T02:31:46Z"
+   },
+   "message": "LookupWheelSlip: use the image width as the row stride (#4244)\n\nGenerated-by: OpenAI Codex (GPT-6.2 Sol, GPT-6.2 Astra); Anthropic Claude Code (Claude Fable 5.2)\nAssisted-by: OpenAI Codex (GPT-6.2 Sol, GPT-6.2 Astra); Anthropic Claude Code (Claude Fable 5.2)\nSigned-off-by: Jackmeson1 <130693642+Jackmeson1@users.noreply.github.com>",
+   "tree": {
+    "sha": "2efe6ebfef0d44e70066265890d8ff11002893c2",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/2efe6ebfef0d44e70066265890d8ff11002893c2"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/1d34da4eff4ed763543a4bbbcfef3ef56070bdbc",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/7ESCRC1aQ7uu5UhlAAAKnAQABZlgKq/TnHoZcAxHN1zSPyU\n5fHsx5nRxAhgjeVC1CFuU04dmEOwKTrBq7fCMtJLCUbxkb3sY8iVj2a5Lo2msjqI\nVF1/ogPkTjRkyZRYU/apys+K4jmY3y6JL1asklEeFsx+16Cs9uwRczVkOIaHmk92\nfDfuTF8NEm8B5irJZp/BD/hHlBs+MuNk0Zs+PajgPeJzzyzHgKGwy75MyeO6rH11\nX8ffC649jniTchddMz3I+sYpte0vOEPoU5I2mxtOJJNZRB3sEyO+AfRPiAqftoRr\nl/nGTPQ6ZG9GGiGLrwmF0gM8j3LsF92DAtEJ5d4tiVbfUc4ISRt7mGlWs9PiXFuB\ntxLfqI0BiuKz0X1QdWjqniej02KjVoXvJzUJm2ndFyQ+OkqJPvdS2UXI01x2ytAq\nxFcgJLxCzAqrp3sg6McohyBj7cayhhxY9NCsfywkbbbrRSOhmJT6zV/fPJDnjOoP\nEUmXOqBTrX3CPVLdSVswcdxene7Uw/hKpUG3Ix8IywI1CvP8ll7Ah6KrLD6thKp6\nAh+WvT+33frvisGjeocjlvjxMqdA7WU5xEDHhWl/d/8vNQgf2TbJyBm+nRNct+c5\nf+eTiPPLsN0sgVMjhtoG5f7nM4VyNBmbsHTNQTo4BOBhC1ftecp93Ogz5tov9UQM\n1hgpNMBI8sbR/Az5l0DX\n=p2Fn\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 2efe6ebfef0d44e70066265890d8ff11002893c2\nparent dff06129540a637dec70b1828ad575d52500d54c\nauthor Jack Liang <130693642+Jackmeson1@users.noreply.github.com> 1795141906 -0800\ncommitter GitHub <noreply@github.com> 1795141906 +0800\n\nLookupWheelSlip: use the image width as the row stride (#4244)\n\nGenerated-by: OpenAI Codex (GPT-6.2 Sol, GPT-6.2 Astra); Anthropic Claude Code (Claude Fable 5.2)\nAssisted-by: OpenAI Codex (GPT-6.2 Sol, GPT-6.2 Astra); Anthropic Claude Code (Claude Fable 5.2)\nSigned-off-by: Jackmeson1 <130693642+Jackmeson1@users.noreply.github.com>",
+    "verified_at": "2026-11-20T02:31:47Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/1d34da4eff4ed763543a4bbbcfef3ef56070bdbc",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/1d34da4eff4ed763543a4bbbcfef3ef56070bdbc",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/1d34da4eff4ed763543a4bbbcfef3ef56070bdbc/comments",
+  "author": {
+   "login": "Jackmeson1",
+   "id": 130693642,
+   "node_id": "U_kgDOB8o6Cg",
+   "avatar_url": "https://avatars.githubusercontent.com/u/130693642?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Jackmeson1",
+   "html_url": "https://github.com/Jackmeson1",
+   "followers_url": "https://api.github.com/users/Jackmeson1/followers",
+   "following_url": "https://api.github.com/users/Jackmeson1/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Jackmeson1/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Jackmeson1/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Jackmeson1/subscriptions",
+   "organizations_url": "https://api.github.com/users/Jackmeson1/orgs",
+   "repos_url": "https://api.github.com/users/Jackmeson1/repos",
+   "events_url": "https://api.github.com/users/Jackmeson1/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Jackmeson1/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "dff06129540a637dec70b1828ad575d52500d54c",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/dff06129540a637dec70b1828ad575d52500d54c",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/dff06129540a637dec70b1828ad575d52500d54c"
+   }
+  ]
+ },
+ {
+  "sha": "dff06129540a637dec70b1828ad575d52500d54c",
+  "node_id": "C_kwDOD0AxsdoAKGRmZjA2MTI5NTQwYTYzN2RlYzcwYjE4MjhhZDU3NWQ1MjUwMGQ1NGM",
+  "commit": {
+   "author": {
+    "name": "Jack Liang",
+    "email": "130693642+Jackmeson1@users.noreply.github.com",
+    "date": "2026-11-19T11:27:32Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-19T11:27:32Z"
+   },
+   "message": "BuoyancyEngine: initialize bladder volume and set point together (#4250)\n\nUse the configured start volume or the documented 0.0003 m\u00b3 default.\nClamp it to the volume limits and use it as the initial pump target.\nCover omitted and explicit starts and a raised minimum without commands.\n\nGenerated-by: OpenAI Codex (GPT-6.2 Sol, GPT-6.2 Astra); Anthropic Claude Code (Claude Fable 5.2)\nAssisted-by: OpenAI Codex (GPT-6.2 Sol, GPT-6.2 Astra); Anthropic Claude Code (Claude Fable 5.2)\n\nSigned-off-by: Jackmeson1 <130693642+Jackmeson1@users.noreply.github.com>\nCo-authored-by: Alejandro Hern\u00e1ndez Cordero <ahcorde@gmail.com>",
+   "tree": {
+    "sha": "7c79e317871e92cd7edd4ce66f34a65ed8fc3aca",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/7c79e317871e92cd7edd4ce66f34a65ed8fc3aca"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/dff06129540a637dec70b1828ad575d52500d54c",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/t0kCRC1aQ7uu5UhlAAASroQAC/g472L4IblgwinBqlioUdr\nLkKjRPYOw3NhwPIDv3M5L0hT7OKm1PxP43nKR6uESRMVRtWoA7wO2aeYlCAYJdbh\nNtDLfMwNO85lN66XMIRqwsaqdkcSRm4PR6/jNBHpB9byenNQhS+nj9cFyeZ3RnR+\nmn4ur+CfjD2U4gyi+7U4E2kUXb46Iv/YU+3rWvn3UzlcyYj6cwrrNGQVGAO/l493\n9QkRPFFzpn3AId2Azb2DQrkY1i2B4avoZGDsmwnVWzpemYkgSfTOQb0ecSQYB3Ri\nV+YFZvOwjWUmVaIBUlSarJHheib3VKGIjuRvSzrYQBmOh0W20tfkYF/SHhhPQmbl\nXo1kxHjupDgZvL/t8a1ft/MMFf63/RA97n66UtgHKJNbpmz5DkzaUcX21bMQqmO1\n77Dg6hGdxswyQePJNXzdHWaicFqq9GK+t6q3tBC1sQN9iABwymXCfDSQ1akSRpxD\nQ9sLN0ninVVVRGbnvvJBp6lCYjuRo6lf10FnXFvE3xUsET0E02EcmNBo5F/uQJzG\nZl2LuqTdsnELpdHq/bgneVTq++RMJYXAMp7k3OLHVZkVlffrlJGY+CrSCZcD44Sl\npuZRDMAowq2PGRN9zMsNcA31AzW4Od46ibc7fGYkKQwQSkg/a4VZlibzt6m7Qo/8\nwXi5xXTIzeGn/GjfSNCK\n=FphP\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 7c79e317871e92cd7edd4ce66f34a65ed8fc3aca\nparent d3cac6a6e517e8d84af825d9634f375f3850d18f\nauthor Jack Liang <130693642+Jackmeson1@users.noreply.github.com> 1795087652 -0800\ncommitter GitHub <noreply@github.com> 1795087652 -0800\n\nBuoyancyEngine: initialize bladder volume and set point together (#4250)\n\nUse the configured start volume or the documented 0.0003 m\u00b3 default.\nClamp it to the volume limits and use it as the initial pump target.\nCover omitted and explicit starts and a raised minimum without commands.\n\nGenerated-by: OpenAI Codex (GPT-6.2 Sol, GPT-6.2 Astra); Anthropic Claude Code (Claude Fable 5.2)\nAssisted-by: OpenAI Codex (GPT-6.2 Sol, GPT-6.2 Astra); Anthropic Claude Code (Claude Fable 5.2)\n\nSigned-off-by: Jackmeson1 <130693642+Jackmeson1@users.noreply.github.com>\nCo-authored-by: Alejandro Hern\u00e1ndez Cordero <ahcorde@gmail.com>",
+    "verified_at": "2026-11-19T11:27:32Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/dff06129540a637dec70b1828ad575d52500d54c",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/dff06129540a637dec70b1828ad575d52500d54c",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/dff06129540a637dec70b1828ad575d52500d54c/comments",
+  "author": {
+   "login": "Jackmeson1",
+   "id": 130693642,
+   "node_id": "U_kgDOB8o6Cg",
+   "avatar_url": "https://avatars.githubusercontent.com/u/130693642?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Jackmeson1",
+   "html_url": "https://github.com/Jackmeson1",
+   "followers_url": "https://api.github.com/users/Jackmeson1/followers",
+   "following_url": "https://api.github.com/users/Jackmeson1/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Jackmeson1/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Jackmeson1/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Jackmeson1/subscriptions",
+   "organizations_url": "https://api.github.com/users/Jackmeson1/orgs",
+   "repos_url": "https://api.github.com/users/Jackmeson1/repos",
+   "events_url": "https://api.github.com/users/Jackmeson1/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Jackmeson1/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "d3cac6a6e517e8d84af825d9634f375f3850d18f",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/d3cac6a6e517e8d84af825d9634f375f3850d18f",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/d3cac6a6e517e8d84af825d9634f375f3850d18f"
+   }
+  ]
+ },
+ {
+  "sha": "d3cac6a6e517e8d84af825d9634f375f3850d18f",
+  "node_id": "C_kwDOD0AxsdoAKGQzY2FjNmE2ZTUxN2U4ZDg0YWY4MjVkOTYzNGYzNzVmMzg1MGQxOGY",
+  "commit": {
+   "author": {
+    "name": "Jack Liang",
+    "email": "130693642+Jackmeson1@users.noreply.github.com",
+    "date": "2026-11-19T04:53:13Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-19T04:53:13Z"
+   },
+   "message": "Thruster: read the integral and derivative gains (#4245)\n\nRead each optional gain when its SDF element is present.\nCompare the propeller's response to each gain independently.\n\nGenerated-by: OpenAI Codex (GPT-6.2 Sol, GPT-6.2 Astra); Anthropic Claude Code (Claude Fable 5.2)\nAssisted-by: OpenAI Codex (GPT-6.2 Sol, GPT-6.2 Astra); Anthropic Claude Code (Claude Fable 5.2)\n\nSigned-off-by: Jackmeson1 <130693642+Jackmeson1@users.noreply.github.com>",
+   "tree": {
+    "sha": "e58045e26a0290000c3daeb02962ab4712c00ffc",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/e58045e26a0290000c3daeb02962ab4712c00ffc"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/d3cac6a6e517e8d84af825d9634f375f3850d18f",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/oC5CRC1aQ7uu5UhlAAAfOUQABZP1ollp8JNp3SxJZ9AYQ/P\nyfcCHfIh7G4sj2eVejuHUe4Ic7bpN3HbeokQcOxT3w26oyVrsxrW8hL+heenr3Rr\nS89K8J4ZkmOlzWFFOMaiXM6gDeAMVGKkpNrgZozMPP8XQky0DGR+1tyZ3c6pm3xh\njbp4yMFRSk1HgItVO5hDVCoEhKeHL65owAv+vsfcMC6f+kwm7QCbMOu9B4q7ZOJH\nT+a8dtl4j0R4IJNzuW8DXyCHItuZsOgSrsk4ZPwmQAS2DJUITXfh3qACrntJF5KU\nCvtIqs81zQCbEJaiiC94JgY5pD4bg3WtzmchB8Mwt4lAIs1I7J+QIrlskSRqUMNU\njxVJ2ZkBtQKmN7nUAwIZ8N+EI0J8CdiJLVvpyhAtc9FtQvLPtRVeP5oUYCSOFZcW\n9UfVAzeVCjMHI6GZvwr/0i4+Hwdj3BIZo+QniHoT4BlQ7Djdjk3aeHu2cv5YKlOD\nDtFGQAAstcBsY5qcWpSgF/WHMio//KP1TlVOASEITB+X0VW5MqtIyvEtlzB8ftCE\nGBdhEWh6N6r15HAWIbJHemN54/Rfq4+QqoetDo2ZfQx5Js0jWvzMiKBPDWNF1NCR\n+t8K8i7hBZZdGqT/jPOnHfP6inU1UWkicPzUolu4ZEymR5MJmUs840tj0hyTUAhO\nMCdVlQrBe9CZ/pPqF8rP\n=AQFt\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree e58045e26a0290000c3daeb02962ab4712c00ffc\nparent 6c9dace968c2fb0783068ddd2a99620788e20299\nauthor Jack Liang <130693642+Jackmeson1@users.noreply.github.com> 1795063993 -0800\ncommitter GitHub <noreply@github.com> 1795063993 +0800\n\nThruster: read the integral and derivative gains (#4245)\n\nRead each optional gain when its SDF element is present.\nCompare the propeller's response to each gain independently.\n\nGenerated-by: OpenAI Codex (GPT-6.2 Sol, GPT-6.2 Astra); Anthropic Claude Code (Claude Fable 5.2)\nAssisted-by: OpenAI Codex (GPT-6.2 Sol, GPT-6.2 Astra); Anthropic Claude Code (Claude Fable 5.2)\n\nSigned-off-by: Jackmeson1 <130693642+Jackmeson1@users.noreply.github.com>",
+    "verified_at": "2026-11-19T04:53:13Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/d3cac6a6e517e8d84af825d9634f375f3850d18f",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/d3cac6a6e517e8d84af825d9634f375f3850d18f",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/d3cac6a6e517e8d84af825d9634f375f3850d18f/comments",
+  "author": {
+   "login": "Jackmeson1",
+   "id": 130693642,
+   "node_id": "U_kgDOB8o6Cg",
+   "avatar_url": "https://avatars.githubusercontent.com/u/130693642?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Jackmeson1",
+   "html_url": "https://github.com/Jackmeson1",
+   "followers_url": "https://api.github.com/users/Jackmeson1/followers",
+   "following_url": "https://api.github.com/users/Jackmeson1/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Jackmeson1/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Jackmeson1/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Jackmeson1/subscriptions",
+   "organizations_url": "https://api.github.com/users/Jackmeson1/orgs",
+   "repos_url": "https://api.github.com/users/Jackmeson1/repos",
+   "events_url": "https://api.github.com/users/Jackmeson1/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Jackmeson1/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "6c9dace968c2fb0783068ddd2a99620788e20299",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/6c9dace968c2fb0783068ddd2a99620788e20299",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/6c9dace968c2fb0783068ddd2a99620788e20299"
+   }
+  ]
+ },
+ {
+  "sha": "6c9dace968c2fb0783068ddd2a99620788e20299",
+  "node_id": "C_kwDOD0AxsdoAKDZjOWRhY2U5NjhjMmZiMDc4MzA2OGRkZDJhOTk2MjA3ODhlMjAyOTk",
+  "commit": {
+   "author": {
+    "name": "Carlos Ag\u00fcero",
+    "email": "caguero@honurobotics.com",
+    "date": "2026-11-18T21:20:19Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-18T21:20:19Z"
+   },
+   "message": "C++20: Allow selecting the C++ standard and require C++17 or newer (#4240)\n\nSigned-off-by: Carlos Ag\u00fcero <caguero@honurobotics.com>\nCo-authored-by: Alejandro Hern\u00e1ndez Cordero <ahcorde@gmail.com>",
+   "tree": {
+    "sha": "6cda1536f7a04ef8c19632ff42fc49c7b86ef3e0",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/6cda1536f7a04ef8c19632ff42fc49c7b86ef3e0"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/6c9dace968c2fb0783068ddd2a99620788e20299",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/haTCRC1aQ7uu5UhlAAAxMcQAJXRycGoTSgftMcmYR+5ZYR5\nbY2CcBbPco9R9wrbOSGKNKb3Un3p4fcMXwpy7h7BdAAuGhtUaPf6aQqoz45kP0VS\nt7W+EIctDXKxllwoZ9MUb0E28m++UZHRp5vXwqcQZ48/K75POuoABbKOYAbVknP8\nPloSaIyQwdsb1muWascwGMdkgs56KBHK+BaYpCUKOwaFICCHOlLm4C7A3MvF4+1g\nL+SJ/cgcYgPZza4R1Te9/koFbb/nhIJ5AbnK4bdgMQRzwofbXKO5RqqyVEVLcGvW\nHxlta+2OSEkBoh7S5mTqE0Jhfgi0dMZ7Ys6dZwS1PajRMaIZkaEyK4K64zNJO+oY\nDtQkGSDivaF6RoeNGoeTxZpN9zfnJVEUjasyfhmCK2YtXE+YWituSYhkVOSe5/EO\noVPFOUhsys+W7ttSghN/71AVMSW2UyYjFk7pTmon+k5WBp0rYcDLwNykmKx//0DM\n1BML18lBmvu0CeFjgG/2qGMLKZKLq5DbkmupIRmQLGHynlI/9nSAX9IlKODlJZG7\nY4fnjthdzuGWJHQJt8TDr8iE5Ens4ZbjRlfzaavTkOEfpemoA6S7lZe3erKA9vaD\nsfVbF0xfKrC6RVC81Q97Fb+Y60du+eV+3qwXXkk9m8trl76VtLepI2T9DrH6WIrF\nMaoXwe8I6y/kuCi65Orj\n=MuIz\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 6cda1536f7a04ef8c19632ff42fc49c7b86ef3e0\nparent 33871d08ba035539d09492136a18b0ea0baeb01c\nauthor Carlos Ag\u00fcero <caguero@honurobotics.com> 1795036819 +0800\ncommitter GitHub <noreply@github.com> 1795036819 +0100\n\nC++20: Allow selecting the C++ standard and require C++17 or newer (#4240)\n\nSigned-off-by: Carlos Ag\u00fcero <caguero@honurobotics.com>\nCo-authored-by: Alejandro Hern\u00e1ndez Cordero <ahcorde@gmail.com>",
+    "verified_at": "2026-11-18T21:20:19Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/6c9dace968c2fb0783068ddd2a99620788e20299",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/6c9dace968c2fb0783068ddd2a99620788e20299",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/6c9dace968c2fb0783068ddd2a99620788e20299/comments",
+  "author": {
+   "login": "caguero",
+   "id": 1440739,
+   "node_id": "MDQ6VXNlcjE0NDA3Mzk=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1440739?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/caguero",
+   "html_url": "https://github.com/caguero",
+   "followers_url": "https://api.github.com/users/caguero/followers",
+   "following_url": "https://api.github.com/users/caguero/following{/other_user}",
+   "gists_url": "https://api.github.com/users/caguero/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/caguero/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/caguero/subscriptions",
+   "organizations_url": "https://api.github.com/users/caguero/orgs",
+   "repos_url": "https://api.github.com/users/caguero/repos",
+   "events_url": "https://api.github.com/users/caguero/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/caguero/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "33871d08ba035539d09492136a18b0ea0baeb01c",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/33871d08ba035539d09492136a18b0ea0baeb01c",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/33871d08ba035539d09492136a18b0ea0baeb01c"
+   }
+  ]
+ },
+ {
+  "sha": "33871d08ba035539d09492136a18b0ea0baeb01c",
+  "node_id": "C_kwDOD0AxsdoAKDMzODcxZDA4YmEwMzU1MzlkMDk0OTIxMzZhMThiMGVhMGJhZWIwMWM",
+  "commit": {
+   "author": {
+    "name": "Akhmad",
+    "email": "142459419+firuzakhmad@users.noreply.github.com",
+    "date": "2026-11-18T07:18:51Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-18T07:18:51Z"
+   },
+   "message": "Stop exporting test-only and stray symbols from system plugins (#4177)\n\nAssisted-by: Claude Opus 5.5\nSigned-off-by: czself <czself@users.noreply.github.com>\nSigned-off-by: Ali Akhmad Firuz Akhmad <firuzakhmad@gmail.com>\nCo-authored-by: czself <czself@users.noreply.github.com>\nCo-authored-by: Firuz Akhmad <firuzakhmad00@gmail.com>\nCo-authored-by: Luca Della Vedova <lucadv@intrinsic.ai>",
+   "tree": {
+    "sha": "817c7984a3e5f4669cc9801b5cb8c0a0d0c2db4d",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/817c7984a3e5f4669cc9801b5cb8c0a0d0c2db4d"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/33871d08ba035539d09492136a18b0ea0baeb01c",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/VFbCRC1aQ7uu5UhlAAASqQQAFC7yilenXe3fIxudLU2XxSC\n+deiU89Y7eS6d+7IsWErz6YF/OnZjSLBWLmmrJXjOjSMfSgfS3PtXXMrDG4KMchi\nqnC+LLabnyhCcSdzIA53Gqkz4H3eXSbu9Mg1d2gQmLTwAGSumuirk3rfKDImwtF/\nytcgSRnQwWsma3gf7lSlLKa43eed3TADoYcHN6kpRc5TpuopNjlwUzjmKXErdkJ3\ni5jUKQ5WL9hqb4PRXrgYAtgMA6sMNLrXW0qClfo3D+qv9QiowHaHFngFnQf3vd6Q\ndhasoXUhthJNGPqsQELShCXpMntrwzH5HM+u8OKZSw8Bt5YRXmF0bFa7rEQuu9Lp\nnMwjCodIUyiAofry0CetsAj55uVS3CkaEd3AfTFzFmkV/K5HziUktdQxjaKbQmYP\nSB9uqkY7/q8tSmCSUOCTPA9pvJ1KW3jCoDAQihtphHcZWp1gL2Ry7YUkoQU0WCHL\nUb+a6NjBb0oqQCqTNy7SGeSYKE8IBkqzatYiOB1e1MVCKA4HTjH+TA07bZ5kI/O7\noqexkjxqaDA3kfIbNAPKvMTSA1j2H/RGLmK1tQhwqVhQ4ifPmcdFea7s/fgADJhk\nwRMPd+Q9IekpKq8AePQRLDStoDchyNtigqhSkCE/HOjAYKG9sj+lijTa1iDPdLYa\ne8VIasP2vlv7jYUrY5TI\n=edEs\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 817c7984a3e5f4669cc9801b5cb8c0a0d0c2db4d\nparent 2e5a062c7a83d18cd4822f23f83563ad0c741633\nauthor Akhmad <142459419+firuzakhmad@users.noreply.github.com> 1794986331 -0800\ncommitter GitHub <noreply@github.com> 1794986331 +0000\n\nStop exporting test-only and stray symbols from system plugins (#4177)\n\nAssisted-by: Claude Opus 5.5\nSigned-off-by: czself <czself@users.noreply.github.com>\nSigned-off-by: Ali Akhmad Firuz Akhmad <firuzakhmad@gmail.com>\nCo-authored-by: czself <czself@users.noreply.github.com>\nCo-authored-by: Firuz Akhmad <firuzakhmad00@gmail.com>\nCo-authored-by: Luca Della Vedova <lucadv@intrinsic.ai>",
+    "verified_at": "2026-11-18T07:18:52Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/33871d08ba035539d09492136a18b0ea0baeb01c",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/33871d08ba035539d09492136a18b0ea0baeb01c",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/33871d08ba035539d09492136a18b0ea0baeb01c/comments",
+  "author": {
+   "login": "firuzakhmad",
+   "id": 142459419,
+   "node_id": "U_kgDOCH3CGw",
+   "avatar_url": "https://avatars.githubusercontent.com/u/142459419?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/firuzakhmad",
+   "html_url": "https://github.com/firuzakhmad",
+   "followers_url": "https://api.github.com/users/firuzakhmad/followers",
+   "following_url": "https://api.github.com/users/firuzakhmad/following{/other_user}",
+   "gists_url": "https://api.github.com/users/firuzakhmad/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/firuzakhmad/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/firuzakhmad/subscriptions",
+   "organizations_url": "https://api.github.com/users/firuzakhmad/orgs",
+   "repos_url": "https://api.github.com/users/firuzakhmad/repos",
+   "events_url": "https://api.github.com/users/firuzakhmad/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/firuzakhmad/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "2e5a062c7a83d18cd4822f23f83563ad0c741633",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/2e5a062c7a83d18cd4822f23f83563ad0c741633",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/2e5a062c7a83d18cd4822f23f83563ad0c741633"
+   }
+  ]
+ },
+ {
+  "sha": "2e5a062c7a83d18cd4822f23f83563ad0c741633",
+  "node_id": "C_kwDOD0AxsdoAKDJlNWEwNjJjN2E4M2QxOGNkNDgyMmYyM2Y4MzU2M2FkMGM3NDE2MzM",
+  "commit": {
+   "author": {
+    "name": "Vishal Kotak",
+    "email": "vishal.sanjiv.kotak@gmail.com",
+    "date": "2026-11-18T05:52:52Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-18T05:52:52Z"
+   },
+   "message": "Fix use-after-free in test helper Subscription teardown (#4238)\n\n* Fix use-after-free in test helper Subscription teardown\n\nNode::Subscriber's destructor doesn't wait for a callback that the\npublish thread has already dequeued, and the subscriber was declared\nfirst, so it was destroyed after the message queue and mutex. A message\narriving during teardown could write to freed memory.\n\nKeep the message state in a shared_ptr captured by the callback, so a\nlate callback writes to state that is still alive, and declare the\nsubscriber last so it stops new messages before anything else goes.\n\nAssisted-by: Claude Opus 5.5\nSigned-off-by: Vishal Kotak <22182951+vishalkotak@users.noreply.github.com>\n\n* Wrap the Subscription callback in std::function\n\nCreateSubscriber can't deduce the message type from a bare lambda, so\npass it as a std::function like the rest of the codebase does.\n\nAssisted-by: Claude Opus 5.5\nSigned-off-by: Vishal Kotak <22182951+vishalkotak@users.noreply.github.com>\n\n---------\n\nSigned-off-by: Vishal Kotak <22182951+vishalkotak@users.noreply.github.com>\nCo-authored-by: Vishal Kotak <22182951+vishalkotak@users.noreply.github.com>",
+   "tree": {
+    "sha": "d71b94cc8a91dfa9c61923ed3247bfd8a68385ca",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/d71b94cc8a91dfa9c61923ed3247bfd8a68385ca"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/2e5a062c7a83d18cd4822f23f83563ad0c741633",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/T00CRC1aQ7uu5UhlAAAcusQAJFonGnFSW8wLIzVs+Jf8Tmm\nobPpxHVIbchbEN4aaJCMi6kvRUkhrKaBim92SCfWbutVje+dUyfDZPi7cteqYQTF\nsOLJbxUSwExMWjwX/e2W9B+pHbk2wAbPk9/RSBVwDji0I1PnjhOGQ8eOjvkgZYas\nVvJWeTW5l5Bltc/2aphRe37KUysclbeB0sV3PtFcDT0haW3vA9VPzbeADYwH+oXy\n7jnLIvBYHP8RzRHX16vUlExPGez0yVEthtzXrum5VaSvJQoQv9Kf5JCTdniKZiQ6\nACN7j/9UQsl/uJE4yJN36jFl/c/qliuwPI7ulgSMAY8VHmE5uwN7EGL71qOlCQpB\nAErYhf9B5956KniVzaDQSFFFVy6YxYUJE/m2d8MvsDkuHCg8xdd0Ud6jcImc/1/+\nE1S9F3ngVeWiE4CxWqKJlYJJT7xBFRzVboM0xPfTm/aPALx3cWvBBsfR33EgC3eX\nOib6Z5SXuieq3t9MXCyguyQqR0rs0P/FKC+6bcq/Zp+PGzUpkHTXp16u4+tqkBO0\nRLMtrp8D5afOszwHaFlcum0jndkAwNNAzrc04MG+oRA73gY8vNYWQ6AudVWLW93B\namIuM7MFPh2b23YTHxZFw3zW7HoJFYg7ElN0SPm5hGp3gwa/0pWejFxVpzeVu5Nz\nj9RmMfORrKVF2gZpLzTH\n=BQg0\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree d71b94cc8a91dfa9c61923ed3247bfd8a68385ca\nparent 1b533aeaf81e2c62bbf3bb7eae10ad4d40b7ac9a\nauthor Vishal Kotak <vishal.sanjiv.kotak@gmail.com> 1794981172 -0800\ncommitter GitHub <noreply@github.com> 1794981172 +0800\n\nFix use-after-free in test helper Subscription teardown (#4238)\n\n* Fix use-after-free in test helper Subscription teardown\n\nNode::Subscriber's destructor doesn't wait for a callback that the\npublish thread has already dequeued, and the subscriber was declared\nfirst, so it was destroyed after the message queue and mutex. A message\narriving during teardown could write to freed memory.\n\nKeep the message state in a shared_ptr captured by the callback, so a\nlate callback writes to state that is still alive, and declare the\nsubscriber last so it stops new messages before anything else goes.\n\nAssisted-by: Claude Opus 5.5\nSigned-off-by: Vishal Kotak <22182951+vishalkotak@users.noreply.github.com>\n\n* Wrap the Subscription callback in std::function\n\nCreateSubscriber can't deduce the message type from a bare lambda, so\npass it as a std::function like the rest of the codebase does.\n\nAssisted-by: Claude Opus 5.5\nSigned-off-by: Vishal Kotak <22182951+vishalkotak@users.noreply.github.com>\n\n---------\n\nSigned-off-by: Vishal Kotak <22182951+vishalkotak@users.noreply.github.com>\nCo-authored-by: Vishal Kotak <22182951+vishalkotak@users.noreply.github.com>",
+    "verified_at": "2026-11-18T05:52:52Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/2e5a062c7a83d18cd4822f23f83563ad0c741633",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/2e5a062c7a83d18cd4822f23f83563ad0c741633",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/2e5a062c7a83d18cd4822f23f83563ad0c741633/comments",
+  "author": {
+   "login": "vishalkotak",
+   "id": 22182951,
+   "node_id": "MDQ6VXNlcjIyMTgyOTUx",
+   "avatar_url": "https://avatars.githubusercontent.com/u/22182951?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/vishalkotak",
+   "html_url": "https://github.com/vishalkotak",
+   "followers_url": "https://api.github.com/users/vishalkotak/followers",
+   "following_url": "https://api.github.com/users/vishalkotak/following{/other_user}",
+   "gists_url": "https://api.github.com/users/vishalkotak/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/vishalkotak/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/vishalkotak/subscriptions",
+   "organizations_url": "https://api.github.com/users/vishalkotak/orgs",
+   "repos_url": "https://api.github.com/users/vishalkotak/repos",
+   "events_url": "https://api.github.com/users/vishalkotak/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/vishalkotak/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "1b533aeaf81e2c62bbf3bb7eae10ad4d40b7ac9a",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/1b533aeaf81e2c62bbf3bb7eae10ad4d40b7ac9a",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/1b533aeaf81e2c62bbf3bb7eae10ad4d40b7ac9a"
+   }
+  ]
+ },
+ {
+  "sha": "1b533aeaf81e2c62bbf3bb7eae10ad4d40b7ac9a",
+  "node_id": "C_kwDOD0AxsdoAKDFiNTMzYWVhZjgxZTJjNjJiYmYzYmI3ZWFlMTBhZDRkNDBiN2FjOWE",
+  "commit": {
+   "author": {
+    "name": "Vishal Kotak",
+    "email": "vishal.sanjiv.kotak@gmail.com",
+    "date": "2026-11-17T18:49:44Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-17T18:49:44Z"
+   },
+   "message": "PosePublisher: stop deriving publish_model_pose from publish_nested_model_pose (#4227)\n\n* PosePublisher: stop deriving publish_model_pose from publish_nested_model_pose\n\n<publish_model_pose> used to take the value of <publish_nested_model_pose> when it was not set, a backward compatibility fallback marked for removal in gz-sim10. It now defaults to false like the other publish_* options. The docs describe which models each option covers, Migration.md notes the change, and a new test checks that setting only <publish_nested_model_pose> does not publish the top-level model's pose.\n\nAssisted-by: Claude Opus 5.5\nSigned-off-by: Vishal Kotak <22182951+vishalkotak@users.noreply.github.com>\nCo-authored-by: Vishal Kotak <22182951+vishalkotak@users.noreply.github.com>",
+   "tree": {
+    "sha": "bb2a0f73437bbe8f96d6e71f9f57cd060b7b67ef",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/bb2a0f73437bbe8f96d6e71f9f57cd060b7b67ef"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/1b533aeaf81e2c62bbf3bb7eae10ad4d40b7ac9a",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/KHICRC1aQ7uu5UhlAAAoscQAFyr5DYmpO7S5J+ovVsAinjv\nvBtDzlUrYGRYxuCycpcXgRAYjpXIvzDfmLLBgthoUU0PsGDiUCtpCDHaRReMwTVm\niIVhSgEo342wkKRUSPdX691qlVG4hQWuqOtJwTi2glkZvqWvOB6SC96o28tB+TJd\nVJ1HRDUmVW0Y9kLNg7EZQCw4xhqwwRZ4nugi3XbEk6DJGyNvD6DA5b4in34CKDmN\nDRecmMwvUn7xJt9TidnGUKVpdFPV4p+Qk6xEo8gmRakekY+yfSzJG3ghwHowBnfR\nKqXJ3RKuGINYUOfmebbmDSMOZ6jsQDvpNz+tIH2iNeADtO9zN6uCkn1nohisCvll\n96SSsEYEEIuXuD+0aUa/EY93p/nYCAvR6suT17SMAQ2R25dRjhljz7OAvJVyHi6D\nGpdKF4qgHRaWH/H7FNPL+A1vXgCLXAAm7ZKhJqVFfJYf/kzSLllEDBz+NCU5H5If\nrxyQ0ubwyvMifZYOxqoUvC+XpmQ6EnDLmDD6VQABEY8x6phUDYbc5WeU7/gbLgWm\nBh6Igf9y2BNtMBRNBPpDkTJnFhiau02owGVXTtMUzZH9QSQlP4oNij+b9P9bacvM\nR6CIX+URWX+EpkHHu4cVtVwoV1X0M3PdbMYUtZH4K9QdRBST3OKulMoQhmgN2eCp\n9vTmpqEaXsUrxUg92n7G\n=VVgV\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree bb2a0f73437bbe8f96d6e71f9f57cd060b7b67ef\nparent 07adc5bbfd979f05915a186024a40539377be7a0\nauthor Vishal Kotak <vishal.sanjiv.kotak@gmail.com> 1794941384 -0800\ncommitter GitHub <noreply@github.com> 1794941384 -0800\n\nPosePublisher: stop deriving publish_model_pose from publish_nested_model_pose (#4227)\n\n* PosePublisher: stop deriving publish_model_pose from publish_nested_model_pose\n\n<publish_model_pose> used to take the value of <publish_nested_model_pose> when it was not set, a backward compatibility fallback marked for removal in gz-sim10. It now defaults to false like the other publish_* options. The docs describe which models each option covers, Migration.md notes the change, and a new test checks that setting only <publish_nested_model_pose> does not publish the top-level model's pose.\n\nAssisted-by: Claude Opus 5.5\nSigned-off-by: Vishal Kotak <22182951+vishalkotak@users.noreply.github.com>\nCo-authored-by: Vishal Kotak <22182951+vishalkotak@users.noreply.github.com>",
+    "verified_at": "2026-11-17T18:49:45Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/1b533aeaf81e2c62bbf3bb7eae10ad4d40b7ac9a",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/1b533aeaf81e2c62bbf3bb7eae10ad4d40b7ac9a",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/1b533aeaf81e2c62bbf3bb7eae10ad4d40b7ac9a/comments",
+  "author": {
+   "login": "vishalkotak",
+   "id": 22182951,
+   "node_id": "MDQ6VXNlcjIyMTgyOTUx",
+   "avatar_url": "https://avatars.githubusercontent.com/u/22182951?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/vishalkotak",
+   "html_url": "https://github.com/vishalkotak",
+   "followers_url": "https://api.github.com/users/vishalkotak/followers",
+   "following_url": "https://api.github.com/users/vishalkotak/following{/other_user}",
+   "gists_url": "https://api.github.com/users/vishalkotak/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/vishalkotak/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/vishalkotak/subscriptions",
+   "organizations_url": "https://api.github.com/users/vishalkotak/orgs",
+   "repos_url": "https://api.github.com/users/vishalkotak/repos",
+   "events_url": "https://api.github.com/users/vishalkotak/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/vishalkotak/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "07adc5bbfd979f05915a186024a40539377be7a0",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/07adc5bbfd979f05915a186024a40539377be7a0",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/07adc5bbfd979f05915a186024a40539377be7a0"
+   }
+  ]
+ },
+ {
+  "sha": "07adc5bbfd979f05915a186024a40539377be7a0",
+  "node_id": "C_kwDOD0AxsdoAKDA3YWRjNWJiZmQ5NzlmMDU5MTVhMTg2MDI0YTQwNTM5Mzc3YmU3YTA",
+  "commit": {
+   "author": {
+    "name": "shivani patel",
+    "email": "patelshivani2283@gmail.com",
+    "date": "2026-11-17T14:33:47Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-17T14:33:47Z"
+   },
+   "message": "doc: fix detachable joints tutorial parameters and model command formatting (#4216)\n\nAssisted-by: Google DeepMind Antigravity\n\nSigned-off-by: patelshivani2283-lab <patelshivani2283@gmail.com>",
+   "tree": {
+    "sha": "bfa6b85ca6be1f9c7a102189cebee1dc0c856def",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/bfa6b85ca6be1f9c7a102189cebee1dc0c856def"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/07adc5bbfd979f05915a186024a40539377be7a0",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/GXLCRC1aQ7uu5UhlAAARn4QAHhm8X0ogBKrSbU/zzYqLcIb\n6MRC3lFGpO8iDNF/elBDOPLpGf/0RZToLVoMr3Jrg8gQ+qiaGCqZ3kt2UNrRiJfB\noT6wYTo50cRPN00iY9qsx81gXsHzGKSLXShVGyu5W5Ebffcd1dHo7J/ndRDxHO29\nKrvoBwjsQODW08Gkz/QHRYw+U6GFepDRIx5Uim6hg9N27OUEapp49y0i70EhFPT+\n5kmwi9MijGRqvS3kpMo0lc+ZHB2BXXpgL0/n8lYw5hGXiaQfwV1HIRMxLDDjny9C\nDmWUZNEjjvm+NLZFkppQ9Cygqt3A+CUdYpsLbYVVCpMXTShSSRaqG69sXVi5qvwH\nZcol3TB0GOQvZH49bowd5mPYiEB54QogqQjWxcDft/He2cJmGwowLVqpcL2QQhS5\n8XlYTUvF17132DwixGaDilzM7LR45t/+S7tY57eSKMFp0sPIcjmk+Tuv2lKDdnqG\nxWr/QiOARftqJZs0IaZHz8xQuNk75R/xmStRmK5EhvxKuJhTmg6WHlQx1V/5mE3w\nceKABzuf4XI/DvlTPOowwLMNb32xaFWfol81p4WwYiK1lHguxRKapu16egFSgq+J\nN/Aoj/3+A3QxUrxXdXwDHAMbv71fwb85RnLhGVvAyJJhhQR/xShnKuCVD0ehqg6c\nban5Og3LVWyK4fC4gfmE\n=v/Pf\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree bfa6b85ca6be1f9c7a102189cebee1dc0c856def\nparent 4082538b89bd7537aff0a822cfda530eb1b2a96e\nauthor shivani patel <patelshivani2283@gmail.com> 1794926027 +0530\ncommitter GitHub <noreply@github.com> 1794926027 +0100\n\ndoc: fix detachable joints tutorial parameters and model command formatting (#4216)\n\nAssisted-by: Google DeepMind Antigravity\n\nSigned-off-by: patelshivani2283-lab <patelshivani2283@gmail.com>",
+    "verified_at": "2026-11-17T14:33:48Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/07adc5bbfd979f05915a186024a40539377be7a0",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/07adc5bbfd979f05915a186024a40539377be7a0",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/07adc5bbfd979f05915a186024a40539377be7a0/comments",
+  "author": {
+   "login": "patelshivani2283-lab",
+   "id": 233216169,
+   "node_id": "U_kgDODeaYqQ",
+   "avatar_url": "https://avatars.githubusercontent.com/u/233216169?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/patelshivani2283-lab",
+   "html_url": "https://github.com/patelshivani2283-lab",
+   "followers_url": "https://api.github.com/users/patelshivani2283-lab/followers",
+   "following_url": "https://api.github.com/users/patelshivani2283-lab/following{/other_user}",
+   "gists_url": "https://api.github.com/users/patelshivani2283-lab/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/patelshivani2283-lab/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/patelshivani2283-lab/subscriptions",
+   "organizations_url": "https://api.github.com/users/patelshivani2283-lab/orgs",
+   "repos_url": "https://api.github.com/users/patelshivani2283-lab/repos",
+   "events_url": "https://api.github.com/users/patelshivani2283-lab/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/patelshivani2283-lab/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "4082538b89bd7537aff0a822cfda530eb1b2a96e",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/4082538b89bd7537aff0a822cfda530eb1b2a96e",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/4082538b89bd7537aff0a822cfda530eb1b2a96e"
+   }
+  ]
+ },
+ {
+  "sha": "4082538b89bd7537aff0a822cfda530eb1b2a96e",
+  "node_id": "C_kwDOD0AxsdoAKDQwODI1MzhiODliZDc1MzdhZmYwYTgyMmNmZGE1MzBlYjFiMmE5NmU",
+  "commit": {
+   "author": {
+    "name": "shivani patel",
+    "email": "patelshivani2283@gmail.com",
+    "date": "2026-11-17T09:01:55Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-17T09:01:55Z"
+   },
+   "message": "doc: fix multiline markdown links in tutorials and documentation typos (#4213)\n\nAssisted-by: Google DeepMind Antigravity\n\nSigned-off-by: patelshivani2283-lab <patelshivani2283@gmail.com>\nCo-authored-by: Alejandro Hern\u00e1ndez Cordero <ahcorde@gmail.com>",
+   "tree": {
+    "sha": "4f8a51b0518eaa600e28486d1f47a36850e6924e",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/4f8a51b0518eaa600e28486d1f47a36850e6924e"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/4082538b89bd7537aff0a822cfda530eb1b2a96e",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/BgDCRC1aQ7uu5UhlAAAPGIQABdQ8srZ50zxu4I2jYAuGBdu\nq1bZE8B+Fler0gfaikMOEGyYpeNDbulvlxfKxJRV+36cLhk0WGIpN2fR+bKmLNY0\nUwZn8Ym6V5ZxXXQufrO8tg6C+95HOsk8scLELojSz7ZmAv4VywUbJJUtpdGjSE1B\nLC3p2fpVAeylZ4DzHWwINsDJeIn+djU1dhZGgx1mU51XOZupvMJ1mwNiTrvzO0li\njNIlFa07x1I/dhNFHAEPrBki0yOBZXTNQ9kW24uwJB+dDol9l4ZOF9nRd6HdQuUi\nj3iI/lgwOb2z3rlqssOIJuXNp3A589WFCS8o4DOI6zwrfJgQ52nXFGlPxj/5LoJz\nRO8ZTf9QsRhoOWMCqOVLjWuDUq5IZXUxjkpfBlgU9YJX/UFTnI35aeq/nEprAgNr\neyeDkMYMhjlw/M1S0TgdX+kkcIGPyAlKj90FRZQJty9oKeIsGtvGqb52QnAdraZc\nJ57ZP5IQ8WxPzWu3XyzlEKlgLo6q9ZnIa/DwspYd/27d52Aiu9+OkBxcm7wP6JT2\nxafv3G0wMstWEjShiLVDjqdPNMtqE2ftdImc6jilzTyKBWTCEDsDIYIRWN9EOL2J\nHCw5d4dFfkkJrADKCTCwoFSK0s8aC+L4hri5aB3DRdE+VL0Bcn0unv5XjWilz3vA\nvAj25WQchTKTxP7qa1mb\n=DR3o\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 4f8a51b0518eaa600e28486d1f47a36850e6924e\nparent 9a40eefbbaa65e1867d84ef7bd73d5593982c039\nauthor shivani patel <patelshivani2283@gmail.com> 1794906115 +0530\ncommitter GitHub <noreply@github.com> 1794906115 +0100\n\ndoc: fix multiline markdown links in tutorials and documentation typos (#4213)\n\nAssisted-by: Google DeepMind Antigravity\n\nSigned-off-by: patelshivani2283-lab <patelshivani2283@gmail.com>\nCo-authored-by: Alejandro Hern\u00e1ndez Cordero <ahcorde@gmail.com>",
+    "verified_at": "2026-11-17T09:01:55Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/4082538b89bd7537aff0a822cfda530eb1b2a96e",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/4082538b89bd7537aff0a822cfda530eb1b2a96e",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/4082538b89bd7537aff0a822cfda530eb1b2a96e/comments",
+  "author": {
+   "login": "patelshivani2283-lab",
+   "id": 233216169,
+   "node_id": "U_kgDODeaYqQ",
+   "avatar_url": "https://avatars.githubusercontent.com/u/233216169?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/patelshivani2283-lab",
+   "html_url": "https://github.com/patelshivani2283-lab",
+   "followers_url": "https://api.github.com/users/patelshivani2283-lab/followers",
+   "following_url": "https://api.github.com/users/patelshivani2283-lab/following{/other_user}",
+   "gists_url": "https://api.github.com/users/patelshivani2283-lab/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/patelshivani2283-lab/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/patelshivani2283-lab/subscriptions",
+   "organizations_url": "https://api.github.com/users/patelshivani2283-lab/orgs",
+   "repos_url": "https://api.github.com/users/patelshivani2283-lab/repos",
+   "events_url": "https://api.github.com/users/patelshivani2283-lab/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/patelshivani2283-lab/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "9a40eefbbaa65e1867d84ef7bd73d5593982c039",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/9a40eefbbaa65e1867d84ef7bd73d5593982c039",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/9a40eefbbaa65e1867d84ef7bd73d5593982c039"
+   }
+  ]
+ },
+ {
+  "sha": "9a40eefbbaa65e1867d84ef7bd73d5593982c039",
+  "node_id": "C_kwDOD0AxsdoAKDlhNDBlZWZiYmFhNjVlMTg2N2Q4NGVmN2JkNzNkNTU5Mzk4MmMwMzk",
+  "commit": {
+   "author": {
+    "name": "Vishal Kotak",
+    "email": "vishal.sanjiv.kotak@gmail.com",
+    "date": "2026-11-17T01:27:46Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-17T01:27:46Z"
+   },
+   "message": "PosePublisher: document default values of system parameters (#4220)\n\n* PosePublisher: document default values of system parameters\n\nEach optional parameter now states its default, taken from PosePublisher.cc. <publish_model_pose> and <static_update_frequency> default to the value of another parameter, so the docs say that instead of a fixed value.\n\n* PosePublisher: note that a zero update frequency also publishes every step\n\nThe update period is only set for frequencies above 0, so 0 behaves like a negative value. Also fix 'i.e.' and backtick <publish_model_pose>.\n\n---------\nAssisted-by: Claude Opus 5.5\nSigned-off-by: Vishal Kotak <22182951+vishalkotak@users.noreply.github.com>\nCo-authored-by: Vishal Kotak <22182951+vishalkotak@users.noreply.github.com>",
+   "tree": {
+    "sha": "6753e7c8d5e13c0fc8fadd7ff8dc9bd2cc366a48",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/6753e7c8d5e13c0fc8fadd7ff8dc9bd2cc366a48"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/9a40eefbbaa65e1867d84ef7bd73d5593982c039",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+62SCRC1aQ7uu5UhlAAAZlsQABguuhQMWrOCFyS7vuDeYoga\nzxQeqQD7LT1fQreNisM0xyCnKr0FruMB6q95//W1pMrl89zzUnoKwExphCaSXHeD\nHsYA7x6K+sQdYhQPfNP07sCPleXGvomrlLL6yB46hejzJWxnbn2FeI/Q6DPX1aHT\nUtVbtn5DtN6gXmYThSGjdw1xA1Hd8IEb6lVvIF1Z9u1/aMJkLhAtI1X0ihbE3YOJ\nK8+9OY10fRb8ux0XAx0tfHIy/bcQrqSgaErVM4rpVrE5m0HSZX/k/niKRPevkuIr\nNEBkv6kGQpE3VIfAiSwq5P9VR6oQTtEduyuSAwRWugMiIaYvhz/EtpxZpEZYlA86\np8/d5qZQzy6TobfUV0eAtWRH+AMwfrWfwKpc8x3dLcqpukXaERSp66jVt+n7V3+5\nbXCCwdLmxd6HXWm0J+Wec2uGgAWXq4esPhQqOOJpQ/X2bSVyROyCEhZcsQ2hg/lE\nS7kHMR1QUQH8/xMsQQa2E1chHMthYT9bDiaiWM1sAtmKjZGYwDOryQjmWJa7zkhB\nNTFU9ZS4Zmrmffddwjynuq0gpNgMBqJTG2vtXMlo6/8Blj/m5b9mQrICwNQndgCo\ncN5wPPjydJzFatwkX2tLNSXyUrTMlDJAXg/4LQw8oLTPd0L94Zx1/xW63fofL/bc\nTdreCVCsfFDEJOe7JqT8\n=7zLJ\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 6753e7c8d5e13c0fc8fadd7ff8dc9bd2cc366a48\nparent 2f21dbf160c4707d3f72617cddea887392efa3dd\nauthor Vishal Kotak <vishal.sanjiv.kotak@gmail.com> 1794878866 -0800\ncommitter GitHub <noreply@github.com> 1794878866 -0800\n\nPosePublisher: document default values of system parameters (#4220)\n\n* PosePublisher: document default values of system parameters\n\nEach optional parameter now states its default, taken from PosePublisher.cc. <publish_model_pose> and <static_update_frequency> default to the value of another parameter, so the docs say that instead of a fixed value.\n\n* PosePublisher: note that a zero update frequency also publishes every step\n\nThe update period is only set for frequencies above 0, so 0 behaves like a negative value. Also fix 'i.e.' and backtick <publish_model_pose>.\n\n---------\nAssisted-by: Claude Opus 5.5\nSigned-off-by: Vishal Kotak <22182951+vishalkotak@users.noreply.github.com>\nCo-authored-by: Vishal Kotak <22182951+vishalkotak@users.noreply.github.com>",
+    "verified_at": "2026-11-17T01:27:46Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/9a40eefbbaa65e1867d84ef7bd73d5593982c039",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/9a40eefbbaa65e1867d84ef7bd73d5593982c039",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/9a40eefbbaa65e1867d84ef7bd73d5593982c039/comments",
+  "author": {
+   "login": "vishalkotak",
+   "id": 22182951,
+   "node_id": "MDQ6VXNlcjIyMTgyOTUx",
+   "avatar_url": "https://avatars.githubusercontent.com/u/22182951?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/vishalkotak",
+   "html_url": "https://github.com/vishalkotak",
+   "followers_url": "https://api.github.com/users/vishalkotak/followers",
+   "following_url": "https://api.github.com/users/vishalkotak/following{/other_user}",
+   "gists_url": "https://api.github.com/users/vishalkotak/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/vishalkotak/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/vishalkotak/subscriptions",
+   "organizations_url": "https://api.github.com/users/vishalkotak/orgs",
+   "repos_url": "https://api.github.com/users/vishalkotak/repos",
+   "events_url": "https://api.github.com/users/vishalkotak/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/vishalkotak/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "2f21dbf160c4707d3f72617cddea887392efa3dd",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/2f21dbf160c4707d3f72617cddea887392efa3dd",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/2f21dbf160c4707d3f72617cddea887392efa3dd"
+   }
+  ]
+ },
+ {
+  "sha": "2f21dbf160c4707d3f72617cddea887392efa3dd",
+  "node_id": "C_kwDOD0AxsdoAKDJmMjFkYmYxNjBjNDcwN2QzZjcyNjE3Y2RkZWE4ODczOTJlZmEzZGQ",
+  "commit": {
+   "author": {
+    "name": "shivani patel",
+    "email": "patelshivani2283@gmail.com",
+    "date": "2026-11-16T09:28:19Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-16T09:28:19Z"
+   },
+   "message": "doc: fix wording and duplicate words in headers, tutorials, and tests (#4211)\n\nAssisted-by: Google DeepMind Antigravity\n\nSigned-off-by: patelshivani2283-lab <patelshivani2283@gmail.com>",
+   "tree": {
+    "sha": "372dab0c49e30440159cbd060893f76d67f2ef7c",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/git/trees/372dab0c49e30440159cbd060893f76d67f2ef7c"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-sim/git/commits/2f21dbf160c4707d3f72617cddea887392efa3dd",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+syzCRC1aQ7uu5UhlAAA+XMQAATCH8aHXdC6gv8cWJyeBfz2\nKaL3h7H9DWrmu6mhH5ivSqI3XJ0OXqlL2nUwSTgtgoCwAAWz79Blk4DKz0t87mxO\nI4EkbCQuAq5oFK5TiR/F736aCUZNcovduuHKS30v1X1XlrJxzzXpbAYaPY8XAX++\nFveeons4FejZmmjxObtrkXKINp4QkluCL/mOBe5PlBqpz7yjTsHUGdkNVaDwzpbT\nmKYamaswh20ntC8vBtE5RPEC8rePc44cDMBduZiU0oRIbJKGE0n2z+soU7QnuB6R\n1SzY2RZlMR8d8xqubGdLnf26fpzaXKiKpEX3k1gbE7Pei57o9bw6ERw64qOXJPsZ\nCsW11bW717WwNG9mLFojvJAARh1+G5Ddv56WsRQhxK8IFppglQ80+pUikJACkZwm\nBmiUps2c55y7md1+fbKK2xGbDDHDSvJAGAw/S4vw1AhgJzM4DqVnIv3QlUzoXLzO\nAeVRYnlRR8hFCHouKQZoMdOWnNMqLGhou2hLWVC9HhBecpzJPYpIOtCGUpurrSyw\neGocUy8Sz63FhGX+p+ou5fJpgOuMjQAsHum6nyJsB3245B4MiaeL0/N3jcidIa1r\nj2jJaf0VYqKj4JZrhzD6OKgklmCPdgUYn5n0M4I/JoxzJ9SVI6K81SjS3NRtFiBk\nBBLO1r5/PDkOpTMK0+3I\n=faRA\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 372dab0c49e30440159cbd060893f76d67f2ef7c\nparent 604ccdbf285029d965fe96d40784c05dace66da1\nauthor shivani patel <patelshivani2283@gmail.com> 1794821299 +0530\ncommitter GitHub <noreply@github.com> 1794821299 +0100\n\ndoc: fix wording and duplicate words in headers, tutorials, and tests (#4211)\n\nAssisted-by: Google DeepMind Antigravity\n\nSigned-off-by: patelshivani2283-lab <patelshivani2283@gmail.com>",
+    "verified_at": "2026-11-16T09:28:20Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/2f21dbf160c4707d3f72617cddea887392efa3dd",
+  "html_url": "https://github.com/gazebosim/gz-sim/commit/2f21dbf160c4707d3f72617cddea887392efa3dd",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-sim/commits/2f21dbf160c4707d3f72617cddea887392efa3dd/comments",
+  "author": {
+   "login": "patelshivani2283-lab",
+   "id": 233216169,
+   "node_id": "U_kgDODeaYqQ",
+   "avatar_url": "https://avatars.githubusercontent.com/u/233216169?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/patelshivani2283-lab",
+   "html_url": "https://github.com/patelshivani2283-lab",
+   "followers_url": "https://api.github.com/users/patelshivani2283-lab/followers",
+   "following_url": "https://api.github.com/users/patelshivani2283-lab/following{/other_user}",
+   "gists_url": "https://api.github.com/users/patelshivani2283-lab/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/patelshivani2283-lab/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/patelshivani2283-lab/subscriptions",
+   "organizations_url": "https://api.github.com/users/patelshivani2283-lab/orgs",
+   "repos_url": "https://api.github.com/users/patelshivani2283-lab/repos",
+   "events_url": "https://api.github.com/users/patelshivani2283-lab/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/patelshivani2283-lab/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "604ccdbf285029d965fe96d40784c05dace66da1",
+    "url": "https://api.github.com/repos/gazebosim/gz-sim/commits/604ccdbf285029d965fe96d40784c05dace66da1",
+    "html_url": "https://github.com/gazebosim/gz-sim/commit/604ccdbf285029d965fe96d40784c05dace66da1"
+   }
+  ]
+ }
+]

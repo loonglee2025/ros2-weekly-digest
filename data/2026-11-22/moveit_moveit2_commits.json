@@ -1,0 +1,494 @@
+[
+ {
+  "sha": "900e0e42a80d4d096e60864316a16640b0fe9372",
+  "node_id": "C_kwDOCi-gUdoAKDkwMGUwZTQyYTgwZDRkMDk2ZTYwODY0MzE2YTE2NjQwYjBmZTkzNzI",
+  "commit": {
+   "author": {
+    "name": "Nathan Brooks",
+    "email": "nathanbrooks@picknik.ai",
+    "date": "2026-11-18T15:20:35Z"
+   },
+   "committer": {
+    "name": "Nathan Brooks",
+    "email": "nbbrooks@gmail.com",
+    "date": "2026-11-18T19:46:49Z"
+   },
+   "message": "2.15.3",
+   "tree": {
+    "sha": "b7f5024af120dedbfcf900c48609701c9fa694ac",
+    "url": "https://api.github.com/repos/moveit/moveit2/git/trees/b7f5024af120dedbfcf900c48609701c9fa694ac"
+   },
+   "url": "https://api.github.com/repos/moveit/moveit2/git/commits/900e0e42a80d4d096e60864316a16640b0fe9372",
+   "comment_count": 0,
+   "verification": {
+    "verified": false,
+    "reason": "unsigned",
+    "signature": null,
+    "payload": null,
+    "verified_at": null
+   }
+  },
+  "url": "https://api.github.com/repos/moveit/moveit2/commits/900e0e42a80d4d096e60864316a16640b0fe9372",
+  "html_url": "https://github.com/moveit/moveit2/commit/900e0e42a80d4d096e60864316a16640b0fe9372",
+  "comments_url": "https://api.github.com/repos/moveit/moveit2/commits/900e0e42a80d4d096e60864316a16640b0fe9372/comments",
+  "author": {
+   "login": "nbbrooks",
+   "id": 5314817,
+   "node_id": "MDQ6VXNlcjUzMTQ4MTc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/5314817?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/nbbrooks",
+   "html_url": "https://github.com/nbbrooks",
+   "followers_url": "https://api.github.com/users/nbbrooks/followers",
+   "following_url": "https://api.github.com/users/nbbrooks/following{/other_user}",
+   "gists_url": "https://api.github.com/users/nbbrooks/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/nbbrooks/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/nbbrooks/subscriptions",
+   "organizations_url": "https://api.github.com/users/nbbrooks/orgs",
+   "repos_url": "https://api.github.com/users/nbbrooks/repos",
+   "events_url": "https://api.github.com/users/nbbrooks/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/nbbrooks/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "nbbrooks",
+   "id": 5314817,
+   "node_id": "MDQ6VXNlcjUzMTQ4MTc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/5314817?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/nbbrooks",
+   "html_url": "https://github.com/nbbrooks",
+   "followers_url": "https://api.github.com/users/nbbrooks/followers",
+   "following_url": "https://api.github.com/users/nbbrooks/following{/other_user}",
+   "gists_url": "https://api.github.com/users/nbbrooks/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/nbbrooks/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/nbbrooks/subscriptions",
+   "organizations_url": "https://api.github.com/users/nbbrooks/orgs",
+   "repos_url": "https://api.github.com/users/nbbrooks/repos",
+   "events_url": "https://api.github.com/users/nbbrooks/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/nbbrooks/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "acf64777036ae049d181e9afc42dfcc2c60ff977",
+    "url": "https://api.github.com/repos/moveit/moveit2/commits/acf64777036ae049d181e9afc42dfcc2c60ff977",
+    "html_url": "https://github.com/moveit/moveit2/commit/acf64777036ae049d181e9afc42dfcc2c60ff977"
+   }
+  ]
+ },
+ {
+  "sha": "acf64777036ae049d181e9afc42dfcc2c60ff977",
+  "node_id": "C_kwDOCi-gUdoAKGFjZjY0Nzc3MDM2YWUwNDlkMTgxZTlhZmM0MmRmY2MyYzYwZmY5Nzc",
+  "commit": {
+   "author": {
+    "name": "Nathan Brooks",
+    "email": "nathanbrooks@picknik.ai",
+    "date": "2026-11-18T15:20:12Z"
+   },
+   "committer": {
+    "name": "Nathan Brooks",
+    "email": "nbbrooks@gmail.com",
+    "date": "2026-11-18T19:46:49Z"
+   },
+   "message": "Update changelogs",
+   "tree": {
+    "sha": "8495d46597db6db6fdea3c8860c46a749f9a1f62",
+    "url": "https://api.github.com/repos/moveit/moveit2/git/trees/8495d46597db6db6fdea3c8860c46a749f9a1f62"
+   },
+   "url": "https://api.github.com/repos/moveit/moveit2/git/commits/acf64777036ae049d181e9afc42dfcc2c60ff977",
+   "comment_count": 0,
+   "verification": {
+    "verified": false,
+    "reason": "unsigned",
+    "signature": null,
+    "payload": null,
+    "verified_at": null
+   }
+  },
+  "url": "https://api.github.com/repos/moveit/moveit2/commits/acf64777036ae049d181e9afc42dfcc2c60ff977",
+  "html_url": "https://github.com/moveit/moveit2/commit/acf64777036ae049d181e9afc42dfcc2c60ff977",
+  "comments_url": "https://api.github.com/repos/moveit/moveit2/commits/acf64777036ae049d181e9afc42dfcc2c60ff977/comments",
+  "author": {
+   "login": "nbbrooks",
+   "id": 5314817,
+   "node_id": "MDQ6VXNlcjUzMTQ4MTc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/5314817?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/nbbrooks",
+   "html_url": "https://github.com/nbbrooks",
+   "followers_url": "https://api.github.com/users/nbbrooks/followers",
+   "following_url": "https://api.github.com/users/nbbrooks/following{/other_user}",
+   "gists_url": "https://api.github.com/users/nbbrooks/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/nbbrooks/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/nbbrooks/subscriptions",
+   "organizations_url": "https://api.github.com/users/nbbrooks/orgs",
+   "repos_url": "https://api.github.com/users/nbbrooks/repos",
+   "events_url": "https://api.github.com/users/nbbrooks/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/nbbrooks/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "nbbrooks",
+   "id": 5314817,
+   "node_id": "MDQ6VXNlcjUzMTQ4MTc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/5314817?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/nbbrooks",
+   "html_url": "https://github.com/nbbrooks",
+   "followers_url": "https://api.github.com/users/nbbrooks/followers",
+   "following_url": "https://api.github.com/users/nbbrooks/following{/other_user}",
+   "gists_url": "https://api.github.com/users/nbbrooks/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/nbbrooks/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/nbbrooks/subscriptions",
+   "organizations_url": "https://api.github.com/users/nbbrooks/orgs",
+   "repos_url": "https://api.github.com/users/nbbrooks/repos",
+   "events_url": "https://api.github.com/users/nbbrooks/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/nbbrooks/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "b9bf61ea752156fb3c137456e9bb415a94a66742",
+    "url": "https://api.github.com/repos/moveit/moveit2/commits/b9bf61ea752156fb3c137456e9bb415a94a66742",
+    "html_url": "https://github.com/moveit/moveit2/commit/b9bf61ea752156fb3c137456e9bb415a94a66742"
+   }
+  ]
+ },
+ {
+  "sha": "b9bf61ea752156fb3c137456e9bb415a94a66742",
+  "node_id": "C_kwDOCi-gUdoAKGI5YmY2MWVhNzUyMTU2ZmIzYzEzNzQ1NmU5YmI0MTVhOTRhNjY3NDI",
+  "commit": {
+   "author": {
+    "name": "illyakaynov-vbti",
+    "email": "163301017+illyakaynov-vbti@users.noreply.github.com",
+    "date": "2026-11-17T20:27:10Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-17T20:27:10Z"
+   },
+   "message": "moveit_py: release the GIL in plan(), the collision checks and set_from_ik (#3935)\n\n* moveit_py: PlanningComponent.plan() releases the GIL\n\n* moveit_py: collision checks and set_from_ik release the GIL\n\n* moveit_py: check_self_collision releases the GIL\n\nThe other collision queries of PlanningScene already do; the three\ncheck_self_collision overloads were missed.\n\n* moveit_py: note in the docstrings which GIL-releasing calls write state\n\nApply the review suggestions: the calls that write to the object or to the\npassed state while the GIL is released now say so, and that the object must\nnot be used from another Python thread meanwhile.\n\nCo-authored-by: Nathan Brooks <nathanbrooks@picknik.ai>\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* moveit_py: plan() note as a Note section, warn that read_only() is a shared lock\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* moveit_py: test that the collision checks release the GIL\n\nA second Python thread counts while the main thread runs a collision check in\na loop. The switch interval is raised to 30 s, so the counter only advances\nwhile the binding releases the GIL: about 3000 ticks in 0.5 s with the guard,\n1 without it.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Matthijs van der Burgh <matthijs.van.der.burgh@vbti.nl>\nCo-authored-by: Nathan Brooks <nathanbrooks@picknik.ai>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "c5a3f6bd117027d7d8772cd10aa743cbe6357f10",
+    "url": "https://api.github.com/repos/moveit/moveit2/git/trees/c5a3f6bd117027d7d8772cd10aa743cbe6357f10"
+   },
+   "url": "https://api.github.com/repos/moveit/moveit2/git/commits/b9bf61ea752156fb3c137456e9bb415a94a66742",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/LieCRC1aQ7uu5UhlAAABasQAJhTPKcwtkm3l1G+hhey+bsw\n8JwUZyaTcSLqkKbOtBflE7n+/UCdLbhQUcEadri9DnIULFQxFN9NPnTWp6Vt6XSm\nvlA8+CiZGzxoB9eSVFWFqsWX419wU+tpSbU1WOCr47YHYrJVcIgliwTeTWHm+8j4\nFPljwUnfPcKyjfPuX1otebw0EpOteSsPDgzdtMYuH5b8yj0fqcDwHvXx8JKhGbfk\nVq6loSHe9ypNAANq0tBbnS4wIjs6bGiXfxFF2uUG4UG9q5z2qFr8cPKyHqEcjvl3\nLWQUHYA6vjkI8C1+Gtsm7OSl1TkfUbXQoHTj25HuKMbvZWFTz/5UamrEf8U/u1sp\nybXeRuu5UDodSNfwosLTsnjbzZ4GA0UiCKhIGZuvmHIwbcGbu+TXXpYL8pUZw/M5\nr/e+SV3zYgK3PrgnzRB64bUZKRMrhhRh4Rz40KLh0YhOstubbqET79yThjX+qWrD\nXZEV5nsalisI+ByVq2knFuB1q8SV0OYw4Nufim/+GYuOle4xMLhw/brsSOgBLDdI\nLIMM93b+wDbM/p2DvM3O7iBdC7oMBAZD+HEm/yNm4+UyQCBF/4BVPxxWosWruA6c\nLQyGCFki/Vow5iKFMtC3a8Mkggie+ErM6xqh+5cwyLe3tIg8oTUFyNIBBFFG1Vp2\nzSvU6c7ZBxIV0tXlC2UY\n=d9lP\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree c5a3f6bd117027d7d8772cd10aa743cbe6357f10\nparent d1a96322ed6280e248e5b645fbc747f37758ba7e\nauthor illyakaynov-vbti <163301017+illyakaynov-vbti@users.noreply.github.com> 1794947230 +0100\ncommitter GitHub <noreply@github.com> 1794947230 -0700\n\nmoveit_py: release the GIL in plan(), the collision checks and set_from_ik (#3935)\n\n* moveit_py: PlanningComponent.plan() releases the GIL\n\n* moveit_py: collision checks and set_from_ik release the GIL\n\n* moveit_py: check_self_collision releases the GIL\n\nThe other collision queries of PlanningScene already do; the three\ncheck_self_collision overloads were missed.\n\n* moveit_py: note in the docstrings which GIL-releasing calls write state\n\nApply the review suggestions: the calls that write to the object or to the\npassed state while the GIL is released now say so, and that the object must\nnot be used from another Python thread meanwhile.\n\nCo-authored-by: Nathan Brooks <nathanbrooks@picknik.ai>\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* moveit_py: plan() note as a Note section, warn that read_only() is a shared lock\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* moveit_py: test that the collision checks release the GIL\n\nA second Python thread counts while the main thread runs a collision check in\na loop. The switch interval is raised to 30 s, so the counter only advances\nwhile the binding releases the GIL: about 3000 ticks in 0.5 s with the guard,\n1 without it.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Matthijs van der Burgh <matthijs.van.der.burgh@vbti.nl>\nCo-authored-by: Nathan Brooks <nathanbrooks@picknik.ai>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "verified_at": "2026-11-17T20:27:10Z"
+   }
+  },
+  "url": "https://api.github.com/repos/moveit/moveit2/commits/b9bf61ea752156fb3c137456e9bb415a94a66742",
+  "html_url": "https://github.com/moveit/moveit2/commit/b9bf61ea752156fb3c137456e9bb415a94a66742",
+  "comments_url": "https://api.github.com/repos/moveit/moveit2/commits/b9bf61ea752156fb3c137456e9bb415a94a66742/comments",
+  "author": {
+   "login": "illyakaynov-vbti",
+   "id": 163301017,
+   "node_id": "U_kgDOCbvGmQ",
+   "avatar_url": "https://avatars.githubusercontent.com/u/163301017?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/illyakaynov-vbti",
+   "html_url": "https://github.com/illyakaynov-vbti",
+   "followers_url": "https://api.github.com/users/illyakaynov-vbti/followers",
+   "following_url": "https://api.github.com/users/illyakaynov-vbti/following{/other_user}",
+   "gists_url": "https://api.github.com/users/illyakaynov-vbti/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/illyakaynov-vbti/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/illyakaynov-vbti/subscriptions",
+   "organizations_url": "https://api.github.com/users/illyakaynov-vbti/orgs",
+   "repos_url": "https://api.github.com/users/illyakaynov-vbti/repos",
+   "events_url": "https://api.github.com/users/illyakaynov-vbti/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/illyakaynov-vbti/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "d1a96322ed6280e248e5b645fbc747f37758ba7e",
+    "url": "https://api.github.com/repos/moveit/moveit2/commits/d1a96322ed6280e248e5b645fbc747f37758ba7e",
+    "html_url": "https://github.com/moveit/moveit2/commit/d1a96322ed6280e248e5b645fbc747f37758ba7e"
+   }
+  ]
+ },
+ {
+  "sha": "d1a96322ed6280e248e5b645fbc747f37758ba7e",
+  "node_id": "C_kwDOCi-gUdoAKGQxYTk2MzIyZWQ2MjgwZTI0OGU1YjY0NWZiYzc0N2YzNzc1OGJhN2U",
+  "commit": {
+   "author": {
+    "name": "Nathan Brooks",
+    "email": "nathanbrooks@picknik.ai",
+    "date": "2026-11-17T14:49:09Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-17T14:49:09Z"
+   },
+   "message": "Fix rolling build: link tf2_kdl target and add missing rclcpp includes (#3977)\n\n* Link tf2_kdl target in constraint sampler tests\n\nros2/geometry2#996 (tf2_kdl 0.46.5 on Rolling) removed the old-style\nament_export_include_directories() call, so ${tf2_kdl_INCLUDE_DIRS} is\nempty and test_constraint_samplers fails to find tf2_kdl/tf2_kdl.hpp.\nLink the exported tf2_kdl::tf2_kdl target instead, which every\nsupported distro provides.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\n\n* Include rclcpp headers used by InteractiveMarkerDisplay\n\ninteractive_marker_display.hpp and .cpp use rclcpp::Node,\nrclcpp::NodeOptions, rclcpp::executors::SingleThreadedExecutor, and\nstd::thread without including their headers. On Rolling the transitive\nincludes through rviz_common and interactive_markers are gone, so\nmoveit_ros_visualization fails with \"'executors' is not a member of\n'rclcpp'\" and, once that is fixed, \"incomplete type 'rclcpp::Node'\".\nAll three rclcpp headers exist on Humble, Jazzy, and Rolling.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+   "tree": {
+    "sha": "8fad9e74c8de85974b60d3998c9a6d3a2bcc9791",
+    "url": "https://api.github.com/repos/moveit/moveit2/git/trees/8fad9e74c8de85974b60d3998c9a6d3a2bcc9791"
+   },
+   "url": "https://api.github.com/repos/moveit/moveit2/git/commits/d1a96322ed6280e248e5b645fbc747f37758ba7e",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/GllCRC1aQ7uu5UhlAAAbyMQAJu1k9OF9O7zfpfDJnW42s4O\nMjVksbsNecn4JxAXkEbhLc+l6bZmjxIzAnvYWOqaQxogk+2930S54s6TLErmlQbh\nfU+14mKMQ1ZoUPaUvlujBoiM9D1W7OgZgVGp4WaGs+lsu1ChHeM5z+8AiyAatkA5\nf0qfc3Ik3bKjAgchsyjm/aMZajwSPcdcYRdh7nlt/Y6XuG5T5Og8Z3wN9GjQ1FE6\neFcCFYsCZNtNk/XLXbVGN8XFhmb2I5+ye4bhLGG13M5A6j2OFXxUSdY+X5X4Dsbp\nQkbH+Dspaj/i07GZyUO9tqa3xqp+zs6Ofn/ZX4jIda2fOWgUTQU++J6bjq1vGBRb\n8KLGHO3etgq8mLaqsQNfr4qC/IgIXQkmwsTAzKqUu2dLUyZmhfbilBglK8UUpP3C\nohl7O0pYRuzHZueF81TXKyMsUdIlTH14zOETXRav/dXFZSIdyynKULXRAEIrFGzH\n5LCMn9EsE1Nqka4y5L6Z7EP9/hMPz0u/xsxKdCMXTleIOoFoLzYByhM56hwgVV/A\nVbx1h5yIlzhoSI3JlqtQyynr4tDwpzJ8zpUdz6YzMvgljXl4T1VMYER0zvUjfZ47\nw7sCxbOGQ2m9ELLKUtCYTQrFXHWuGxZonhjDL9Pkf5+rfaTdh5xVTNMya9q0rCen\nmVVQvZaFj8OHCVqLbvDE\n=zj7P\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 8fad9e74c8de85974b60d3998c9a6d3a2bcc9791\nparent 5815c90b36ba028a42f49aa7f2364067093b21c0\nauthor Nathan Brooks <nathanbrooks@picknik.ai> 1794926949 -0700\ncommitter GitHub <noreply@github.com> 1794926949 -0700\n\nFix rolling build: link tf2_kdl target and add missing rclcpp includes (#3977)\n\n* Link tf2_kdl target in constraint sampler tests\n\nros2/geometry2#996 (tf2_kdl 0.46.5 on Rolling) removed the old-style\nament_export_include_directories() call, so ${tf2_kdl_INCLUDE_DIRS} is\nempty and test_constraint_samplers fails to find tf2_kdl/tf2_kdl.hpp.\nLink the exported tf2_kdl::tf2_kdl target instead, which every\nsupported distro provides.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\n\n* Include rclcpp headers used by InteractiveMarkerDisplay\n\ninteractive_marker_display.hpp and .cpp use rclcpp::Node,\nrclcpp::NodeOptions, rclcpp::executors::SingleThreadedExecutor, and\nstd::thread without including their headers. On Rolling the transitive\nincludes through rviz_common and interactive_markers are gone, so\nmoveit_ros_visualization fails with \"'executors' is not a member of\n'rclcpp'\" and, once that is fixed, \"incomplete type 'rclcpp::Node'\".\nAll three rclcpp headers exist on Humble, Jazzy, and Rolling.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+    "verified_at": "2026-11-17T14:49:09Z"
+   }
+  },
+  "url": "https://api.github.com/repos/moveit/moveit2/commits/d1a96322ed6280e248e5b645fbc747f37758ba7e",
+  "html_url": "https://github.com/moveit/moveit2/commit/d1a96322ed6280e248e5b645fbc747f37758ba7e",
+  "comments_url": "https://api.github.com/repos/moveit/moveit2/commits/d1a96322ed6280e248e5b645fbc747f37758ba7e/comments",
+  "author": {
+   "login": "nbbrooks",
+   "id": 5314817,
+   "node_id": "MDQ6VXNlcjUzMTQ4MTc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/5314817?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/nbbrooks",
+   "html_url": "https://github.com/nbbrooks",
+   "followers_url": "https://api.github.com/users/nbbrooks/followers",
+   "following_url": "https://api.github.com/users/nbbrooks/following{/other_user}",
+   "gists_url": "https://api.github.com/users/nbbrooks/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/nbbrooks/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/nbbrooks/subscriptions",
+   "organizations_url": "https://api.github.com/users/nbbrooks/orgs",
+   "repos_url": "https://api.github.com/users/nbbrooks/repos",
+   "events_url": "https://api.github.com/users/nbbrooks/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/nbbrooks/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "5815c90b36ba028a42f49aa7f2364067093b21c0",
+    "url": "https://api.github.com/repos/moveit/moveit2/commits/5815c90b36ba028a42f49aa7f2364067093b21c0",
+    "html_url": "https://github.com/moveit/moveit2/commit/5815c90b36ba028a42f49aa7f2364067093b21c0"
+   }
+  ]
+ },
+ {
+  "sha": "5815c90b36ba028a42f49aa7f2364067093b21c0",
+  "node_id": "C_kwDOCi-gUdoAKDU4MTVjOTBiMzZiYTAyOGE0MmY0OWFhN2YyMzY0MDY3MDkzYjIxYzA",
+  "commit": {
+   "author": {
+    "name": "Nathan Brooks",
+    "email": "nathanbrooks@picknik.ai",
+    "date": "2026-11-16T04:52:32Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-16T04:52:32Z"
+   },
+   "message": "Add AGENTS.md and agent rules for AI coding assistants (#3976)\n\n* Add AGENTS.md and agent rules for AI coding assistants\n\nAGENTS.md documents build/test/lint commands, the package\narchitecture, core principles, test-first guidance, and the branch\nand PR workflow. Path-scoped .claude/rules cover C++ style and distro\ncompatibility. CLAUDE.md and GEMINI.md import AGENTS.md, and\n.github/copilot-instructions.md symlinks to it, for harnesses that do\nnot read AGENTS.md directly.\n\nThe distro compatibility policy gains section 2.6: Lyrical and Rolling\nbuild MoveIt as C++20 (rclcpp exports cxx_std_20 via\nros2/ament_cmake_ros#62) while Humble and Jazzy build as C++17.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\n\n* Address review: scope C++20 to rclcpp targets, load distro rule for moveit_configs_utils\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\n\n* Add CodeRabbit configuration and AGENTS.md note\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+   "tree": {
+    "sha": "6ea89caefeca963523296aec6689ecaae6c27f0e",
+    "url": "https://api.github.com/repos/moveit/moveit2/git/trees/6ea89caefeca963523296aec6689ecaae6c27f0e"
+   },
+   "url": "https://api.github.com/repos/moveit/moveit2/git/commits/5815c90b36ba028a42f49aa7f2364067093b21c0",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+owQCRC1aQ7uu5UhlAAAK0cQAJS+t68Ps02guhqDb3D24RFe\ncd89iUiiyTPXNlbx0e/Hs7AwjkGej2Y4XmQZrYyKjCFx83OYnjs9X5SmjkUA9xni\ntFDx19mc8lx0eP2Zq1d49pAqqMUn1hJxPy4PdsKn9rUFx0pxrtNSuO+plqbLvMpJ\nlrE6uGlCEBYH0ED2yGhw61G9uDLjWzG2p7jklTd/4vhX3r8CTocsBWtQ8hXuP0kt\n7ZmNxPhKK3FPP83yhOkkh5DqwySgdIpw5hukUAehZhvGOi80M14Xjjv60uOlUyTI\nMtDAq8Y5hy62wyRl6uCsXT/+WqfcIcNkgdND3LJJU21JmrJr3diJX10bzYTxf+cb\n5aR7gjJe52zTmBw+2XzHaTOGVvA2npjFrt9jdZWCyMaeyG7V/S7WlcDHDEMALo2e\nE4WGIS4d6QrMTzdADUVQJSYWJFZJ+iL+zXGccp6ZcRNtJ3bgA9fSuEag4egFOeWR\n1++hTzKVjMhqa69wRhF5ZbJE+Mdqykkat2Aefuy1N8GIWgH5Y1t9s2fc6R80zVck\nNvC3DG33OjdKiZcGIS/+E67ELF398ZKhiPsnJysr7b49qq/TAPQlQJ9VK3OhV5ib\nFG5QZWW1KOqI59XEStHzcqYXqQ2GMsKTxpeJQeYXiRxdRExPK8rvllIIUVkfbI/A\ngGD8rfA0E42uBAF5cucM\n=DLvb\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 6ea89caefeca963523296aec6689ecaae6c27f0e\nparent 4e060c0a12058269deccf322da86bfd38f78d019\nauthor Nathan Brooks <nathanbrooks@picknik.ai> 1794804752 -0700\ncommitter GitHub <noreply@github.com> 1794804752 -0700\n\nAdd AGENTS.md and agent rules for AI coding assistants (#3976)\n\n* Add AGENTS.md and agent rules for AI coding assistants\n\nAGENTS.md documents build/test/lint commands, the package\narchitecture, core principles, test-first guidance, and the branch\nand PR workflow. Path-scoped .claude/rules cover C++ style and distro\ncompatibility. CLAUDE.md and GEMINI.md import AGENTS.md, and\n.github/copilot-instructions.md symlinks to it, for harnesses that do\nnot read AGENTS.md directly.\n\nThe distro compatibility policy gains section 2.6: Lyrical and Rolling\nbuild MoveIt as C++20 (rclcpp exports cxx_std_20 via\nros2/ament_cmake_ros#62) while Humble and Jazzy build as C++17.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\n\n* Address review: scope C++20 to rclcpp targets, load distro rule for moveit_configs_utils\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\n\n* Add CodeRabbit configuration and AGENTS.md note\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+    "verified_at": "2026-11-16T04:52:32Z"
+   }
+  },
+  "url": "https://api.github.com/repos/moveit/moveit2/commits/5815c90b36ba028a42f49aa7f2364067093b21c0",
+  "html_url": "https://github.com/moveit/moveit2/commit/5815c90b36ba028a42f49aa7f2364067093b21c0",
+  "comments_url": "https://api.github.com/repos/moveit/moveit2/commits/5815c90b36ba028a42f49aa7f2364067093b21c0/comments",
+  "author": {
+   "login": "nbbrooks",
+   "id": 5314817,
+   "node_id": "MDQ6VXNlcjUzMTQ4MTc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/5314817?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/nbbrooks",
+   "html_url": "https://github.com/nbbrooks",
+   "followers_url": "https://api.github.com/users/nbbrooks/followers",
+   "following_url": "https://api.github.com/users/nbbrooks/following{/other_user}",
+   "gists_url": "https://api.github.com/users/nbbrooks/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/nbbrooks/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/nbbrooks/subscriptions",
+   "organizations_url": "https://api.github.com/users/nbbrooks/orgs",
+   "repos_url": "https://api.github.com/users/nbbrooks/repos",
+   "events_url": "https://api.github.com/users/nbbrooks/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/nbbrooks/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "4e060c0a12058269deccf322da86bfd38f78d019",
+    "url": "https://api.github.com/repos/moveit/moveit2/commits/4e060c0a12058269deccf322da86bfd38f78d019",
+    "html_url": "https://github.com/moveit/moveit2/commit/4e060c0a12058269deccf322da86bfd38f78d019"
+   }
+  ]
+ },
+ {
+  "sha": "4e060c0a12058269deccf322da86bfd38f78d019",
+  "node_id": "C_kwDOCi-gUdoAKDRlMDYwYzBhMTIwNTgyNjlkZWNjZjMyMmRhODZiZmQzOGY3OGQwMTk",
+  "commit": {
+   "author": {
+    "name": "Nathan Brooks",
+    "email": "nathanbrooks@picknik.ai",
+    "date": "2026-11-16T03:21:20Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-16T03:21:20Z"
+   },
+   "message": "Add distro compatibility policy (#3751)\n\n* Add distro compatibility policy\n\nDocument the in-source patterns and process moveit2 uses to keep main\nbuilding on every active ROS 2 distro, plus the lifecycle for adding\nand removing distros from the CI matrix. Three topics:\n\n1. Supporting multiple distros on main \u2014 five sub-patterns covering C++\n   source divergence (RCLCPP_VERSION_GTE), package.xml conditional deps,\n   launch-loaded file overrides, CMake feature detection, and MIGRATION\n   .md updates.\n2. Handling dependencies without a bloom package \u2014 CI source-build via\n   per-distro .repos files (preferred), with a CMake-side optional\n   feature-flag fallback.\n3. CI matrix policy \u2014 add / graduate / drop lifecycle.\n\nPulls together patterns already established in\n  - moveit2#3567 (C++ source via RCLCPP_VERSION_GTE)\n  - moveit2#3727 (Boost::system removal under Boost 1.89+)\n  - moveit2#3743 (rolling-resolute experimental CI job)\n  - moveit_resources#211 (package.xml condition= attribute)\n\nso future divergences are handled consistently rather than ad hoc.\n\nAdd a pointer from CONTRIBUTING.md.\n\n* DISTRO_COMPAT_POLICY: add Per-distro branches + Forking a new branch sections\n\nDocument the unified per-distro branch CI policy established by:\n- Topic 3 \u00a7\"Per-distro branches\": which workflows live on per-distro\n  branches (ci/docker/docker_lint/format only) vs main-only\n  (prerelease/sonar/stale/tutorial_docker).\n- Topic 3 \u00a7\"Forking a new per-distro branch\": the exact bootstrap\n  changes when a new ROS distro lands. Captures the lessons from the\n  kilted-branch retrofit (#3769) where ci.yaml/docker.yaml/tutorial\n  workflows were left targeting rolling/main after the fork from main.\n\nCo-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>\n\n* DISTRO_COMPAT_POLICY: guard on the feature-carrier package's version macro\n\nThe \u00a71.1 draft advised guarding C++ divergence on RCLCPP_VERSION_GTE\nas a general distro proxy. That's fragile: every ROS 2 package has\nits own version macro and its own release cadence, so RCLCPP_VERSION\nonly proxies for another package's feature when their versions happen\nto move in lockstep.\n\nConcrete failure #3703 \u2192 #3705: `ament_index_cpp` renamed\n`get_package_share_directory.hpp` \u2192 `get_package_share_path.hpp` in\n1.14. Rolling's `rclcpp` had already been at \u2265 30 for months before\nthat, so a `RCLCPP_VERSION_GTE(30, 0, 0)` guard triggered on\nRolling-on-Noble containers that still shipped ament_index_cpp 1.13.1\n\u2014 referencing a header that didn't exist yet. The guard was doing\nnothing useful in the Noble era, then quietly discriminating wrong\nacross the Noble\u2192Resolute transition.\n\nChanges:\n\n- \u00a71.1 rewritten to advise guarding on the actual feature-carrier\n  package's version macro (`AMENT_INDEX_CPP_VERSION_GTE`,\n  `TF2_VERSION_GTE`, `RCLCPP_VERSION_GTE` for genuine rclcpp changes).\n  Adds a \"picking the threshold\" checklist, a version snapshot for\n  the frozen `rolling-ci` container vs. current Rolling, and\n  #3703\u2192#3705 as the canonical example.\n- \u00a71.5 adds a reviewer checklist item: verify the threshold matches\n  the upstream release, and verify the guard uses the correct package's\n  macro.\n- New Topic 3 section \"Auditing existing version guards when Rolling\n  changes base OS\" \u2014 a concrete grep-and-audit procedure for the\n  CI-matrix PR that adopts each new Rolling base.\n\nCo-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>\n\n* DISTRO_COMPAT_POLICY: expand carrier-package snapshot to all active distros\n\nAdds humble, jazzy, kilted, lyrical columns to the rclcpp /\nament_index_cpp version table. Sourced from `apt-cache policy`\non ubuntu:{jammy,noble,resolute} against packages.ros.org.\n\nAlso flags the Rolling-on-Noble \u2194 Lyrical inversion: Rolling's rclcpp\nwas at 30.1.4 when the frozen `rolling-ci` snapshot was taken, but\nLyrical branched later at 32.0.1. A guard threshold set with only\n\"current Rolling\" in mind can catch or miss Lyrical unintentionally\ndepending on the value.\n\nCo-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>\n\n* DISTRO_COMPAT_POLICY: move policy to doc/ and link from README\n\nSquash the review updates since the last push into one commit. Move the\npolicy from .github/ to doc/, where contributor docs live, and link it\nfrom README. Rewrite the content in plain technical English and refresh\nthe claims against upstream tags and apt packages. Address the review\nfeedback. Restructure into four topics: per-distro branches, distro\ndifferences on main, dependencies without an apt binary, and CI matrix\npolicy.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Opus 4.7 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "eb8106409d74df47aaa403782ed5816b1f3567a7",
+    "url": "https://api.github.com/repos/moveit/moveit2/git/trees/eb8106409d74df47aaa403782ed5816b1f3567a7"
+   },
+   "url": "https://api.github.com/repos/moveit/moveit2/git/commits/4e060c0a12058269deccf322da86bfd38f78d019",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+nawCRC1aQ7uu5UhlAAAT+YQAHcWUkDwFPU45trsV2moQdyC\nKWdBsZHOHGp5pZwlXsssE5Y3AmdpBtDE2UY7CASh8a8K6A0WqZX1RuVFcJ3PlfT9\ngAARgVAMaaMGYr17xc9pX++FfaloBQwWZ0spfL9QKKHMavhKktxywDxRYHud2vW4\nH0VPp9XtEPlmI/AhnhBhDa2aDkB8Lb/nd6iXjpHzIPrtP4PnwUo5FSGm0ED2eJ4L\nn5FTbG8cD/Y2VpAmohfEIDvocBmKJFkYGzpdy4DWpkeDejv00ySK+TwqLvYsBby4\n5O6KbudAydls1UJ/1o3eeHwJD4kvNyc8vMrbKgN5+NH5JoAeID8K4nTt0vwnarXL\nwFQXU8Ua3UocpNwKnIcRI5ThD916nEjkvvkwPEpxm5t4O/D8p4n6lGokmWvjO4NZ\nJwGw5aiRKjh3fgQb/S0OGv4BhWRY6WlXzaJmF3h1hhU05NraaZjld/eC5N/Xxshz\n95nCTgBr6M3aI+xAay8v0Z9ukZAUw4dI6N9JAUH/hojrRzMd4dLBUb1zav2g/KcE\ndhNSzfVppYW4PhlEaDP6b74b3IbNhrUjYUG2qRi73Ly+3H4nau1noTnYnrnz/1wZ\njKNVO7wm/0UNIF+wBmDIb144N7BvJVAYpzi3A1R4ODEMVRl3ClRmGGh4uaqJdv8M\n2DlUD63aWFdbOD8yQlmp\n=3W2L\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree eb8106409d74df47aaa403782ed5816b1f3567a7\nparent 6ed6372a72ba9b121ed12ef574ea4ff4d3d92f09\nauthor Nathan Brooks <nathanbrooks@picknik.ai> 1794799280 -0700\ncommitter GitHub <noreply@github.com> 1794799280 -0700\n\nAdd distro compatibility policy (#3751)\n\n* Add distro compatibility policy\n\nDocument the in-source patterns and process moveit2 uses to keep main\nbuilding on every active ROS 2 distro, plus the lifecycle for adding\nand removing distros from the CI matrix. Three topics:\n\n1. Supporting multiple distros on main \u2014 five sub-patterns covering C++\n   source divergence (RCLCPP_VERSION_GTE), package.xml conditional deps,\n   launch-loaded file overrides, CMake feature detection, and MIGRATION\n   .md updates.\n2. Handling dependencies without a bloom package \u2014 CI source-build via\n   per-distro .repos files (preferred), with a CMake-side optional\n   feature-flag fallback.\n3. CI matrix policy \u2014 add / graduate / drop lifecycle.\n\nPulls together patterns already established in\n  - moveit2#3567 (C++ source via RCLCPP_VERSION_GTE)\n  - moveit2#3727 (Boost::system removal under Boost 1.89+)\n  - moveit2#3743 (rolling-resolute experimental CI job)\n  - moveit_resources#211 (package.xml condition= attribute)\n\nso future divergences are handled consistently rather than ad hoc.\n\nAdd a pointer from CONTRIBUTING.md.\n\n* DISTRO_COMPAT_POLICY: add Per-distro branches + Forking a new branch sections\n\nDocument the unified per-distro branch CI policy established by:\n- Topic 3 \u00a7\"Per-distro branches\": which workflows live on per-distro\n  branches (ci/docker/docker_lint/format only) vs main-only\n  (prerelease/sonar/stale/tutorial_docker).\n- Topic 3 \u00a7\"Forking a new per-distro branch\": the exact bootstrap\n  changes when a new ROS distro lands. Captures the lessons from the\n  kilted-branch retrofit (#3769) where ci.yaml/docker.yaml/tutorial\n  workflows were left targeting rolling/main after the fork from main.\n\nCo-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>\n\n* DISTRO_COMPAT_POLICY: guard on the feature-carrier package's version macro\n\nThe \u00a71.1 draft advised guarding C++ divergence on RCLCPP_VERSION_GTE\nas a general distro proxy. That's fragile: every ROS 2 package has\nits own version macro and its own release cadence, so RCLCPP_VERSION\nonly proxies for another package's feature when their versions happen\nto move in lockstep.\n\nConcrete failure #3703 \u2192 #3705: `ament_index_cpp` renamed\n`get_package_share_directory.hpp` \u2192 `get_package_share_path.hpp` in\n1.14. Rolling's `rclcpp` had already been at \u2265 30 for months before\nthat, so a `RCLCPP_VERSION_GTE(30, 0, 0)` guard triggered on\nRolling-on-Noble containers that still shipped ament_index_cpp 1.13.1\n\u2014 referencing a header that didn't exist yet. The guard was doing\nnothing useful in the Noble era, then quietly discriminating wrong\nacross the Noble\u2192Resolute transition.\n\nChanges:\n\n- \u00a71.1 rewritten to advise guarding on the actual feature-carrier\n  package's version macro (`AMENT_INDEX_CPP_VERSION_GTE`,\n  `TF2_VERSION_GTE`, `RCLCPP_VERSION_GTE` for genuine rclcpp changes).\n  Adds a \"picking the threshold\" checklist, a version snapshot for\n  the frozen `rolling-ci` container vs. current Rolling, and\n  #3703\u2192#3705 as the canonical example.\n- \u00a71.5 adds a reviewer checklist item: verify the threshold matches\n  the upstream release, and verify the guard uses the correct package's\n  macro.\n- New Topic 3 section \"Auditing existing version guards when Rolling\n  changes base OS\" \u2014 a concrete grep-and-audit procedure for the\n  CI-matrix PR that adopts each new Rolling base.\n\nCo-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>\n\n* DISTRO_COMPAT_POLICY: expand carrier-package snapshot to all active distros\n\nAdds humble, jazzy, kilted, lyrical columns to the rclcpp /\nament_index_cpp version table. Sourced from `apt-cache policy`\non ubuntu:{jammy,noble,resolute} against packages.ros.org.\n\nAlso flags the Rolling-on-Noble \u2194 Lyrical inversion: Rolling's rclcpp\nwas at 30.1.4 when the frozen `rolling-ci` snapshot was taken, but\nLyrical branched later at 32.0.1. A guard threshold set with only\n\"current Rolling\" in mind can catch or miss Lyrical unintentionally\ndepending on the value.\n\nCo-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>\n\n* DISTRO_COMPAT_POLICY: move policy to doc/ and link from README\n\nSquash the review updates since the last push into one commit. Move the\npolicy from .github/ to doc/, where contributor docs live, and link it\nfrom README. Rewrite the content in plain technical English and refresh\nthe claims against upstream tags and apt packages. Address the review\nfeedback. Restructure into four topics: per-distro branches, distro\ndifferences on main, dependencies without an apt binary, and CI matrix\npolicy.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Opus 4.7 <noreply@anthropic.com>",
+    "verified_at": "2026-11-16T03:21:20Z"
+   }
+  },
+  "url": "https://api.github.com/repos/moveit/moveit2/commits/4e060c0a12058269deccf322da86bfd38f78d019",
+  "html_url": "https://github.com/moveit/moveit2/commit/4e060c0a12058269deccf322da86bfd38f78d019",
+  "comments_url": "https://api.github.com/repos/moveit/moveit2/commits/4e060c0a12058269deccf322da86bfd38f78d019/comments",
+  "author": {
+   "login": "nbbrooks",
+   "id": 5314817,
+   "node_id": "MDQ6VXNlcjUzMTQ4MTc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/5314817?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/nbbrooks",
+   "html_url": "https://github.com/nbbrooks",
+   "followers_url": "https://api.github.com/users/nbbrooks/followers",
+   "following_url": "https://api.github.com/users/nbbrooks/following{/other_user}",
+   "gists_url": "https://api.github.com/users/nbbrooks/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/nbbrooks/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/nbbrooks/subscriptions",
+   "organizations_url": "https://api.github.com/users/nbbrooks/orgs",
+   "repos_url": "https://api.github.com/users/nbbrooks/repos",
+   "events_url": "https://api.github.com/users/nbbrooks/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/nbbrooks/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "6ed6372a72ba9b121ed12ef574ea4ff4d3d92f09",
+    "url": "https://api.github.com/repos/moveit/moveit2/commits/6ed6372a72ba9b121ed12ef574ea4ff4d3d92f09",
+    "html_url": "https://github.com/moveit/moveit2/commit/6ed6372a72ba9b121ed12ef574ea4ff4d3d92f09"
+   }
+  ]
+ }
+]

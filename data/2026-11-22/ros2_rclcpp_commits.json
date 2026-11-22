@@ -1,0 +1,576 @@
+[
+ {
+  "sha": "9e66d4d2ef0188656e1ac2ad71d338f15c44e1f2",
+  "node_id": "C_kwDOAVrxtdoAKDllNjZkNGQyZWYwMTg4NjU2ZTFhYzJhZDcxZDMzOGYxNWM0NGUxZjI",
+  "commit": {
+   "author": {
+    "name": "Aarav Anand",
+    "email": "aaravanand5749@gmail.com",
+    "date": "2026-11-17T16:16:45Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-17T16:16:45Z"
+   },
+   "message": "test(rclcpp_lifecycle): add unit tests for LifecycleNode::create_generic_publisher (#3396)\n\nSigned-off-by: Aaravanand <aaravanand@gmail.com>\nCo-authored-by: Aaravanand <aaravanand@gmail.com>",
+   "tree": {
+    "sha": "6cceab452fb3b8a89a9218a94ff1b1020edfb46f",
+    "url": "https://api.github.com/repos/ros2/rclcpp/git/trees/6cceab452fb3b8a89a9218a94ff1b1020edfb46f"
+   },
+   "url": "https://api.github.com/repos/ros2/rclcpp/git/commits/9e66d4d2ef0188656e1ac2ad71d338f15c44e1f2",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/H3uCRC1aQ7uu5UhlAAAf0YQAHankDIpd0i+NdfVcN0gDAgx\nZkNWfSrBfjGDD6YBWTObRTcNBXw2eqlRCGkTu4yjDy/V79GpFatmmKznWU0Yr105\nfvmQ2VXBjJAE70x48nIWQQ1JuddM8CFS6L3EjL17w2d66nXidF1Jq+NVDGA3yQFW\nQt2L9IPcSy/c08t/4iHGzQhbuFAytSFZkpfI4vPrF0Kjx3ArWoYM82MJXbODo+p6\nfJCJUDc0yjv7s337e4LtUiP0HZvyllj2o58vbyBtON8myACc1hh8+38MurSnrBH4\nHK3KjVoMwalEa2x/2VBDB1YsqNEGuK/60OHnt3ydbIBdBGjKGx/5ExW6UA++N4XR\nZ6op4jJ9y5hvdHcoFi6xy3SQTD0ZwzUfR7n9dyLwlCZgFySSUOF8kRPxdn2Zenp0\nVAGgdjVbyKagA9ByrZ2n9HIxYzyF35fGsM3iknK2XBidykv0GDrjs0mI5n4AD7iY\nK9hGjTBMZR6tUNwrZmeKydjXnGSDVD7fDnzlWMixbqPR+lQ7XYB8kig41N+3naOC\nOPbrBe2Uzzigur07GyLu1pDCzCTQAMzW15gTqHy2yqFq1WOccuNWOuqtp7Nkm4CA\n+dB8Wonpi/szoaOlUZ0b46+C/geVEHs/t6dl0zvmejxDzLvMOW/mBElpDnJwCr2a\n+0aJC2YOLch6tcxBrcKT\n=ll7a\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 6cceab452fb3b8a89a9218a94ff1b1020edfb46f\nparent 7139d559e73a8e9c509c20cc6c37320634f5153d\nauthor Aarav Anand <aaravanand5749@gmail.com> 1794932205 +0530\ncommitter GitHub <noreply@github.com> 1794932205 -0500\n\ntest(rclcpp_lifecycle): add unit tests for LifecycleNode::create_generic_publisher (#3396)\n\nSigned-off-by: Aaravanand <aaravanand@gmail.com>\nCo-authored-by: Aaravanand <aaravanand@gmail.com>",
+    "verified_at": "2026-11-17T16:16:46Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclcpp/commits/9e66d4d2ef0188656e1ac2ad71d338f15c44e1f2",
+  "html_url": "https://github.com/ros2/rclcpp/commit/9e66d4d2ef0188656e1ac2ad71d338f15c44e1f2",
+  "comments_url": "https://api.github.com/repos/ros2/rclcpp/commits/9e66d4d2ef0188656e1ac2ad71d338f15c44e1f2/comments",
+  "author": {
+   "login": "Aaravanand00",
+   "id": 215949470,
+   "node_id": "U_kgDODN8gng",
+   "avatar_url": "https://avatars.githubusercontent.com/u/215949470?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Aaravanand00",
+   "html_url": "https://github.com/Aaravanand00",
+   "followers_url": "https://api.github.com/users/Aaravanand00/followers",
+   "following_url": "https://api.github.com/users/Aaravanand00/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Aaravanand00/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Aaravanand00/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Aaravanand00/subscriptions",
+   "organizations_url": "https://api.github.com/users/Aaravanand00/orgs",
+   "repos_url": "https://api.github.com/users/Aaravanand00/repos",
+   "events_url": "https://api.github.com/users/Aaravanand00/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Aaravanand00/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "7139d559e73a8e9c509c20cc6c37320634f5153d",
+    "url": "https://api.github.com/repos/ros2/rclcpp/commits/7139d559e73a8e9c509c20cc6c37320634f5153d",
+    "html_url": "https://github.com/ros2/rclcpp/commit/7139d559e73a8e9c509c20cc6c37320634f5153d"
+   }
+  ]
+ },
+ {
+  "sha": "7139d559e73a8e9c509c20cc6c37320634f5153d",
+  "node_id": "C_kwDOAVrxtdoAKDcxMzlkNTU5ZTczYThlOWM1MDljMjBjYzZjMzczMjA2MzRmNTE1M2Q",
+  "commit": {
+   "author": {
+    "name": "Aarav Anand",
+    "email": "aaravanand5749@gmail.com",
+    "date": "2026-11-17T08:38:32Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-17T08:38:32Z"
+   },
+   "message": "build: find mimick_vendor for test targets (fixes #2306) (#3413)\n\nSigned-off-by: Aaravanand <aaravanand@gmail.com>\nCo-authored-by: Aaravanand <aaravanand@gmail.com>",
+   "tree": {
+    "sha": "8c82759e8a2ffa247d903674caa3ae0fca465065",
+    "url": "https://api.github.com/repos/ros2/rclcpp/git/trees/8c82759e8a2ffa247d903674caa3ae0fca465065"
+   },
+   "url": "https://api.github.com/repos/ros2/rclcpp/git/commits/7139d559e73a8e9c509c20cc6c37320634f5153d",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/BKICRC1aQ7uu5UhlAAAlV0QAEnwokhdk+/0FiHria/mmxIL\noMB3oZtmQIBS9IYYP2CP87WxHtPHba5DG4SFtZildJxZC7uqpyQnRVO0Vbe4Z0TM\nJZNT+5GUSAA48O1/w2wbOaHUT/ugRpsyyxW/Jf+EbFQeaC6wc25+JBsQ0MBNv4XM\nJsLZFJktPITkDdCFJ4z7fCDgWteJY6USvbjalxvts5dcOjps1S3iFHzXwsNzXc29\nF0SygdR57mK649R6h2MaQejQKC0hNX4N+7FVwlJaD46y2GTBJfHeLI5+u6HfERRB\n8zpmoKyKcx8ZMKdrUSP9LSoWoPt/ila2qj7FzsDtPoD+Br4sudkFqeAYhYSjv5nC\nh6e6CZtjyDrGdvaM3DtvefR34idLXynkvLAwskJquWwD+3kYmmx77KG+wyHfEVxL\nG2/Mg37Ng6axPN6ZnrlcwF5qSwzgF4jsJK0Z+rcll1f0N1MFg7OQlbDk9ya0iokc\nNwoC4h1UiwjOPgbEsaoFhNTeN9m4UGLR2wdRdRwWmdcFcDP1mcZWDiYrG0pmDuK7\n/QCMymAxRGgeDe8JYXHEELlatB5WXqXRoLSX5Ai8//6p2CvsifVt7xVccTeJHU/Q\nbj4oDIvlJd57oK0IP09MbfxVoU/3DhB5OKEHuxLa1xS9Dkn+sXMlMM0L0E5hmsIt\nbTBq8BJVFndFUMxt2B8+\n=zU2f\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 8c82759e8a2ffa247d903674caa3ae0fca465065\nparent bcab38a451951162f184e17849bb63b2ff4776b6\nauthor Aarav Anand <aaravanand5749@gmail.com> 1794904712 +0530\ncommitter GitHub <noreply@github.com> 1794904712 +0100\n\nbuild: find mimick_vendor for test targets (fixes #2306) (#3413)\n\nSigned-off-by: Aaravanand <aaravanand@gmail.com>\nCo-authored-by: Aaravanand <aaravanand@gmail.com>",
+    "verified_at": "2026-11-17T08:38:32Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclcpp/commits/7139d559e73a8e9c509c20cc6c37320634f5153d",
+  "html_url": "https://github.com/ros2/rclcpp/commit/7139d559e73a8e9c509c20cc6c37320634f5153d",
+  "comments_url": "https://api.github.com/repos/ros2/rclcpp/commits/7139d559e73a8e9c509c20cc6c37320634f5153d/comments",
+  "author": {
+   "login": "Aaravanand00",
+   "id": 215949470,
+   "node_id": "U_kgDODN8gng",
+   "avatar_url": "https://avatars.githubusercontent.com/u/215949470?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Aaravanand00",
+   "html_url": "https://github.com/Aaravanand00",
+   "followers_url": "https://api.github.com/users/Aaravanand00/followers",
+   "following_url": "https://api.github.com/users/Aaravanand00/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Aaravanand00/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Aaravanand00/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Aaravanand00/subscriptions",
+   "organizations_url": "https://api.github.com/users/Aaravanand00/orgs",
+   "repos_url": "https://api.github.com/users/Aaravanand00/repos",
+   "events_url": "https://api.github.com/users/Aaravanand00/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Aaravanand00/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "bcab38a451951162f184e17849bb63b2ff4776b6",
+    "url": "https://api.github.com/repos/ros2/rclcpp/commits/bcab38a451951162f184e17849bb63b2ff4776b6",
+    "html_url": "https://github.com/ros2/rclcpp/commit/bcab38a451951162f184e17849bb63b2ff4776b6"
+   }
+  ]
+ },
+ {
+  "sha": "bcab38a451951162f184e17849bb63b2ff4776b6",
+  "node_id": "C_kwDOAVrxtdoAKGJjYWIzOGE0NTE5NTExNjJmMTg0ZTE3ODQ5YmI2M2IyZmY0Nzc2YjY",
+  "commit": {
+   "author": {
+    "name": "Michael Carroll",
+    "email": "mjcarroll.oss@gmail.com",
+    "date": "2026-11-17T08:38:08Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-17T08:38:08Z"
+   },
+   "message": "Don't deallocate with the wrong size in test_allocator_common (#3409)\n\nretyped_deallocate() and retyped_reallocate() always deallocate a single\nelement, but the tests allocated 1 char, 20 chars or 2 ints and then\ndeallocated 1 int or 1 char. Sized deallocation with the wrong size is\nundefined behavior; AddressSanitizer reports a new-delete-type-mismatch.\nOnly allocate one element of the type that is deallocated.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "tree": {
+    "sha": "10a29a324d65d407e1fe47b7b84914c285539c2a",
+    "url": "https://api.github.com/repos/ros2/rclcpp/git/trees/10a29a324d65d407e1fe47b7b84914c285539c2a"
+   },
+   "url": "https://api.github.com/repos/ros2/rclcpp/git/commits/bcab38a451951162f184e17849bb63b2ff4776b6",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/BJwCRC1aQ7uu5UhlAAAg2gQAJqofZ02MKBgHNC/GVSQrfKd\n/QJLmjPuS1kAHUi8IeAi67Kp+mmgVB8hn7exQjOas50mpNpA44Glsfi7cjJYJkJv\nfLZ07mB0jC3lylV7ZogiSh/6od3YwQHMNNoe00yZiwIOMfNC6CNlzCERI99LEkFt\nKd3shLtvDY+i7bX7PtTZ8AlDM6dMelRe6taFLFGqH0ZeG1jklh6j43bU24Ntg4zu\nWgzi2kBgGqEOZjV6aDIKXQU1j6IQRZpj1hjsXRZqYkxaoC45VTrgy+KIkio2KJ/n\nQTyjyb72iCJ1c3e51h9FrGjelr0IuJXPmc7TOkunHxFu3rbUG2pPmhOlqhxx6KKG\nBdS3EdwNfo6xG993+Fa5avIjoDxXLcj+EhJHuH/CK1qsRH/pXNE45DriEuNy9Nty\n/dRswffC6p/QyfjmQdTChGctQW6lsIRkeErElHC2Q9nAoQGhK9SoPC/yGM7ZU1Xr\niAnXCc74nlApw2hgAGKkBaJKPHnISYiovjId0/NqrdCfVPNiVBcv4fFWO0Lex1Ab\nSfJdp5sOZxHVtsbQgsCXP+eRY2j/tisIebn4iffrkq3zHySJYR8y7R+sCvLlz5Yc\nW9A3lJFLSIv4+Z6DEGlLCdE5XShJZmg0Y0lXRpg/fkPafoCmQEE5vNy4KZYC1R66\nilwjvlIHun4u5sKisTzi\n=GYuq\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 10a29a324d65d407e1fe47b7b84914c285539c2a\nparent 3f737088b24ebbc7fc501e6bd1a1e89c3ade5d64\nauthor Michael Carroll <mjcarroll.oss@gmail.com> 1794904688 -0600\ncommitter GitHub <noreply@github.com> 1794904688 +0100\n\nDon't deallocate with the wrong size in test_allocator_common (#3409)\n\nretyped_deallocate() and retyped_reallocate() always deallocate a single\nelement, but the tests allocated 1 char, 20 chars or 2 ints and then\ndeallocated 1 int or 1 char. Sized deallocation with the wrong size is\nundefined behavior; AddressSanitizer reports a new-delete-type-mismatch.\nOnly allocate one element of the type that is deallocated.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+    "verified_at": "2026-11-17T08:38:08Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclcpp/commits/bcab38a451951162f184e17849bb63b2ff4776b6",
+  "html_url": "https://github.com/ros2/rclcpp/commit/bcab38a451951162f184e17849bb63b2ff4776b6",
+  "comments_url": "https://api.github.com/repos/ros2/rclcpp/commits/bcab38a451951162f184e17849bb63b2ff4776b6/comments",
+  "author": {
+   "login": "mjcarroll",
+   "id": 279701,
+   "node_id": "MDQ6VXNlcjI3OTcwMQ==",
+   "avatar_url": "https://avatars.githubusercontent.com/u/279701?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mjcarroll",
+   "html_url": "https://github.com/mjcarroll",
+   "followers_url": "https://api.github.com/users/mjcarroll/followers",
+   "following_url": "https://api.github.com/users/mjcarroll/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mjcarroll/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mjcarroll/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mjcarroll/subscriptions",
+   "organizations_url": "https://api.github.com/users/mjcarroll/orgs",
+   "repos_url": "https://api.github.com/users/mjcarroll/repos",
+   "events_url": "https://api.github.com/users/mjcarroll/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mjcarroll/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "3f737088b24ebbc7fc501e6bd1a1e89c3ade5d64",
+    "url": "https://api.github.com/repos/ros2/rclcpp/commits/3f737088b24ebbc7fc501e6bd1a1e89c3ade5d64",
+    "html_url": "https://github.com/ros2/rclcpp/commit/3f737088b24ebbc7fc501e6bd1a1e89c3ade5d64"
+   }
+  ]
+ },
+ {
+  "sha": "3f737088b24ebbc7fc501e6bd1a1e89c3ade5d64",
+  "node_id": "C_kwDOAVrxtdoAKDNmNzM3MDg4YjI0ZWJiYzdmYzUwMWU2YmQxYTFlODljM2FkZTVkNjQ",
+  "commit": {
+   "author": {
+    "name": "Michael Carroll",
+    "email": "mjcarroll.oss@gmail.com",
+    "date": "2026-11-17T08:32:08Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-17T08:32:08Z"
+   },
+   "message": "Don't leak the rcl wait set when a wait set constructor throws (#3407)\n\nStoragePolicyCommon's constructor initializes the rcl wait set, then\nrebuilds it, which can throw (e.g. a static wait set that needs pruning,\nor rcl_wait_set_clear failing). The destructor doesn't run when the\nconstructor throws, so the rcl wait set was never finalized. Finalize it\nbefore rethrowing.\n\nFound with LeakSanitizer in test_static_storage\n(fixed_storage_needs_pruning) and test_executor\n(create_executor_fail_wait_set_clear).\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "tree": {
+    "sha": "7b6bda74a00725359d6d62f5053043f1cca01d15",
+    "url": "https://api.github.com/repos/ros2/rclcpp/git/trees/7b6bda74a00725359d6d62f5053043f1cca01d15"
+   },
+   "url": "https://api.github.com/repos/ros2/rclcpp/git/commits/3f737088b24ebbc7fc501e6bd1a1e89c3ade5d64",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/BEICRC1aQ7uu5UhlAAADaUQALIOvBjiFLR7sCmngQxXygwZ\nxUj4medQ7136XtsHXnLBfr0o1mMvlcNr8KbaDphT8fKemA+ZdFRbAhnIj1iINDjM\nx8P/uAQDdSFHiQQ4PSDbrxhjbfC8pOBsUgE3XZRwMwe3g9rq5JQ35fppQ/TEjy9a\nPrrRsQvZHD4U/r3s2zBzQ0cZhRrvhovq5WD6l72cLCkFKSFfkYPNwT+SHi6jVcx0\nzgim5+9yRg2IziqcAUJ6Yj4F90ku4+3caxzc4NmVevyC/YRiV/Bl3rIYafaRZEMa\nov632ktOFiH2W4fjRDmP5+Oqwc7xbnqSLt+fLogYjY7WwAnjw/VtcCmVj0LSOmEq\nSjFT+SF67nP0DWPsEudHnsnen+LrmPGSgzXt59U+vkI2G7TsngMwKneW8/QEptok\nL9RE+cA7s8oKHMeN4ZMezhJgc04epLYKncuTuH9RwnlJdAO5sFBVYhsyizoX2hF5\n7YrvVputUj7UXQWj/uviRd7aRsRsxs50Rla2DxQyELSm3bKarMEjyVDRxQg3SE4P\nuJ3spda/GUuqAb3JAzmdUj8diZK5Zw/3aXxOCH+eFoIXp6rehlcgkN+g12pTQmVL\nOnzB4nHO3Q79B7qejxlpvh2ptPExbQDwWBCLMrHinAHZQkRKXDqG/CMrQiacNFRk\n1p11kKNfRxvJ10jDbR39\n=QGtq\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 7b6bda74a00725359d6d62f5053043f1cca01d15\nparent 2424b755da941f3d8d0517644d2897224ff7d5b6\nauthor Michael Carroll <mjcarroll.oss@gmail.com> 1794904328 -0600\ncommitter GitHub <noreply@github.com> 1794904328 +0100\n\nDon't leak the rcl wait set when a wait set constructor throws (#3407)\n\nStoragePolicyCommon's constructor initializes the rcl wait set, then\nrebuilds it, which can throw (e.g. a static wait set that needs pruning,\nor rcl_wait_set_clear failing). The destructor doesn't run when the\nconstructor throws, so the rcl wait set was never finalized. Finalize it\nbefore rethrowing.\n\nFound with LeakSanitizer in test_static_storage\n(fixed_storage_needs_pruning) and test_executor\n(create_executor_fail_wait_set_clear).\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+    "verified_at": "2026-11-17T08:32:09Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclcpp/commits/3f737088b24ebbc7fc501e6bd1a1e89c3ade5d64",
+  "html_url": "https://github.com/ros2/rclcpp/commit/3f737088b24ebbc7fc501e6bd1a1e89c3ade5d64",
+  "comments_url": "https://api.github.com/repos/ros2/rclcpp/commits/3f737088b24ebbc7fc501e6bd1a1e89c3ade5d64/comments",
+  "author": {
+   "login": "mjcarroll",
+   "id": 279701,
+   "node_id": "MDQ6VXNlcjI3OTcwMQ==",
+   "avatar_url": "https://avatars.githubusercontent.com/u/279701?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mjcarroll",
+   "html_url": "https://github.com/mjcarroll",
+   "followers_url": "https://api.github.com/users/mjcarroll/followers",
+   "following_url": "https://api.github.com/users/mjcarroll/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mjcarroll/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mjcarroll/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mjcarroll/subscriptions",
+   "organizations_url": "https://api.github.com/users/mjcarroll/orgs",
+   "repos_url": "https://api.github.com/users/mjcarroll/repos",
+   "events_url": "https://api.github.com/users/mjcarroll/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mjcarroll/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "2424b755da941f3d8d0517644d2897224ff7d5b6",
+    "url": "https://api.github.com/repos/ros2/rclcpp/commits/2424b755da941f3d8d0517644d2897224ff7d5b6",
+    "html_url": "https://github.com/ros2/rclcpp/commit/2424b755da941f3d8d0517644d2897224ff7d5b6"
+   }
+  ]
+ },
+ {
+  "sha": "2424b755da941f3d8d0517644d2897224ff7d5b6",
+  "node_id": "C_kwDOAVrxtdoAKDI0MjRiNzU1ZGE5NDFmM2Q4ZDA1MTc2NDRkMjg5NzIyNGZmN2Q1YjY",
+  "commit": {
+   "author": {
+    "name": "Maurice Alexander Purnawan",
+    "email": "mauricepurnawan@gmail.com",
+    "date": "2026-11-17T00:16:53Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-17T00:16:53Z"
+   },
+   "message": "Fix EventsCBGExecutor spin_some and spin_all(0) executing only one entity (#3415)\n\ncollect_and_execute_ready_events() computed the deadline as\nstart + max_duration. With a max_duration of 0, which means no limit, the\ndeadline had already passed, so spin_some() and spin_all(0) returned after\nthe first executed entity. Treat 0 as no time limit, as\nExecutor::spin_some_impl() does.\n\nAn entity that was added after its callback group needed up to three\nspin_some() calls before it was served: executing the notify guard\ncondition event requests the sync, executing the sync function only sets\nneeds_callback_group_resync, and the resync ran at the start of the next\ncall. If the executed work requested a resync, resync and collect once\nmore instead of returning.\n\nAdd a test that several ready waitables are all executed by one\nspin_some() and one spin_all(0), and enable the spin_some warm-up tests\nfor the EventsCBGExecutor.\n\nSigned-off-by: mini-1235 <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "df785926e603c136c43e1abf015716a56f749114",
+    "url": "https://api.github.com/repos/ros2/rclcpp/git/trees/df785926e603c136c43e1abf015716a56f749114"
+   },
+   "url": "https://api.github.com/repos/ros2/rclcpp/git/commits/2424b755da941f3d8d0517644d2897224ff7d5b6",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+5z1CRC1aQ7uu5UhlAAA5ysQAIvp7xuNH/mXdDiklqH7ao/N\nEtQap1x4i3E9RPsF5qa2xdm1SwqqBeO9SfBS2lhgXaYMbnGz58JFoLgwwjVJD6er\nt12pG7elH8pvjdPaEmAAtlh4MdPz9ZHwf7ReLeIPjh9gWMpVksiegMDWI/P4CR8k\nMma4xTQmuRXbKKI7BpG78QBvxdduAOfWSP1Fpg59J/f5whRh6xnxs2KFbRRw5oEX\nI0MhIj0HWVWjz6/XjVJIXK7JjESUS/KY5Rd2C9v6BDCJxNkyHxC0AhUPfIeu0xfm\nuFE8pKXFAlMNFCSgnv1lnmNETFt+qZPZFdUxHbaStU3SJHQOmdMJtiYDjCPxR6YR\nBAoWPxEnAqQqRPPgeUW+9hDRZ65JH8bZiG1/OkHSP0H94JjJXEflaNHHcx2pXsVN\n+afri++tNTBnDbKOUVTPnj34XcXoW/uy4jUhQfwZ6Z7hM9wmlYXNcHsMWbb4x7G2\ngivHJGyXHwmn47gDNy9JML8nXIGD2IWwgCW13L4c8jrexTj/ZPsfWuXZdIP8dVO0\nG8Ewkx3Bksciyjx/UnkfB4QRErx90/XwDyMrF/eLC/kDYwJBljv5Ej1pT4C6BgXa\n1WeQBPxefMH/B/xathAJomwNiUnX7t9aqsvP75rs4y1MLqn5BFodXnzUUZ+wWjd4\n/Lzc+MZMxw/ll52D1Uhb\n=XPhK\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree df785926e603c136c43e1abf015716a56f749114\nparent ce9fd4adb985b9a8d506fb27e9d35e94ba137136\nauthor Maurice Alexander Purnawan <mauricepurnawan@gmail.com> 1794874613 +0700\ncommitter GitHub <noreply@github.com> 1794874613 -0800\n\nFix EventsCBGExecutor spin_some and spin_all(0) executing only one entity (#3415)\n\ncollect_and_execute_ready_events() computed the deadline as\nstart + max_duration. With a max_duration of 0, which means no limit, the\ndeadline had already passed, so spin_some() and spin_all(0) returned after\nthe first executed entity. Treat 0 as no time limit, as\nExecutor::spin_some_impl() does.\n\nAn entity that was added after its callback group needed up to three\nspin_some() calls before it was served: executing the notify guard\ncondition event requests the sync, executing the sync function only sets\nneeds_callback_group_resync, and the resync ran at the start of the next\ncall. If the executed work requested a resync, resync and collect once\nmore instead of returning.\n\nAdd a test that several ready waitables are all executed by one\nspin_some() and one spin_all(0), and enable the spin_some warm-up tests\nfor the EventsCBGExecutor.\n\nSigned-off-by: mini-1235 <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+    "verified_at": "2026-11-17T00:16:54Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclcpp/commits/2424b755da941f3d8d0517644d2897224ff7d5b6",
+  "html_url": "https://github.com/ros2/rclcpp/commit/2424b755da941f3d8d0517644d2897224ff7d5b6",
+  "comments_url": "https://api.github.com/repos/ros2/rclcpp/commits/2424b755da941f3d8d0517644d2897224ff7d5b6/comments",
+  "author": {
+   "login": "mini-1235",
+   "id": 58433591,
+   "node_id": "MDQ6VXNlcjU4NDMzNTkx",
+   "avatar_url": "https://avatars.githubusercontent.com/u/58433591?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mini-1235",
+   "html_url": "https://github.com/mini-1235",
+   "followers_url": "https://api.github.com/users/mini-1235/followers",
+   "following_url": "https://api.github.com/users/mini-1235/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mini-1235/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mini-1235/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mini-1235/subscriptions",
+   "organizations_url": "https://api.github.com/users/mini-1235/orgs",
+   "repos_url": "https://api.github.com/users/mini-1235/repos",
+   "events_url": "https://api.github.com/users/mini-1235/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mini-1235/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "ce9fd4adb985b9a8d506fb27e9d35e94ba137136",
+    "url": "https://api.github.com/repos/ros2/rclcpp/commits/ce9fd4adb985b9a8d506fb27e9d35e94ba137136",
+    "html_url": "https://github.com/ros2/rclcpp/commit/ce9fd4adb985b9a8d506fb27e9d35e94ba137136"
+   }
+  ]
+ },
+ {
+  "sha": "ce9fd4adb985b9a8d506fb27e9d35e94ba137136",
+  "node_id": "C_kwDOAVrxtdoAKGNlOWZkNGFkYjk4NWI5YThkNTA2ZmIyN2U5ZDM1ZTk0YmExMzcxMzY",
+  "commit": {
+   "author": {
+    "name": "Michael Carroll",
+    "email": "mjcarroll.oss@gmail.com",
+    "date": "2026-11-16T23:05:19Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-16T23:05:19Z"
+   },
+   "message": "Use the right event status type in test_qos_event's execute test (#3408)\n\nEventHandler::take_data() takes the event into the callback's argument\ntype. The test's callback took an int, so rmw wrote an 8-byte\nrmw_offered_deadline_missed_status_t into a 4-byte int: a\nstack-buffer-overflow found with AddressSanitizer, on both Fast DDS and\nCyclone DDS.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "tree": {
+    "sha": "84d8fef7fcc37730536c35f6a3ca04e9faf836eb",
+    "url": "https://api.github.com/repos/ros2/rclcpp/git/trees/84d8fef7fcc37730536c35f6a3ca04e9faf836eb"
+   },
+   "url": "https://api.github.com/repos/ros2/rclcpp/git/commits/ce9fd4adb985b9a8d506fb27e9d35e94ba137136",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+4wwCRC1aQ7uu5UhlAAAragQAF+E+VYwz6VnGRk1z13AMFvW\nwOZ8zzHrPDK1usaOs6uTtIKI7Pv+/fSk4Ksa2ogcmwsVdV1AB0gjbZIMPTyN36WO\nRe7Mz9iD319DPtOEkAOACmUAt3vWVcumRlsHLyVhDKPiiprTI4UHrc0Jq2Z3MU6c\ndUvfx9I9Ns1z7aqEqhIrgEM/QShrMeMVgedyoB3ZiVR96NtCYXs6M5VocJbxJa+5\nioFfMiMoMjA8QU8aRXIQD4/yuLh1c+wZLBag5VKw9ULSjYqPIqyD82yP33i8vsud\nF/gRu17ZqgoE6ZDvTOVzup4azKWJAj23ZOBtFRM8gELG1OqvWouB9hRrGyGDkalo\na3mpxiYQ/sydK7gk+aKkjfiotS5b/nTM3Ro8iLQlFkYhyzMhyMV3ME3+/va6joaO\nTMQCWJIZ/+t5o3IkuTsNIaYOoKRNnALufRg9eI43VwP54+Ni+iINa+j4YPmP8IPC\ngP1MfhyL5aYsTd6qvhn0b/F7vpkOrA0e0k5Ixh8TjJ+5IIviNhKYT/k2b9l0f0WP\niI9ecRknYoXOBeVyDHEm56IJ4nVeq4uPHp9lljW8WmDiiqx1vW09EOS2jzhUEtzV\nLt1EnvrZMCvCuL4vnoyWCH1qWu1FlNCtvXhjj8I8vuk5ObES33A9i+jaL+2PS/4S\nXmw4sfmcmVKejSXXZ1cs\n=U8Vh\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 84d8fef7fcc37730536c35f6a3ca04e9faf836eb\nparent 731df38395f9739608027d512ddc4f64914aad6c\nauthor Michael Carroll <mjcarroll.oss@gmail.com> 1794870319 -0600\ncommitter GitHub <noreply@github.com> 1794870319 -0600\n\nUse the right event status type in test_qos_event's execute test (#3408)\n\nEventHandler::take_data() takes the event into the callback's argument\ntype. The test's callback took an int, so rmw wrote an 8-byte\nrmw_offered_deadline_missed_status_t into a 4-byte int: a\nstack-buffer-overflow found with AddressSanitizer, on both Fast DDS and\nCyclone DDS.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+    "verified_at": "2026-11-16T23:05:20Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclcpp/commits/ce9fd4adb985b9a8d506fb27e9d35e94ba137136",
+  "html_url": "https://github.com/ros2/rclcpp/commit/ce9fd4adb985b9a8d506fb27e9d35e94ba137136",
+  "comments_url": "https://api.github.com/repos/ros2/rclcpp/commits/ce9fd4adb985b9a8d506fb27e9d35e94ba137136/comments",
+  "author": {
+   "login": "mjcarroll",
+   "id": 279701,
+   "node_id": "MDQ6VXNlcjI3OTcwMQ==",
+   "avatar_url": "https://avatars.githubusercontent.com/u/279701?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mjcarroll",
+   "html_url": "https://github.com/mjcarroll",
+   "followers_url": "https://api.github.com/users/mjcarroll/followers",
+   "following_url": "https://api.github.com/users/mjcarroll/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mjcarroll/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mjcarroll/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mjcarroll/subscriptions",
+   "organizations_url": "https://api.github.com/users/mjcarroll/orgs",
+   "repos_url": "https://api.github.com/users/mjcarroll/repos",
+   "events_url": "https://api.github.com/users/mjcarroll/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mjcarroll/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "731df38395f9739608027d512ddc4f64914aad6c",
+    "url": "https://api.github.com/repos/ros2/rclcpp/commits/731df38395f9739608027d512ddc4f64914aad6c",
+    "html_url": "https://github.com/ros2/rclcpp/commit/731df38395f9739608027d512ddc4f64914aad6c"
+   }
+  ]
+ },
+ {
+  "sha": "731df38395f9739608027d512ddc4f64914aad6c",
+  "node_id": "C_kwDOAVrxtdoAKDczMWRmMzgzOTVmOTczOTYwODAyN2Q1MTJkZGM0ZjY0OTE0YWFkNmM",
+  "commit": {
+   "author": {
+    "name": "Maurice Alexander Purnawan",
+    "email": "mauricepurnawan@gmail.com",
+    "date": "2026-11-16T18:56:38Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-16T18:56:38Z"
+   },
+   "message": "Run the timer cancel behavior tests with the EventsCBGExecutor (#3416)\n\nTestTimerCancelBehavior only ran with the SingleThreadedExecutor and the\nMultiThreadedExecutor. The events executor was excluded because the\ndeprecated EventsExecutor does not support simulation time, which these\ntests use. The EventsCBGExecutor supports it, so add it to the tested\nexecutors.\n\nSigned-off-by: mini-1235 <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "0666555661db017b2a542bf40a30a9ff6c1cb91e",
+    "url": "https://api.github.com/repos/ros2/rclcpp/git/trees/0666555661db017b2a542bf40a30a9ff6c1cb91e"
+   },
+   "url": "https://api.github.com/repos/ros2/rclcpp/git/commits/731df38395f9739608027d512ddc4f64914aad6c",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+1HmCRC1aQ7uu5UhlAAAu6wQAB0sJownPuV4xf3q4rP/GCHE\nXIcjLX47KJriZlVF/mztxycZzS86V/WtLuzBae+4bjWHCCU7+CFaL9Und+9O14i+\n1V7DRwcEmYFIDUTQ8YAwILYm/ul171u0dvHG8+Z15RXBSXlU34mJaV6WMM26ZEut\nR5bSB2zrD6PstToI8wnqLH5lS9qrJWlY1VNvgiF5dYIhTlDXziqKt3FHhjRTmBOG\nalOcqqeEbApKx2YwAL/oE9a6KKn/O2EKPzh8p3EVmayzv3elnoPC0rKu7QBURtR0\nTgr9M1WrFrv1ypPdbiVxYwg7Wh5psu2L9tWjNkSGlbhlW7JNL+8RwMH9uRwQxzO4\nr2T3dZ9gnX0JZ50z+QXs1Pzqwu4P7WSznBwTfnG75cpTtQH+wjPmR5BDMvOQ0T0H\nLsl2Tzg437tT9hex07NCwUhGOOo/apiCseo7yqL1dy8WE1o+HHDcwQtinzuaCnbH\ng5qL76PhkHCblXnsrWBEec2bYqD7OaJWLI6Ve2hR1HZA/g8tPYTKro1iPI+w1cTV\nwr2oSQ98JweLGYZ4b5SCwQmsAi3N6afGnIg4l9D+QajkIjkfomwsNWOotbXenWIY\nFITRsM8M4lWwscZLj2IpVVg2OvKUoAJnSVzSNd8dMcLNFAbCwUM9gfVpBqHdHzve\n77xKf7+n/tvSA5yAgXhu\n=mnck\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 0666555661db017b2a542bf40a30a9ff6c1cb91e\nparent 917c1240535e18fe2201c20326eae26e1e477e5b\nauthor Maurice Alexander Purnawan <mauricepurnawan@gmail.com> 1794855398 +0700\ncommitter GitHub <noreply@github.com> 1794855398 -0600\n\nRun the timer cancel behavior tests with the EventsCBGExecutor (#3416)\n\nTestTimerCancelBehavior only ran with the SingleThreadedExecutor and the\nMultiThreadedExecutor. The events executor was excluded because the\ndeprecated EventsExecutor does not support simulation time, which these\ntests use. The EventsCBGExecutor supports it, so add it to the tested\nexecutors.\n\nSigned-off-by: mini-1235 <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+    "verified_at": "2026-11-16T18:56:39Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclcpp/commits/731df38395f9739608027d512ddc4f64914aad6c",
+  "html_url": "https://github.com/ros2/rclcpp/commit/731df38395f9739608027d512ddc4f64914aad6c",
+  "comments_url": "https://api.github.com/repos/ros2/rclcpp/commits/731df38395f9739608027d512ddc4f64914aad6c/comments",
+  "author": {
+   "login": "mini-1235",
+   "id": 58433591,
+   "node_id": "MDQ6VXNlcjU4NDMzNTkx",
+   "avatar_url": "https://avatars.githubusercontent.com/u/58433591?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mini-1235",
+   "html_url": "https://github.com/mini-1235",
+   "followers_url": "https://api.github.com/users/mini-1235/followers",
+   "following_url": "https://api.github.com/users/mini-1235/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mini-1235/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mini-1235/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mini-1235/subscriptions",
+   "organizations_url": "https://api.github.com/users/mini-1235/orgs",
+   "repos_url": "https://api.github.com/users/mini-1235/repos",
+   "events_url": "https://api.github.com/users/mini-1235/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mini-1235/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "917c1240535e18fe2201c20326eae26e1e477e5b",
+    "url": "https://api.github.com/repos/ros2/rclcpp/commits/917c1240535e18fe2201c20326eae26e1e477e5b",
+    "html_url": "https://github.com/ros2/rclcpp/commit/917c1240535e18fe2201c20326eae26e1e477e5b"
+   }
+  ]
+ }
+]

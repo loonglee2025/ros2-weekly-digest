@@ -1,0 +1,248 @@
+[
+ {
+  "sha": "562c1ebb07f42ecfcf7ec1d2f8a3ffc29b59b698",
+  "node_id": "C_kwDOBZO9q9oAKDU2MmMxZWJiMDdmNDJlY2ZjZjdlYzFkMmY4YTNmZmMyOWI1OWI2OTg",
+  "commit": {
+   "author": {
+    "name": "CY Chen",
+    "email": "cyc@nvidia.com",
+    "date": "2026-11-20T08:55:01Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-20T08:55:01Z"
+   },
+   "message": "Add acceptable buffer backends option to topic hz (#1355)\n\nSigned-off-by: CY Chen <cyc@nvidia.com>",
+   "tree": {
+    "sha": "0dccdf11e2d18fd10b02d146818ebc2d6e287d26",
+    "url": "https://api.github.com/repos/ros2/ros2cli/git/trees/0dccdf11e2d18fd10b02d146818ebc2d6e287d26"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2cli/git/commits/562c1ebb07f42ecfcf7ec1d2f8a3ffc29b59b698",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrAArlCRC1aQ7uu5UhlAAAfvEQAIfZ1t04PWM4Mhnhs2m3GUPR\nBFlYvHGlHAJlFA0ohT7Il2EKhv9yVR4Rqe6xxpai/g/NWd+P9wCmErKvUDBNaw2o\nZlZXxgjVKIo+sTZ0ZM+qG0xHuJg1tu4AulneeFh6jfL6e0IeetWhkjAA3UA7WGt1\n4r2KIDYevGJNQB08rvADq4+4o0Zb4SNvdwCE+Y29JQlUuOM6s75znB87LbWdrFPG\nJGUvYL/5ylelLWqdB6QEhdXAz0Qwbvr5KIwvbC117khDM4xGTv1SgWLkExIJCWLQ\n8uHZ3tmvQlRtBn5YP0UrrjF0AbHLTY6Kya1jGeL37+foHArYdG9H7bmIOuOP7wBD\n9tk3s+k2/OnTkTtAegZz1anzmFRnF3YzapPq0i6LGOXn+Sn448LwAG+lZNC8VwxY\ns8M2CQaJ9GD5/wdOv0/fgiNUq/lPpUlK5+N2F911+LcGCa3bsyfqLVvj6hYcrUT3\nLZ50KQGaUZelNLEOW6sJFl5BbxDTrg/JDofX2rs5cirKZlfQ8XQ5Om4mXLDzC92C\nj2S8r6OtcB5+Nh/0NIX3JBaQQBbmRfp4aPI4QnF+9vQC4UBX0G8ZG0olrZ0Ut+55\n6EVgYYM7Migmk9lIXplfmxq/PikhknDLLICvVqYcW3MgIM2w+bfQIbWIcrRrapj0\nPHDAG68C5oJhK85u30jC\n=aAv9\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 0dccdf11e2d18fd10b02d146818ebc2d6e287d26\nparent eb15d89e0010ad0cf10fd6d61fefaad169894317\nauthor CY Chen <cyc@nvidia.com> 1795164901 -0800\ncommitter GitHub <noreply@github.com> 1795164901 +0100\n\nAdd acceptable buffer backends option to topic hz (#1355)\n\nSigned-off-by: CY Chen <cyc@nvidia.com>",
+    "verified_at": "2026-11-20T08:55:01Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2cli/commits/562c1ebb07f42ecfcf7ec1d2f8a3ffc29b59b698",
+  "html_url": "https://github.com/ros2/ros2cli/commit/562c1ebb07f42ecfcf7ec1d2f8a3ffc29b59b698",
+  "comments_url": "https://api.github.com/repos/ros2/ros2cli/commits/562c1ebb07f42ecfcf7ec1d2f8a3ffc29b59b698/comments",
+  "author": {
+   "login": "nvcyc",
+   "id": 75277827,
+   "node_id": "MDQ6VXNlcjc1Mjc3ODI3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/75277827?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/nvcyc",
+   "html_url": "https://github.com/nvcyc",
+   "followers_url": "https://api.github.com/users/nvcyc/followers",
+   "following_url": "https://api.github.com/users/nvcyc/following{/other_user}",
+   "gists_url": "https://api.github.com/users/nvcyc/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/nvcyc/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/nvcyc/subscriptions",
+   "organizations_url": "https://api.github.com/users/nvcyc/orgs",
+   "repos_url": "https://api.github.com/users/nvcyc/repos",
+   "events_url": "https://api.github.com/users/nvcyc/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/nvcyc/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "eb15d89e0010ad0cf10fd6d61fefaad169894317",
+    "url": "https://api.github.com/repos/ros2/ros2cli/commits/eb15d89e0010ad0cf10fd6d61fefaad169894317",
+    "html_url": "https://github.com/ros2/ros2cli/commit/eb15d89e0010ad0cf10fd6d61fefaad169894317"
+   }
+  ]
+ },
+ {
+  "sha": "eb15d89e0010ad0cf10fd6d61fefaad169894317",
+  "node_id": "C_kwDOBZO9q9oAKGViMTVkODllMDAxMGFkMGNmMTBmZDZkNjFmZWZhYWQxNjk4OTQzMTc",
+  "commit": {
+   "author": {
+    "name": "Maurice Alexander Purnawan",
+    "email": "mauricepurnawan@gmail.com",
+    "date": "2026-11-16T12:32:35Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-16T12:32:35Z"
+   },
+   "message": "Fix ros2 topic hz crash when a topic type cannot be resolved (#1360)\n\nThe cleanup loop used the leftover `topic` loop variable with\n`while topic in topics_to_be_removed`, so removing it once and then\nre-checking raised `ValueError: list.remove(x): x not in list`. If\nthe unresolved topic was not the last one, it was not removed at all.\n\nIterate over `topics_to_be_removed` instead.\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "8a6c0d591031ed80623a6df04d18ad04f1cd2c03",
+    "url": "https://api.github.com/repos/ros2/ros2cli/git/trees/8a6c0d591031ed80623a6df04d18ad04f1cd2c03"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2cli/git/commits/eb15d89e0010ad0cf10fd6d61fefaad169894317",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+vfjCRC1aQ7uu5UhlAAAT6wQAADWLZkSxCtaY6/21YQzNYTc\n9wvaFzxqMxjVAV000zg5TM4VCs3gKD6rR+o2/MNIv/Xqdd+1eAr9vy8ZvZQOLCnn\ndPbTPUWhz3n49+7Z7Qf1k4CJDLunO/nFWSd8JcbCmzLw2fYiivGPU5ph60qtpDzD\n2yC9ietXaDmvuV/EzAdBTU/CYYuCAXwybpkZy1+f46cRxeQxbl7zMtp1NdwYBPby\nJEZc4jZxOh4jhzBRwBo+jKggNiYl9exvwxb0DO+ZYazcy7gHBZYAZTbivDh1XNE4\ndrLem5nN9iDrpHzNI0hQW+odLfIvFbQ1vedBuqZ3aivR5vRPIB0MQP7r8GFBuhYJ\n9q0QYkagVybULzBMnMYdsvZvRKr9+S+vewauXZFzMXMK3th3Jh6OU5We+3icIYO0\n6lHFZIZ9n9RTP6WOc2837NoM/hrK736bFwReQTyQJhRny/aqf0MHr0soSj6xDg+p\nU/y+bakE1FjPHeuJwlM6ny0kIQQ6XxaEFrmxoIxkwJ2k9zTg09tZgyXPqh6YJXlC\n6MPRdwZEUs8ZNcEqQnjwE7GJdNnnE4MFewzSfatALYKu0HgvPvt2cZnmyUQNvefm\nwrqrBG+QMpTrs0cjBoZ0apVnKh5HGFsiI9k4J9NXM2/EuvqLDaQhTPYrB+z9BbsE\nUoIz4aVNHctWIbHBwmph\n=VU5u\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 8a6c0d591031ed80623a6df04d18ad04f1cd2c03\nparent c990b655451c90e524c3f14beda9d0ad6e67f5f0\nauthor Maurice Alexander Purnawan <mauricepurnawan@gmail.com> 1794832355 +0700\ncommitter GitHub <noreply@github.com> 1794832355 +0100\n\nFix ros2 topic hz crash when a topic type cannot be resolved (#1360)\n\nThe cleanup loop used the leftover `topic` loop variable with\n`while topic in topics_to_be_removed`, so removing it once and then\nre-checking raised `ValueError: list.remove(x): x not in list`. If\nthe unresolved topic was not the last one, it was not removed at all.\n\nIterate over `topics_to_be_removed` instead.\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "verified_at": "2026-11-16T12:32:36Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2cli/commits/eb15d89e0010ad0cf10fd6d61fefaad169894317",
+  "html_url": "https://github.com/ros2/ros2cli/commit/eb15d89e0010ad0cf10fd6d61fefaad169894317",
+  "comments_url": "https://api.github.com/repos/ros2/ros2cli/commits/eb15d89e0010ad0cf10fd6d61fefaad169894317/comments",
+  "author": {
+   "login": "mini-1235",
+   "id": 58433591,
+   "node_id": "MDQ6VXNlcjU4NDMzNTkx",
+   "avatar_url": "https://avatars.githubusercontent.com/u/58433591?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mini-1235",
+   "html_url": "https://github.com/mini-1235",
+   "followers_url": "https://api.github.com/users/mini-1235/followers",
+   "following_url": "https://api.github.com/users/mini-1235/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mini-1235/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mini-1235/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mini-1235/subscriptions",
+   "organizations_url": "https://api.github.com/users/mini-1235/orgs",
+   "repos_url": "https://api.github.com/users/mini-1235/repos",
+   "events_url": "https://api.github.com/users/mini-1235/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mini-1235/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "c990b655451c90e524c3f14beda9d0ad6e67f5f0",
+    "url": "https://api.github.com/repos/ros2/ros2cli/commits/c990b655451c90e524c3f14beda9d0ad6e67f5f0",
+    "html_url": "https://github.com/ros2/ros2cli/commit/c990b655451c90e524c3f14beda9d0ad6e67f5f0"
+   }
+  ]
+ },
+ {
+  "sha": "c990b655451c90e524c3f14beda9d0ad6e67f5f0",
+  "node_id": "C_kwDOBZO9q9oAKGM5OTBiNjU1NDUxYzkwZTUyNGMzZjE0YmVkYTlkMGFkNmU2N2Y1ZjA",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-16T02:47:54Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-16T02:47:54Z"
+   },
+   "message": "Set buildtool_depend to cmake for 'ros2 pkg create --build-type cmake' (#1359)\n\nFixes #1358\n\nPure CMake packages should use\n`<buildtool_depend>cmake</buildtool_depend>` so they get CMake. This\nregressed in #428, which affects all active distros, all the way to\nHumble.\n\nAdd a test for `--build-type cmake` and also check `<buildtool_depend>`\nin the existing test for `--build-type ament_cmake`.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "42e3dd9b5bc8e826d3e375c832c93bba817d950e",
+    "url": "https://api.github.com/repos/ros2/ros2cli/git/trees/42e3dd9b5bc8e826d3e375c832c93bba817d950e"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2cli/git/commits/c990b655451c90e524c3f14beda9d0ad6e67f5f0",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq+m7aCRC1aQ7uu5UhlAAAU+oQAEWoQjN6HxdSvBjUjSGhAf4M\n+fkkuh5Qldn+6hcIF9+wbg6xyl1RkwMEpVFoJT7QIcB6q4WDPswUvKbFD84z3VxE\ngVYGLLshFbs6TzuJLf71G3wMaAMNgwEab5P4Iy+OE5xdWCvfH3N9CSHjcDhLGLXP\nVFNHps0ao8Tei3yZchvvAxuzgsAzB8eiB5qNZre+ZeeaQphYGF96ST0f0nXC7Bg+\nG+rAXsnyY2RJNnrclBqgBqlZ0KI9bmt0WSXMoPcehmp9e4EHbDwf1W82crvm0eVR\nq/RBMd2rOgr+FktMnl+qzOMJws6NcDn0zi540MhtFxoDLkYPEHGBZ2IXOCsF7tjL\nH1TJk/ADNap4yxWtD2y7OQzTxjaUkqmfWJ1RgAO6v9PMXeC/Vd7AQ9QW+Rz1A8yg\n6DXHpEIrtQR0MN6BAVmKlSIQiNjOO3NyYas9Zft3HeWGBH8wQ2THbU9hIaY0zZtY\nu+Tj2eHduoJMTAYQwMuofwQ8/cw3U5+BuqcbroBmloyIVyB486QV6/rgeWEDbAG8\nnjw2Qnzlpg66s+0TL/9URdWbXAb52JP4tZEAUhtiUn7qt4YPib8CmGUZ9LRzWmG5\nukR6wdV/WL0ZgJ4VYYd3tq8aLuFUyRflenHAv7uf/Z23YFuFqSozpQR8EMNjXJLn\nFk+mqx3X5okkqSA4N4hl\n=o60D\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 42e3dd9b5bc8e826d3e375c832c93bba817d950e\nparent 254072b22ff58aa7aee20535c144b32a3c707697\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1794797274 -0800\ncommitter GitHub <noreply@github.com> 1794797274 +0900\n\nSet buildtool_depend to cmake for 'ros2 pkg create --build-type cmake' (#1359)\n\nFixes #1358\n\nPure CMake packages should use\n`<buildtool_depend>cmake</buildtool_depend>` so they get CMake. This\nregressed in #428, which affects all active distros, all the way to\nHumble.\n\nAdd a test for `--build-type cmake` and also check `<buildtool_depend>`\nin the existing test for `--build-type ament_cmake`.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-16T02:47:54Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2cli/commits/c990b655451c90e524c3f14beda9d0ad6e67f5f0",
+  "html_url": "https://github.com/ros2/ros2cli/commit/c990b655451c90e524c3f14beda9d0ad6e67f5f0",
+  "comments_url": "https://api.github.com/repos/ros2/ros2cli/commits/c990b655451c90e524c3f14beda9d0ad6e67f5f0/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "254072b22ff58aa7aee20535c144b32a3c707697",
+    "url": "https://api.github.com/repos/ros2/ros2cli/commits/254072b22ff58aa7aee20535c144b32a3c707697",
+    "html_url": "https://github.com/ros2/ros2cli/commit/254072b22ff58aa7aee20535c144b32a3c707697"
+   }
+  ]
+ }
+]

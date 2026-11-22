@@ -1,0 +1,84 @@
+[
+ {
+  "sha": "38756e928d349b0314e278563699f09f0d269fd5",
+  "node_id": "C_kwDOAe-vztoAKDM4NzU2ZTkyOGQzNDliMDMxNGUyNzg1NjM2OTlmMDlmMGQyNjlmZDU",
+  "commit": {
+   "author": {
+    "name": "Mikhail Grechannikov",
+    "email": "mvgrechannikov@gmail.com",
+    "date": "2026-11-19T09:02:11Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-19T09:02:11Z"
+   },
+   "message": "Accept integers for float attributes in the YAML frontend (#1068)\n\nSigned-off-by: Revinand <mvgrechannikov@gmail.com>",
+   "tree": {
+    "sha": "40063cee65475414080549e7d06606af23085fe4",
+    "url": "https://api.github.com/repos/ros2/launch/git/trees/40063cee65475414080549e7d06606af23085fe4"
+   },
+   "url": "https://api.github.com/repos/ros2/launch/git/commits/38756e928d349b0314e278563699f09f0d269fd5",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/rsTCRC1aQ7uu5UhlAAAAfEQAKZ81I2TiUtC/XP08ExSIazA\nJFIPbUu6HKTlS3EEX3V0ASsoBnx8ICjtOjaIpti86WpU6VJ/bThmr2FNVAbwPpN7\naDAX+f3lfZ3sBb8PLg5m9L7L8vwg8JmbWvQDmeIv0saT5t+j43aVzTwYBOg/4lUV\nbNqJe/IXIzmqMbsKPuNhe5sxfQvaP09zHqDKYVgvX9O1EGbZ3x2r9W0HcE7LkSt6\nLDUwticpXBm32FZeE2MzYb5FKJj3JwE96wplxke/34q201yPeRZSERBsLOwoA+3/\nZrwJMEz4NBp1KLWm0AoEButT80NLa2JHZeXX+rAfBz+aSaGrNJWDfvhJ7wmhGHxe\n7CUgvknbpYjls2ZAe38/XPpgVMjNZ4n/4GuFIUngB7SlLmG0KBnRkq7NKmdErryu\ntbmgB0Wbm3kbwl1O+wBlqnGoKzxdRkxuhEO1SIXs1XCZUAJle761qX3Pes0cbI4v\n5gjFroIyf7N5b+fkmOulDZIwSofgmZMx8ZujUhKaRBNH6qKp0i+r6mnv6x+w7BR7\nWVEsvKZ7V17/mwTIhn9nal2QlQ80PqMsHSKa92OAlDqi/YoQZcN5VROpFfZx+Fc2\n1iyeg6kNXw9AhUpCiyJlQj8iLCmrDYXLuJzV3J8BqcUOiXVET3+zF4SlwSkWxpZ5\n1Crk/HhE5gltGfG82NX/\n=ViVo\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 40063cee65475414080549e7d06606af23085fe4\nparent 743d8fe2ab144b0872936aede991f56ba5c05c9d\nauthor Mikhail Grechannikov <mvgrechannikov@gmail.com> 1795078931 +0100\ncommitter GitHub <noreply@github.com> 1795078931 +0100\n\nAccept integers for float attributes in the YAML frontend (#1068)\n\nSigned-off-by: Revinand <mvgrechannikov@gmail.com>",
+    "verified_at": "2026-11-19T09:02:11Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/launch/commits/38756e928d349b0314e278563699f09f0d269fd5",
+  "html_url": "https://github.com/ros2/launch/commit/38756e928d349b0314e278563699f09f0d269fd5",
+  "comments_url": "https://api.github.com/repos/ros2/launch/commits/38756e928d349b0314e278563699f09f0d269fd5/comments",
+  "author": {
+   "login": "Revinand",
+   "id": 7221855,
+   "node_id": "MDQ6VXNlcjcyMjE4NTU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/7221855?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Revinand",
+   "html_url": "https://github.com/Revinand",
+   "followers_url": "https://api.github.com/users/Revinand/followers",
+   "following_url": "https://api.github.com/users/Revinand/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Revinand/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Revinand/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Revinand/subscriptions",
+   "organizations_url": "https://api.github.com/users/Revinand/orgs",
+   "repos_url": "https://api.github.com/users/Revinand/repos",
+   "events_url": "https://api.github.com/users/Revinand/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Revinand/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "743d8fe2ab144b0872936aede991f56ba5c05c9d",
+    "url": "https://api.github.com/repos/ros2/launch/commits/743d8fe2ab144b0872936aede991f56ba5c05c9d",
+    "html_url": "https://github.com/ros2/launch/commit/743d8fe2ab144b0872936aede991f56ba5c05c9d"
+   }
+  ]
+ }
+]

@@ -1,0 +1,166 @@
+[
+ {
+  "sha": "00ea8f5d80f6db3b93bc9b3e1451fc1c75fd5dd6",
+  "node_id": "C_kwDOBiM5X9oAKDAwZWE4ZjVkODBmNmRiM2I5M2JjOWIzZTE0NTFmYzFjNzVmZDVkZDY",
+  "commit": {
+   "author": {
+    "name": "Vedh",
+    "email": "115995535+vedh1234@users.noreply.github.com",
+    "date": "2026-11-20T10:49:15Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-20T10:49:15Z"
+   },
+   "message": "Cartesian Trajectory Controller (#2664)",
+   "tree": {
+    "sha": "875e518332059c0c782ac4397bab78369cb5ae95",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/trees/875e518332059c0c782ac4397bab78369cb5ae95"
+   },
+   "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/commits/00ea8f5d80f6db3b93bc9b3e1451fc1c75fd5dd6",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrACWrCRC1aQ7uu5UhlAAAYGwQABNnK2nd8DuSA1xfEAREIKnd\nvJE/vLofxNeRys+JCH9q7ABCB6ifLvq1n1d82qGp8tqf6/x4D87Mf8uPJjU89+v2\nNH+/EqTkrubmg2W+kvUtWNo7Q9tAIKRiRSrMLV7+kOVeNB//KJG5mWp1AABnBNqC\n9ElJg0FRftqiknIZI0aNpHTt2LN7kKujSoCZ/XKwWt4w9eB3s1wD3HNv3SN/HZ5b\nXleP/acTxUKxYEGnD7awIVQhCsgEqhBGq2OncLvZYK7dnpmexcirptv0IC0K7xgI\nHgB1b1yp6Wdd0xVNk5f5ZnINtZECuvIBPinsyJ6OWZLZEmMj+3fhi/m9xlyv9O23\nOMQTigtl1OufVFJiOjtLgnF7i+wYTkLDM1jnmUROS0KQ70Z521rkUq7WuR7KUDef\n7fviwyhDmcTEHlzEg742f4R7ffOWJ5ZXRcUNcZ826Ev5FlsS1m/qYC1O/FFqj2gy\nhdRbQgNfMCYlFHoMfGb08UIt7IyBisZp0HDmgfmnRlJdts02Um219CWQW2S1acxc\nSw2BoIB+v5QtTMcJ4oXqSVsjeR0/3HIPj7u8FraEd+6hMHoOiIPQ9mkHlelW2a0x\nrWhBDCfMKfqsxA0PxSf5JUqAUuqHromMR8R5enesBDCA+hBrAqBDmHtK75aFkyXT\nggRX2p71z1yiSykvjSYU\n=qPPO\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 875e518332059c0c782ac4397bab78369cb5ae95\nparent 0f1a8099323a7ef4f025cc637dab1f19d8fe26a6\nauthor Vedh <115995535+vedh1234@users.noreply.github.com> 1795171755 +0530\ncommitter GitHub <noreply@github.com> 1795171755 +0000\n\nCartesian Trajectory Controller (#2664)",
+    "verified_at": "2026-11-20T10:49:16Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/00ea8f5d80f6db3b93bc9b3e1451fc1c75fd5dd6",
+  "html_url": "https://github.com/ros-controls/ros2_controllers/commit/00ea8f5d80f6db3b93bc9b3e1451fc1c75fd5dd6",
+  "comments_url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/00ea8f5d80f6db3b93bc9b3e1451fc1c75fd5dd6/comments",
+  "author": {
+   "login": "vedh1234",
+   "id": 115995535,
+   "node_id": "U_kgDOBunzjw",
+   "avatar_url": "https://avatars.githubusercontent.com/u/115995535?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/vedh1234",
+   "html_url": "https://github.com/vedh1234",
+   "followers_url": "https://api.github.com/users/vedh1234/followers",
+   "following_url": "https://api.github.com/users/vedh1234/following{/other_user}",
+   "gists_url": "https://api.github.com/users/vedh1234/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/vedh1234/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/vedh1234/subscriptions",
+   "organizations_url": "https://api.github.com/users/vedh1234/orgs",
+   "repos_url": "https://api.github.com/users/vedh1234/repos",
+   "events_url": "https://api.github.com/users/vedh1234/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/vedh1234/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "0f1a8099323a7ef4f025cc637dab1f19d8fe26a6",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/0f1a8099323a7ef4f025cc637dab1f19d8fe26a6",
+    "html_url": "https://github.com/ros-controls/ros2_controllers/commit/0f1a8099323a7ef4f025cc637dab1f19d8fe26a6"
+   }
+  ]
+ },
+ {
+  "sha": "0f1a8099323a7ef4f025cc637dab1f19d8fe26a6",
+  "node_id": "C_kwDOBiM5X9oAKDBmMWE4MDk5MzIzYTdlZjRmMDI1Y2M2MzdkYWIxZjE5ZDhmZTI2YTY",
+  "commit": {
+   "author": {
+    "name": "Dr. Denis",
+    "email": "denis@stoglrobotics.de",
+    "date": "2026-11-20T09:05:09Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-20T09:05:09Z"
+   },
+   "message": "[parallel_gripper_controller] Keep only the newest goal request (#2761)",
+   "tree": {
+    "sha": "829b7ed4c72f9a1c6808f293a6b1a108a5007a50",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/trees/829b7ed4c72f9a1c6808f293a6b1a108a5007a50"
+   },
+   "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/commits/0f1a8099323a7ef4f025cc637dab1f19d8fe26a6",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrAA1FCRC1aQ7uu5UhlAAAozkQAJazOQXti0mx/s9Z31JxI4ab\n8w3XRVpk4fcqrn1iYHDLFQt0+Cnxm1wrdtlXB5OjsTDKdH6Mq/sekdVWkLY9+5gb\n4ohwbm1MIjIStfIiiOg/zYExwgYxraeuLHa9mhfLRLCZ8NR4kGMoTSD1CRAP+r4s\nN2pgs/DDzLkXsKc9WI76eyr2+KcS9moc5+dlwkj2IKdmDgnmG9zIyIjyj0orTeUP\nfgaTdHr1RV8LbaO/h5DOvzSo4hmDcnGHbPTLeOGOrH3uoDgJvWocDk8zUl+bJAHx\nPGjnG5TO/WpzqHqAcfpl2OS6zi1VNqAr82zTCBgoF2tD/q7mdyfwivEtPgqFdhSA\nqr2urPAaj/xDtEfI833yRvmbPwwdTxb6wBc51SAhx0qaHUvfkdTyPTIV616RpDNW\nD4+svsJ+V1ZcYj8nVOALgYYdz+qMPOXGPsISvjKkwmPbaI7BMyTNL+d+ckYZXkyk\nDKdGazZyuFXLwMO1opDXWA8bmmi8jLCgbJWXh/cLl8xYkY01AOrd/Q1lW3COBWOm\nSdOhIeWwgwJDr+O5ck/9HrYmTkjTSrH4F67nnRpR4nyooK/bvx2q9AnW85m3xa4g\nzB4+83zLkf5Pc1qaFDetM0z3QW11fyucJsR+y14NywgDUb0cuLHxX8askkJbb00c\nG1nq4OwOFNuS/viws+SU\n=zWwZ\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 829b7ed4c72f9a1c6808f293a6b1a108a5007a50\nparent 62af79e4788adaf4718491968c3f8fcc632af265\nauthor Dr. Denis <denis@stoglrobotics.de> 1795165509 +0100\ncommitter GitHub <noreply@github.com> 1795165509 +0100\n\n[parallel_gripper_controller] Keep only the newest goal request (#2761)",
+    "verified_at": "2026-11-20T09:05:10Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/0f1a8099323a7ef4f025cc637dab1f19d8fe26a6",
+  "html_url": "https://github.com/ros-controls/ros2_controllers/commit/0f1a8099323a7ef4f025cc637dab1f19d8fe26a6",
+  "comments_url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/0f1a8099323a7ef4f025cc637dab1f19d8fe26a6/comments",
+  "author": {
+   "login": "destogl",
+   "id": 1918204,
+   "node_id": "MDQ6VXNlcjE5MTgyMDQ=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1918204?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/destogl",
+   "html_url": "https://github.com/destogl",
+   "followers_url": "https://api.github.com/users/destogl/followers",
+   "following_url": "https://api.github.com/users/destogl/following{/other_user}",
+   "gists_url": "https://api.github.com/users/destogl/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/destogl/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/destogl/subscriptions",
+   "organizations_url": "https://api.github.com/users/destogl/orgs",
+   "repos_url": "https://api.github.com/users/destogl/repos",
+   "events_url": "https://api.github.com/users/destogl/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/destogl/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "62af79e4788adaf4718491968c3f8fcc632af265",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/62af79e4788adaf4718491968c3f8fcc632af265",
+    "html_url": "https://github.com/ros-controls/ros2_controllers/commit/62af79e4788adaf4718491968c3f8fcc632af265"
+   }
+  ]
+ }
+]

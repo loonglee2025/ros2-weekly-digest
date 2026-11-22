@@ -1,0 +1,166 @@
+[
+ {
+  "sha": "20fdc7a36b85b1aac2004cdf6437352d71e4e977",
+  "node_id": "C_kwDOD0Ax7toAKDIwZmRjN2EzNmI4NWIxYWFjMjAwNGNkZjY0MzczNTJkNzFlNGU5Nzc",
+  "commit": {
+   "author": {
+    "name": "Ian Chen",
+    "email": "iche@intrinsic.ai",
+    "date": "2026-11-19T21:11:09Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-19T21:11:09Z"
+   },
+   "message": "[bazel] Update presubmit (#1195)\n\n- Update Linux platform(s) to ubuntu2404.\n- Drop Intel macos in favor of macos_arm64.\n- Update Bazel matrix to 9.x and 8.x (dropping 7.x).\n\nSigned-off-by: Ian Chen <iche@intrinsic.ai>",
+   "tree": {
+    "sha": "db6cd37380bb5b2d751816bcfc53c590b0774918",
+    "url": "https://api.github.com/repos/gazebosim/gz-physics/git/trees/db6cd37380bb5b2d751816bcfc53c590b0774918"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-physics/git/commits/20fdc7a36b85b1aac2004cdf6437352d71e4e977",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/2XtCRC1aQ7uu5UhlAAAgrYQACQ+F9Z2TnSdXe4inUXsuY0W\njWocj77doBfXoxK44Ulml8aLfRO2eSbJdhNCSEfUOh2PZs/2up4rC3dg96FgjST7\nkyWCxoyM9TvE8uT35MIcYGdUtSb0eEU3/Q1/u6Sg09+3u1hrdok7e5JtVSIPi4dL\nPKSK1WJIR7Ceuv8AJ0ooQDUyp+Das09hK1BO23ng50cfjmd2iJldHgPuuzf9FgHK\nBb7CgIypW0+v6xrILCg1lTPbwcMHnsvZ08rG/iVZfdfYauXVflDn70waz3raZuD2\nAiIYaivvY1dfq9lb0oZxzh8+gh24KFPXkjsZg7D704ArZlpHL9pHq5kSnzDuKvSm\nSvgVgRAwyuZFACGY9AGYRLbSi/EUudv1JIqZFWiwwHZBVcEBlw+IAix60NiHIMKP\n4X3GXeC8yjbPJlh4pBBXJvgLUkAQWWqgjNx5vtcYCqDgz9sq8OxXOcAf93w02+7C\np97T0JC3GdG80Fls3l9oTlSDFU6AxaoBOpYW06rlB4uCF+X1tYMKOkd2VcO9U0sk\nj4eu9egiBih7DsvBUDDJSDXlL3PcFMN+sBk0G+BWIE79nTZVybmPnzdSD1U3ak60\nWIR2eDmY+t2kNGVcgMxqH72UbG3bdWy/mLCXZrIrYRn7bRvAFSCXsAuMxkrbtkAR\n1Wrf4qoIqGyCKaTG1jsM\n=TJKg\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree db6cd37380bb5b2d751816bcfc53c590b0774918\nparent dd35ed9c7f54b52c7141cd91302d43f4c1b8ca53\nauthor Ian Chen <iche@intrinsic.ai> 1795122669 -0800\ncommitter GitHub <noreply@github.com> 1795122669 -0800\n\n[bazel] Update presubmit (#1195)\n\n- Update Linux platform(s) to ubuntu2404.\n- Drop Intel macos in favor of macos_arm64.\n- Update Bazel matrix to 9.x and 8.x (dropping 7.x).\n\nSigned-off-by: Ian Chen <iche@intrinsic.ai>",
+    "verified_at": "2026-11-19T21:11:09Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-physics/commits/20fdc7a36b85b1aac2004cdf6437352d71e4e977",
+  "html_url": "https://github.com/gazebosim/gz-physics/commit/20fdc7a36b85b1aac2004cdf6437352d71e4e977",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-physics/commits/20fdc7a36b85b1aac2004cdf6437352d71e4e977/comments",
+  "author": {
+   "login": "iche033",
+   "id": 4000684,
+   "node_id": "MDQ6VXNlcjQwMDA2ODQ=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/4000684?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/iche033",
+   "html_url": "https://github.com/iche033",
+   "followers_url": "https://api.github.com/users/iche033/followers",
+   "following_url": "https://api.github.com/users/iche033/following{/other_user}",
+   "gists_url": "https://api.github.com/users/iche033/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/iche033/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/iche033/subscriptions",
+   "organizations_url": "https://api.github.com/users/iche033/orgs",
+   "repos_url": "https://api.github.com/users/iche033/repos",
+   "events_url": "https://api.github.com/users/iche033/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/iche033/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "dd35ed9c7f54b52c7141cd91302d43f4c1b8ca53",
+    "url": "https://api.github.com/repos/gazebosim/gz-physics/commits/dd35ed9c7f54b52c7141cd91302d43f4c1b8ca53",
+    "html_url": "https://github.com/gazebosim/gz-physics/commit/dd35ed9c7f54b52c7141cd91302d43f4c1b8ca53"
+   }
+  ]
+ },
+ {
+  "sha": "dd35ed9c7f54b52c7141cd91302d43f4c1b8ca53",
+  "node_id": "C_kwDOD0Ax7toAKGRkMzVlZDljN2Y1NGI1MmM3MTQxY2Q5MTMwMmQ0M2Y0YzFiOGNhNTM",
+  "commit": {
+   "author": {
+    "name": "Carlos Ag\u00fcero",
+    "email": "caguero@honurobotics.com",
+    "date": "2026-11-18T18:34:08Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-18T18:34:08Z"
+   },
+   "message": "C++20: Allow selecting the C++ standard and require C++17 or newer (#1191)\n\nAssisted-by: Claude Opus 5.5\nSigned-off-by: Carlos Ag\u00fcero <caguero@honurobotics.com>",
+   "tree": {
+    "sha": "695f33346de0437557dd24c96ad6e036511e4def",
+    "url": "https://api.github.com/repos/gazebosim/gz-physics/git/trees/695f33346de0437557dd24c96ad6e036511e4def"
+   },
+   "url": "https://api.github.com/repos/gazebosim/gz-physics/git/commits/dd35ed9c7f54b52c7141cd91302d43f4c1b8ca53",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/e+gCRC1aQ7uu5UhlAAAmN4QAJ12TfcIrILoAA0hv5J/oJuZ\nKzOghtDoat/tevw2SJxe8vrN95bekKkl2OiUh1/nz1qgisKLcl6oksau527N+jRQ\n+vglgN/+EecJ1d2SlEl7kCxZ/dr6DHFFZw/xxpmJakOCcG3Lb1XvLzBai7shpsXh\nFQPs/ISkurPeG1jjAZLFxj8G+M9r8V7aYWwWwWQu3cYE9e3KAzjWOlxAC2bNcjOb\n/hLHr0qyZWktZoQI633hRHVRZo4RMFalJb5ycTp2OANhCY+UKY9ZFrvt7QvjtnrK\n/jLt2PSsEoI8UGKC8+07ytRudjVoImT7FZy/yBx+7RIBlUkP1kYOLyLzH4U11U6j\ndUiHVp9VWFCmccMvWOuISsNLrhvI4hvQupuC5igO37SFNbmcAyniBdOyprc07O7z\nlo5XDme7RmI89yQn7atC/kfu7rW0EVgkQYi+eP/aKST1dmSOJqaCC7S494aiXva/\nVOZeq/bJ3Qed9WmqYhkJ7P6T+vogbaoCbK6e2Q5J/nX47dFkCA9c6Nbvh5yahuwm\nlDjvT1H8Xel8SD5tvSVauzW4Sun7pnKX6wxD9HxcMvWD4XH4SXtmkGLuVgBkbOys\nJBjS1yYH1N+9uD2t7dsWh42MsSEiF0Ges+vouclaCnTlnKF9HXsKF44OVihNp1Jp\nWketWF+AM1pyTnZ524lx\n=AlqJ\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 695f33346de0437557dd24c96ad6e036511e4def\nparent c38dc1b6894c33723fa3fe9fe8433389fdfaa2c6\nauthor Carlos Ag\u00fcero <caguero@honurobotics.com> 1795026848 +0800\ncommitter GitHub <noreply@github.com> 1795026848 +0100\n\nC++20: Allow selecting the C++ standard and require C++17 or newer (#1191)\n\nAssisted-by: Claude Opus 5.5\nSigned-off-by: Carlos Ag\u00fcero <caguero@honurobotics.com>",
+    "verified_at": "2026-11-18T18:34:09Z"
+   }
+  },
+  "url": "https://api.github.com/repos/gazebosim/gz-physics/commits/dd35ed9c7f54b52c7141cd91302d43f4c1b8ca53",
+  "html_url": "https://github.com/gazebosim/gz-physics/commit/dd35ed9c7f54b52c7141cd91302d43f4c1b8ca53",
+  "comments_url": "https://api.github.com/repos/gazebosim/gz-physics/commits/dd35ed9c7f54b52c7141cd91302d43f4c1b8ca53/comments",
+  "author": {
+   "login": "caguero",
+   "id": 1440739,
+   "node_id": "MDQ6VXNlcjE0NDA3Mzk=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1440739?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/caguero",
+   "html_url": "https://github.com/caguero",
+   "followers_url": "https://api.github.com/users/caguero/followers",
+   "following_url": "https://api.github.com/users/caguero/following{/other_user}",
+   "gists_url": "https://api.github.com/users/caguero/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/caguero/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/caguero/subscriptions",
+   "organizations_url": "https://api.github.com/users/caguero/orgs",
+   "repos_url": "https://api.github.com/users/caguero/repos",
+   "events_url": "https://api.github.com/users/caguero/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/caguero/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "c38dc1b6894c33723fa3fe9fe8433389fdfaa2c6",
+    "url": "https://api.github.com/repos/gazebosim/gz-physics/commits/c38dc1b6894c33723fa3fe9fe8433389fdfaa2c6",
+    "html_url": "https://github.com/gazebosim/gz-physics/commit/c38dc1b6894c33723fa3fe9fe8433389fdfaa2c6"
+   }
+  ]
+ }
+]
