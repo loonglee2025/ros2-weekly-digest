@@ -1,0 +1,904 @@
+[
+ {
+  "sha": "7a4be044239b0e4a08f1d7489976a291871e4b89",
+  "node_id": "C_kwDOAVrxtdoAKDdhNGJlMDQ0MjM5YjBlNGEwOGYxZDc0ODk5NzZhMjkxODcxZTRiODk",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-29T14:05:17Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-29T14:05:17Z"
+   },
+   "message": "Remove public _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS definition (#3457)\n\nhttps://github.com/ros2/rclcpp/pull/1598 defined it on Windows, along\nwith new uses of `std::allocator<void>`, whose explicit specialization\nwas deprecated in C++17. Since it is public, it silences all of MSVC's\nC++17 deprecation warnings in every package that depends on `rclcpp`.\n\nC++20, which Rolling now uses, removed that specialization.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "a9ca80df326abb02199bda7822efc74258806795",
+    "url": "https://api.github.com/repos/ros2/rclcpp/git/trees/a9ca80df326abb02199bda7822efc74258806795"
+   },
+   "url": "https://api.github.com/repos/ros2/rclcpp/git/commits/7a4be044239b0e4a08f1d7489976a291871e4b89",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDDEdCRC1aQ7uu5UhlAAANqAQAAPaUfDHBnvIaW7qw3P9Ip4q\nhDHd9HiYmiIItJlNchkbcxLMcQL/1puhl+JEDZbVeoah7sx22M7oIateA94PjiYS\nLyHwLBUfGMVdjp0hQ+romC4UNmnW4nwKyk4YH3MLdNQoin1pySPb3jC++9+J9TkZ\nEt3zwVIagyn7zlqQTuR8MpXVobeaQXez0UX6GWShwiadqPEU7GmqbqWyyQlhd1PU\nrWvrguRWWAGcGDuiVGdYRUn9oFEpGBTY8ROHj2fvTnocgUyCfCrn3AKs9pZtRTFj\nAuorEa0HuTs/HFzsSbc0AezGFtRezp4Agjx3XHGzOi72oUwu3+WZIuvSGhw13xRS\nRW0cxT2fwKzbHR9JNCBngaG3VYWbOeZNOAvqiCiolA7XKjxE9CtKYovx++9cVj/s\nUCgciMqSWMB0okS4XvGfSBkBHPdJQpdqZzisAWMpzFDgMkpo+Sgd+ubIKjYh0cpG\nLMZoR6OLGvjWlEARq2uE7h98AWiQY4RBeto97g2pv4k84jG1iU8iPFPCefPqJs3u\nRYAAr5neQD9wer+k40Ebh32Tox7JZ0dFymYJK9Lv4NgCqTA1YhyCmbrPnc0B5eun\nU0Xo97Txbuoub5aaJabVRfqGM/On04mjGbou6gAxTAZK7ueW88Pcl6D7rWTCvJOD\nExCe5mgQ1jVF1TZ6Dm3/\n=kcvg\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree a9ca80df326abb02199bda7822efc74258806795\nparent 919bfa02e5ac925a018bb2f3637f4f5c5848ce04\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795961117 -0800\ncommitter GitHub <noreply@github.com> 1795961117 +0100\n\nRemove public _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS definition (#3457)\n\nhttps://github.com/ros2/rclcpp/pull/1598 defined it on Windows, along\nwith new uses of `std::allocator<void>`, whose explicit specialization\nwas deprecated in C++17. Since it is public, it silences all of MSVC's\nC++17 deprecation warnings in every package that depends on `rclcpp`.\n\nC++20, which Rolling now uses, removed that specialization.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-29T14:05:17Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclcpp/commits/7a4be044239b0e4a08f1d7489976a291871e4b89",
+  "html_url": "https://github.com/ros2/rclcpp/commit/7a4be044239b0e4a08f1d7489976a291871e4b89",
+  "comments_url": "https://api.github.com/repos/ros2/rclcpp/commits/7a4be044239b0e4a08f1d7489976a291871e4b89/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "919bfa02e5ac925a018bb2f3637f4f5c5848ce04",
+    "url": "https://api.github.com/repos/ros2/rclcpp/commits/919bfa02e5ac925a018bb2f3637f4f5c5848ce04",
+    "html_url": "https://github.com/ros2/rclcpp/commit/919bfa02e5ac925a018bb2f3637f4f5c5848ce04"
+   }
+  ]
+ },
+ {
+  "sha": "919bfa02e5ac925a018bb2f3637f4f5c5848ce04",
+  "node_id": "C_kwDOAVrxtdoAKDkxOWJmYTAyZTVhYzkyNWEwMThiYjJmMzYzN2Y0ZjVjNTg0OGNlMDQ",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-29T01:41:45Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-29T01:41:45Z"
+   },
+   "message": "Fix non-const shared_ptr callback deprecation warnings with GCC (#3450)\n\nSubscription callbacks taking a `std::shared_ptr` to a non-const\nmessage were deprecated in https://github.com/ros2/rclcpp/pull/2975\n(Lyrical), but the `[[deprecated]]` function,\n`AnySubscriptionCallback::set_deprecated()`, is only used inside rclcpp\nheaders. Downstream packages include these as system headers, and GCC\ndoes not show warnings located in system headers, even if user code\ntriggered the template instantiation, so only Clang >= 18 shows the\nwarning.\n\nInstead, add `[[deprecated]]` overloads of `create_subscription()` and\n`create_generic_subscription()` (free functions and `Node` and\n`LifecycleNode` member functions), constrained to the deprecated\ncallback signatures, so that the warning is located at the user's call.\nMove the `create_generic_subscription()` implementation to\n`rclcpp::detail` so that both overloads can use it, like\n`create_subscription()`. Then remove `set_deprecated()` and the\n`RCLCPP_AVOID_DEPRECATIONS_FOR_UNIT_TESTS` macro.\n\nSince GCC users will only see the warning starting with Makoa, add TODOs\nto remove these overloads and the support for these callback signatures\nafter Makoa.\n\nAlso update the `rclcpp_action` tests that used a deprecated callback.\n\nPart of https://github.com/ros2/rclcpp/issues/3176\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "5e4522296509f8bf8096900dedf872f76b2c2467",
+    "url": "https://api.github.com/repos/ros2/rclcpp/git/trees/5e4522296509f8bf8096900dedf872f76b2c2467"
+   },
+   "url": "https://api.github.com/repos/ros2/rclcpp/git/commits/919bfa02e5ac925a018bb2f3637f4f5c5848ce04",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrC4LZCRC1aQ7uu5UhlAAA7aMQABvgnIZSmHxmRvg1w8q1sYgK\nmhlBGlfEmk6itQBstTAMcFEbaB40PEeNCpVZguPo06/h7TtjoAktZm0/nnbKAZQy\nlUo2Jgoi6GIfBU0oyEPDI7Ig+BZ5vynrwSaPBgMDpH4jnHZKYkCmVVvD6K8DxcQg\nAa8g+iSpJDJih7HsHne+Z2W7fklD0CkF3KopY2ckXDLbNOQvsoTDBk//7H+JcieE\nge7l+5kd/3QgJzfqTKo5w1/3PCrI3KH50uVMU1Erhq0pMQQpq2By8KAK1g1zPKtH\nsxdvX9thny6Au4YDjMi1dZ+frPa5Ux3qYwmrAZLOL0NUC24iK1jI19AGwjxW0l0G\nSD50tgHoV8yPOZ4KAaDO0Kw9y4/ShexxzgEIqSGBq9s4BNc62e73zvkfzeFxzvQ2\nuqexg/a65zLq4Yw4CNWSBIi5niC5UEJ/BJkee5Rjd1QOQCatfwX7zBj4kns5HLRy\niIfxlB36SI430iurkJV6LYteN6dBgFDA50OX1N0Akgi64ix/YiAoQaJ4jXAhjNKF\nKVWjUrCb4j+7nTwnIAgj+eaQgXOkDPfMkae7cckkdBXw/uHIKFOJ71yx3lRnyC4x\nPZjgLzh210tzjHVgydacccNIt6ZyLRI8vfx/RIcHm6yIz6OpGmRBxAws3r4zCwfG\naS75clT1t4+fnUrk+cG6\n=0PwS\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 5e4522296509f8bf8096900dedf872f76b2c2467\nparent 3dbfe9da5326800d1cdcfc0695c9e3e98658b79c\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795916505 -0800\ncommitter GitHub <noreply@github.com> 1795916505 +0900\n\nFix non-const shared_ptr callback deprecation warnings with GCC (#3450)\n\nSubscription callbacks taking a `std::shared_ptr` to a non-const\nmessage were deprecated in https://github.com/ros2/rclcpp/pull/2975\n(Lyrical), but the `[[deprecated]]` function,\n`AnySubscriptionCallback::set_deprecated()`, is only used inside rclcpp\nheaders. Downstream packages include these as system headers, and GCC\ndoes not show warnings located in system headers, even if user code\ntriggered the template instantiation, so only Clang >= 18 shows the\nwarning.\n\nInstead, add `[[deprecated]]` overloads of `create_subscription()` and\n`create_generic_subscription()` (free functions and `Node` and\n`LifecycleNode` member functions), constrained to the deprecated\ncallback signatures, so that the warning is located at the user's call.\nMove the `create_generic_subscription()` implementation to\n`rclcpp::detail` so that both overloads can use it, like\n`create_subscription()`. Then remove `set_deprecated()` and the\n`RCLCPP_AVOID_DEPRECATIONS_FOR_UNIT_TESTS` macro.\n\nSince GCC users will only see the warning starting with Makoa, add TODOs\nto remove these overloads and the support for these callback signatures\nafter Makoa.\n\nAlso update the `rclcpp_action` tests that used a deprecated callback.\n\nPart of https://github.com/ros2/rclcpp/issues/3176\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-29T01:41:45Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclcpp/commits/919bfa02e5ac925a018bb2f3637f4f5c5848ce04",
+  "html_url": "https://github.com/ros2/rclcpp/commit/919bfa02e5ac925a018bb2f3637f4f5c5848ce04",
+  "comments_url": "https://api.github.com/repos/ros2/rclcpp/commits/919bfa02e5ac925a018bb2f3637f4f5c5848ce04/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "3dbfe9da5326800d1cdcfc0695c9e3e98658b79c",
+    "url": "https://api.github.com/repos/ros2/rclcpp/commits/3dbfe9da5326800d1cdcfc0695c9e3e98658b79c",
+    "html_url": "https://github.com/ros2/rclcpp/commit/3dbfe9da5326800d1cdcfc0695c9e3e98658b79c"
+   }
+  ]
+ },
+ {
+  "sha": "3dbfe9da5326800d1cdcfc0695c9e3e98658b79c",
+  "node_id": "C_kwDOAVrxtdoAKDNkYmZlOWRhNTMyNjgwMGQxY2RjZmMwNjk1YzllM2U5ODY1OGI3OWM",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-28T00:15:41Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-28T00:15:41Z"
+   },
+   "message": "Remove deprecated MemoryStrategy and AllocatorMemoryStrategy (#3444)\n\n`MemoryStrategy` and `AllocatorMemoryStrategy` have been deprecated\nsince https://github.com/ros2/rclcpp/pull/3136 (Lyrical), as the\nexecutors do not use them anymore, with a note to remove them after\nLyrical. Also remove their tests, which were marked for removal after\nLyrical, and the `rclcpp.hpp` documentation entries for them and for\n`rclcpp/memory_strategies.hpp`, which was already removed.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "55c97fdf0e3cd8bae20023c20cac97797c648f4b",
+    "url": "https://api.github.com/repos/ros2/rclcpp/git/trees/55c97fdf0e3cd8bae20023c20cac97797c648f4b"
+   },
+   "url": "https://api.github.com/repos/ros2/rclcpp/git/commits/3dbfe9da5326800d1cdcfc0695c9e3e98658b79c",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCh0tCRC1aQ7uu5UhlAAAMCYQAARaBrc5cd784MOtoAzMkJnP\nf8IShL+36NUKXiLef88Vy71Ibl+pK43zQZHOSgY76q8fRCBObh9lYogO8/XOZrdU\nlIuxtuj6krXtul4PjyYhE1wxh4BqCAspNaAT+n/sFKjgRnA7VXmaumvEr3WmPkeF\nSnn/JRHUpdkzPVlLoYHucsUbydvkrp73PXVDCEA09j+Qv7cNynK8znTqX1EnItJX\nu3xE4wsGIuvKEbC8UT9PK6v5zhYOkQHJu4aTeJMO2Z4Vwx7xoq6OMGv26GyDhEsO\nQEt/JbU6u5v/AL6XTjcI4Jnei2jahDg2R88fzuAmVRiqeEODAvjkBqniaZtc+6Pp\nJosB+gjevK1AW9J4m0czPQGFWVxTF7GtSaSk5vmFTZGzPFDfYf5RvJz0HCQ4cFTu\na/mPC/KXHgk2kngF6SodAINwQEJxfKuKGvktJnHFSfkkZf7pGuXiYl5AisTFPpOP\nOgxHAlLvItGRmsHFpAVTveIJfmJDdaf132/6CBrOO8FTAbOymbfUwTgKKiEbFLA+\nmxZguzMd42fgs93Ynn5+lAEUl1PuIdhPGU8T1Bdr+bpFAhRza+PBAgLdbVaLHSK/\npcyw+/xGKdIYFI/Dd+p3CBz29ogIjtzqBcBL5bQddUEKXWZ6SIpZ6LUKZMz32f06\nGyH+8jdxtzyHPMOPDtAr\n=8F4f\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 55c97fdf0e3cd8bae20023c20cac97797c648f4b\nparent e4e9ad12fddb9b2f61ac77fb53394b1ffe3bdf70\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795824941 -0800\ncommitter GitHub <noreply@github.com> 1795824941 -0800\n\nRemove deprecated MemoryStrategy and AllocatorMemoryStrategy (#3444)\n\n`MemoryStrategy` and `AllocatorMemoryStrategy` have been deprecated\nsince https://github.com/ros2/rclcpp/pull/3136 (Lyrical), as the\nexecutors do not use them anymore, with a note to remove them after\nLyrical. Also remove their tests, which were marked for removal after\nLyrical, and the `rclcpp.hpp` documentation entries for them and for\n`rclcpp/memory_strategies.hpp`, which was already removed.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-28T00:15:42Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclcpp/commits/3dbfe9da5326800d1cdcfc0695c9e3e98658b79c",
+  "html_url": "https://github.com/ros2/rclcpp/commit/3dbfe9da5326800d1cdcfc0695c9e3e98658b79c",
+  "comments_url": "https://api.github.com/repos/ros2/rclcpp/commits/3dbfe9da5326800d1cdcfc0695c9e3e98658b79c/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "e4e9ad12fddb9b2f61ac77fb53394b1ffe3bdf70",
+    "url": "https://api.github.com/repos/ros2/rclcpp/commits/e4e9ad12fddb9b2f61ac77fb53394b1ffe3bdf70",
+    "html_url": "https://github.com/ros2/rclcpp/commit/e4e9ad12fddb9b2f61ac77fb53394b1ffe3bdf70"
+   }
+  ]
+ },
+ {
+  "sha": "e4e9ad12fddb9b2f61ac77fb53394b1ffe3bdf70",
+  "node_id": "C_kwDOAVrxtdoAKGU0ZTlhZDEyZmRkYjliMmY2MWFjNzdmYjUzMzk0YjFmZmUzYmRmNzA",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-28T00:08:06Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-28T00:08:06Z"
+   },
+   "message": "Remove deprecated free spin_some() and spin_all() functions (#3448)\n\n`rclcpp::spin_some()` and `rclcpp::spin_all()` have been deprecated\nsince https://github.com/ros2/rclcpp/pull/2848 (Lyrical), since they\ncreate a new executor and add the node to it on every call. Use the\nmethods with the same names on an executor instead.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "0e4602c0f917eab1f2470cc7e64abfe92908bbd0",
+    "url": "https://api.github.com/repos/ros2/rclcpp/git/trees/0e4602c0f917eab1f2470cc7e64abfe92908bbd0"
+   },
+   "url": "https://api.github.com/repos/ros2/rclcpp/git/commits/e4e9ad12fddb9b2f61ac77fb53394b1ffe3bdf70",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrChtmCRC1aQ7uu5UhlAAAEv0QAK+3wSyK1bAjW2BIW+QhWS4B\ng0Kz0wUdhHpv2deKHX1igw1bFXAfSLdauunq/mnjIWA0qan0YJpo/caRMaDbK/Pf\ndT4ZN/gq/uqblimWbjn/GxlDlkRPWfdy7COaO55zUcSOHlKCysnqqT9D+5vOoo18\nRJd5uW+fJ5Vaw2zcsR9w0eFNjYXhCBFwlOankAbBeBGTqksPYe9qvUL1x3Rbly7z\nAS3bv2oXhkYrLUFZNxZ065tgZVaSl6ptR2txRh/Vo9LaxbcFj7gV2yR9pBD2OmOp\nmWP86y2ORW87zuYxlRGHj3hFtbK4CTmQQFE+igjeuVL4OfoT1ajrI1gCpR9vni/f\nQ+eDJpe0XRF80g/05XWdixUmhBClwIALbm51Hsnmhtg5R330FThTJ9wUsvK8O9v3\nQdF5blqfyXCMsp9tRUNrKIiX1HYpiuPABaFpcBw7sqF3tTY1VSRY8w4xJod4D0Sz\n91ofR+6a0vquuT2sDCZ5fvY9316I/HGils4CapNoaU2CiRIVObKKrWO+5fmQ8PKF\nE8Vp/9Z1L01/cJDveYU5Qotro906VVZHlkijeiLW8BHEIIiWcOspHUepZomAKkK5\nDLI8U805x/Jo9wGJA9azIqeo1VtSIKDDo5NrGg6+yhv2+thVD8HigNI47ERxgur6\noE9QjPDzArbNlMuGS8kV\n=fgj3\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 0e4602c0f917eab1f2470cc7e64abfe92908bbd0\nparent 2e2d11ec2dcb179d1f184c73d09cd0c43877fc15\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795824486 -0800\ncommitter GitHub <noreply@github.com> 1795824486 +0900\n\nRemove deprecated free spin_some() and spin_all() functions (#3448)\n\n`rclcpp::spin_some()` and `rclcpp::spin_all()` have been deprecated\nsince https://github.com/ros2/rclcpp/pull/2848 (Lyrical), since they\ncreate a new executor and add the node to it on every call. Use the\nmethods with the same names on an executor instead.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-28T00:08:06Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclcpp/commits/e4e9ad12fddb9b2f61ac77fb53394b1ffe3bdf70",
+  "html_url": "https://github.com/ros2/rclcpp/commit/e4e9ad12fddb9b2f61ac77fb53394b1ffe3bdf70",
+  "comments_url": "https://api.github.com/repos/ros2/rclcpp/commits/e4e9ad12fddb9b2f61ac77fb53394b1ffe3bdf70/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "2e2d11ec2dcb179d1f184c73d09cd0c43877fc15",
+    "url": "https://api.github.com/repos/ros2/rclcpp/commits/2e2d11ec2dcb179d1f184c73d09cd0c43877fc15",
+    "html_url": "https://github.com/ros2/rclcpp/commit/2e2d11ec2dcb179d1f184c73d09cd0c43877fc15"
+   }
+  ]
+ },
+ {
+  "sha": "2e2d11ec2dcb179d1f184c73d09cd0c43877fc15",
+  "node_id": "C_kwDOAVrxtdoAKDJlMmQxMWVjMmRjYjE3OWQxZjE4NGM3M2QwOWNkMGM0Mzg3N2ZjMTU",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T23:17:24Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T23:17:24Z"
+   },
+   "message": "Remove deprecated component_container_{mt,isolated,event} (#3447)\n\nThese executables have been deprecated since\nhttps://github.com/ros2/rclcpp/pull/3134 (Lyrical), which said that\nthey would be removed in M-turtle, in favor of `component_container`\nwith the `--executor-type` and `--isolated` options.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "744f9920ffe06b4977b1641fbc058872b710f4c8",
+    "url": "https://api.github.com/repos/ros2/rclcpp/git/trees/744f9920ffe06b4977b1641fbc058872b710f4c8"
+   },
+   "url": "https://api.github.com/repos/ros2/rclcpp/git/commits/2e2d11ec2dcb179d1f184c73d09cd0c43877fc15",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCg+ECRC1aQ7uu5UhlAAAduEQAJURZzu/XgMGTV8z6XJwRreV\nelq7d92YOEfu0jxYj3jFvLX22CnMcsIFPKk8FlKRnCIJPo7VBC0cowdj6Bax3LvV\njuXdRJCbGGEN89RE47enuLeVREJ2dd4DMoLEsEMD5lVOLxIk7miZchMLIknYY7NK\ng1XO945TFOGosJDb5mdGB4XLbA0KY458TB5C+kO7gnglazOwgl6FGVU5sLOmAUjR\nrOGtqlP0fI7e7vsxbEms3Dd43Z/cqci909s1U/NOwqkwOA/G+JX+27REPbR54f8Y\nU3S/Z3++GuVv1f51PzD6ATEFKIBOOsUjgV7/gesKCKJN/WCpW6XtkwW8QXM9vCoE\nPO2h9ps7S91rIKO4m16Y7QaAOTySGPOseM7ClWXPoLlRZeXA2VULGWHrSecW9Oo7\ngHM/QD+lcXOT6pOMbMI5U/Fn7lektGalu7Cnx+Q8ZVYvdvoXQDx0zU1mYcefrC+l\ndA9KMtVzjDHqpjMDR3gTfRHk7k2Meq2AoMXrzjtNuA/BmRDlKEmN6puIIY0iB2lJ\nh22T182m0GN5QaHEHidKQFopDM0gppEBhPhhLEyZAMe9ZUfWXelsl4feElmORfNm\nQPHR/BcseWGM2KBz/+Tj3KWY1IXVghmnZapfwjlXIAYFv/ZThfSYZ7vsTitHGnIP\n6nVfsve+G6WTEy3qCszf\n=bQRF\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 744f9920ffe06b4977b1641fbc058872b710f4c8\nparent 585664e5e5e195721b4648e108959f55202d52ac\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795821444 -0800\ncommitter GitHub <noreply@github.com> 1795821444 -0800\n\nRemove deprecated component_container_{mt,isolated,event} (#3447)\n\nThese executables have been deprecated since\nhttps://github.com/ros2/rclcpp/pull/3134 (Lyrical), which said that\nthey would be removed in M-turtle, in favor of `component_container`\nwith the `--executor-type` and `--isolated` options.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T23:17:25Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclcpp/commits/2e2d11ec2dcb179d1f184c73d09cd0c43877fc15",
+  "html_url": "https://github.com/ros2/rclcpp/commit/2e2d11ec2dcb179d1f184c73d09cd0c43877fc15",
+  "comments_url": "https://api.github.com/repos/ros2/rclcpp/commits/2e2d11ec2dcb179d1f184c73d09cd0c43877fc15/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "585664e5e5e195721b4648e108959f55202d52ac",
+    "url": "https://api.github.com/repos/ros2/rclcpp/commits/585664e5e5e195721b4648e108959f55202d52ac",
+    "html_url": "https://github.com/ros2/rclcpp/commit/585664e5e5e195721b4648e108959f55202d52ac"
+   }
+  ]
+ },
+ {
+  "sha": "585664e5e5e195721b4648e108959f55202d52ac",
+  "node_id": "C_kwDOAVrxtdoAKDU4NTY2NGU1ZTVlMTk1NzIxYjQ2NDhlMTA4OTU5ZjU1MjAyZDUyYWM",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T18:07:42Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T18:07:42Z"
+   },
+   "message": "Pass --ros-args before remap rules in node interface tests (#3443)\n\n`TestNodeService` and `TestNodeTopics` passed `-r foo:=bar` without\n`--ros-args`, so `foo:=bar` was only applied as a remap rule through\n`rcl`'s deprecated support for remap rules outside of `--ros-args`.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "eae794bef3fd9f2097fc7aa075a4184227d9e004",
+    "url": "https://api.github.com/repos/ros2/rclcpp/git/trees/eae794bef3fd9f2097fc7aa075a4184227d9e004"
+   },
+   "url": "https://api.github.com/repos/ros2/rclcpp/git/commits/585664e5e5e195721b4648e108959f55202d52ac",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCcbuCRC1aQ7uu5UhlAAAZUQQADgMnEwcSdBByHh7K9wuSGUC\nb/to5NA3v/k/To7dMEkLr63v2EVmxmYjYjw39g54h29cAkBYU8M3wlEiV5EzMnuI\nQI4cTFRulbGfTu5z+yIVj7gJWj6Hceytz+ODEz9hw/3S+YkGrftrrC1rd+Zy1ZoL\nJBIK0I/s1lLKEsXrgvPbx1pxOQdfMgPw0KHz/YDYleO4YWWWo72G/2/GVOqoFHwK\ns8S7NqJ+SSHAgTBmxVozjCMOBdufbisrLMO/vQug70mjt+7zYWsUd6BocKCW5BuV\nKDFTQNakpLlmvDABuRWLnnEtx5WS9vF+XXuOXdei1iiRHjai3+8MdZTgPMKeolV9\nu7BtW5DLy5aa2AEqwZzgQrVR53wezvCpCU+9HChEPS3kmvlgvoxOdrUvlrjS87Vm\nsiMNyBkIZJXRi4OeMPuixPgfwk2jewZva0OHVceGrMAvrl2TJQa09qnJP8pNYMWs\nWie6Y+ZIMKbI6M90TEfU0JzaOYcFydVff1We7l/NiAmZ0vymHKZS5eQdwS7Uc9nf\n8vAj/0YJ1lIeWAODUgb909n3JWVCMUYgXXKvaF+PYjW/3HSsEiXPAvUnETmukf/+\nIY9AJBragqCOUENbWjheTqGH1NkSOB1USDxhGfi9A/1msWOsc3ezCu6HFTOE9DWT\n29YTQNCHnnUsNTyHZZOR\n=DNae\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree eae794bef3fd9f2097fc7aa075a4184227d9e004\nparent dd1a4f445d78b5bf2747179d5b28f33f8bf82552\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795802862 -0800\ncommitter GitHub <noreply@github.com> 1795802862 -0800\n\nPass --ros-args before remap rules in node interface tests (#3443)\n\n`TestNodeService` and `TestNodeTopics` passed `-r foo:=bar` without\n`--ros-args`, so `foo:=bar` was only applied as a remap rule through\n`rcl`'s deprecated support for remap rules outside of `--ros-args`.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T18:07:42Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclcpp/commits/585664e5e5e195721b4648e108959f55202d52ac",
+  "html_url": "https://github.com/ros2/rclcpp/commit/585664e5e5e195721b4648e108959f55202d52ac",
+  "comments_url": "https://api.github.com/repos/ros2/rclcpp/commits/585664e5e5e195721b4648e108959f55202d52ac/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "dd1a4f445d78b5bf2747179d5b28f33f8bf82552",
+    "url": "https://api.github.com/repos/ros2/rclcpp/commits/dd1a4f445d78b5bf2747179d5b28f33f8bf82552",
+    "html_url": "https://github.com/ros2/rclcpp/commit/dd1a4f445d78b5bf2747179d5b28f33f8bf82552"
+   }
+  ]
+ },
+ {
+  "sha": "dd1a4f445d78b5bf2747179d5b28f33f8bf82552",
+  "node_id": "C_kwDOAVrxtdoAKGRkMWE0ZjQ0NWQ3OGI1YmYyNzQ3MTc5ZDViMjhmMzNmOGJmODI1NTI",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T08:54:09Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T08:54:09Z"
+   },
+   "message": "Remove deprecated NodeParameters::CallbacksContainerType (#3442)\n\n`CallbacksContainerType` has been deprecated since\nhttps://github.com/ros2/rclcpp/pull/1947 (Iron) in favor of\n`OnSetCallbacksHandleContainer`.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "3060655e1cc401dad276eb197c875a830e66e167",
+    "url": "https://api.github.com/repos/ros2/rclcpp/git/trees/3060655e1cc401dad276eb197c875a830e66e167"
+   },
+   "url": "https://api.github.com/repos/ros2/rclcpp/git/commits/dd1a4f445d78b5bf2747179d5b28f33f8bf82552",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCUUxCRC1aQ7uu5UhlAAA8g8QADaKg8Ym42/G7ph1Oc+a+ABj\nOviv1yTpUxS+8G44HhH2t8SWBG7XAt5XHBOjzQcHjxS+TcqAdBPvEN/Q36Xj0+Sa\nZxCzv4Xxt7O48yMfzPue4AUiExfy5OTwZ8qAVhUPVskWVXm2s6hU8ZTr0EffCso0\nWOKh878jOXSVNkdSStM+hlt2hjJTmPjtTm9MxTleEbHGT4Lzn42ckic1vOCy43Ik\nL2zJZ38csx2nCy2uy8KvI9iX6F9go20cpKnVoownP+MrB2zXObqlqjpxJDyit9CU\nbhP2fLvmVwgyZhpbRmZasjOOyS6012ke+od7yzoVi9AT7jUIS2Yf4SxA1gocdFFy\nk/tgOhzozapsnJqsJZJkqdlyu1e0+nB52BPnXMjZYEZsQLRGJbTqjvS0rFmBTWhg\nZ/QfW0ii7c3OJS+w6euCz3xzfR1bMf/Mr6zCk1csBzcY8TeVJkBktSMipEAQ73bl\nXrUveJWDeSMAaR4lWEQVQvRt6QpoQNs7I6CKjheiShhvH3FhkcHt+UOSb3DXPOB/\nl4ormmB2uu+Dp8zHsdI57c07j+Rt7pzew7xAL4R28VYQ68tzI0XYIlNN7khqE4sf\nLozV2z5SKtueLJ+jKTIzAp1jfX7YujZHCpIPt1i1iBVDIgBCKnLcW6cHINpBg6MC\nBcXNSR9PU2bjUW5+pkK9\n=R+Er\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 3060655e1cc401dad276eb197c875a830e66e167\nparent 0c8d39f34319476b8c1a3fe885690ad701b7a01a\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795769649 -0800\ncommitter GitHub <noreply@github.com> 1795769649 +0100\n\nRemove deprecated NodeParameters::CallbacksContainerType (#3442)\n\n`CallbacksContainerType` has been deprecated since\nhttps://github.com/ros2/rclcpp/pull/1947 (Iron) in favor of\n`OnSetCallbacksHandleContainer`.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T08:54:09Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclcpp/commits/dd1a4f445d78b5bf2747179d5b28f33f8bf82552",
+  "html_url": "https://github.com/ros2/rclcpp/commit/dd1a4f445d78b5bf2747179d5b28f33f8bf82552",
+  "comments_url": "https://api.github.com/repos/ros2/rclcpp/commits/dd1a4f445d78b5bf2747179d5b28f33f8bf82552/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "0c8d39f34319476b8c1a3fe885690ad701b7a01a",
+    "url": "https://api.github.com/repos/ros2/rclcpp/commits/0c8d39f34319476b8c1a3fe885690ad701b7a01a",
+    "html_url": "https://github.com/ros2/rclcpp/commit/0c8d39f34319476b8c1a3fe885690ad701b7a01a"
+   }
+  ]
+ },
+ {
+  "sha": "0c8d39f34319476b8c1a3fe885690ad701b7a01a",
+  "node_id": "C_kwDOAVrxtdoAKDBjOGQzOWYzNDMxOTQ3NmI4YzFhM2ZlODg1NjkwYWQ3MDFiN2EwMWE",
+  "commit": {
+   "author": {
+    "name": "Skyler Medeiros",
+    "email": "skye.galaxy@proton.me",
+    "date": "2026-11-25T18:11:02Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-25T18:11:02Z"
+   },
+   "message": "perf: look up EventsCBGExecutor timers by an id instead of weak_ptr (#3424)\n\n* fix: look up timers in EventsCBGExecutor timer manager by ID instead of weak ptr\n\nSigned-off-by: Skyler Medeiros <skye@polymathrobotics.com>\n\n* test: wait until the node's default callback group is removed before readding\n\nSigned-off-by: Skyler Medeiros <skye@polymathrobotics.com>\n\n---------\n\nSigned-off-by: Skyler Medeiros <skye@polymathrobotics.com>\nCo-authored-by: Skyler Medeiros <skye@polymathrobotics.com>",
+   "tree": {
+    "sha": "a216642b61c4c9f2d46c5e7344ce434eef5bb1b2",
+    "url": "https://api.github.com/repos/ros2/rclcpp/git/trees/a216642b61c4c9f2d46c5e7344ce434eef5bb1b2"
+   },
+   "url": "https://api.github.com/repos/ros2/rclcpp/git/commits/0c8d39f34319476b8c1a3fe885690ad701b7a01a",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrByS2CRC1aQ7uu5UhlAAAmKwQAFfs5jxfeqFO91GjefxJRBoa\n82oxu4E5fHRBjfOuYdHaplRj+uN7BnSIIi7h4JWBnrVfD5dbXOry75mfNvUUWdJJ\nZDHuSsuiy1l/cleu/atRO27r80zJ7QPc+aQEzxzM8qC/7wGbrlfpAdieEFV9KPp2\n76PE6hDxGCQ31cLPe7o6wrKnHxNfZoAU7fw04si5auvm4nOLH1vDlJNz8x7CsR5X\nsxv6jrJDRq3J62Ko4n8iZdWWDEisYRR5GTi8Ux2o74M0zIyq5QsohdLP7263KvrE\ntHmNUitIquIn7UZ0/zIdWrxm+NY8pzlswgN+OzEifL31eaRstOcQq7Zv/V+021j5\nroiYacJYR1WuycMWNf/iBQjBe4bfgBJ5iC66p0MhpxPBO8E5uRnALGUGFrNpQaOw\navDu/zr5To1NaGub+Cd4SGhKxeYTYHfb+KhfGgeu440d4ngijs+v0O1hoEYiADfY\nAjTg/aKH5Fe4UQUqyZkVFDsgaBSCSlXs6DVNMHJMXdMH14o4ZriSBpukS1MT1GrV\nGmU+FXj45SQwR1n6wwAJisy0a4ZlsqroO00XJQ7Qm3KG0T4DHIr2VU0jcrXbVmcQ\n6nsUMi1VRvSDxEGnWKVazEPi8t7YJw7hS56nhnxkvnQCl+y6lTXC8IIQIJN+19YD\nFvZdc4v/qTWLr3CzARs7\n=sIRw\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree a216642b61c4c9f2d46c5e7344ce434eef5bb1b2\nparent d2759e4523a511b3e73348ca2f9168214eed91cf\nauthor Skyler Medeiros <skye.galaxy@proton.me> 1795630262 -0800\ncommitter GitHub <noreply@github.com> 1795630262 -0800\n\nperf: look up EventsCBGExecutor timers by an id instead of weak_ptr (#3424)\n\n* fix: look up timers in EventsCBGExecutor timer manager by ID instead of weak ptr\n\nSigned-off-by: Skyler Medeiros <skye@polymathrobotics.com>\n\n* test: wait until the node's default callback group is removed before readding\n\nSigned-off-by: Skyler Medeiros <skye@polymathrobotics.com>\n\n---------\n\nSigned-off-by: Skyler Medeiros <skye@polymathrobotics.com>\nCo-authored-by: Skyler Medeiros <skye@polymathrobotics.com>",
+    "verified_at": "2026-11-25T18:11:02Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclcpp/commits/0c8d39f34319476b8c1a3fe885690ad701b7a01a",
+  "html_url": "https://github.com/ros2/rclcpp/commit/0c8d39f34319476b8c1a3fe885690ad701b7a01a",
+  "comments_url": "https://api.github.com/repos/ros2/rclcpp/commits/0c8d39f34319476b8c1a3fe885690ad701b7a01a/comments",
+  "author": {
+   "login": "skyegalaxy",
+   "id": 10948065,
+   "node_id": "MDQ6VXNlcjEwOTQ4MDY1",
+   "avatar_url": "https://avatars.githubusercontent.com/u/10948065?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/skyegalaxy",
+   "html_url": "https://github.com/skyegalaxy",
+   "followers_url": "https://api.github.com/users/skyegalaxy/followers",
+   "following_url": "https://api.github.com/users/skyegalaxy/following{/other_user}",
+   "gists_url": "https://api.github.com/users/skyegalaxy/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/skyegalaxy/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/skyegalaxy/subscriptions",
+   "organizations_url": "https://api.github.com/users/skyegalaxy/orgs",
+   "repos_url": "https://api.github.com/users/skyegalaxy/repos",
+   "events_url": "https://api.github.com/users/skyegalaxy/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/skyegalaxy/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "d2759e4523a511b3e73348ca2f9168214eed91cf",
+    "url": "https://api.github.com/repos/ros2/rclcpp/commits/d2759e4523a511b3e73348ca2f9168214eed91cf",
+    "html_url": "https://github.com/ros2/rclcpp/commit/d2759e4523a511b3e73348ca2f9168214eed91cf"
+   }
+  ]
+ },
+ {
+  "sha": "d2759e4523a511b3e73348ca2f9168214eed91cf",
+  "node_id": "C_kwDOAVrxtdoAKGQyNzU5ZTQ1MjNhNTExYjNlNzMzNDhjYTJmOTE2ODIxNGVlZDkxY2Y",
+  "commit": {
+   "author": {
+    "name": "Skyler Medeiros",
+    "email": "skye.galaxy@proton.me",
+    "date": "2026-11-24T16:19:18Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-24T16:19:18Z"
+   },
+   "message": "fix(scheduler): always wakeup worker threads for ready entities in reentrant groups (#3426)\n\nSigned-off-by: Skyler Medeiros <skye@polymathrobotics.com>\nCo-authored-by: Skyler Medeiros <skye@polymathrobotics.com>",
+   "tree": {
+    "sha": "d69c1837a5301e5a1804be45768522e022342af7",
+    "url": "https://api.github.com/repos/ros2/rclcpp/git/trees/d69c1837a5301e5a1804be45768522e022342af7"
+   },
+   "url": "https://api.github.com/repos/ros2/rclcpp/git/commits/d2759e4523a511b3e73348ca2f9168214eed91cf",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBbkGCRC1aQ7uu5UhlAAAeDYQAJUO2WTbC1gUVO0uRP2DP4Mx\nC0HeGjKBuaCydZUI/9WhILp+F+ZzG4YZPJX0LkVg1/UspDxl40mLto61IfJssWEw\nMbLKsXtdBxcv1f7ulS83bWB7nIn4hs7dQTOfMVDkMvtFn+CMmtndRieIzws4pH7h\nPVAT+oZWx9+oyr3Q6/BFnd33vf3ZQueSBQBkCtIOOrRJ2CWawLoGFK0n8FHeZhmw\n46PN4J4o+hTAb0FPGRE+Q7KuPqulvoe4A/eX1kLdEi9Wh5BbXfd09ZVlkqTv/Jm6\nW6/+ZB409Qx5fidDyxyfF0IRwvZ8Cx6DMyontXpZ2EM68r77QMcjjhi66GPokEf9\nwMyGAxK9TjBYhVDlNaWErlqXd+FCF8pIcV+P3CZvII7+2hfKvFzuy/KNvmQgUYg8\ngfqbSIE7I/RCLF0rSjaJHyr4/5Ch+hK4V838Xxl5LZ+7uSWqTDYz81Wn21H7OROy\nGU2vqQjMVJBPdq9VDdH3QUJl0dPwODk2mr5NYpiTtL9q+4dWvj5eVxRlEmOEh8C7\nQ0zyzoTcHi2W4gG7ZaupHqtuW79rkBS2q68RmI5CCw4695I2IvI4LYLy9etOvYri\nlKO/V7xW/rgY91lQCkiPfYnDn2QzfWEnXZh/CLTdvVgnpl64p/zA1YIJxaZ6b/oC\nlc+IUCpiuuVFNbiva8i/\n=JVcT\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree d69c1837a5301e5a1804be45768522e022342af7\nparent 3d91c3bb4f9f34e7c8e1b5e1febffd0b27c832cb\nauthor Skyler Medeiros <skye.galaxy@proton.me> 1795537158 -0800\ncommitter GitHub <noreply@github.com> 1795537158 -0800\n\nfix(scheduler): always wakeup worker threads for ready entities in reentrant groups (#3426)\n\nSigned-off-by: Skyler Medeiros <skye@polymathrobotics.com>\nCo-authored-by: Skyler Medeiros <skye@polymathrobotics.com>",
+    "verified_at": "2026-11-24T16:19:18Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclcpp/commits/d2759e4523a511b3e73348ca2f9168214eed91cf",
+  "html_url": "https://github.com/ros2/rclcpp/commit/d2759e4523a511b3e73348ca2f9168214eed91cf",
+  "comments_url": "https://api.github.com/repos/ros2/rclcpp/commits/d2759e4523a511b3e73348ca2f9168214eed91cf/comments",
+  "author": {
+   "login": "skyegalaxy",
+   "id": 10948065,
+   "node_id": "MDQ6VXNlcjEwOTQ4MDY1",
+   "avatar_url": "https://avatars.githubusercontent.com/u/10948065?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/skyegalaxy",
+   "html_url": "https://github.com/skyegalaxy",
+   "followers_url": "https://api.github.com/users/skyegalaxy/followers",
+   "following_url": "https://api.github.com/users/skyegalaxy/following{/other_user}",
+   "gists_url": "https://api.github.com/users/skyegalaxy/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/skyegalaxy/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/skyegalaxy/subscriptions",
+   "organizations_url": "https://api.github.com/users/skyegalaxy/orgs",
+   "repos_url": "https://api.github.com/users/skyegalaxy/repos",
+   "events_url": "https://api.github.com/users/skyegalaxy/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/skyegalaxy/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "3d91c3bb4f9f34e7c8e1b5e1febffd0b27c832cb",
+    "url": "https://api.github.com/repos/ros2/rclcpp/commits/3d91c3bb4f9f34e7c8e1b5e1febffd0b27c832cb",
+    "html_url": "https://github.com/ros2/rclcpp/commit/3d91c3bb4f9f34e7c8e1b5e1febffd0b27c832cb"
+   }
+  ]
+ },
+ {
+  "sha": "3d91c3bb4f9f34e7c8e1b5e1febffd0b27c832cb",
+  "node_id": "C_kwDOAVrxtdoAKDNkOTFjM2JiNGY5ZjM0ZTdjOGUxYjVlMWZlYmZmZDBiMjdjODMyY2I",
+  "commit": {
+   "author": {
+    "name": "Tomoya Fujita",
+    "email": "fujita.tomoya@triorb.co.jp",
+    "date": "2026-11-24T09:03:09Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-24T09:03:09Z"
+   },
+   "message": "Make Service::send_response take a const response (#3400)\n\nService<ServiceT>::send_response now takes const ServiceT::Response &, and GenericService::send_response takes const SharedResponse &. The response is only forwarded to rcl_send_response, which now takes a const pointer. Existing callers passing non-const responses continue to compile.\n\nCompanion change for ros2/rmw#437, which makes rmw_send_response take a const void * ros_response. A response only needs to be read to be serialized and sent, so the pointer should be const, consistent with rmw_send_request.\n\nSigned-off-by: Tomoya Fujita <fujita.tomoya@triorb.co.jp>\nCo-authored-by: Claude Fable 5.1 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "94b3a25ac8f7c1ff0f27c46f1bceb4abe652438f",
+    "url": "https://api.github.com/repos/ros2/rclcpp/git/trees/94b3a25ac8f7c1ff0f27c46f1bceb4abe652438f"
+   },
+   "url": "https://api.github.com/repos/ros2/rclcpp/git/commits/3d91c3bb4f9f34e7c8e1b5e1febffd0b27c832cb",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBVLOCRC1aQ7uu5UhlAAAJ3YQAIVjloDNbHjspVxJ0O2CpAgK\npF/hUBrqs6Gc7/F2KscfvqZZFobyGndotblCNSq/Ex3Z+HBsrDQQUk0Y1mPerjaB\n4wzixR6oMId+TrsIZUo+0deFgM7F3Kn2cGEVmrdyuzePR+mINUeAxNp/6r9tcSM0\nRgTrUrEUQzSNUkLqUpZgjFEUZbMIss4vs3NKiLgVDZ9bepqN+FPLb12Ur4NcNAp4\naTsaH5f9fDm7f1zSUT/tMxelfkzwRf06bJvUJeoCdWBJ4tUTmDELSGJc8fq/tYVL\nJybdX8JA6+cB+Pm0PxfxbZv9T4NUfTlMP7DlcieXAC+/+Q27rTB5cv1iF1OuBhTX\n8ob+6AphkcFxGZy8+WkNgQrg5npou/+n76vl9SeQez1Ft5kxw2miAbIL3+SrLOsZ\nfIXw/BQ6lCp0MWYIHWZkAyuLxyqugDTlSYq2R9UCUgOa5IC1noELGi+XLYcZxh0K\nE3WTLGpkMMryIy8e8xOPueT7+ARI4j+aNpiWuorVGb2TYUnweWatNE/6T6wiJHsL\nhntA3XfArVEYCgvLkXu00Ei+jvjwB+RdT88TyQW/H4PtkMHcfyUrTO80ydy9+NtD\nNW98IHYSMIalpE7nVVr9/AY6bu+X/R1oW7nFBt91kpqCkOViA2gNvhe171x21pK8\nVnbjCmevKp2YjaLmks8e\n=pFIh\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 94b3a25ac8f7c1ff0f27c46f1bceb4abe652438f\nparent 8d494e12611b1b389400e8e50786cf0a7fecd0c2\nauthor Tomoya Fujita <fujita.tomoya@triorb.co.jp> 1795510989 +0900\ncommitter GitHub <noreply@github.com> 1795510989 +0100\n\nMake Service::send_response take a const response (#3400)\n\nService<ServiceT>::send_response now takes const ServiceT::Response &, and GenericService::send_response takes const SharedResponse &. The response is only forwarded to rcl_send_response, which now takes a const pointer. Existing callers passing non-const responses continue to compile.\n\nCompanion change for ros2/rmw#437, which makes rmw_send_response take a const void * ros_response. A response only needs to be read to be serialized and sent, so the pointer should be const, consistent with rmw_send_request.\n\nSigned-off-by: Tomoya Fujita <fujita.tomoya@triorb.co.jp>\nCo-authored-by: Claude Fable 5.1 <noreply@anthropic.com>",
+    "verified_at": "2026-11-24T09:03:10Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclcpp/commits/3d91c3bb4f9f34e7c8e1b5e1febffd0b27c832cb",
+  "html_url": "https://github.com/ros2/rclcpp/commit/3d91c3bb4f9f34e7c8e1b5e1febffd0b27c832cb",
+  "comments_url": "https://api.github.com/repos/ros2/rclcpp/commits/3d91c3bb4f9f34e7c8e1b5e1febffd0b27c832cb/comments",
+  "author": {
+   "login": "fujitatomoya",
+   "id": 43395114,
+   "node_id": "MDQ6VXNlcjQzMzk1MTE0",
+   "avatar_url": "https://avatars.githubusercontent.com/u/43395114?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/fujitatomoya",
+   "html_url": "https://github.com/fujitatomoya",
+   "followers_url": "https://api.github.com/users/fujitatomoya/followers",
+   "following_url": "https://api.github.com/users/fujitatomoya/following{/other_user}",
+   "gists_url": "https://api.github.com/users/fujitatomoya/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/fujitatomoya/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/fujitatomoya/subscriptions",
+   "organizations_url": "https://api.github.com/users/fujitatomoya/orgs",
+   "repos_url": "https://api.github.com/users/fujitatomoya/repos",
+   "events_url": "https://api.github.com/users/fujitatomoya/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/fujitatomoya/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "8d494e12611b1b389400e8e50786cf0a7fecd0c2",
+    "url": "https://api.github.com/repos/ros2/rclcpp/commits/8d494e12611b1b389400e8e50786cf0a7fecd0c2",
+    "html_url": "https://github.com/ros2/rclcpp/commit/8d494e12611b1b389400e8e50786cf0a7fecd0c2"
+   }
+  ]
+ },
+ {
+  "sha": "8d494e12611b1b389400e8e50786cf0a7fecd0c2",
+  "node_id": "C_kwDOAVrxtdoAKDhkNDk0ZTEyNjExYjFiMzg5NDAwZThlNTA3ODZjZjBhN2ZlY2QwYzI",
+  "commit": {
+   "author": {
+    "name": "Michael Carroll",
+    "email": "mjcarroll.oss@gmail.com",
+    "date": "2026-11-24T05:25:27Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-24T05:25:27Z"
+   },
+   "message": "Don't go back further than a freshly booted host in the steady clock past tests (#3430)\n\nThe steady clock counts from boot, and a negative time point cannot be stored in rclcpp::Time. Going back 1000 s therefore throws on hosts that have been up for less than that, e.g. fresh CI VMs. Go back 1 s instead.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "tree": {
+    "sha": "0a9899d0e28d648ea94c9654e12400690e5e9d34",
+    "url": "https://api.github.com/repos/ros2/rclcpp/git/trees/0a9899d0e28d648ea94c9654e12400690e5e9d34"
+   },
+   "url": "https://api.github.com/repos/ros2/rclcpp/git/commits/8d494e12611b1b389400e8e50786cf0a7fecd0c2",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBR/HCRC1aQ7uu5UhlAAABAYQAKURXob1+ifG/f8VjMQcvNXR\nJPfJWL7NvNizH7Tf0cHUWnXUptusL4jjyqm0y10ZJFp0vXKfRmUqqnTaHwu1+PPv\n/a00GEe5flfDfX8DTHbf7nh6JxsYLXTFRuLFjzy8P95xADL24dgK1TS0XwuNnkZH\nWn5onmMwQb9F94w4wJDXn4uTshLKOWVxmK4pB7plrAD3MHHWIcP4riyIkha2m2Yk\n/uBob974eg/rUU1QkhoVKUmvgtMKHLtZnU1SkbTldo0uHT8gK18QcQrFHATsKhnN\naDjiY99ECNDXdhreij1wM3N3CXnBl5xcL0AqN/cRYdCv9e019lL3CZ4N7apJbjlM\nrpuLtQDMwvdeAk3jsDlx9ItVbthVx4bvtHHEKPi2F5G1xUERTd5Anm/EBC3mtrJI\nalgggWeE5agW+YzczP/+4j22NLC8M9ejB0LCGF2V19DXA0uVtzy2aQK4NvdK5XC+\nHCeKAtDGiVUPcqnHX/yZjSLqw1duZkEMEoCg88QYoMMJSqeDteVpIsv1Tgdv/iIw\nfgefu3ESbKmquSdu13yxuJVUl8mGXdNu+OXbIs2veEsQw8XjkX0qHO+nfWR6QanA\nrCC1HxDXQyMPW1E6C7Unhw3OWZShQ1OXwL1nXi07UxFuClHf8SGy6ypxcXaz9OJL\nXlhBoWF17SFv+2+PFH1Q\n=/pdJ\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 0a9899d0e28d648ea94c9654e12400690e5e9d34\nparent 9e66d4d2ef0188656e1ac2ad71d338f15c44e1f2\nauthor Michael Carroll <mjcarroll.oss@gmail.com> 1795497927 -0600\ncommitter GitHub <noreply@github.com> 1795497927 -0600\n\nDon't go back further than a freshly booted host in the steady clock past tests (#3430)\n\nThe steady clock counts from boot, and a negative time point cannot be stored in rclcpp::Time. Going back 1000 s therefore throws on hosts that have been up for less than that, e.g. fresh CI VMs. Go back 1 s instead.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+    "verified_at": "2026-11-24T05:25:27Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclcpp/commits/8d494e12611b1b389400e8e50786cf0a7fecd0c2",
+  "html_url": "https://github.com/ros2/rclcpp/commit/8d494e12611b1b389400e8e50786cf0a7fecd0c2",
+  "comments_url": "https://api.github.com/repos/ros2/rclcpp/commits/8d494e12611b1b389400e8e50786cf0a7fecd0c2/comments",
+  "author": {
+   "login": "mjcarroll",
+   "id": 279701,
+   "node_id": "MDQ6VXNlcjI3OTcwMQ==",
+   "avatar_url": "https://avatars.githubusercontent.com/u/279701?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mjcarroll",
+   "html_url": "https://github.com/mjcarroll",
+   "followers_url": "https://api.github.com/users/mjcarroll/followers",
+   "following_url": "https://api.github.com/users/mjcarroll/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mjcarroll/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mjcarroll/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mjcarroll/subscriptions",
+   "organizations_url": "https://api.github.com/users/mjcarroll/orgs",
+   "repos_url": "https://api.github.com/users/mjcarroll/repos",
+   "events_url": "https://api.github.com/users/mjcarroll/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mjcarroll/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "9e66d4d2ef0188656e1ac2ad71d338f15c44e1f2",
+    "url": "https://api.github.com/repos/ros2/rclcpp/commits/9e66d4d2ef0188656e1ac2ad71d338f15c44e1f2",
+    "html_url": "https://github.com/ros2/rclcpp/commit/9e66d4d2ef0188656e1ac2ad71d338f15c44e1f2"
+   }
+  ]
+ }
+]

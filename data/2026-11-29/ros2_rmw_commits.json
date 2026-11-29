@@ -1,0 +1,84 @@
+[
+ {
+  "sha": "3bb9e87a4c1e7b91aa9c82877b71c6fa7b5aa47e",
+  "node_id": "C_kwDOAVrxp9oAKDNiYjllODdhNGMxZTdiOTFhYTljODI4NzdiNzFjNmZhN2I1YWE0N2U",
+  "commit": {
+   "author": {
+    "name": "Ramon Wijnands",
+    "email": "ramon.wijnands007@gmail.com",
+    "date": "2026-11-24T09:04:05Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-24T09:04:05Z"
+   },
+   "message": "Make rmw_send_response take a const response (#437)\n\nIn https://github.com/ros2/examples/pull/478 I've noticed that\nrclcpp send_reponse takes a mutable reference to the response. I think\nthis a bug in the API as you only need a constant reference to serialize\na message. The documentation for rmw verifies that:\n\n  Access to the given ROS service response is read-only but it is not synchronized.\n  https://github.com/ros2/rmw/blob/0932be49fb6b3c9a8f3de82cf894bb628d7af59c/rmw/include/rmw/rmw.h#L2403\n\nThis bug affects multiple layers, so I'm starting the discussion here if\nmy assumptions are correct. Can we change the message to a const\nreference?\n\nIf we want this, this change must be accompanied by changes in the\nfollowing packages:\n- rmw_implementation\n- rmw_fastrtps\n  rmw_fastrtps_cpp\n- rcl\n- rclcpp\n- Other rmw implementations (Cyclone DDS, Connext, Zenoh, ...) need the\n  same signature change.\n\nThe alternative to this is to do a const_cast in rclcpp.\n\nSigned-off-by: Ramon Wijnands <ramon.wijnands@nobleo.nl>\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",
+   "tree": {
+    "sha": "3156122f2296ffabfbbdb4ac96e91427aa3000aa",
+    "url": "https://api.github.com/repos/ros2/rmw/git/trees/3156122f2296ffabfbbdb4ac96e91427aa3000aa"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw/git/commits/3bb9e87a4c1e7b91aa9c82877b71c6fa7b5aa47e",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBVMFCRC1aQ7uu5UhlAAA3ToQABkexMDw0S8UG+Jw67dWIFM9\nNhCkZcMwfmd7X1UX3us6OTs99iMZVtRcjkwnthDLg62NGxyp0v3waqG0ed2+iUT+\n2P1z5AHBwF02emCGXvPWX/DSPQ94y2dUqkBvzHeWb18znUnXii4C5QEpD9cJeqJt\nhhNMDIevA5SjDbTx8kMuh9UDr1opI5Og7K9wv5IrKGb8aYkhv+FPAbCaHIrbtf1a\njbY84DtGbXzjM7aC8ybif4ixoqfLIU3fKQRBeGbeCfw3fH93RREgWT1wvoEhgpL3\n/3gSK7i18hgjR05VFHZesdDF48ro8lRhq3dodoClUmH+eROKgphn9Km0W3fniA4w\nMqnLJ2wrC47756qiV+11tqPLgFuBXt0Cs+wYr+NCOYrICK8AkNrD8H81uvX2TtBX\nLL6HdhguFoQAsVJ4MQuhxFr+0C4fRexNDzYSWM9868S2J1JZuZfitiTrZ754pRLi\nlgA8opTaOKGFsbnZpErq21tVxxApXN6Oq5vrtthyPSBjSw7va5IJuTDu0+OIP5zW\nktM2eoNQmYm3zREe+9ghrZWunLgkobfMTGChBeK5e2b+JLq6De7ESLEP7eiZEJoT\nSbS+T6J3FpsQpHglENvKfH5eJEuRvsGnnMIR3xIb365OSsdwXXLOCR7rqa6jmOlE\ndEP4HgfnQlhqcpSAaEQX\n=3sJx\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 3156122f2296ffabfbbdb4ac96e91427aa3000aa\nparent 52f946e1cbb4fda6df0776902d45ba892f9e612e\nauthor Ramon Wijnands <ramon.wijnands007@gmail.com> 1795511045 +0100\ncommitter GitHub <noreply@github.com> 1795511045 +0100\n\nMake rmw_send_response take a const response (#437)\n\nIn https://github.com/ros2/examples/pull/478 I've noticed that\nrclcpp send_reponse takes a mutable reference to the response. I think\nthis a bug in the API as you only need a constant reference to serialize\na message. The documentation for rmw verifies that:\n\n  Access to the given ROS service response is read-only but it is not synchronized.\n  https://github.com/ros2/rmw/blob/0932be49fb6b3c9a8f3de82cf894bb628d7af59c/rmw/include/rmw/rmw.h#L2403\n\nThis bug affects multiple layers, so I'm starting the discussion here if\nmy assumptions are correct. Can we change the message to a const\nreference?\n\nIf we want this, this change must be accompanied by changes in the\nfollowing packages:\n- rmw_implementation\n- rmw_fastrtps\n  rmw_fastrtps_cpp\n- rcl\n- rclcpp\n- Other rmw implementations (Cyclone DDS, Connext, Zenoh, ...) need the\n  same signature change.\n\nThe alternative to this is to do a const_cast in rclcpp.\n\nSigned-off-by: Ramon Wijnands <ramon.wijnands@nobleo.nl>\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",
+    "verified_at": "2026-11-24T09:04:05Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw/commits/3bb9e87a4c1e7b91aa9c82877b71c6fa7b5aa47e",
+  "html_url": "https://github.com/ros2/rmw/commit/3bb9e87a4c1e7b91aa9c82877b71c6fa7b5aa47e",
+  "comments_url": "https://api.github.com/repos/ros2/rmw/commits/3bb9e87a4c1e7b91aa9c82877b71c6fa7b5aa47e/comments",
+  "author": {
+   "login": "Rayman",
+   "id": 91969,
+   "node_id": "MDQ6VXNlcjkxOTY5",
+   "avatar_url": "https://avatars.githubusercontent.com/u/91969?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Rayman",
+   "html_url": "https://github.com/Rayman",
+   "followers_url": "https://api.github.com/users/Rayman/followers",
+   "following_url": "https://api.github.com/users/Rayman/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Rayman/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Rayman/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Rayman/subscriptions",
+   "organizations_url": "https://api.github.com/users/Rayman/orgs",
+   "repos_url": "https://api.github.com/users/Rayman/repos",
+   "events_url": "https://api.github.com/users/Rayman/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Rayman/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "52f946e1cbb4fda6df0776902d45ba892f9e612e",
+    "url": "https://api.github.com/repos/ros2/rmw/commits/52f946e1cbb4fda6df0776902d45ba892f9e612e",
+    "html_url": "https://github.com/ros2/rmw/commit/52f946e1cbb4fda6df0776902d45ba892f9e612e"
+   }
+  ]
+ }
+]

@@ -1,0 +1,84 @@
+[
+ {
+  "sha": "caedd2ff66e908fd9843a8bc53acc54840191f90",
+  "node_id": "C_kwDOR7GJOtoAKGNhZWRkMmZmNjZlOTA4ZmQ5ODQzYThiYzUzYWNjNTQ4NDAxOTFmOTA",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T09:24:59Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T09:24:59Z"
+   },
+   "message": "Use ConstSharedPtr in subscription callbacks (#44)\n\nSubscription callbacks taking a `std::shared_ptr` to a non-const\nmessage have been deprecated since\nhttps://github.com/ros2/rclcpp/pull/2975 (Lyrical), and they are being\nremoved in Rolling by https://github.com/ros2/rclcpp/pull/3449. These\ncallbacks do not modify the message, so take a `ConstSharedPtr`,\nincluding in the README examples.\n\nThe qc tutorial subscriber reads the data through `get_data_ptr()`,\nwhich needed a non-const buffer, so add a `const` overload that\nreturns a read-only pointer.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "bb1cdd39effe4ea7b545312ea99986fd8f5d543a",
+    "url": "https://api.github.com/repos/ros2/rosidl_buffer_backends/git/trees/bb1cdd39effe4ea7b545312ea99986fd8f5d543a"
+   },
+   "url": "https://api.github.com/repos/ros2/rosidl_buffer_backends/git/commits/caedd2ff66e908fd9843a8bc53acc54840191f90",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCUxrCRC1aQ7uu5UhlAAAB8MQAKWDyWOXj86nxrV0ZQUKMw6H\nlBFuCs4DISaYOY+UXPyPk4pZcTtV7CptMgpdMDemPUK95AsNZ4dWjP6ah1I1Pqvh\ncsFHSALXSeBvaYTkyK+oeSBxX9gL/1cUKcf7DYZknOEcmcAZNpi2t5RAzq35S8mD\nEB1iEhg6izyQUL/KOA/qDkdpyyhuRD+uw86LVQQZBdYMu4XWiswHQYaDA6Zir73t\nooiF2YntNOn7Giv/QeNLBOUP5j9yUJZOH3kSDFcLvSj2CisEUBvJ/S1x/CZ3tqub\nS8xLFqihU4ityOHhVS51jZa9gk4tU5xHWF9DO5BlBKD9EjXFTL9fVdVHKU0SspqX\nTN3/45Hop+cA1uifb2mfNpdn8vBviDzhM6qimJZGVXSkIqTo2aii9QGPeX6AwTIT\nU1n/RkdSKHxukel3w+qMJQVTT7sWP0B1mve/NtUO/qdgH4vUoq1Vp8ZoQv4U6VAe\n2So93VzaO9WBpUUii6VIgKE4fte8wMOQy+WV++NnWYg9tC4EZSAef8ytJ9aZFu9P\nYeg3mh2VIUeCTvZ/VqdHETvGn6ocFE2ttVZd5PLfLciSdsmUfzTZY6CIE44aOk7L\nTzQRHYWLWf72o+nu6SBB9zxctU3VTojYFw/Oe426/OGxJHn/2S2eBhQTR2ZlYYG9\nZyAFsvYeyq2XAlo2m17d\n=ajSn\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree bb1cdd39effe4ea7b545312ea99986fd8f5d543a\nparent a846e42cf4134725725c4adac49dc6cc482a5327\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795771499 -0800\ncommitter GitHub <noreply@github.com> 1795771499 +0100\n\nUse ConstSharedPtr in subscription callbacks (#44)\n\nSubscription callbacks taking a `std::shared_ptr` to a non-const\nmessage have been deprecated since\nhttps://github.com/ros2/rclcpp/pull/2975 (Lyrical), and they are being\nremoved in Rolling by https://github.com/ros2/rclcpp/pull/3449. These\ncallbacks do not modify the message, so take a `ConstSharedPtr`,\nincluding in the README examples.\n\nThe qc tutorial subscriber reads the data through `get_data_ptr()`,\nwhich needed a non-const buffer, so add a `const` overload that\nreturns a read-only pointer.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T09:24:59Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rosidl_buffer_backends/commits/caedd2ff66e908fd9843a8bc53acc54840191f90",
+  "html_url": "https://github.com/ros2/rosidl_buffer_backends/commit/caedd2ff66e908fd9843a8bc53acc54840191f90",
+  "comments_url": "https://api.github.com/repos/ros2/rosidl_buffer_backends/commits/caedd2ff66e908fd9843a8bc53acc54840191f90/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "a846e42cf4134725725c4adac49dc6cc482a5327",
+    "url": "https://api.github.com/repos/ros2/rosidl_buffer_backends/commits/a846e42cf4134725725c4adac49dc6cc482a5327",
+    "html_url": "https://github.com/ros2/rosidl_buffer_backends/commit/a846e42cf4134725725c4adac49dc6cc482a5327"
+   }
+  ]
+ }
+]

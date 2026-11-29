@@ -1,0 +1,576 @@
+[
+ {
+  "sha": "cc2148f6e696382f6d90c2495610c6d09e9500b3",
+  "node_id": "C_kwDOAsXFmdoAKGNjMjE0OGY2ZTY5NjM4MmY2ZDkwYzI0OTU2MTBjNmQwOWU5NTAwYjM",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-28T20:23:21Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-28T20:23:21Z"
+   },
+   "message": "Remove deprecated ROSClock (#1788)\n\n`ROSClock` has been deprecated since\nhttps://github.com/ros2/rclpy/pull/1627 (Lyrical) in favor of\n`Clock(clock_type=ClockType.ROS_TIME)`.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "de924a74d6673e363261086abb45fa3909089a39",
+    "url": "https://api.github.com/repos/ros2/rclpy/git/trees/de924a74d6673e363261086abb45fa3909089a39"
+   },
+   "url": "https://api.github.com/repos/ros2/rclpy/git/commits/cc2148f6e696382f6d90c2495610c6d09e9500b3",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCzg5CRC1aQ7uu5UhlAAAuLwQAGIe2DMQiqJTV80GWOjma/dI\n4bS/XT4sWc+ZCawAlXdGuxGpIev3hbMV18/wAJJincl90gF/os15qpUBqYZebfXO\n9+Lj/181WSU5vvk0ggg2qxr9AXZ39l1sifUk3P9N3D4XVhm83Okv1VB8xUFhA0vy\nSx4ie0bBLuZOxeJO2Ze1GmFQ5oHADiYTis4aIRjckINTXnELQkbTwK7MNE+q2eXA\nK37m3Cuwnwpe5av9RehHCyxyx15lfQum8KuORPmZi42foDt/D3q2vt10I4XMl5/q\n+KxTV0p1ZfetL3lyAMSaOtPc8xktww9A3u4ScWf7w77v1RAwyfm4FkB2fxzgxOrE\nPqg3XXv4kTLzslIROFrtNT9DPcsOz83xAljEaWIZXT4WHHMOE6/uNeTbtq5OhMN6\nAZaLn3AabNrbbq1ySrsOWiyVoqaCewEYMaXb4Nvd9sXiNcxVm12df4+BGLOnLCiC\nytGtyw3F1NbCyTCthY5Bbv0OtShaJ2C1MFQVR8ba/7uhCTYg9ISRsPVYLvUdx4N6\npgnQAIQssjlQ2O4znN3GjjSEV03o4B3a5VaXFQlGuMzPlYzOJpFIoGD1ipDKMEvz\neqXrwpq48v8NViHOPpePVgmLfkrZSOIGPa0RgvZlT3KEUM6J4A2lOZFBsNyho2M7\n5CH2jA2mMnQgg4srn/tD\n=nmDZ\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree de924a74d6673e363261086abb45fa3909089a39\nparent a32073953b06be14c44b3815f5aa3ae9350b2836\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795897401 -0800\ncommitter GitHub <noreply@github.com> 1795897401 -0800\n\nRemove deprecated ROSClock (#1788)\n\n`ROSClock` has been deprecated since\nhttps://github.com/ros2/rclpy/pull/1627 (Lyrical) in favor of\n`Clock(clock_type=ClockType.ROS_TIME)`.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-28T20:23:21Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclpy/commits/cc2148f6e696382f6d90c2495610c6d09e9500b3",
+  "html_url": "https://github.com/ros2/rclpy/commit/cc2148f6e696382f6d90c2495610c6d09e9500b3",
+  "comments_url": "https://api.github.com/repos/ros2/rclpy/commits/cc2148f6e696382f6d90c2495610c6d09e9500b3/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "a32073953b06be14c44b3815f5aa3ae9350b2836",
+    "url": "https://api.github.com/repos/ros2/rclpy/commits/a32073953b06be14c44b3815f5aa3ae9350b2836",
+    "html_url": "https://github.com/ros2/rclpy/commit/a32073953b06be14c44b3815f5aa3ae9350b2836"
+   }
+  ]
+ },
+ {
+  "sha": "a32073953b06be14c44b3815f5aa3ae9350b2836",
+  "node_id": "C_kwDOAsXFmdoAKGEzMjA3Mzk1M2IwNmJlMTRjNDRiMzgxNWY1YWEzYWU5MzUwYjI4MzY",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T21:15:32Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T21:15:32Z"
+   },
+   "message": "Remove deprecated rclpy.action graph functions (#1787)\n\n`rclpy.action.get_action_client_names_and_types_by_node()`,\n`get_action_server_names_and_types_by_node()`, and\n`get_action_names_and_types()` have been deprecated since\nhttps://github.com/ros2/rclpy/pull/1574 (Lyrical) in favor of the\ncorresponding `Node` methods. Also remove the unused `_rclpy.Node`\nmethods with the same names, and update the action graph tests to use\nthe `Node` methods.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "3d38c128e40deab92c46cfbb920247960006be6c",
+    "url": "https://api.github.com/repos/ros2/rclpy/git/trees/3d38c128e40deab92c46cfbb920247960006be6c"
+   },
+   "url": "https://api.github.com/repos/ros2/rclpy/git/commits/a32073953b06be14c44b3815f5aa3ae9350b2836",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCfL0CRC1aQ7uu5UhlAAANTUQAHB7US1oZFd9hCR9UqIHWBoQ\nejiSBqbE/cjBZXK/jQkolajj5V63x5LI3c0YNBMfIq1GrGJ77QpJHTw8G1Vze8+7\n2r1AVEVbwu3I+Lz2PQ6AykgctvUJSrySauLSlx9OBQZ3KyR07v9fe6e0JiHFbPHg\nRPeEBtjtrXwREaw3woTdN/faSwXnO1eFpnzas/fvun9tg1R4nCFk4kfyLNODstlS\nkQnHij/HsXUc/gvUc/B7OUA7GD+QTCJQFK0fdkdnhx3hKiSwK2Qwvh7QwtwroShA\nuMR1mJJwXb9C1qfjIUQTJW485MWqVas1n1hl906aU23gBV5CGJ2760iCRKafKrz5\nF57nPGTKKzetroltUPSpTTFnX2FiYyAqIe/c7/uAEAEZYZmxubCMQtKt3FWhW9WF\nCK9uAJAor01Eamgu6LKnn87kQ61Ai3n/JgzkzOOD20p16z74BpHld4eLq46XQuEN\nagRArxENMS1bQlnnpegtgmHiOv5Uel6qkFvXhyzQX7eI9jllyGh9WseZ8jAQP9sf\nt1Dx8M0Pvau+HoXJF5pf9FgsakoXk/kAAZFvjOROT/Ue8hfcHsqH/ceGH4uG4zU+\nWHApgvVz80MC/1uHBYBy4Yfjmxs0QpP3BCliejGfseQQWoD8e+nlyiUZO7/rHMUA\n6n8ynPsBaWXSMdD1LxQH\n=Wpe+\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 3d38c128e40deab92c46cfbb920247960006be6c\nparent 101c9f5ffbf5aa8aacbdfe7f745723f1d83694c4\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795814132 -0800\ncommitter GitHub <noreply@github.com> 1795814132 -0800\n\nRemove deprecated rclpy.action graph functions (#1787)\n\n`rclpy.action.get_action_client_names_and_types_by_node()`,\n`get_action_server_names_and_types_by_node()`, and\n`get_action_names_and_types()` have been deprecated since\nhttps://github.com/ros2/rclpy/pull/1574 (Lyrical) in favor of the\ncorresponding `Node` methods. Also remove the unused `_rclpy.Node`\nmethods with the same names, and update the action graph tests to use\nthe `Node` methods.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T21:15:32Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclpy/commits/a32073953b06be14c44b3815f5aa3ae9350b2836",
+  "html_url": "https://github.com/ros2/rclpy/commit/a32073953b06be14c44b3815f5aa3ae9350b2836",
+  "comments_url": "https://api.github.com/repos/ros2/rclpy/commits/a32073953b06be14c44b3815f5aa3ae9350b2836/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "101c9f5ffbf5aa8aacbdfe7f745723f1d83694c4",
+    "url": "https://api.github.com/repos/ros2/rclpy/commits/101c9f5ffbf5aa8aacbdfe7f745723f1d83694c4",
+    "html_url": "https://github.com/ros2/rclpy/commit/101c9f5ffbf5aa8aacbdfe7f745723f1d83694c4"
+   }
+  ]
+ },
+ {
+  "sha": "101c9f5ffbf5aa8aacbdfe7f745723f1d83694c4",
+  "node_id": "C_kwDOAsXFmdoAKDEwMWM5ZjVmZmJmNWFhOGFhY2JkZmU3Zjc0NTcyM2YxZDgzNjk0YzQ",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T02:01:02Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T02:01:02Z"
+   },
+   "message": "Remove deprecated init() call from Context.__enter__ (#1786)\n\nEntering a `Context` that was not initialized has been deprecated since\nhttps://github.com/ros2/rclpy/pull/1298 (Kilted): `__enter__()` warned\nand called `init()` without arguments on the user's behalf. Raise a\n`RuntimeError` instead, since `init()` must be called on a `Context`\nbefore using it as a context manager. Also update the docstring\nexample, which relied on the deprecated behavior.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "67e78adfdeb6f3e499220f064bf8a04ccad448c5",
+    "url": "https://api.github.com/repos/ros2/rclpy/git/trees/67e78adfdeb6f3e499220f064bf8a04ccad448c5"
+   },
+   "url": "https://api.github.com/repos/ros2/rclpy/git/commits/101c9f5ffbf5aa8aacbdfe7f745723f1d83694c4",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCOReCRC1aQ7uu5UhlAAAIGoQAGhvwG2aTFHpirfzTHRLQmC6\nqwSuVSqMKbGcdSjMjNz0GUhKsMXhh8iYdDJ+yG5s0TQroRO7p2TzxkwFmvIrn+FY\n9bnSp6Y+HiJryUv/cVDHxzaGHoLlBCdlwiK3IaPE0O0v3UzpGXyKNaujCSpU8grN\n02jTPgSJKiC5Zvx6cnnBEEI8wLR0HKy+V0CUflr/2V34PQ0Pb53/+r3Bqnpm55aV\nFYpHHeU4jReHqNt+/OVMy4NN0MG9F1+MAECjG+3Kgp/xPubWEMYSL+ZnGpaswJrM\ntUS/BJq9Zqg6LNKbWCRvDEIL/SkmSyHCXr5qCGp6TZxveDJbrYhndxF9XpCdlQu8\ngABrAIKBoIsMV1NSKiy4wINJXNPmzdi+VSQSHee3bHY11Bw+LNN2WEonL7t6q+Ac\nBvXnOev6MJyXiUzf+A/fJaJ9xNlzhYLF0Lygf/5UOjaVfTPTYK01vFikqMT3Ht57\nniA1eTgQyIpdeKJfgyXW73lhed0P+ITXLB1U0+QBmeW0lCa3R2jsPU2CaWeeRC1+\nKY94yCtfRF2i337K0nql46JGICw7JIx6mj9SYq4KSeqULXouXP9cZrVwXqkjaVrl\nfWmMtP7WkuDg1x7bYyoq+Gr2vxHYNf3vn1K0a0nIloNnAriKkOCRLhW2Y7XED/aK\nIqlypLZ4z+CP1MZnIUea\n=KkWj\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 67e78adfdeb6f3e499220f064bf8a04ccad448c5\nparent 26611ed01305376a39c3b5f61854bbf176a9bbd0\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795744862 -0800\ncommitter GitHub <noreply@github.com> 1795744862 -0800\n\nRemove deprecated init() call from Context.__enter__ (#1786)\n\nEntering a `Context` that was not initialized has been deprecated since\nhttps://github.com/ros2/rclpy/pull/1298 (Kilted): `__enter__()` warned\nand called `init()` without arguments on the user's behalf. Raise a\n`RuntimeError` instead, since `init()` must be called on a `Context`\nbefore using it as a context manager. Also update the docstring\nexample, which relied on the deprecated behavior.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T02:01:03Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclpy/commits/101c9f5ffbf5aa8aacbdfe7f745723f1d83694c4",
+  "html_url": "https://github.com/ros2/rclpy/commit/101c9f5ffbf5aa8aacbdfe7f745723f1d83694c4",
+  "comments_url": "https://api.github.com/repos/ros2/rclpy/commits/101c9f5ffbf5aa8aacbdfe7f745723f1d83694c4/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "26611ed01305376a39c3b5f61854bbf176a9bbd0",
+    "url": "https://api.github.com/repos/ros2/rclpy/commits/26611ed01305376a39c3b5f61854bbf176a9bbd0",
+    "html_url": "https://github.com/ros2/rclpy/commit/26611ed01305376a39c3b5f61854bbf176a9bbd0"
+   }
+  ]
+ },
+ {
+  "sha": "26611ed01305376a39c3b5f61854bbf176a9bbd0",
+  "node_id": "C_kwDOAsXFmdoAKDI2NjExZWQwMTMwNTM3NmEzOWMzYjVmNjE4NTRiYmYxNzZhOWJiZDA",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-26T21:33:42Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-26T21:33:42Z"
+   },
+   "message": "Fix stale comment in declare_parameter (#1785)\n\nDeclaring a parameter with only a name used to emit a deprecation\nwarning, but https://github.com/ros2/rclpy/pull/1456 made\n`declare_parameters()` raise an error instead, so update the comment\naccordingly.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "f8baa131eb8d53b231e5b67656f0de992b6f7fbc",
+    "url": "https://api.github.com/repos/ros2/rclpy/git/trees/f8baa131eb8d53b231e5b67656f0de992b6f7fbc"
+   },
+   "url": "https://api.github.com/repos/ros2/rclpy/git/commits/26611ed01305376a39c3b5f61854bbf176a9bbd0",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCKW2CRC1aQ7uu5UhlAAACGcQAFz4z/xsHmchgd5rdLD8HGXq\n1xtGUONLXzSqbAovSBHifGHtq2926tcFQR7DrLDJg2B9Tl0eTvMXmlF8JGrX3ECe\nL4iFj9eGgaDkREZEquh8aEcpJW1bSXLVNgoQwlQQQsMGqT6zzkQomL1qCfJU61Ru\nC1JCMg7f1AwyM2bl+/SBXKldIzPozxcKyw3CR+xdEuyROAet/gFyPDYPycEmmzZc\n4HagVj1lP5fSjeMww0pubXSs4erPmtGtYLZt6wpTuedTl+U2kxfsvkfE1Gz1kXPw\nwt0ZqLqCEvW2lez5XJjpwmyDQNCkrFwHdoG1IvsU3O5O51089N+IEiLRDoOsyGE8\nc2REVSzg8QtJ7i3bFKPkeXVb7reJXu6jLofN9sfeBw6AtcVDjcAqzOxzsC6NlcnV\nU7VlDNE0LRTwsMu9y+1YqmRpC5WgqDZeZNpoBPxYOY3RT/uM+7666tV03ZvOBrJe\nyNIDnw6aCa6MCadESMT8EZRPyKwdDD+MJVisLfvcnWuF5OD6/XOcCjKwabv+slxb\nXIxjavrhOeKkcSsP4YVjnB3nLuzhlEmQvpgUJQp2Y+4E5On4qbFt5nogBoBrNiCp\ndEYOEiM6aZZ1pdxrZyweNVMwS1h+L1mdPy3qRVP1mh2AV5XNRsIWBV1xGFVKbVy3\n89W3ybp4EgK4MYmZ/acZ\n=BkTO\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree f8baa131eb8d53b231e5b67656f0de992b6f7fbc\nparent 58915c7a82441784142ee740cd42d420b9605f71\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795728822 -0800\ncommitter GitHub <noreply@github.com> 1795728822 -0800\n\nFix stale comment in declare_parameter (#1785)\n\nDeclaring a parameter with only a name used to emit a deprecation\nwarning, but https://github.com/ros2/rclpy/pull/1456 made\n`declare_parameters()` raise an error instead, so update the comment\naccordingly.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-26T21:33:43Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclpy/commits/26611ed01305376a39c3b5f61854bbf176a9bbd0",
+  "html_url": "https://github.com/ros2/rclpy/commit/26611ed01305376a39c3b5f61854bbf176a9bbd0",
+  "comments_url": "https://api.github.com/repos/ros2/rclpy/commits/26611ed01305376a39c3b5f61854bbf176a9bbd0/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "58915c7a82441784142ee740cd42d420b9605f71",
+    "url": "https://api.github.com/repos/ros2/rclpy/commits/58915c7a82441784142ee740cd42d420b9605f71",
+    "html_url": "https://github.com/ros2/rclpy/commit/58915c7a82441784142ee740cd42d420b9605f71"
+   }
+  ]
+ },
+ {
+  "sha": "58915c7a82441784142ee740cd42d420b9605f71",
+  "node_id": "C_kwDOAsXFmdoAKDU4OTE1YzdhODI0NDE3ODQxNDJlZTc0MGNkNDJkNDIwYjk2MDVmNzE",
+  "commit": {
+   "author": {
+    "name": "Deepansh Raj Goel",
+    "email": "deepanshrajgoel@icloud.com",
+    "date": "2026-11-26T08:23:40Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-26T08:23:40Z"
+   },
+   "message": "Preserve pre-attached nodes in rclpy.spin() (#1743)\n\nTrack whether spin() added the node and only remove it on exit in that case. Match spin_once() and spin_until_future_complete(), and add three tests for node membership.\n\nAssisted-by: OpenAI Codex\nSigned-off-by: DRG-X <deepanshrajgoel@icloud.com>",
+   "tree": {
+    "sha": "3d049b9aa603523f8cad8c16ec0cde2206943f2b",
+    "url": "https://api.github.com/repos/ros2/rclpy/git/trees/3d049b9aa603523f8cad8c16ec0cde2206943f2b"
+   },
+   "url": "https://api.github.com/repos/ros2/rclpy/git/commits/58915c7a82441784142ee740cd42d420b9605f71",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrB+yMCRC1aQ7uu5UhlAAAVMAQAF/yzwH5VKFnnEtbc9R3lTuf\nRB4a7UgUY8ZRSK1Oc3lBoL12qNE8MMesiY0/coQeJVmubW+esyBc7pcZ22t+MZbN\n+6rObsuB5/FiHD7BbweM4v6x4mbcSKLH9bi03VOe8RqiRMoVVenTeANuj1Q4MdAq\nhSqlcgUA4uOat+GJwWHqI0HBo9trtLPbRTmjNDYbkaUvySPAbX/JDS6QA7jL6+c7\n0xjBcKF5VvPZ5vqUp7n9xEHAsHC/19/J6TqMhs8U+ltFpHq7Bx8BswL/FsesoK8D\naaouhSFNPh1PrrQTeo7tZLEQe0e4GQYat5poOWqPX7jFTIuNcoUYRejDg2W/5tjq\nON/EsnRbNGGnOrEqv9VGOA3ald4SLjSfnx/HpvpwcANlD+zFo1I6cNNvi7Jukoqt\nGE2mSLhTWDX7pK3TtxiCPcr4+VsjUfe2UOzTSBh3YOHyLnkwvr9E5djr5JwWrwcs\nAGIKDMSBUMGVrDheRWRURydfNbK9c7h4vsMPXC5Hv3s8qsVu8gARrVYcUwnh3YK7\nlljtKw639tp1zm638Z57LgNyaiwfcDzf4qhXn3o0XsYnilaDtyLLletUFNwsDxjT\nzFPFUSNiY5OlY0hi/UC3hRnuavC1Z6D3htn6YLxFa5rVOy3Zcn83eFEjn2QXalzX\nyS5gVW13FNe9gHw7Co36\n=JfS+\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 3d049b9aa603523f8cad8c16ec0cde2206943f2b\nparent 70f87218e199eb3815abc42b15acaac5fbfef4cd\nauthor Deepansh Raj Goel <deepanshrajgoel@icloud.com> 1795681420 +0530\ncommitter GitHub <noreply@github.com> 1795681420 +0100\n\nPreserve pre-attached nodes in rclpy.spin() (#1743)\n\nTrack whether spin() added the node and only remove it on exit in that case. Match spin_once() and spin_until_future_complete(), and add three tests for node membership.\n\nAssisted-by: OpenAI Codex\nSigned-off-by: DRG-X <deepanshrajgoel@icloud.com>",
+    "verified_at": "2026-11-26T08:23:40Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclpy/commits/58915c7a82441784142ee740cd42d420b9605f71",
+  "html_url": "https://github.com/ros2/rclpy/commit/58915c7a82441784142ee740cd42d420b9605f71",
+  "comments_url": "https://api.github.com/repos/ros2/rclpy/commits/58915c7a82441784142ee740cd42d420b9605f71/comments",
+  "author": {
+   "login": "DRG-X",
+   "id": 228319380,
+   "node_id": "U_kgDODZvglA",
+   "avatar_url": "https://avatars.githubusercontent.com/u/228319380?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/DRG-X",
+   "html_url": "https://github.com/DRG-X",
+   "followers_url": "https://api.github.com/users/DRG-X/followers",
+   "following_url": "https://api.github.com/users/DRG-X/following{/other_user}",
+   "gists_url": "https://api.github.com/users/DRG-X/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/DRG-X/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/DRG-X/subscriptions",
+   "organizations_url": "https://api.github.com/users/DRG-X/orgs",
+   "repos_url": "https://api.github.com/users/DRG-X/repos",
+   "events_url": "https://api.github.com/users/DRG-X/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/DRG-X/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "70f87218e199eb3815abc42b15acaac5fbfef4cd",
+    "url": "https://api.github.com/repos/ros2/rclpy/commits/70f87218e199eb3815abc42b15acaac5fbfef4cd",
+    "html_url": "https://github.com/ros2/rclpy/commit/70f87218e199eb3815abc42b15acaac5fbfef4cd"
+   }
+  ]
+ },
+ {
+  "sha": "70f87218e199eb3815abc42b15acaac5fbfef4cd",
+  "node_id": "C_kwDOAsXFmdoAKDcwZjg3MjE4ZTE5OWViMzgxNWFiYzQyYjE1YWNhYWM1ZmJmZWY0Y2Q",
+  "commit": {
+   "author": {
+    "name": "Ayman El Balaa",
+    "email": "84538300+Aymanbalaa@users.noreply.github.com",
+    "date": "2026-11-24T09:08:49Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-24T09:08:49Z"
+   },
+   "message": "Fix EventsExecutor dispatch of subscription callbacks that take MessageInfo (#1777)\n\nSubscription callbacks with the (msg, msg_info) signature crashed under\nthe EventsExecutor with \"SystemError: null argument to internal routine\",\nbecause the (msg, info) tuple from take_message() was passed to the\ncallback as a single argument instead of being unpacked, as the other\nexecutors do.\n\nUnpack the tuple and add a regression test.\n\nSigned-off-by: Ayman <aymanbalaa@hotmail.com>",
+   "tree": {
+    "sha": "3172b44f5bc885dfba79602271b8c38f5ec77da4",
+    "url": "https://api.github.com/repos/ros2/rclpy/git/trees/3172b44f5bc885dfba79602271b8c38f5ec77da4"
+   },
+   "url": "https://api.github.com/repos/ros2/rclpy/git/commits/70f87218e199eb3815abc42b15acaac5fbfef4cd",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBVQhCRC1aQ7uu5UhlAAARxEQAAvtUDbW8liQZlUyDSRDz6e0\nR7EfoeeizyyRlUtoSoEqbeqhhYegeJLs9c91jEaLzE1CnOLdNGhKeo+ymzbVBb3C\n6nhgmXW15K6aueT7JClPtAgs/nvvs02KqBVSBDJefV20QYZ5RYB671MI9bVhiigY\nTTiUnWalyGfap7Q4Fq2fEjfmd7qTF8dERDxD8ZPqDWqW6ltUxamXCuhCOBBledDj\nDk/Hf7ZQbgqjF75C5Q93PJuLDs59HnqarocAbzT/odbj3SeMxaBW8wSb/PYtUo9p\n8GiuFaMZFkSGzzsQ8THbJTEdAspu+Yx94wFSa5NCd5G7fjQCeB8QiC6TiCXQexGI\nwBsrguv+oncatNn0krOkYJFP78p2MWoTACtDk5XwvlFwOGvBRFnyt4fERg6COVSo\n9u3U8V3hF0y55oyEzIS5Rz3hB9NV3hEBrF+CraYSjURteuN8jTftEBD3Vg5jKWWl\n6V/FWHkR9cbTdOJI8FGt/6n0gMZYIwgYNflroxc4cwiJKwsTF1oPoQ8qV+Tc5OA/\nkeuaJpFqkOp0T8maGGBz3E9PGUpKr8gpeDFGJCrsAlFOipCyCu7eq7ACTIqG1h+u\nC19PmIjzKvlNL2e5L9ruY/1+XHdx+LhSqlLZfl5HxRnLSiExlrBBdN/TiQDmwWTC\nQGh3HxBRToFrQm5f5Inc\n=ywHc\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 3172b44f5bc885dfba79602271b8c38f5ec77da4\nparent a3b18dd6335e76ae7946e9121384f8439b580c6f\nauthor Ayman El Balaa <84538300+Aymanbalaa@users.noreply.github.com> 1795511329 -0500\ncommitter GitHub <noreply@github.com> 1795511329 +0100\n\nFix EventsExecutor dispatch of subscription callbacks that take MessageInfo (#1777)\n\nSubscription callbacks with the (msg, msg_info) signature crashed under\nthe EventsExecutor with \"SystemError: null argument to internal routine\",\nbecause the (msg, info) tuple from take_message() was passed to the\ncallback as a single argument instead of being unpacked, as the other\nexecutors do.\n\nUnpack the tuple and add a regression test.\n\nSigned-off-by: Ayman <aymanbalaa@hotmail.com>",
+    "verified_at": "2026-11-24T09:08:50Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclpy/commits/70f87218e199eb3815abc42b15acaac5fbfef4cd",
+  "html_url": "https://github.com/ros2/rclpy/commit/70f87218e199eb3815abc42b15acaac5fbfef4cd",
+  "comments_url": "https://api.github.com/repos/ros2/rclpy/commits/70f87218e199eb3815abc42b15acaac5fbfef4cd/comments",
+  "author": {
+   "login": "Aymanbalaa",
+   "id": 84538300,
+   "node_id": "MDQ6VXNlcjg0NTM4MzAw",
+   "avatar_url": "https://avatars.githubusercontent.com/u/84538300?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Aymanbalaa",
+   "html_url": "https://github.com/Aymanbalaa",
+   "followers_url": "https://api.github.com/users/Aymanbalaa/followers",
+   "following_url": "https://api.github.com/users/Aymanbalaa/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Aymanbalaa/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Aymanbalaa/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Aymanbalaa/subscriptions",
+   "organizations_url": "https://api.github.com/users/Aymanbalaa/orgs",
+   "repos_url": "https://api.github.com/users/Aymanbalaa/repos",
+   "events_url": "https://api.github.com/users/Aymanbalaa/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Aymanbalaa/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "a3b18dd6335e76ae7946e9121384f8439b580c6f",
+    "url": "https://api.github.com/repos/ros2/rclpy/commits/a3b18dd6335e76ae7946e9121384f8439b580c6f",
+    "html_url": "https://github.com/ros2/rclpy/commit/a3b18dd6335e76ae7946e9121384f8439b580c6f"
+   }
+  ]
+ },
+ {
+  "sha": "a3b18dd6335e76ae7946e9121384f8439b580c6f",
+  "node_id": "C_kwDOAsXFmdoAKGEzYjE4ZGQ2MzM1ZTc2YWU3OTQ2ZTkxMjEzODRmODQzOWI1ODBjNmY",
+  "commit": {
+   "author": {
+    "name": "Michael Carroll",
+    "email": "mjcarroll.oss@gmail.com",
+    "date": "2026-11-23T15:04:58Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-23T15:04:58Z"
+   },
+   "message": "Don't hold the context lock while running shutdown callbacks (#1778)\n\nContext.try_shutdown() and shutdown() held the context lock across the\nwhole cleanup, including the shutdown callbacks. One of those callbacks\nshuts down the global executor, which since #1666 waits for the spinning\nthread to exit. The spinning thread calls Context.ok(), which takes the\nsame lock, so it can never observe the shutdown and exit, and shutdown\ndeadlocks. It only happens when the spinning thread is inside ok() as\nshutdown takes the lock.\n\nShut the rcl context down and destroy the nodes under the lock, and run\nthe shutdown callbacks and logging teardown after releasing it.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "tree": {
+    "sha": "206b398264b85baac7fe06789987d2e96f31b125",
+    "url": "https://api.github.com/repos/ros2/rclpy/git/trees/206b398264b85baac7fe06789987d2e96f31b125"
+   },
+   "url": "https://api.github.com/repos/ros2/rclpy/git/commits/a3b18dd6335e76ae7946e9121384f8439b580c6f",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBFYaCRC1aQ7uu5UhlAAALjoQAHav7i3vBwxOtXTcctKP6jJu\ncS7fFZkdNmweeZuLotL7kx5bh6BoS9QQplh+AKkOTandhSJlxx1+5YpnpqVXsL4q\nSHTr+WG7hOaAJrVOoG8qXwNbsUxZVxXT8JBP8GKb64tOkkekXUoEx+MqjsvOPV2D\nlQQd7EMLbxGA2H0OWil1JDFyGPfEDsHKRV8PJvhgdZvC1G3Qf/i9k01mT3awCdqt\nPbK5O4ahi5NIHl4L17J6ab8XUP7+58BEy44vBSbD5zs1Jl19p7S5hgrH3O1P9hte\nUufPNC9yu5zLRYhtqj1ZRPIFWFeHSSYmTB0DWhfCSeoIy4zRxLTJ272fRiGSfuQZ\n+f7l5PcPeI9RGxguyaMbsEP7S48+ld81XhFwJiRvS3OvjTPGdACMl25LQ/vz/jts\n1Ao/oVNlTlJdpD751MmXFg9ePPWsdXKrPFwRJW+xHmLH3Z24yAmZTjbCaTvHJU8l\nYcwI2S4tW1s985nCeJ1PoBKEglivLJu/ALY98KuuZoAQuzfyhiKbefDyihHDPh4c\nwlShAjJZ4+AjCckw+0qVMzK4pjWf8oQet01Z6oBLwMZrpFk90RkBgcuJmZJLBe14\nxgUGE7lSraI7To117lxyjklASDc+ncR/asBl9JBPcbxcOi+VpZrKuuAgNn3HYUW9\n6pLx3B88kP//L65xsnpa\n=fsYE\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 206b398264b85baac7fe06789987d2e96f31b125\nparent fdbb05401126718babbc1a0b3f0c1897fb8da14e\nauthor Michael Carroll <mjcarroll.oss@gmail.com> 1795446298 -0600\ncommitter GitHub <noreply@github.com> 1795446298 +0100\n\nDon't hold the context lock while running shutdown callbacks (#1778)\n\nContext.try_shutdown() and shutdown() held the context lock across the\nwhole cleanup, including the shutdown callbacks. One of those callbacks\nshuts down the global executor, which since #1666 waits for the spinning\nthread to exit. The spinning thread calls Context.ok(), which takes the\nsame lock, so it can never observe the shutdown and exit, and shutdown\ndeadlocks. It only happens when the spinning thread is inside ok() as\nshutdown takes the lock.\n\nShut the rcl context down and destroy the nodes under the lock, and run\nthe shutdown callbacks and logging teardown after releasing it.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+    "verified_at": "2026-11-23T15:04:59Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rclpy/commits/a3b18dd6335e76ae7946e9121384f8439b580c6f",
+  "html_url": "https://github.com/ros2/rclpy/commit/a3b18dd6335e76ae7946e9121384f8439b580c6f",
+  "comments_url": "https://api.github.com/repos/ros2/rclpy/commits/a3b18dd6335e76ae7946e9121384f8439b580c6f/comments",
+  "author": {
+   "login": "mjcarroll",
+   "id": 279701,
+   "node_id": "MDQ6VXNlcjI3OTcwMQ==",
+   "avatar_url": "https://avatars.githubusercontent.com/u/279701?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mjcarroll",
+   "html_url": "https://github.com/mjcarroll",
+   "followers_url": "https://api.github.com/users/mjcarroll/followers",
+   "following_url": "https://api.github.com/users/mjcarroll/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mjcarroll/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mjcarroll/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mjcarroll/subscriptions",
+   "organizations_url": "https://api.github.com/users/mjcarroll/orgs",
+   "repos_url": "https://api.github.com/users/mjcarroll/repos",
+   "events_url": "https://api.github.com/users/mjcarroll/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mjcarroll/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "fdbb05401126718babbc1a0b3f0c1897fb8da14e",
+    "url": "https://api.github.com/repos/ros2/rclpy/commits/fdbb05401126718babbc1a0b3f0c1897fb8da14e",
+    "html_url": "https://github.com/ros2/rclpy/commit/fdbb05401126718babbc1a0b3f0c1897fb8da14e"
+   }
+  ]
+ }
+]

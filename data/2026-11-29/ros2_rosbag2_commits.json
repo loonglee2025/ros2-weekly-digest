@@ -1,0 +1,330 @@
+[
+ {
+  "sha": "6af370aa7a8fa251fb682649084b73119bf7d17d",
+  "node_id": "C_kwDOB5aMANoAKDZhZjM3MGFhN2E4ZmEyNTFmYjY4MjY0OTA4NGI3MzExOWJmN2QxN2Q",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T19:38:46Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T19:38:46Z"
+   },
+   "message": "Remove deprecated rosbag2_py Reader.read_next() (#2572)\n\n`read_next()` has been deprecated since\nhttps://github.com/ros2/rosbag2/pull/2061 (Lyrical) in favor of\n`read_next_ext()`, which also returns the send timestamp. Also update\nthe Python examples, which still used it.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "ba04a990a645a8c2b7c01d3cfcee22dfa49d802a",
+    "url": "https://api.github.com/repos/ros2/rosbag2/git/trees/ba04a990a645a8c2b7c01d3cfcee22dfa49d802a"
+   },
+   "url": "https://api.github.com/repos/ros2/rosbag2/git/commits/6af370aa7a8fa251fb682649084b73119bf7d17d",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCdxGCRC1aQ7uu5UhlAAACzgQAEOmgIP7aHbBEFrn36LbC9uw\naXM1siAx/NQKKq6tbI0KTE9bee7ZfM9fnxXatblCfe/aVIhf3mT09wbZ+/2kv7EG\nW8F0Q8OigObSpk5ShiQ6RlUpoThNT5Ak2kqBxB4hRvZ4FiXwqTxwNpFntzdzlVY1\n/85zVWWqO3oW3dZJQhXGoRCcZx/LcbwK2/qr90gKzU9EVE8hxr58zNlwADMs2rPD\n8N7t7PCR//Kit/Ic9FeTVjYJGDtSxTBCq1mCIE/muyH9dEcBr0byhAzVJWzldSc9\nuYagXy5elN7uI1Khuk71+A131cqvrIMN+YFhzO9K+zd80W0KbxML/frdUadnimko\n4e36ysAZB4NQmoflbmAWINaQmf3UNfiO8r5Z4UNxYeT9Z6mDNF0qRIR9xRfIj/cC\nZ4OTNcHMSd6qfzZ2GJh5K11fyT++dlGlsegiyjPUNZP8Q88v+Lw6v3yNtS3RnhsQ\nzUCVe5e3mEtKNWitrLspmlYB40HXJygEONh7W00BPP7HSHQzzDJVWGrAz86ZxzxA\nzpC2+J6uhyBLFv3CjmDdpiT77IQ+KPV/CivO7/46kwVbs5mXnxbMNFfuA2j0avoA\n2lpVydjdbpslzKJuwOB1pKJQlIKlbDJZrswV0KS/3Ioe2I0iAM5jb3ayig6wE+2/\nFNAU7xyB2OpyQ048dzHf\n=X1f1\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree ba04a990a645a8c2b7c01d3cfcee22dfa49d802a\nparent bcd2b2e37f20ae32694a8451da9784308dfebbf2\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795808326 -0800\ncommitter GitHub <noreply@github.com> 1795808326 -0800\n\nRemove deprecated rosbag2_py Reader.read_next() (#2572)\n\n`read_next()` has been deprecated since\nhttps://github.com/ros2/rosbag2/pull/2061 (Lyrical) in favor of\n`read_next_ext()`, which also returns the send timestamp. Also update\nthe Python examples, which still used it.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T19:38:46Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rosbag2/commits/6af370aa7a8fa251fb682649084b73119bf7d17d",
+  "html_url": "https://github.com/ros2/rosbag2/commit/6af370aa7a8fa251fb682649084b73119bf7d17d",
+  "comments_url": "https://api.github.com/repos/ros2/rosbag2/commits/6af370aa7a8fa251fb682649084b73119bf7d17d/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "bcd2b2e37f20ae32694a8451da9784308dfebbf2",
+    "url": "https://api.github.com/repos/ros2/rosbag2/commits/bcd2b2e37f20ae32694a8451da9784308dfebbf2",
+    "html_url": "https://github.com/ros2/rosbag2/commit/bcd2b2e37f20ae32694a8451da9784308dfebbf2"
+   }
+  ]
+ },
+ {
+  "sha": "bcd2b2e37f20ae32694a8451da9784308dfebbf2",
+  "node_id": "C_kwDOB5aMANoAKGJjZDJiMmUzN2YyMGFlMzI2OTRhODQ1MWRhOTc4NDMwOGRmZWJiZjI",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-26T22:19:33Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-26T22:19:33Z"
+   },
+   "message": "Remove dead EOL-distro compatibility code from rosbag2_storage_mcap (#2570)\n\n`rosbag2_storage_mcap` gated parts of its code on the `rosbag2_storage`\nversion so that the plugin could build against Foxy, Galactic, and\nHumble while it lived in its own repo. Since it was merged into the\n`rosbag2` repo (https://github.com/ros2/rosbag2/pull/1163), it is always\nbuilt against the `rosbag2_storage` from the same branch, so all of\nthese checks are always true and the alternative code paths are dead.\n\nRemove the version checks, the compile definitions they set (one of\nwhich was never used), and the preprocessor conditionals. Also remove\nthe Foxy-era `open(uri)` overload: `MCAPStorage` is only reachable\nthrough the storage interfaces, which only have `open(StorageOptions)`.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "31fbd56d39d5b133f0aa4fcb2b8fea31c3b81b12",
+    "url": "https://api.github.com/repos/ros2/rosbag2/git/trees/31fbd56d39d5b133f0aa4fcb2b8fea31c3b81b12"
+   },
+   "url": "https://api.github.com/repos/ros2/rosbag2/git/commits/bcd2b2e37f20ae32694a8451da9784308dfebbf2",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCLB1CRC1aQ7uu5UhlAAAIGEQABP6ldTxBiz63tic+os/VQ8E\nDF/qQR50+MX6UPSpJkblg2s1qo7EMT5RRBMVnnQ7AY6JKlYMcJRA3q4X4eVe4i5N\nuTkAzjoTraaTnTLG9b2yQIUidJ1TNDUUpAaRyIcI2+MLC8pBxc6Pp2mGHFgOhfEf\n8aks+A4NrVMkeNRR8rq7XflZAieFEOalIiVlFzg/0WEjMOmVGxjB9mnbsurARWBN\nTvrmcFKihI/nKr2noCRmLfh0OUZ+/5fhXWhepq9n1mNpaJeVCmlr+ZSBeamG75cg\ndvdVZauPFDl+9GWsgtMaVZ4k3wt8VJ9+2ERjBXXZggwoopFeHWyXFofkNRNwMytv\nsir6bQxbir7fXzgrTDCyrzZkrDAnA0LLko4srcHg7NXvzm24Ta9UaAclaQtYQYWa\n957LhHhXOIznMrikFtlXDdkHVaHASnNBvrHy+vT1OZUdg430ZQfNRHGM0FD3TzXi\nkw86ZK6A1hZzyehEkGKSO4Z19tkerwzb96aL9Fu8I6MLSmZk+i8yst59RynsK0Zm\nRVG5NXKtYmO6A1HSdJizrj/116Kzr2LoynYZGXHUeejFl1y9EJ3VmgqeWsn2ggVH\ntYipAiZh5HdE+xr4JruvyWNMWWzKdYCwjHwQ6esbBPFjqHZw+PqCpZ/oI8/Gwtww\nFkNfeovQC+PSHh8bIHo1\n=PgfL\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 31fbd56d39d5b133f0aa4fcb2b8fea31c3b81b12\nparent eaf9712a2b23105eac104d64a6938a40cc5d5c74\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795731573 -0800\ncommitter GitHub <noreply@github.com> 1795731573 -0800\n\nRemove dead EOL-distro compatibility code from rosbag2_storage_mcap (#2570)\n\n`rosbag2_storage_mcap` gated parts of its code on the `rosbag2_storage`\nversion so that the plugin could build against Foxy, Galactic, and\nHumble while it lived in its own repo. Since it was merged into the\n`rosbag2` repo (https://github.com/ros2/rosbag2/pull/1163), it is always\nbuilt against the `rosbag2_storage` from the same branch, so all of\nthese checks are always true and the alternative code paths are dead.\n\nRemove the version checks, the compile definitions they set (one of\nwhich was never used), and the preprocessor conditionals. Also remove\nthe Foxy-era `open(uri)` overload: `MCAPStorage` is only reachable\nthrough the storage interfaces, which only have `open(StorageOptions)`.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-26T22:19:34Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rosbag2/commits/bcd2b2e37f20ae32694a8451da9784308dfebbf2",
+  "html_url": "https://github.com/ros2/rosbag2/commit/bcd2b2e37f20ae32694a8451da9784308dfebbf2",
+  "comments_url": "https://api.github.com/repos/ros2/rosbag2/commits/bcd2b2e37f20ae32694a8451da9784308dfebbf2/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "eaf9712a2b23105eac104d64a6938a40cc5d5c74",
+    "url": "https://api.github.com/repos/ros2/rosbag2/commits/eaf9712a2b23105eac104d64a6938a40cc5d5c74",
+    "html_url": "https://github.com/ros2/rosbag2/commit/eaf9712a2b23105eac104d64a6938a40cc5d5c74"
+   }
+  ]
+ },
+ {
+  "sha": "eaf9712a2b23105eac104d64a6938a40cc5d5c74",
+  "node_id": "C_kwDOB5aMANoAKGVhZjk3MTJhMmIyMzEwNWVhYzEwNGQ2NGE2OTM4YTQwY2M1ZDVjNzQ",
+  "commit": {
+   "author": {
+    "name": "Barry Xu",
+    "email": "barry.xu@sony.com",
+    "date": "2026-11-24T14:15:37Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-24T14:15:37Z"
+   },
+   "message": "Treat wstring as a primitive type in .msg dependency parsing (#2561)\n\n`wstring` is a built-in type of the ROS 2 interface definition language, but\nit was missing from the primitive types skipped when parsing the\ndependencies of .msg definitions. A field such as `wstring name` was taken\nas a dependency on `<package>/wstring`, which could not be found, so the\n.msg lookup failed and messages with wstring fields (e.g.\ntest_msgs/msg/WStrings) were stored with the `ros2idl` encoding instead of\n`ros2msg`.\n\nSigned-off-by: Barry Xu <barry.xu@sony.com>",
+   "tree": {
+    "sha": "459f46118f0f0c05b0ed2751326f386a4979839a",
+    "url": "https://api.github.com/repos/ros2/rosbag2/git/trees/459f46118f0f0c05b0ed2751326f386a4979839a"
+   },
+   "url": "https://api.github.com/repos/ros2/rosbag2/git/commits/eaf9712a2b23105eac104d64a6938a40cc5d5c74",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBZwJCRC1aQ7uu5UhlAAAvIcQADhjUfKnKTDrnD4jrabe/jBx\nwbGGSfmNV8SRCOzwbj6bzI1QxgqgeibtQ2E0OYy1yo5Nyah8hfZkGso3/N0kz3dt\ngwLIf6ZZLryF91dgWbAP6Bfmct+1CUWACthGO0QKtj9gmqSAID8WwJgGjYOfSKo1\n/rLmH2da8zc5gah7XG2AUlXnqgk1i1iUYd4T8Zh46UN9KLEjudSkTq0qB+4LZ4fy\n6q34xli6Fi98WYhChvGum/Q87cWX6iUTbiFLnH1lcHOXQyLSFkrc3pPtDF6ONbd7\nQm6/5dOozo9ERpCKBEqmbxvlk2TuBe+EBhSe7nyQDUPG8Twrk7pG4JbvqquDMIb4\nByRw/u6wHWGCbTntQSKqXAppB7D5CXC3CJugxV1HLFAHWLcTqWEUffO+Z9Auu5qV\n8hcaTPuF28SWB99p7DK0kRhSKXU4v8IH8sBnIcUSXGnMR6+m6nLd/Uv60aNIR+64\ngv2cptl3U+ZzBXgKCxsD/Eb/etURE+LUIxriIBknD155gY+FGkXLNR8Z73rFW/ze\ndzl3C7v1clMjVgKtg3UKXdEaZpDfaOpIqu+dLXIeIv2YbZPccGkjxvZXXZiEoQcS\n6e9dWPXza+ACY8jbp6fzZns+EIxR7soaz9SpWwa7Xy6Kgmjei0ycywpvp0Tltv3n\nP5txASBpEfpjssCCGDbO\n=AP+0\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 459f46118f0f0c05b0ed2751326f386a4979839a\nparent 0b732749124c50e3f2567c8ee55ab10bb7f53f6d\nauthor Barry Xu <barry.xu@sony.com> 1795529737 +0800\ncommitter GitHub <noreply@github.com> 1795529737 +0100\n\nTreat wstring as a primitive type in .msg dependency parsing (#2561)\n\n`wstring` is a built-in type of the ROS 2 interface definition language, but\nit was missing from the primitive types skipped when parsing the\ndependencies of .msg definitions. A field such as `wstring name` was taken\nas a dependency on `<package>/wstring`, which could not be found, so the\n.msg lookup failed and messages with wstring fields (e.g.\ntest_msgs/msg/WStrings) were stored with the `ros2idl` encoding instead of\n`ros2msg`.\n\nSigned-off-by: Barry Xu <barry.xu@sony.com>",
+    "verified_at": "2026-11-24T14:15:38Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rosbag2/commits/eaf9712a2b23105eac104d64a6938a40cc5d5c74",
+  "html_url": "https://github.com/ros2/rosbag2/commit/eaf9712a2b23105eac104d64a6938a40cc5d5c74",
+  "comments_url": "https://api.github.com/repos/ros2/rosbag2/commits/eaf9712a2b23105eac104d64a6938a40cc5d5c74/comments",
+  "author": {
+   "login": "Barry-Xu-2018",
+   "id": 43591679,
+   "node_id": "MDQ6VXNlcjQzNTkxNjc5",
+   "avatar_url": "https://avatars.githubusercontent.com/u/43591679?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Barry-Xu-2018",
+   "html_url": "https://github.com/Barry-Xu-2018",
+   "followers_url": "https://api.github.com/users/Barry-Xu-2018/followers",
+   "following_url": "https://api.github.com/users/Barry-Xu-2018/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Barry-Xu-2018/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Barry-Xu-2018/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Barry-Xu-2018/subscriptions",
+   "organizations_url": "https://api.github.com/users/Barry-Xu-2018/orgs",
+   "repos_url": "https://api.github.com/users/Barry-Xu-2018/repos",
+   "events_url": "https://api.github.com/users/Barry-Xu-2018/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Barry-Xu-2018/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "0b732749124c50e3f2567c8ee55ab10bb7f53f6d",
+    "url": "https://api.github.com/repos/ros2/rosbag2/commits/0b732749124c50e3f2567c8ee55ab10bb7f53f6d",
+    "html_url": "https://github.com/ros2/rosbag2/commit/0b732749124c50e3f2567c8ee55ab10bb7f53f6d"
+   }
+  ]
+ },
+ {
+  "sha": "0b732749124c50e3f2567c8ee55ab10bb7f53f6d",
+  "node_id": "C_kwDOB5aMANoAKDBiNzMyNzQ5MTI0YzUwZTNmMjU2N2M4ZWU1NWFiMTBiYjdmNTNmNmQ",
+  "commit": {
+   "author": {
+    "name": "Chris Lalancette",
+    "email": "clalancette@gmail.com",
+    "date": "2026-11-24T08:55:29Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-24T08:55:29Z"
+   },
+   "message": "Add missing action_msgs test dependency to rosbag2_cpp (#2562)\n\ntest_local_message_definition_source loads the action_msgs message and\nservice definitions from its installed share directory at runtime (via\nthe ament index), but action_msgs was only installed transitively\nthrough test_msgs.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "d4c0b73dea14cc488c9db5367e29cbc676b57106",
+    "url": "https://api.github.com/repos/ros2/rosbag2/git/trees/d4c0b73dea14cc488c9db5367e29cbc676b57106"
+   },
+   "url": "https://api.github.com/repos/ros2/rosbag2/git/commits/0b732749124c50e3f2567c8ee55ab10bb7f53f6d",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBVEBCRC1aQ7uu5UhlAAA1DcQAJ8s2cF9BGerhDhKKJJaa799\ntXUqnvlULWjl+J2ZIa/6moLTkQG7Ja9L4lLV3+RQ/uqfzsesWBKGqwY81duKyeYM\nIdyraFLzlEjJBcyMXEUPKeI9nDx73Gfnk2LXXJVHmUqX9T2cYYzMOX4iNWADVy0F\ny/hqNYadzaePmJFfXqWSBDTH/agcXcQoMGmQEzlicRRP0OCZzrGkbkDcj+a14Xas\ndJS/ow5XBAjp2zg/8tbWjqhmd8pjf9pp0aax+gK6h44OdDTTRtGe/KfzwNQPXC9n\nEx6hSLIbBPo8riBmtj+8Q6dLBV8iK/wOAJf0w1VWpW8U7fMjOxhViMQLS8vjcmdt\ntml02k6H4YkBEZVHqGCfaZ0sH4VgbQChEGYpnELZEF3UrNjA9YsXfFgRqIAfTsSi\nBfVMgRbhBYrlCVadr0iib9DvW2Q0lru57Xh3dnRYJqgM4rY5mkC9L5cluXScZHjV\nCKMqD27O0D2z715KCm4fhEiV/4vxfLoX9N3c7GdvDWv+puF6gF8Yy93Wfr8qUIFJ\nkCB/oNOrSeXd6LoiSSSwo0ZuP3TSc5zFGmrwiOZw1yGHTCOJK9wMZEbof2KvAbEi\n+5yUn9HnCKuiFs92I5wlkyG4LLdWmNsQbYu2jWVAPglnOOrvs6VJesto06Mn7aqU\nVyrqbmi8U0M3tJ/YttOE\n=U37Q\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree d4c0b73dea14cc488c9db5367e29cbc676b57106\nparent c73ae2d4ccdaead6e520aaa9f8079287825a7764\nauthor Chris Lalancette <clalancette@gmail.com> 1795510529 -0500\ncommitter GitHub <noreply@github.com> 1795510529 +0100\n\nAdd missing action_msgs test dependency to rosbag2_cpp (#2562)\n\ntest_local_message_definition_source loads the action_msgs message and\nservice definitions from its installed share directory at runtime (via\nthe ament index), but action_msgs was only installed transitively\nthrough test_msgs.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "verified_at": "2026-11-24T08:55:30Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rosbag2/commits/0b732749124c50e3f2567c8ee55ab10bb7f53f6d",
+  "html_url": "https://github.com/ros2/rosbag2/commit/0b732749124c50e3f2567c8ee55ab10bb7f53f6d",
+  "comments_url": "https://api.github.com/repos/ros2/rosbag2/commits/0b732749124c50e3f2567c8ee55ab10bb7f53f6d/comments",
+  "author": {
+   "login": "clalancette",
+   "id": 163000,
+   "node_id": "MDQ6VXNlcjE2MzAwMA==",
+   "avatar_url": "https://avatars.githubusercontent.com/u/163000?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/clalancette",
+   "html_url": "https://github.com/clalancette",
+   "followers_url": "https://api.github.com/users/clalancette/followers",
+   "following_url": "https://api.github.com/users/clalancette/following{/other_user}",
+   "gists_url": "https://api.github.com/users/clalancette/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/clalancette/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/clalancette/subscriptions",
+   "organizations_url": "https://api.github.com/users/clalancette/orgs",
+   "repos_url": "https://api.github.com/users/clalancette/repos",
+   "events_url": "https://api.github.com/users/clalancette/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/clalancette/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "c73ae2d4ccdaead6e520aaa9f8079287825a7764",
+    "url": "https://api.github.com/repos/ros2/rosbag2/commits/c73ae2d4ccdaead6e520aaa9f8079287825a7764",
+    "html_url": "https://github.com/ros2/rosbag2/commit/c73ae2d4ccdaead6e520aaa9f8079287825a7764"
+   }
+  ]
+ }
+]

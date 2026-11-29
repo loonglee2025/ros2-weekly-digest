@@ -1,0 +1,166 @@
+[
+ {
+  "sha": "dfeb02d5a7051b02cb926b2ceb5fde69225d6819",
+  "node_id": "C_kwDOBRLSVtoAKGRmZWIwMmQ1YTcwNTFiMDJjYjkyNmIyY2ViNWZkZTY5MjI1ZDY4MTk",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-28T01:26:16Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-28T01:26:16Z"
+   },
+   "message": "Remove deprecated tf2_ros .h headers (#1022)\n\nThese headers have been deprecated since\nhttps://github.com/ros2/geometry2/pull/805 (Lyrical) in favor of the\ncorresponding `.hpp` headers.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "a7185f69d339ba27ea1d120a7e994e5646b64525",
+    "url": "https://api.github.com/repos/ros2/geometry2/git/trees/a7185f69d339ba27ea1d120a7e994e5646b64525"
+   },
+   "url": "https://api.github.com/repos/ros2/geometry2/git/commits/dfeb02d5a7051b02cb926b2ceb5fde69225d6819",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCi24CRC1aQ7uu5UhlAAAa6YQADvvihrWu2GlSzQdIiYUXQMw\nRArVf1TxTJFzLC0XHj89Tg8yNPej0GhP62ZUOXlbwGH3H+5vguvFMKHqP1jNQyFW\nebqeak06/gvRgBTbiVgSqQZh2W0oAcXGU7Iz9KEw3ywp46dP1fIPC7zxjwEgE+Ce\nnizbfzj0OsiKeME9+jfwuEtGj5KJr3Bg4ZfBLi2W3DgBJU6UDmoHvbl/557eHWKz\npNxPCf0ac1Ciyis78c561UEleuH/zHd96JqZjM8rbXvLuuLZQ0ko6FSqGHdJOi/6\n421BxOAGHKM6tzNFORXNq0yDfheyoq28E0ECDLESIvpr1D1cDa0fJh2v7Y5eV0wG\n8SK5Udaxml8S8QZwB3KrJtIf35OuFhFXIPnuvHz1nOTrN3oBRrTlOHuT5tyPhbcV\nyagzKVxP0bIeydU3p4bdMay7aEa6sKRxP+HhSxdNPljIaMgc59N9pmEZMzddIQ9z\nTXhdAI4EuTBNpffuC5e3fqo49ENjIr+3CcKIHdQGmO/PMnNPJqFjArEPFiKp6DsR\nKmqP/ek2brxp0PYqoW/6aRhnl34zQwlxCMjqWjNIDqq311sHq7c3cqyBNKPSnRHg\nHOjXiZjrf9+z89///DYqTP8qVFk80TG1/idrVnweWn7LgagVOSsSvOcIVAvqBucm\nmUzFbDC/neoqCDRZe4UR\n=TEOg\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree a7185f69d339ba27ea1d120a7e994e5646b64525\nparent 4c35ce920043998317db71847bfac38b0015496c\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795829176 -0800\ncommitter GitHub <noreply@github.com> 1795829176 -0800\n\nRemove deprecated tf2_ros .h headers (#1022)\n\nThese headers have been deprecated since\nhttps://github.com/ros2/geometry2/pull/805 (Lyrical) in favor of the\ncorresponding `.hpp` headers.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-28T01:26:16Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/geometry2/commits/dfeb02d5a7051b02cb926b2ceb5fde69225d6819",
+  "html_url": "https://github.com/ros2/geometry2/commit/dfeb02d5a7051b02cb926b2ceb5fde69225d6819",
+  "comments_url": "https://api.github.com/repos/ros2/geometry2/commits/dfeb02d5a7051b02cb926b2ceb5fde69225d6819/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "4c35ce920043998317db71847bfac38b0015496c",
+    "url": "https://api.github.com/repos/ros2/geometry2/commits/4c35ce920043998317db71847bfac38b0015496c",
+    "html_url": "https://github.com/ros2/geometry2/commit/4c35ce920043998317db71847bfac38b0015496c"
+   }
+  ]
+ },
+ {
+  "sha": "4c35ce920043998317db71847bfac38b0015496c",
+  "node_id": "C_kwDOBRLSVtoAKDRjMzVjZTkyMDA0Mzk5ODMxN2RiNzE4NDdiZmFjMzhiMDAxNTQ5NmM",
+  "commit": {
+   "author": {
+    "name": "Alejandro Hern\u00e1ndez Cordero",
+    "email": "ahcorde@gmail.com",
+    "date": "2026-11-24T08:51:37Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-24T08:51:37Z"
+   },
+   "message": "Remove unused ROS 1 launch files (#1018)\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+   "tree": {
+    "sha": "f0715b744b27543f5ecc05dfb05b59cc9ca1e7d0",
+    "url": "https://api.github.com/repos/ros2/geometry2/git/trees/f0715b744b27543f5ecc05dfb05b59cc9ca1e7d0"
+   },
+   "url": "https://api.github.com/repos/ros2/geometry2/git/commits/4c35ce920043998317db71847bfac38b0015496c",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBVAZCRC1aQ7uu5UhlAAAmg0QAICXd6PmdWujfqkp7+6l3mw8\nnf+k/ACj7+KosVc99amFv2tiwK9rl3AW0O8rCR99NyGbpJaZhKMG06dv4DrCQjbU\nk5RMy76r3F1FY6jKQyNmRKpWacsOAq14+jGC1fJNFFB5ZXNwp+O27pWlmmeTHI0u\nf0Z2pFFvX4iTHdQzp0ZsoxWyJDS5lr8g45w0BQPycL1TNGq7Icco5EzjgNDjUHAI\nwhAX/NIHcDqAZRbFNKg36UIB7Ahjcw3DoyeSWRdmHShHzcq/pmmxoZvjVLvYd7BM\nGV9rw7epvgPHtzRmaO1VpFvWjGDKSDF3+GzMKVfX2JhKx7PI2eQwRrAvC6UFBJ0E\nCgOqy5ctFrjklERXOxTfwiDAYRctRQ35HHhlYs6ueCRTV69KBi/X6nt31U9criyr\njxRQsqmq53vWK86xoHrIDkhCWEkXfeWYT9vkvpl9OpYDwfiijjIPFarCLfBGO8Zk\nu+6RDenqrwhe9gboybs9DIDlgJvGltcvCkNzJgSmfIC14ICN6D7OqaJxwRFVIdSy\nwK4kORC20f/zm0gilbrB8U7++yJOLUsSpeCrU5q1YXP9NBo6VktZHbRWuWqQ909s\nzy4jB4P1A8CfK0yaGvpDB+SKoeFIKJg4QJvbH0gWtGsVg4n1cbgFr4HLux3CfCVI\njzk04Q8SoHakRd+a72LK\n=7djm\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree f0715b744b27543f5ecc05dfb05b59cc9ca1e7d0\nparent 9154e826e8ce2e6229c07f1334dd559f2bb20166\nauthor Alejandro Hern\u00e1ndez Cordero <ahcorde@gmail.com> 1795510297 +0100\ncommitter GitHub <noreply@github.com> 1795510297 +0100\n\nRemove unused ROS 1 launch files (#1018)\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+    "verified_at": "2026-11-24T08:51:38Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/geometry2/commits/4c35ce920043998317db71847bfac38b0015496c",
+  "html_url": "https://github.com/ros2/geometry2/commit/4c35ce920043998317db71847bfac38b0015496c",
+  "comments_url": "https://api.github.com/repos/ros2/geometry2/commits/4c35ce920043998317db71847bfac38b0015496c/comments",
+  "author": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "9154e826e8ce2e6229c07f1334dd559f2bb20166",
+    "url": "https://api.github.com/repos/ros2/geometry2/commits/9154e826e8ce2e6229c07f1334dd559f2bb20166",
+    "html_url": "https://github.com/ros2/geometry2/commit/9154e826e8ce2e6229c07f1334dd559f2bb20166"
+   }
+  ]
+ }
+]

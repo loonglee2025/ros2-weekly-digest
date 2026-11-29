@@ -1,0 +1,166 @@
+[
+ {
+  "sha": "5f252cf367b66d95819f8643635eeac9390f0b2f",
+  "node_id": "C_kwDOAdpq29oAKDVmMjUyY2YzNjdiNjZkOTU4MTlmODY0MzYzNWVlYWM5MzkwZjBiMmY",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-28T17:49:49Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-28T17:49:49Z"
+   },
+   "message": "Remove support for deprecated remap rules outside of --ros-args (#1365)\n\nRemap rules given outside of `--ros-args` (e.g., `foo:=bar` instead of\n`--ros-args -r foo:=bar`) have been deprecated since\nhttps://github.com/ros2/rcl/pull/496 (Eloquent). They are now treated\nlike any other non-ROS argument. Also update the\n`rcl_parse_arguments()` documentation, which used this syntax.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "d471a8d16899ce675de35c639727d7bc981d2d38",
+    "url": "https://api.github.com/repos/ros2/rcl/git/trees/d471a8d16899ce675de35c639727d7bc981d2d38"
+   },
+   "url": "https://api.github.com/repos/ros2/rcl/git/commits/5f252cf367b66d95819f8643635eeac9390f0b2f",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCxQ9CRC1aQ7uu5UhlAAAlr8QAI+N5DbDIaL/cCti3xOM3Nx9\nFVnvQqW1mYo09qAqzXQ/DxywU9Whw/JPg6wRdb07UliabcVvhiVfJVr02uly4VTz\nN3M9VWIDEttIeq2ji8CAzfxo4h6369n4sE4u9v9DfuWepRDGWc6npPn6GT+hwl2J\nKBbgcoeNk+xCmHzUPgNcU6+b5olwtAQ5Pur9ThHb2xZE7Rj1gRrPbZzxE7CZrvQJ\nHgJxbc+lCLk6S1mZlRedFP8AHF4r4h5y+st/idx7LoCCsCHI5QQn00zB+tHHDDDB\nzGnQAha5gdrGIks6AhMTV+b0Rm/cpHd26i70E01wcKLTcZpByzyYSbadFOPhK4nL\nB4qHL/DJr4EibZF/ru5wEpJEY76e+FkELx6oaLK/U/vgyKzXx+3Zf4V4Z71u8g4c\nJVkfJ2Aq6ujt1HxbUarOnAkHgSKzcfXyIN7ta74rR3g/teUMg0tbgxE+o6yslfhN\n4hH6UZNN3/CeKzk83PCUpDVjdhRAjbNY9KiG2cGDpljJb5oeJ5ixNHmKpxXjMIWA\nRHhHH7A9qnbAxPGvtpBvkll2wvzNrqyiTwrcdqjq+BNGzEUu48IAgdfA3EhoPRfw\nf1bi83Vu/K80z0n1nbHy+RHFu3+RQbtqtX49anvViDtVFaPKTY1zK/FIvLoBBjmY\n5gOQ/YYd8dXmtTuNZ5sf\n=gCot\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree d471a8d16899ce675de35c639727d7bc981d2d38\nparent 60900d2e9e0a07d1971eac3efbd6aa45403a4b9e\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795888189 -0800\ncommitter GitHub <noreply@github.com> 1795888189 +0100\n\nRemove support for deprecated remap rules outside of --ros-args (#1365)\n\nRemap rules given outside of `--ros-args` (e.g., `foo:=bar` instead of\n`--ros-args -r foo:=bar`) have been deprecated since\nhttps://github.com/ros2/rcl/pull/496 (Eloquent). They are now treated\nlike any other non-ROS argument. Also update the\n`rcl_parse_arguments()` documentation, which used this syntax.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-28T17:49:49Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rcl/commits/5f252cf367b66d95819f8643635eeac9390f0b2f",
+  "html_url": "https://github.com/ros2/rcl/commit/5f252cf367b66d95819f8643635eeac9390f0b2f",
+  "comments_url": "https://api.github.com/repos/ros2/rcl/commits/5f252cf367b66d95819f8643635eeac9390f0b2f/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "60900d2e9e0a07d1971eac3efbd6aa45403a4b9e",
+    "url": "https://api.github.com/repos/ros2/rcl/commits/60900d2e9e0a07d1971eac3efbd6aa45403a4b9e",
+    "html_url": "https://github.com/ros2/rcl/commit/60900d2e9e0a07d1971eac3efbd6aa45403a4b9e"
+   }
+  ]
+ },
+ {
+  "sha": "60900d2e9e0a07d1971eac3efbd6aa45403a4b9e",
+  "node_id": "C_kwDOAdpq29oAKDYwOTAwZDJlOWUwYTA3ZDE5NzFlYWMzZWZiZDZhYTQ1NDAzYTRiOWU",
+  "commit": {
+   "author": {
+    "name": "Tomoya Fujita",
+    "email": "fujita.tomoya@triorb.co.jp",
+    "date": "2026-11-24T09:03:40Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-24T09:03:40Z"
+   },
+   "message": "Make rcl_send_response take a const response (#1358)\n\nUpdate rcl_send_response and the rcl_action_send_{goal,result,cancel}_response functions to take const void * for the response. The response is only read and forwarded to rmw_send_response, and the documentation already states that it is left unmodified. This is also consistent with rcl_send_request and the rcl_action_send_*_request functions, which already take const void *.\n\nCompanion change for ros2/rmw#437, which makes rmw_send_response take a const void * ros_response. A response only needs to be read to be serialized and sent, so the pointer should be const, consistent with rmw_send_request.\n\nSigned-off-by: Tomoya Fujita <fujita.tomoya@triorb.co.jp>\nCo-authored-by: Claude Fable 5.1 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "15f4f47823354adb9254da5215063eeea0c35914",
+    "url": "https://api.github.com/repos/ros2/rcl/git/trees/15f4f47823354adb9254da5215063eeea0c35914"
+   },
+   "url": "https://api.github.com/repos/ros2/rcl/git/commits/60900d2e9e0a07d1971eac3efbd6aa45403a4b9e",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBVLsCRC1aQ7uu5UhlAAAMNcQABZJl6uJUVekgtqnnjIhBJxk\nyvlk5c4FmF7yzj4PedFlK0H5rXeq2OKteJssudHEFI4MQgDM9b/+/7eAw+jm67fn\nQ4aWCZ2mwwECwPKIqQSEEEY1eU7ghl2itms0RYCiyyZrxKzn7hpfn9yyd5+KV7l1\nmj30CijxOFO9Fpy95qPLjX8eg1DTLE5XjQYxmzmRgfodLQ612FD3ukhqAAJE/ct/\nzCTqdzO2hp54EOJgJcsGbIQM6MC5COytiPV7xtn3L6wLKZgr5liUByHd4MfEQEja\nPWkjWfpVl+lVqpbyIdrA99qGzwqtSq107x+6AVg2fMY1aFwACPOf2mQGMGlUihdV\nZzLWZEaVfb1XpJ/5B4/vqsrwqibSyBWZEDOlNrilzu7fNbVcvmb71qAAy6oGbiHc\nVdSJ8a68FrXDi1zrGeVkVFT9bzwkGSXNePWwukBQZRnDaqUa3aXiLrUT81lzyfu6\nmixtIA16afUuu/Plqt01IJf8z0EWOVN6eqYR4n6A2lfZCDELGw9Xi1a57IeCoojB\n6myQzrMftrnbOWraS1gtyThT4pP3e7hrgTd8g46iW4n8/Znx8JGufkNbuHGLj8ph\nj8rmy8rO/nmuNKP0bktrhvV5ix/GCDY7N3BFxYKnYyM1qIIRZWddKmm3M8OEjjho\n7GIQ/vQoXtTTsSIRThS6\n=8uj8\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 15f4f47823354adb9254da5215063eeea0c35914\nparent 24eab4efb5043025bc5eac4ef408fa94867b283c\nauthor Tomoya Fujita <fujita.tomoya@triorb.co.jp> 1795511020 +0900\ncommitter GitHub <noreply@github.com> 1795511020 +0100\n\nMake rcl_send_response take a const response (#1358)\n\nUpdate rcl_send_response and the rcl_action_send_{goal,result,cancel}_response functions to take const void * for the response. The response is only read and forwarded to rmw_send_response, and the documentation already states that it is left unmodified. This is also consistent with rcl_send_request and the rcl_action_send_*_request functions, which already take const void *.\n\nCompanion change for ros2/rmw#437, which makes rmw_send_response take a const void * ros_response. A response only needs to be read to be serialized and sent, so the pointer should be const, consistent with rmw_send_request.\n\nSigned-off-by: Tomoya Fujita <fujita.tomoya@triorb.co.jp>\nCo-authored-by: Claude Fable 5.1 <noreply@anthropic.com>",
+    "verified_at": "2026-11-24T09:03:41Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rcl/commits/60900d2e9e0a07d1971eac3efbd6aa45403a4b9e",
+  "html_url": "https://github.com/ros2/rcl/commit/60900d2e9e0a07d1971eac3efbd6aa45403a4b9e",
+  "comments_url": "https://api.github.com/repos/ros2/rcl/commits/60900d2e9e0a07d1971eac3efbd6aa45403a4b9e/comments",
+  "author": {
+   "login": "fujitatomoya",
+   "id": 43395114,
+   "node_id": "MDQ6VXNlcjQzMzk1MTE0",
+   "avatar_url": "https://avatars.githubusercontent.com/u/43395114?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/fujitatomoya",
+   "html_url": "https://github.com/fujitatomoya",
+   "followers_url": "https://api.github.com/users/fujitatomoya/followers",
+   "following_url": "https://api.github.com/users/fujitatomoya/following{/other_user}",
+   "gists_url": "https://api.github.com/users/fujitatomoya/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/fujitatomoya/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/fujitatomoya/subscriptions",
+   "organizations_url": "https://api.github.com/users/fujitatomoya/orgs",
+   "repos_url": "https://api.github.com/users/fujitatomoya/repos",
+   "events_url": "https://api.github.com/users/fujitatomoya/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/fujitatomoya/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "24eab4efb5043025bc5eac4ef408fa94867b283c",
+    "url": "https://api.github.com/repos/ros2/rcl/commits/24eab4efb5043025bc5eac4ef408fa94867b283c",
+    "html_url": "https://github.com/ros2/rcl/commit/24eab4efb5043025bc5eac4ef408fa94867b283c"
+   }
+  ]
+ }
+]

@@ -1,0 +1,330 @@
+[
+ {
+  "sha": "01e75e0cb2f71e12686c27b9dc0e95145909a35d",
+  "node_id": "C_kwDOAUvaeNoAKDAxZTc1ZTBjYjJmNzFlMTI2ODZjMjdiOWRjMGU5NTE0NTkwOWEzNWQ",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T11:14:20Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T11:14:20Z"
+   },
+   "message": "Remove obsolete rosidl_generate_interfaces extension point check (#1033)\n\nGenerators were moved from the `rosidl_generate_interfaces` extension\npoint to `rosidl_generate_idl_interfaces` in\nhttps://github.com/ros2/rosidl/pull/334 (Dashing), with a warning for\npackages that still registered extensions for the old one. This\ntransition is long over, so remove the check.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "e6d7a0ebcccd239f8aa8d02b811a5868bea4480a",
+    "url": "https://api.github.com/repos/ros2/rosidl/git/trees/e6d7a0ebcccd239f8aa8d02b811a5868bea4480a"
+   },
+   "url": "https://api.github.com/repos/ros2/rosidl/git/commits/01e75e0cb2f71e12686c27b9dc0e95145909a35d",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCWYMCRC1aQ7uu5UhlAAApaIQADAZQWu23o8vnPW/NAZvHZH5\nrkXYbOr5UoMh+UxkJxOQtgJRR3QJrR1V4wqU1glhaUCksJ2Do++WsbedQ+vdwzFV\nsrgSn3aSG8nhnhqeiFHwlKxuSxGseFEiS6h2N9fJmGrjmYu3STZJmVFpjuXUYXp9\n4w7rNw0e3ggcjkEHhlZjRQI8xOYViUe4TbRg9YzZ8/g0dnpDRCDU599HP7JbKA+5\nY3jEW/RZh2gdyGxu5oYYHUxWvpz76zpcRDueprwcntDgEeiW5DjXmy+xXchfKDK+\nz3u/lrKXRpXizNAg6aXbaUC+sV4UktvCuU8IcONVKhfYcY2uLmd+YLodxN0Fue2q\nhu7lONY7sX+qnwRUHSxeKExehCLPrSD/wSkPjT3ucy02G3W66DPqOUOjs+nz6Qh+\nrsDrJEo5ks1Rh0RcaL7ZiN2MXTlC3fFsC2fTuacK5QVmj0CwEmCzamWjYWr2sXtH\nWtAak+vrsEjMh433SDIBXjgs4YZ9nMHN2JwpepPWZMT7DSum4Ih40vpKoKnOrFae\nSScFpg6kmNBeXlZx8bEPc11K0iSC4WHCsQqocgZmaMAgEORS5LfIMG2srHLXXpQM\n3fDmbhVZFGY/vrMyyid7ZrHuowTkQg0Q9B08/mF78pzf5YBcbyLNBSBVazZsfckF\nsjuCf3rH5Dzrg65AO6FR\n=NmJD\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree e6d7a0ebcccd239f8aa8d02b811a5868bea4480a\nparent f9c88ef97dbbe25a993b0a79a506b315ec510b55\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795778060 -0800\ncommitter GitHub <noreply@github.com> 1795778060 +0100\n\nRemove obsolete rosidl_generate_interfaces extension point check (#1033)\n\nGenerators were moved from the `rosidl_generate_interfaces` extension\npoint to `rosidl_generate_idl_interfaces` in\nhttps://github.com/ros2/rosidl/pull/334 (Dashing), with a warning for\npackages that still registered extensions for the old one. This\ntransition is long over, so remove the check.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T11:14:21Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rosidl/commits/01e75e0cb2f71e12686c27b9dc0e95145909a35d",
+  "html_url": "https://github.com/ros2/rosidl/commit/01e75e0cb2f71e12686c27b9dc0e95145909a35d",
+  "comments_url": "https://api.github.com/repos/ros2/rosidl/commits/01e75e0cb2f71e12686c27b9dc0e95145909a35d/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "f9c88ef97dbbe25a993b0a79a506b315ec510b55",
+    "url": "https://api.github.com/repos/ros2/rosidl/commits/f9c88ef97dbbe25a993b0a79a506b315ec510b55",
+    "html_url": "https://github.com/ros2/rosidl/commit/f9c88ef97dbbe25a993b0a79a506b315ec510b55"
+   }
+  ]
+ },
+ {
+  "sha": "f9c88ef97dbbe25a993b0a79a506b315ec510b55",
+  "node_id": "C_kwDOAUvaeNoAKGY5Yzg4ZWY5N2RiYmUyNWE5OTNiMGE3OWE1MDZiMzE1ZWM1MTBiNTU",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T11:13:41Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T11:13:41Z"
+   },
+   "message": "Remove deprecated rosidl_cmake Python module (#1032)\n\nThe `rosidl_cmake` Python module has only been forwarding to\n`rosidl_pycommon` since it was deprecated in\nhttps://github.com/ros2/rosidl/pull/696 (Iron). Remove it, along with\nits installation and the dependencies that were only needed for it.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "3241a4497b321b65768c92a3e524de4ee1a0679a",
+    "url": "https://api.github.com/repos/ros2/rosidl/git/trees/3241a4497b321b65768c92a3e524de4ee1a0679a"
+   },
+   "url": "https://api.github.com/repos/ros2/rosidl/git/commits/f9c88ef97dbbe25a993b0a79a506b315ec510b55",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCWXlCRC1aQ7uu5UhlAAAXF4QAD76aq8FsTmAYu8UJpCRW15N\noJzQKs4qp+9Y1UZ5Hhi4FBrVh6KcHVU95o9Wh9XcUS32mtrG8n47BXni4fI7DsBg\ncE44X24tgDQTEaKix/Vrxd5GWwKXk1iYuJis9kL55Fr8Fjg32yMBqbZ/qZ2TyDx6\nBph3kYtHpXqV86CY83UsIjeERSLqvUGrmMG/sku9XnvAP9xPaYaN1H4VNdHoEi9+\nVtNuqzGzmUs64rSEmClWV4D5II/Np2Us97GQiXPgHM/Va6ylcUQk0f/STEiMfeIL\noznlPk17UR24CK2ssKo0vX02446dOAwp5ijEF/oqLDqaXB+ghL6kpah4tiKNB0uL\nuFrLD1/7+ksEicgMYyGfJWoRoxIaiCSKfLKOTlqJjAoeGPcXf0RVDClNiUtmRC7Q\nabjD5WfEK4q+ncgmaLksKlt5iHO8d5q0A+TWLwiduByvkuL1s+CFgFD+WNbTd2HD\npmk2sOsR2pS9YJ3a21PxN+8xnaNsCtYnoGgOkjUNFEBa7SYQXIU/dLZQcphoKTij\nYOnl/dXgduFqXWkcD4WF9l3sPbzP4WHb2efecZVwA+Jb5MhQXWkAdKPpKEFo/TMV\nffz+VM9UTbGUfjQmfj88HOaHWavPi8zKoDW/erpLlEcRCFNGnaxuPQVVmGxgW95+\ngB0xt+4lSADQCSgNNPuN\n=faDY\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 3241a4497b321b65768c92a3e524de4ee1a0679a\nparent 09658f1a23fba2ea44865ff1c56670d0d099306f\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795778021 -0800\ncommitter GitHub <noreply@github.com> 1795778021 +0100\n\nRemove deprecated rosidl_cmake Python module (#1032)\n\nThe `rosidl_cmake` Python module has only been forwarding to\n`rosidl_pycommon` since it was deprecated in\nhttps://github.com/ros2/rosidl/pull/696 (Iron). Remove it, along with\nits installation and the dependencies that were only needed for it.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T11:13:41Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rosidl/commits/f9c88ef97dbbe25a993b0a79a506b315ec510b55",
+  "html_url": "https://github.com/ros2/rosidl/commit/f9c88ef97dbbe25a993b0a79a506b315ec510b55",
+  "comments_url": "https://api.github.com/repos/ros2/rosidl/commits/f9c88ef97dbbe25a993b0a79a506b315ec510b55/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "09658f1a23fba2ea44865ff1c56670d0d099306f",
+    "url": "https://api.github.com/repos/ros2/rosidl/commits/09658f1a23fba2ea44865ff1c56670d0d099306f",
+    "html_url": "https://github.com/ros2/rosidl/commit/09658f1a23fba2ea44865ff1c56670d0d099306f"
+   }
+  ]
+ },
+ {
+  "sha": "09658f1a23fba2ea44865ff1c56670d0d099306f",
+  "node_id": "C_kwDOAUvaeNoAKDA5NjU4ZjFhMjNmYmEyZWE0NDg2NWZmMWM1NjY3MGQwZDA5OTMwNmY",
+  "commit": {
+   "author": {
+    "name": "Andrew Symington",
+    "email": "andrew.c.symington@gmail.com",
+    "date": "2026-11-23T08:43:11Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-23T08:43:11Z"
+   },
+   "message": "rosidl_buffer: preserve CPU backend across RTLD_LOCAL DSO boundaries (#1030)\n\nSigned-off-by: Andrew Symington <simmers@google.com>",
+   "tree": {
+    "sha": "240206917e5e7b416c9c3eabbca147e1da2fc7d1",
+    "url": "https://api.github.com/repos/ros2/rosidl/git/trees/240206917e5e7b416c9c3eabbca147e1da2fc7d1"
+   },
+   "url": "https://api.github.com/repos/ros2/rosidl/git/commits/09658f1a23fba2ea44865ff1c56670d0d099306f",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrA/yfCRC1aQ7uu5UhlAAAlMgQAKTW7aORPw0bmiURgbB1G8qs\nDN1+R6UqWY4fucPAsV+NW6u7gxFNPHiQvzNZOicUVdkRaoLtLsYCOp44TcQGGUNr\nGJ49aWKcEzP1A/swPcs5H/dplz+Uvc4xMsfF4WeRCdTMmITl+Urf4kkDoWJMl4P4\nWIZN/66OCC9WfBXqpYbW8LbbCZ2mrhVEowTE1lZPluJqZc4Lz0Shpo3VlYKSH8kN\nL1LPPQTT62BwhkjAqIr90tqwwTv3l2KRCR5CG0jHbBOk7m7NPB8WH6vu2MkcbpVv\nBTE1nXBGjn3Id7lDhSZg1wcOcpJN9nWtMZF4OdUuaL994ObqsSyVpfTEnvkuUCoL\nd5WEOffj/hA9UtOh9Qwl6gS2zZ6JoXtrGP1SI3QO+1yb6IEFCuPu8gXR068zfb5K\nQRU9dwhAk67HRnMO9OW8lfW11mRTXgspz5pjq09+m+gfJUNmnRHzHhU2b560xOzA\nArBhMsF73YjvbVS++LdTg8t48HqhgDD5LQynaoHZ5HyUNTHYKkLwfNSfbOUYkEhV\nDXb/LBZBEF8p6xH8zQeO6IQanGgi65W/RD0h2qFIsPvq5n6BeSdFUFi1FBDWfB6v\nQ3/LQn0BLVkq1O9KRDEHn3tB3Pot0ahCaq3udaaEJh8fFCFEHbb9FukwEJXWThyG\n1dNEacOaNDXdFc/inaI1\n=DXqZ\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 240206917e5e7b416c9c3eabbca147e1da2fc7d1\nparent 6e52d608a8bb941dd363462b703c5ce3e3c82a2a\nauthor Andrew Symington <andrew.c.symington@gmail.com> 1795423391 -0800\ncommitter GitHub <noreply@github.com> 1795423391 +0100\n\nrosidl_buffer: preserve CPU backend across RTLD_LOCAL DSO boundaries (#1030)\n\nSigned-off-by: Andrew Symington <simmers@google.com>",
+    "verified_at": "2026-11-23T08:43:12Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rosidl/commits/09658f1a23fba2ea44865ff1c56670d0d099306f",
+  "html_url": "https://github.com/ros2/rosidl/commit/09658f1a23fba2ea44865ff1c56670d0d099306f",
+  "comments_url": "https://api.github.com/repos/ros2/rosidl/commits/09658f1a23fba2ea44865ff1c56670d0d099306f/comments",
+  "author": {
+   "login": "asymingt",
+   "id": 37671,
+   "node_id": "MDQ6VXNlcjM3Njcx",
+   "avatar_url": "https://avatars.githubusercontent.com/u/37671?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/asymingt",
+   "html_url": "https://github.com/asymingt",
+   "followers_url": "https://api.github.com/users/asymingt/followers",
+   "following_url": "https://api.github.com/users/asymingt/following{/other_user}",
+   "gists_url": "https://api.github.com/users/asymingt/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/asymingt/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/asymingt/subscriptions",
+   "organizations_url": "https://api.github.com/users/asymingt/orgs",
+   "repos_url": "https://api.github.com/users/asymingt/repos",
+   "events_url": "https://api.github.com/users/asymingt/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/asymingt/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "6e52d608a8bb941dd363462b703c5ce3e3c82a2a",
+    "url": "https://api.github.com/repos/ros2/rosidl/commits/6e52d608a8bb941dd363462b703c5ce3e3c82a2a",
+    "html_url": "https://github.com/ros2/rosidl/commit/6e52d608a8bb941dd363462b703c5ce3e3c82a2a"
+   }
+  ]
+ },
+ {
+  "sha": "6e52d608a8bb941dd363462b703c5ce3e3c82a2a",
+  "node_id": "C_kwDOAUvaeNoAKDZlNTJkNjA4YThiYjk0MWRkMzYzNDYyYjcwM2M1Y2UzZTNjODJhMmE",
+  "commit": {
+   "author": {
+    "name": "Bas Zalmstra",
+    "email": "4995967+baszalmstra@users.noreply.github.com",
+    "date": "2026-11-23T04:45:24Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-23T04:45:24Z"
+   },
+   "message": "Make type descriptions depend on the type descriptions they read (#1018)\n\nrosidl_generator_type_description reads the .json files of referenced\ntypes from dependency packages, but its custom command did not depend\non them: _dependency_files was initialized and validated but never\nfilled. When a message in a dependency changed, an incremental build\nregenerated the C, C++ and Python code but kept the old type\ndescription and type hash in the package's .json, and the C and C++\ncode embedded those stale values.\n\nAdd the dependencies' .json files to the type description command.\nAlso add this package's own .json files to the dependencies of the C\nand C++ generators, which embed them but only had a target-level\nordering on them.\n\nSigned-off-by: Bas Zalmstra <4995967+baszalmstra@users.noreply.github.com>",
+   "tree": {
+    "sha": "da8c086017a276370fdfd5bc7e840d11838b1386",
+    "url": "https://api.github.com/repos/ros2/rosidl/git/trees/da8c086017a276370fdfd5bc7e840d11838b1386"
+   },
+   "url": "https://api.github.com/repos/ros2/rosidl/git/commits/6e52d608a8bb941dd363462b703c5ce3e3c82a2a",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrA8TkCRC1aQ7uu5UhlAAAvkYQAIGi3qSuak0iFVzDwcYQeN5+\nnNVvrS3A1JW/5TBDQa7Wl/YXMWRrp/ygy9cceIB1ywKxJynmYunpFfJfp0xXjN78\niPjKR5xVJN3k+Ct/N+aRtuL5fBYRI2b1wEP2JDqJKIoprPzZ1RjAPf0bTkHm/EsT\nGBGWR0Pshz2xHgP7K+6A7oU8VXGJCWyXOllLT9A6AOUpGXLekgb56WtomLfKzgTf\n0fOdIZZ4IguvlVtLNHz2d94qqb3m5PxlxZm0tOQhS3qfzQxNzlU8ROMHKHRKI8Fc\nVg09kfLaNpFnsKc5SCpUq3X3gXliotZwjwPr9RGwm9ZtiJRPMPjqWVyXy7OcIH9L\ndBQvIVVGEG4yAnbhrhONCZlEcF71YsyclRM9/v6dSUm+efb6BMMgfaJVe7te9Ofe\ndUTS+128l2enQW2qYobxQi7kVd7BrVzXNgZ+GCZJ1/LtCmTjxa60Ns0Wj+RNBCgy\ngcgaWLYETvVUA4oFBADEDnrqTQFah8OVtS4RE+FdT+stF7xYMScXRo/FZ+HvlItx\n5fgjwAEFhjiXfsh0LaJmBRDfy5XpmYT4zx0RlLbHMSmV0YOysR4c57GnjHU07UOA\nHPYgvF02mdU42Jjx5fc8IJTc9mQXHnd1BSWESXw7YZvjz9uzBb53yf56gB+hzaZw\nTQILO5IDc7KWZ2K30pLd\n=S+gz\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree da8c086017a276370fdfd5bc7e840d11838b1386\nparent b58428d6f647e4d16cd5f23d806a6d13274e6e50\nauthor Bas Zalmstra <4995967+baszalmstra@users.noreply.github.com> 1795409124 +0100\ncommitter GitHub <noreply@github.com> 1795409124 -0800\n\nMake type descriptions depend on the type descriptions they read (#1018)\n\nrosidl_generator_type_description reads the .json files of referenced\ntypes from dependency packages, but its custom command did not depend\non them: _dependency_files was initialized and validated but never\nfilled. When a message in a dependency changed, an incremental build\nregenerated the C, C++ and Python code but kept the old type\ndescription and type hash in the package's .json, and the C and C++\ncode embedded those stale values.\n\nAdd the dependencies' .json files to the type description command.\nAlso add this package's own .json files to the dependencies of the C\nand C++ generators, which embed them but only had a target-level\nordering on them.\n\nSigned-off-by: Bas Zalmstra <4995967+baszalmstra@users.noreply.github.com>",
+    "verified_at": "2026-11-23T04:45:24Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rosidl/commits/6e52d608a8bb941dd363462b703c5ce3e3c82a2a",
+  "html_url": "https://github.com/ros2/rosidl/commit/6e52d608a8bb941dd363462b703c5ce3e3c82a2a",
+  "comments_url": "https://api.github.com/repos/ros2/rosidl/commits/6e52d608a8bb941dd363462b703c5ce3e3c82a2a/comments",
+  "author": {
+   "login": "baszalmstra",
+   "id": 4995967,
+   "node_id": "MDQ6VXNlcjQ5OTU5Njc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/4995967?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/baszalmstra",
+   "html_url": "https://github.com/baszalmstra",
+   "followers_url": "https://api.github.com/users/baszalmstra/followers",
+   "following_url": "https://api.github.com/users/baszalmstra/following{/other_user}",
+   "gists_url": "https://api.github.com/users/baszalmstra/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/baszalmstra/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/baszalmstra/subscriptions",
+   "organizations_url": "https://api.github.com/users/baszalmstra/orgs",
+   "repos_url": "https://api.github.com/users/baszalmstra/repos",
+   "events_url": "https://api.github.com/users/baszalmstra/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/baszalmstra/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "b58428d6f647e4d16cd5f23d806a6d13274e6e50",
+    "url": "https://api.github.com/repos/ros2/rosidl/commits/b58428d6f647e4d16cd5f23d806a6d13274e6e50",
+    "html_url": "https://github.com/ros2/rosidl/commit/b58428d6f647e4d16cd5f23d806a6d13274e6e50"
+   }
+  ]
+ }
+]

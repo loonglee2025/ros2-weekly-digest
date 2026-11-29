@@ -1,0 +1,248 @@
+[
+ {
+  "sha": "759a2f6e4e7949af857c8d4c43dd77deccc85da5",
+  "node_id": "C_kwDOAe-vztoAKDc1OWEyZjZlNGU3OTQ5YWY4NTdjOGQ0YzQzZGQ3N2RlY2NjODVkYTU",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T12:35:08Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T12:35:08Z"
+   },
+   "message": "Remove deprecated string literal period support from TimerAction (#1081)\n\nPassing a string literal as the `period` of `TimerAction` has been\ndeprecated since https://github.com/ros2/launch/pull/462 (Galactic):\nthe string was converted to a `float` with a warning. Now it raises a\n`TypeError`, so pass a `float` or a substitution instead. This also\napplies to a quoted number in a YAML launch file, e.g.,\n`period: \"1.0\"`, which reaches `TimerAction` as a string literal.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "cfb9f54e654a43d254f0c56d916d78366ed3932c",
+    "url": "https://api.github.com/repos/ros2/launch/git/trees/cfb9f54e654a43d254f0c56d916d78366ed3932c"
+   },
+   "url": "https://api.github.com/repos/ros2/launch/git/commits/759a2f6e4e7949af857c8d4c43dd77deccc85da5",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCXj8CRC1aQ7uu5UhlAAAACcQAH8GU6Z5hUrcWBSvK0HcCjFc\nMHA27jS/G7RQVUDcRseEKcdjoCnc9Gc7oI2yCJmEBCWrQauXBDys7qs8oJYddlMd\nFE3N4nnWlpcK4PcXjuEeUC8MTJd0WtXySCPtXMqf4i9nfAkwqHoE4jw3s+FCV5Kq\nOy/m2pgoAaDQFHTcxmeggGNkoFdp9WK7dFaEG5VmW4Jz5KqXJvmOGXGitz+5xqG3\nJfVzuLlrHq9+P4BJLZYw380wy8B/RhvCIBpLMOSpL4fc9kwUOxsFV0jArfGp7Oeg\nW/FsjkS5bHZXvZmhb+gMxk6l0Bzf6e5Ga6LHuLlfOEUeJATsUFMP99yN0pnRExdK\nA/nQqKLthrDjM8goRQlMydjWvyJH1ssdN8N2yuxXTknjZTX9J2DhnvyBcOjl8uQf\nR4Zni98l7025wkPDZEKGNF1OcC4CdrPfZW3HlJftQrctELd+G30c6sl5woMmCS2v\nO+SSqpcuAVHa6OUML0C3mQmgG7uLuDpeZy+sSlZoS4fXg5s02bcB/qHRgUE0ShCB\ngsadJdRHevW9KEEjDzOG/+5ClLXP5WLe1m1BpZ0/CW3aNV6Qetw6CGF3MZ0p8BKJ\n1wjLyC8zeR9vZkWyaL6GRYZE474S8x5aW+n85tF261uANP4G9UG9cfVduPvUTPCV\nGIxGa1sDuW6f0oGfNIzx\n=6JLT\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree cfb9f54e654a43d254f0c56d916d78366ed3932c\nparent d9f720ccd6e24f24e502dc17a4e4c24506d5cd82\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795782908 -0800\ncommitter GitHub <noreply@github.com> 1795782908 +0100\n\nRemove deprecated string literal period support from TimerAction (#1081)\n\nPassing a string literal as the `period` of `TimerAction` has been\ndeprecated since https://github.com/ros2/launch/pull/462 (Galactic):\nthe string was converted to a `float` with a warning. Now it raises a\n`TypeError`, so pass a `float` or a substitution instead. This also\napplies to a quoted number in a YAML launch file, e.g.,\n`period: \"1.0\"`, which reaches `TimerAction` as a string literal.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T12:35:09Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/launch/commits/759a2f6e4e7949af857c8d4c43dd77deccc85da5",
+  "html_url": "https://github.com/ros2/launch/commit/759a2f6e4e7949af857c8d4c43dd77deccc85da5",
+  "comments_url": "https://api.github.com/repos/ros2/launch/commits/759a2f6e4e7949af857c8d4c43dd77deccc85da5/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "d9f720ccd6e24f24e502dc17a4e4c24506d5cd82",
+    "url": "https://api.github.com/repos/ros2/launch/commits/d9f720ccd6e24f24e502dc17a4e4c24506d5cd82",
+    "html_url": "https://github.com/ros2/launch/commit/d9f720ccd6e24f24e502dc17a4e4c24506d5cd82"
+   }
+  ]
+ },
+ {
+  "sha": "d9f720ccd6e24f24e502dc17a4e4c24506d5cd82",
+  "node_id": "C_kwDOAe-vztoAKGQ5ZjcyMGNjZDZlMjRmMjRlNTAyZGMxN2E0ZTRjMjQ1MDZkNWNkODI",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T08:51:36Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T08:51:36Z"
+   },
+   "message": "Remove deprecated Parser extension methods (#1080)\n\n`Parser.is_extension_valid()` and `Parser.get_parser_from_extension()`\nhave been deprecated since https://github.com/ros2/launch/pull/516\n(Humble) in favor of `Parser.is_filename_valid()` and\n`Parser.get_parsers_from_filename()`.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "44149c724da870681f750c12eb3b111f8b94decc",
+    "url": "https://api.github.com/repos/ros2/launch/git/trees/44149c724da870681f750c12eb3b111f8b94decc"
+   },
+   "url": "https://api.github.com/repos/ros2/launch/git/commits/d9f720ccd6e24f24e502dc17a4e4c24506d5cd82",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCUSYCRC1aQ7uu5UhlAAAOZYQADUGWNEva2/3tGvNj5z4jx9y\npS7P+f+xL16a3GXOOnXk5qwBff56Rq3q+ZVSfJh033PoLPHYzICWW1pxHeGWMkU7\nfhWgGqNcDTXOr/Zkx89r2g6VL8rf766UZnO/zHISrZoxJCHstz2eyg43JJIGq5RV\nob4tVBoWbmnS3HmMPnl1MXKGPd3xl2jILgl/nNS75xPNLUNuDNBB8u26rWAFsYVf\nnu5CHCYrAwNv/pT9Q2cFNOABVK8dU4UQSQZbnyxfxB4AXaFdNOPAcbT0VBkm75qH\nBugqizIt2pDczbUU670iTMeqITdGB9QHYjVjWIhD905qfCHDLLN9xgqtFGZlQQA1\ntscPuuuenKhMQNA0xW4KZU/KL/6zehomf/dnXXTHkSUcF4Z8jWnuZztq8iG+Szbg\nWqJEslMujqnlUxX2s+bghy+cRZKECoc4eDAMmTGSXczr6hGCAOFpbn/vBerA3i54\nRJsJlUVQkv03qf9IJ+/Jo8a6ms9lxf+Hx01nFS4PZ/QsttV/lxmg5KUAEbTDX0rL\njTslDujVo4nhn+Qf9OiDEqUKo/cNgLdL4M8vuuiEKGPwvrabGpNorGEA3sNcyf5T\nhzQw9cFr8/Ba7qlRR4GFOs87dMtU9GjJo/tIaWWRuv1exVmARglFepF160z38mKx\nzAOhvbtF14ztXyxAJNWK\n=KMlb\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 44149c724da870681f750c12eb3b111f8b94decc\nparent 51aab08f74d2ff67536045daf7f9567f6ebaa30c\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795769496 -0800\ncommitter GitHub <noreply@github.com> 1795769496 +0100\n\nRemove deprecated Parser extension methods (#1080)\n\n`Parser.is_extension_valid()` and `Parser.get_parser_from_extension()`\nhave been deprecated since https://github.com/ros2/launch/pull/516\n(Humble) in favor of `Parser.is_filename_valid()` and\n`Parser.get_parsers_from_filename()`.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T08:51:37Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/launch/commits/d9f720ccd6e24f24e502dc17a4e4c24506d5cd82",
+  "html_url": "https://github.com/ros2/launch/commit/d9f720ccd6e24f24e502dc17a4e4c24506d5cd82",
+  "comments_url": "https://api.github.com/repos/ros2/launch/commits/d9f720ccd6e24f24e502dc17a4e4c24506d5cd82/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "51aab08f74d2ff67536045daf7f9567f6ebaa30c",
+    "url": "https://api.github.com/repos/ros2/launch/commits/51aab08f74d2ff67536045daf7f9567f6ebaa30c",
+    "html_url": "https://github.com/ros2/launch/commit/51aab08f74d2ff67536045daf7f9567f6ebaa30c"
+   }
+  ]
+ },
+ {
+  "sha": "51aab08f74d2ff67536045daf7f9567f6ebaa30c",
+  "node_id": "C_kwDOAe-vztoAKDUxYWFiMDhmNzRkMmZmNjc1MzYwNDVkYWY3Zjk1NjdmNmViYWEzMGM",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T08:51:17Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T08:51:17Z"
+   },
+   "message": "Remove deprecated LaunchConfigurationEquals/NotEquals conditions (#1079)\n\n`LaunchConfigurationEquals` and `LaunchConfigurationNotEquals` have\nbeen deprecated since https://github.com/ros2/launch/pull/649 (Iron) in\nfavor of `IfCondition` or `UnlessCondition` with the\n`EqualsSubstitution` and `NotEqualsSubstitution` substitutions.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "06bd89ca8ea82db1117fbd5f638f92c40bfafc69",
+    "url": "https://api.github.com/repos/ros2/launch/git/trees/06bd89ca8ea82db1117fbd5f638f92c40bfafc69"
+   },
+   "url": "https://api.github.com/repos/ros2/launch/git/commits/51aab08f74d2ff67536045daf7f9567f6ebaa30c",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCUSFCRC1aQ7uu5UhlAAAAGgQAFEikW+cM6A63zVTxNFwjEUT\nnD4zv5mpmi4mEIRhfW5i0CMp0nlHE82j2Lf5H3qKauqOAvIgLv+Z99RcQ90DePK3\n3Orq+sWnPnmy9xj3RbxJPrjbcDmrW7/0xMTQ8YYzA4y6u69d8UfWP29Ndy3dEsEf\ntffgX5elq7uIOVa3sjIDI4LTXMNToiMpcYvCdPfZBqgyt7G2lqqSGqp0oQja43lT\nAgWDvldz/mytyqlkXXLCbfQRCV9oocsvgf9Xk8k0FP8b+gjqGC49Hhz/71T7H/zZ\noVxu1TKsJjuXp/9TIS2AsnBhNmI0nDxqj5BZRvFOzw9MRq6+Pp3Uw7HV+taTa3FS\nhn0qLrHzacAJdIoAAcFVpglsska3rO+FtGOeZOZYfCS4xfTDixqWo1Os9A9+boI4\nbNJoBVOJbecf8ttOFVrDl6yUAfube3YFuWisv4bWOi2+JhYEh32l5bgYCDvxyfbU\n/GBj47AFxYFybH1mJ6bFYWhqXWCCKwOvniJcCAm1QrSXGfDJHjQ8B8iEpkz7soLF\nBdjVNGuYQ4yHEB/kzdszqFMZ/bFOyHE9/tNVADWSWC65psz+h1zH7OTKjHVt6Uqw\na/L23yajbTSb4t1IG2JrAXQeTm0vjaZVp3b9M2HPunhdu12EFcn9M+bT8XiJX8lz\nSuySHEt2QuhCxeBf/zZC\n=T5am\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 06bd89ca8ea82db1117fbd5f638f92c40bfafc69\nparent 38756e928d349b0314e278563699f09f0d269fd5\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795769477 -0800\ncommitter GitHub <noreply@github.com> 1795769477 +0100\n\nRemove deprecated LaunchConfigurationEquals/NotEquals conditions (#1079)\n\n`LaunchConfigurationEquals` and `LaunchConfigurationNotEquals` have\nbeen deprecated since https://github.com/ros2/launch/pull/649 (Iron) in\nfavor of `IfCondition` or `UnlessCondition` with the\n`EqualsSubstitution` and `NotEqualsSubstitution` substitutions.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T08:51:17Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/launch/commits/51aab08f74d2ff67536045daf7f9567f6ebaa30c",
+  "html_url": "https://github.com/ros2/launch/commit/51aab08f74d2ff67536045daf7f9567f6ebaa30c",
+  "comments_url": "https://api.github.com/repos/ros2/launch/commits/51aab08f74d2ff67536045daf7f9567f6ebaa30c/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "38756e928d349b0314e278563699f09f0d269fd5",
+    "url": "https://api.github.com/repos/ros2/launch/commits/38756e928d349b0314e278563699f09f0d269fd5",
+    "html_url": "https://github.com/ros2/launch/commit/38756e928d349b0314e278563699f09f0d269fd5"
+   }
+  ]
+ }
+]

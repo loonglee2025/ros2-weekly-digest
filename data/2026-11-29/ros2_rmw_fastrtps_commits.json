@@ -1,0 +1,84 @@
+[
+ {
+  "sha": "dfb9dfb2a8f5f5bb160aa3f97475a00454e7f810",
+  "node_id": "C_kwDOAh58LNoAKGRmYjlkZmIyYThmNWY1YmIxNjBhYTNmOTc0NzVhMDA0NTRlN2Y4MTA",
+  "commit": {
+   "author": {
+    "name": "Tomoya Fujita",
+    "email": "fujita.tomoya@triorb.co.jp",
+    "date": "2026-11-24T09:01:14Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-24T09:01:14Z"
+   },
+   "message": "Make rmw_send_response take a const response (#968)\n\nUpdate rmw_send_response and the shared __rmw_send_response helper to take const void * ros_response. The response is already passed to the DataWriter through a const_cast, so no behavior changes.\n\nCompanion change for ros2/rmw#437, which makes rmw_send_response take a const void * ros_response. A response only needs to be read to be serialized and sent, so the pointer should be const, consistent with rmw_send_request.\n\nSigned-off-by: Tomoya Fujita <fujita.tomoya@triorb.co.jp>\nCo-authored-by: Claude Fable 5.1 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "5e3a734d54e9c1bceb210573300b0658800626e7",
+    "url": "https://api.github.com/repos/ros2/rmw_fastrtps/git/trees/5e3a734d54e9c1bceb210573300b0658800626e7"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_fastrtps/git/commits/dfb9dfb2a8f5f5bb160aa3f97475a00454e7f810",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBVJbCRC1aQ7uu5UhlAAAqhwQAJHdHHDkUaHBPtRvzGpqHE5B\nWVqkdaLb6RB3kPo4yJIv8AivDNJj56Pxd559e9R38N8hXT7ocd23KAaKSGw1+fT1\nwm3Vfkx09B79DwzhhwN6IW5X5eCxd9xL8CuGd2fxFkXVME1Khs/9/G8/HD+z+SZi\nCSxqbXZ7yZ+EMwyZmCc8fOU+phdsQ5Vzqny6hwb3abNe+vLAFH3ZPFuihENQ2aXc\ntx4XZzRSIGT+AQDpu1X2jEZ8Yf4w6antJScpTi+3lhGQl9DOxkjj8FcsnGuvrNB3\n0JZy/NMMIQ1sbGVuS6KNLgbogJiZqvlmw0Wl94l+BBAvTbAM3FmYIlxtphGhk+CD\nL76yIz5gZB8Uz1YsOTetChhJuQU3zZmPjhH70VaMMXcucLFL3MdJ2rQrJKYM7v5y\n9L9qao7Nu4XoLffQdcKtb9IBJgINDjoV9B9NoH/k2Ldrq49H3yrQKHKoxX7sQsWq\nNZzNh5PP8sGqLEbiBcvy/qIgh+fXhSEF5r4pSd455zZD3KaXpRvuBFLT2GcQzBD0\n+ik/cVYe0S7qoerP9kiHaGZRGgXSBU/gj88SBI7CT/UhgOj1zUt8yZ8jdETiAeWk\n+9kYMgjLpcliTA5pcj98Mo5MdGv6JY65dPdhf8vasspPQCdlfr0qhVi6BnsR0Ypw\nbzFdpchhhN53ZlX3gAAe\n=WWUa\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 5e3a734d54e9c1bceb210573300b0658800626e7\nparent 91b33be3dedff59777c0164724a5fee7100fed5e\nauthor Tomoya Fujita <fujita.tomoya@triorb.co.jp> 1795510874 +0900\ncommitter GitHub <noreply@github.com> 1795510874 +0100\n\nMake rmw_send_response take a const response (#968)\n\nUpdate rmw_send_response and the shared __rmw_send_response helper to take const void * ros_response. The response is already passed to the DataWriter through a const_cast, so no behavior changes.\n\nCompanion change for ros2/rmw#437, which makes rmw_send_response take a const void * ros_response. A response only needs to be read to be serialized and sent, so the pointer should be const, consistent with rmw_send_request.\n\nSigned-off-by: Tomoya Fujita <fujita.tomoya@triorb.co.jp>\nCo-authored-by: Claude Fable 5.1 <noreply@anthropic.com>",
+    "verified_at": "2026-11-24T09:01:15Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/dfb9dfb2a8f5f5bb160aa3f97475a00454e7f810",
+  "html_url": "https://github.com/ros2/rmw_fastrtps/commit/dfb9dfb2a8f5f5bb160aa3f97475a00454e7f810",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/dfb9dfb2a8f5f5bb160aa3f97475a00454e7f810/comments",
+  "author": {
+   "login": "fujitatomoya",
+   "id": 43395114,
+   "node_id": "MDQ6VXNlcjQzMzk1MTE0",
+   "avatar_url": "https://avatars.githubusercontent.com/u/43395114?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/fujitatomoya",
+   "html_url": "https://github.com/fujitatomoya",
+   "followers_url": "https://api.github.com/users/fujitatomoya/followers",
+   "following_url": "https://api.github.com/users/fujitatomoya/following{/other_user}",
+   "gists_url": "https://api.github.com/users/fujitatomoya/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/fujitatomoya/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/fujitatomoya/subscriptions",
+   "organizations_url": "https://api.github.com/users/fujitatomoya/orgs",
+   "repos_url": "https://api.github.com/users/fujitatomoya/repos",
+   "events_url": "https://api.github.com/users/fujitatomoya/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/fujitatomoya/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "91b33be3dedff59777c0164724a5fee7100fed5e",
+    "url": "https://api.github.com/repos/ros2/rmw_fastrtps/commits/91b33be3dedff59777c0164724a5fee7100fed5e",
+    "html_url": "https://github.com/ros2/rmw_fastrtps/commit/91b33be3dedff59777c0164724a5fee7100fed5e"
+   }
+  ]
+ }
+]

@@ -1,0 +1,658 @@
+[
+ {
+  "sha": "52a0cddedf3ab198f8091335f8d2c233726d81cb",
+  "node_id": "C_kwDOBZO9q9oAKDUyYTBjZGRlZGYzYWIxOThmODA5MTMzNWY4ZDJjMjMzNzI2ZDgxY2I",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-28T19:33:02Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-28T19:33:02Z"
+   },
+   "message": "Update ros2doctor's rmw_connextdds environment variables for Rolling (#1375)\n\n`rmw_connextdds` no longer supports\n`RMW_CONNEXT_USE_DEFAULT_PUBLISH_MODE`, which has been ignored since it\nwas deprecated in Lyrical, so there is no point in reporting it.\n\n* Add `RMW_CONNEXT_DISCOVERY_TOPICS_PUBLISH_MODE`, from\n  https://github.com/ros2/rmw_connextdds/pull/240.\n* Remove `RMW_CONNEXT_LEGACY_RMW_COMPATIBILITY_MODE`, which\n  `rmw_connextdds` stopped reading in\n  https://github.com/ros2/rmw_connextdds/pull/257.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "882a12db7ec4988be6b4dfc76764818a63631f9f",
+    "url": "https://api.github.com/repos/ros2/ros2cli/git/trees/882a12db7ec4988be6b4dfc76764818a63631f9f"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2cli/git/commits/52a0cddedf3ab198f8091335f8d2c233726d81cb",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCyxuCRC1aQ7uu5UhlAAA83YQAC7sVGVcUX8UiBBqMqGsqM0v\n/j3cDAcfyiL/8PNovReWtEKtCP7UqyCm045oGDr5ovArhFWzLNxa/dw4vjOjdhgO\nXf1k2weUWy/FgZQLFr1hzv25lv+AMRe5jKJ5IX6OzTWjYTQufGwdT+8VWnDxkp97\nd9LL3/jOLzSMYIFKgp+EONQAmbqj/7WpfwB0SSdYoeeZhrazfH5bKQouPLIUfWTj\nP0/2PFK/4tIR44KE0pmgQElFNZ5L9gsrfw75Aq978FulsunopvKVrU4EmUr8lE3X\nw/cn3ssSTF0nENzN8M6oq70E0kgMfKl5Vq8bucmwRzN+zo4kz38La8nxZatr8eKk\nSgsRU3jiVVKvU8TtyBy2P1ud98FC87SNfjO0+sZz/qrxf1dj3X0fiRlnQB9xRP9A\nXTRZ6MtbYNzhmDJogjG8g684l2qKImmoqDNU9xBXinA13RMgwTqEj90uLIbuHdcv\niFfyolzuddPKJA3q0EOPsvTiuAzYA6wBPvAAZeh7BoJssarVtbqFkK0o3ZVCQNJe\neSLPnYUbQgHF5yI0drmyUHQo9qSYsDDRGIDTe9zn/gjXH8tXCtfbpZDQbggghtC1\n67lJxNdFv2EHtEw9s3KXGsublP1Mjbf1G4hF6FVBE1WqRAOFjVgbQ5k3V+itXJLP\nh3BBaVdYEeUm3dmSjcPw\n=3V+A\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 882a12db7ec4988be6b4dfc76764818a63631f9f\nparent d2166ae208b9ca00b8642bb040f62489e236ed98\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795894382 -0800\ncommitter GitHub <noreply@github.com> 1795894382 -0800\n\nUpdate ros2doctor's rmw_connextdds environment variables for Rolling (#1375)\n\n`rmw_connextdds` no longer supports\n`RMW_CONNEXT_USE_DEFAULT_PUBLISH_MODE`, which has been ignored since it\nwas deprecated in Lyrical, so there is no point in reporting it.\n\n* Add `RMW_CONNEXT_DISCOVERY_TOPICS_PUBLISH_MODE`, from\n  https://github.com/ros2/rmw_connextdds/pull/240.\n* Remove `RMW_CONNEXT_LEGACY_RMW_COMPATIBILITY_MODE`, which\n  `rmw_connextdds` stopped reading in\n  https://github.com/ros2/rmw_connextdds/pull/257.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-28T19:33:03Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2cli/commits/52a0cddedf3ab198f8091335f8d2c233726d81cb",
+  "html_url": "https://github.com/ros2/ros2cli/commit/52a0cddedf3ab198f8091335f8d2c233726d81cb",
+  "comments_url": "https://api.github.com/repos/ros2/ros2cli/commits/52a0cddedf3ab198f8091335f8d2c233726d81cb/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "d2166ae208b9ca00b8642bb040f62489e236ed98",
+    "url": "https://api.github.com/repos/ros2/ros2cli/commits/d2166ae208b9ca00b8642bb040f62489e236ed98",
+    "html_url": "https://github.com/ros2/ros2cli/commit/d2166ae208b9ca00b8642bb040f62489e236ed98"
+   }
+  ]
+ },
+ {
+  "sha": "d2166ae208b9ca00b8642bb040f62489e236ed98",
+  "node_id": "C_kwDOBZO9q9oAKGQyMTY2YWUyMDhiOWNhMDBiODY0MmJiMDQwZjYyNDg5ZTIzNmVkOTg",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-28T17:31:42Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-28T17:31:42Z"
+   },
+   "message": "Fix wrong and missing rmw_connextdds environment variables in ros2doctor (#1377)\n\nSome entries were derived from the names of `rmw_connextdds` macros\ninstead of the environment variables they define:\n\n* Remove `RMW_CONNEXT_ENV_UDP_INTERFACE`: only `rmw_connextddsmicro`\n  reads `RMW_CONNEXT_UDP_INTERFACE`.\n* Rename `RMW_CONNEXT_OLD_RMW_COMPATIBILITY_MODE` to\n  `RMW_CONNEXT_LEGACY_RMW_COMPATIBILITY_MODE`.\n* Replace `RMW_CONNEXT_SECURITY_LOG_*` with `ROS_SECURITY_LOG_*`, and\n  move them to the ROS environment variables, since `rmw_fastrtps_cpp`\n  also reads them.\n\nAlso add `RMW_CONNEXT_USER_TOPICS_PUBLISH_MODE`, from\nhttps://github.com/ros2/rmw_connextdds/pull/224.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "f1c963e7f05be62f5f699ffdbc7d88117e127622",
+    "url": "https://api.github.com/repos/ros2/ros2cli/git/trees/f1c963e7f05be62f5f699ffdbc7d88117e127622"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2cli/git/commits/d2166ae208b9ca00b8642bb040f62489e236ed98",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCw/+CRC1aQ7uu5UhlAAAT7EQAH79+4RydOqKe/CMP/3NSghm\nUQT8CLMZi0+QHuwJxbrAKZns1pB1W+H4nRNtlJpChi3+BJ/VE4rMk8i8dGGUf5/c\n6ADD4bybnVi8lbjiczkoZgtduebx2Fh2jvFak1trO8y+nK6jukLBXu5qNR/3Ev4P\n5xRR0acgruG35lvgbyBDTdYaL9PzjVylOFh4gdFUrZ36QzUy5SIOOdAomr+jdjid\nexBnltsXtVNo6KG6nRSU6KLafuvAj5ZKf8oStOoG5agxKEyOyO9NaCTjBPP0Q15y\nmhXU1ClI7hLw9+ETs45Cvcd2iECJMd/DBaQ+wU8TwxH/rveHepNNTqRfxNVyU6j6\nuuQiuhjvLVHwXBB4nRXuUfU3B691VDQIOZ1qyfyP0DTnX8Zz8LtTGB6F5zFaOeOp\nXPMhMqik+/XJ5jYAoWHJ/bd1wcR7NkukecCBqa8Nd8RI4zyu5Arv8QMzCEdwX7Rl\n0AI5u4pdFnd00q73Ljpmn9SG4yLVeByhFhe35bvssJEWMuiJs25NgAb4XaE1cxz1\n/S9Uov98H+I8i7ZdGlEzwa402tboPc7dQ1yPyJQtctyMQiLLQf4wvhq5aV42V19M\ncnO6Wj7w/0mf9INXbW+hzs0Sqei7uBmjgrDZJZrw9qn9CqB7+pT1fYFjXLGgvdbg\nJxcR7kq4zzpi4MhXa/0T\n=iKXf\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree f1c963e7f05be62f5f699ffdbc7d88117e127622\nparent 08c36912fefb00924977017b3583c7a967c83cc5\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795887102 -0800\ncommitter GitHub <noreply@github.com> 1795887102 -0800\n\nFix wrong and missing rmw_connextdds environment variables in ros2doctor (#1377)\n\nSome entries were derived from the names of `rmw_connextdds` macros\ninstead of the environment variables they define:\n\n* Remove `RMW_CONNEXT_ENV_UDP_INTERFACE`: only `rmw_connextddsmicro`\n  reads `RMW_CONNEXT_UDP_INTERFACE`.\n* Rename `RMW_CONNEXT_OLD_RMW_COMPATIBILITY_MODE` to\n  `RMW_CONNEXT_LEGACY_RMW_COMPATIBILITY_MODE`.\n* Replace `RMW_CONNEXT_SECURITY_LOG_*` with `ROS_SECURITY_LOG_*`, and\n  move them to the ROS environment variables, since `rmw_fastrtps_cpp`\n  also reads them.\n\nAlso add `RMW_CONNEXT_USER_TOPICS_PUBLISH_MODE`, from\nhttps://github.com/ros2/rmw_connextdds/pull/224.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-28T17:31:43Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2cli/commits/d2166ae208b9ca00b8642bb040f62489e236ed98",
+  "html_url": "https://github.com/ros2/ros2cli/commit/d2166ae208b9ca00b8642bb040f62489e236ed98",
+  "comments_url": "https://api.github.com/repos/ros2/ros2cli/commits/d2166ae208b9ca00b8642bb040f62489e236ed98/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "08c36912fefb00924977017b3583c7a967c83cc5",
+    "url": "https://api.github.com/repos/ros2/ros2cli/commits/08c36912fefb00924977017b3583c7a967c83cc5",
+    "html_url": "https://github.com/ros2/ros2cli/commit/08c36912fefb00924977017b3583c7a967c83cc5"
+   }
+  ]
+ },
+ {
+  "sha": "08c36912fefb00924977017b3583c7a967c83cc5",
+  "node_id": "C_kwDOBZO9q9oAKDA4YzM2OTEyZmVmYjAwOTI0OTc3MDE3YjM1ODNjN2E5NjdjODNjYzU",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T19:37:47Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T19:37:47Z"
+   },
+   "message": "Remove deprecated QoS functions from ros2topic.api (#1374)\n\n`qos_profile_from_short_keys()`, `profile_configure_short_keys()`,\n`add_qos_arguments()`, and `choose_qos()` were moved to `ros2cli.qos`\nin https://github.com/ros2/ros2cli/pull/1053 (Lyrical), with deprecated\nwrappers left in `ros2topic.api`. Remove these wrappers.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "8dfc18c20527e5961dd12e0152285a4f216bfdf2",
+    "url": "https://api.github.com/repos/ros2/ros2cli/git/trees/8dfc18c20527e5961dd12e0152285a4f216bfdf2"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2cli/git/commits/08c36912fefb00924977017b3583c7a967c83cc5",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCdwLCRC1aQ7uu5UhlAAAwE8QABm/x+RzcFJRT/f8BcfX6gMs\nSeRi98NHpLpIiGn8cMwkX/sY3ikDgs/9NDReZ+fWSh4wdvdCWqLy3mIUZzL7w694\necvlTqEVNVImUw7U3ZVvPjXx1wGtBVzJ7BkPrtBgDupoM0v4GU3hpBlZTfqaSMGM\nF2GtpafbZXmq/xSYzpLMkEpUBdUDWpt8BVH0taWJZ0K5GZmrWMAKJz3gGGzQ38EZ\nKCC7xN2bCo/a1frqlcmUwYyvE8DfjYhIPF3mspWjA/5zo+wp3CLAfr5x6PfH+NGo\n6jYyf0DtafdF5U1npXBaJparwAKcal1jigpveePIll1nZt+xAPhoeX3Nxj557uoH\nh/J1/IK4XUNZ/ppb5m2vcVFKafiWgkkx/MXfQvHI5+41UVL7afUwER33cUFovL4I\n44XrKVb7umg+qZU4EZJ8eMNtM6+7VpQ9NXjYKHBBPctNJ//OmGYAA9GA2+IgXoDA\n3D6PYBmrRp/59TIILu0I2Fl8fO7DSilyyoXXAOW1IqlGEDfN3mJ8YiGtoCtTlIba\n3wlEfFRYRczIIHvsvUVYIy+vxRUYoutu6y5mDru7auqRaROZinRQVWvrDSt4BnE5\n9qmDnVL9s7njJeEWyVFxnRshTVOVTyhwgxtcsb1bPbiwC3IO0IFJMSijOcDXHrZ2\nwHwmtCif9ZEtQTqpLAaP\n=NkJw\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 8dfc18c20527e5961dd12e0152285a4f216bfdf2\nparent 0a09ea70592247376d6b022035de6c56930078b6\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795808267 -0800\ncommitter GitHub <noreply@github.com> 1795808267 -0800\n\nRemove deprecated QoS functions from ros2topic.api (#1374)\n\n`qos_profile_from_short_keys()`, `profile_configure_short_keys()`,\n`add_qos_arguments()`, and `choose_qos()` were moved to `ros2cli.qos`\nin https://github.com/ros2/ros2cli/pull/1053 (Lyrical), with deprecated\nwrappers left in `ros2topic.api`. Remove these wrappers.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T19:37:48Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2cli/commits/08c36912fefb00924977017b3583c7a967c83cc5",
+  "html_url": "https://github.com/ros2/ros2cli/commit/08c36912fefb00924977017b3583c7a967c83cc5",
+  "comments_url": "https://api.github.com/repos/ros2/ros2cli/commits/08c36912fefb00924977017b3583c7a967c83cc5/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "0a09ea70592247376d6b022035de6c56930078b6",
+    "url": "https://api.github.com/repos/ros2/ros2cli/commits/0a09ea70592247376d6b022035de6c56930078b6",
+    "html_url": "https://github.com/ros2/ros2cli/commit/0a09ea70592247376d6b022035de6c56930078b6"
+   }
+  ]
+ },
+ {
+  "sha": "0a09ea70592247376d6b022035de6c56930078b6",
+  "node_id": "C_kwDOBZO9q9oAKDBhMDllYTcwNTkyMjQ3Mzc2ZDZiMDIyMDM1ZGU2YzU2OTMwMDc4YjY",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T16:40:38Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T16:40:38Z"
+   },
+   "message": "Add trailing commas to ros2doctor's environment variable lists (#1372)\n\nAdd a trailing comma after the last item of each list constant, so\nthat adding an item at the end does not require modifying the\nprevious line, which also makes it harder to miss a comma and\nsilently concatenate two items.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "b0675e292a97c702dda3a4ef5ef198a07dae58ae",
+    "url": "https://api.github.com/repos/ros2/ros2cli/git/trees/b0675e292a97c702dda3a4ef5ef198a07dae58ae"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2cli/git/commits/0a09ea70592247376d6b022035de6c56930078b6",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCbKGCRC1aQ7uu5UhlAAAwnsQAKXzcqUN/Q55yITP4tPC/qQH\nRwzKgqg2gw6C/bYfTr7RDTwSlKZfomCGi5fVvt7yka/xfuRlYSJ7q1twqPmdAKon\nqsF/g81sSng6aUHVAYYsV+Bv2GyyChKE2iyRJb3oWY2mG4w4FtlsupnUdx9MV+tM\nMKfDyDYtsweUnmyXSffo7QPYMBy2O9+G652YpZD85GT0033GQHvbOAHDjyqGAJ7n\nUbfwIhR8UBmtiBKSrOPW+u26+Fj6EQD2AGWOBg9f/yNYFcHVvN+2UKC3XjUpG7UW\nkZ7gJXwTUa1I1HfjGJR4/zQfS4SYx8P0Cxwz+JBQwLf+t64UmJFyMj4FnoyYzxzX\nkBfU/mcWjo+Rf39YVy0TIaOM68RUFRrNPmc1n7tOdpPaNC31yxVlph7BmO9IBKUu\nwo2OlxDJWwbX0yzjFuXUGNwilfnG/ftgQq86AD8tlc6/wtN45bH6Em00F8mmblA9\nVB3kYt8EHKYZKj208qa+R5n5dBGPkemAirut/9cyRfepevNbEWG8uJ1+eMrxWHOy\nGRcopXn3M5+TR5CReiPAhvzsENtzBqiRR6eC3gReNW4DH6ME68uS7AwnQzrvJOpe\nedNRY+kubSio0ks2aO71zRR4VBDzEne9l1xlWk32qVpp6SENzAeTQ+3sAUo0OXMQ\nNH5s0YQh6b2TyHyTUB0A\n=fpoz\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree b0675e292a97c702dda3a4ef5ef198a07dae58ae\nparent 4681e2149f41c7747afe118e29654b9a95b43398\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795797638 -0800\ncommitter GitHub <noreply@github.com> 1795797638 +0100\n\nAdd trailing commas to ros2doctor's environment variable lists (#1372)\n\nAdd a trailing comma after the last item of each list constant, so\nthat adding an item at the end does not require modifying the\nprevious line, which also makes it harder to miss a comma and\nsilently concatenate two items.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T16:40:39Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2cli/commits/0a09ea70592247376d6b022035de6c56930078b6",
+  "html_url": "https://github.com/ros2/ros2cli/commit/0a09ea70592247376d6b022035de6c56930078b6",
+  "comments_url": "https://api.github.com/repos/ros2/ros2cli/commits/0a09ea70592247376d6b022035de6c56930078b6/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "4681e2149f41c7747afe118e29654b9a95b43398",
+    "url": "https://api.github.com/repos/ros2/ros2cli/commits/4681e2149f41c7747afe118e29654b9a95b43398",
+    "html_url": "https://github.com/ros2/ros2cli/commit/4681e2149f41c7747afe118e29654b9a95b43398"
+   }
+  ]
+ },
+ {
+  "sha": "4681e2149f41c7747afe118e29654b9a95b43398",
+  "node_id": "C_kwDOBZO9q9oAKDQ2ODFlMjE0OWY0MWM3NzQ3YWZlMTE4ZTI5NjU0YjlhOTViNDMzOTg",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T16:39:57Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T16:39:57Z"
+   },
+   "message": "Fix missing comma in ros2doctor's list of ROS environment variables (#1371)\n\n`'ROS_TRACE_DIR'` was missing a trailing comma, so it was concatenated\nwith the next item into `'ROS_TRACE_DIRRMW_IMPLEMENTATION'`. As a\nresult, the environment report never included `ROS_TRACE_DIR` or\n`RMW_IMPLEMENTATION`, even when they were set. This was introduced in\nhttps://github.com/ros2/ros2cli/pull/1045. Also update the environment\nreport test, which expected `RMW_IMPLEMENTATION` to be missing from\nthe report even though it sets it.\n\nLyrical also has this issue.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "962ef5f88c82fd8bcdb02d4d9fb616b7cd80a464",
+    "url": "https://api.github.com/repos/ros2/ros2cli/git/trees/962ef5f88c82fd8bcdb02d4d9fb616b7cd80a464"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2cli/git/commits/4681e2149f41c7747afe118e29654b9a95b43398",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCbJdCRC1aQ7uu5UhlAAAni4QAKbo/ZSzqu7FkjFpCPfX+GG8\nTn3uuHWsIkgptxbEblKy47m/e05xv07quKdfaFkEX196riQpLx4eYDrXfqLJACcL\nxAkRjuB0CiJ8nABLoh+xZiZ/mg+Nm/3hfPWIqKPSoHsrRV3y4Elflk3UbMEEGi/F\neKh5p+SiQqHrMC1sgcYCUwzB3n7TQcMwd1b7qGqxrPlXheO1ucAlZYwVhxgDbY9E\nIavr+zgaKOfl5D52YLnulVPVqopBUcqPrV7YIFqpygbn73AgTcok/qQycerMjmVf\nMSEgVwrG26rOhSgE1+xYWiBpkTf7Td4pS2NhtUTVwmDwPJiLgeyLJzb9vbGARC7N\ns3f2T4dRCXjaGK/8HtspfvYB5ZSZvBRWfQL5/tlxaG1rrxJXffpZVU/TZvW3OlJF\nGRw4NTbaE8Q03cIuAzXcVJITOTsRqeN09hxFUC0va4gyUyt7BC+pv9ILF9+tyFLl\nzCzILdpdcrIW6BUH/kGF6IPoKWvndjIZPId9iSE85DAXiWWxglaF9PCTOsxHvS9X\nFcZZA5U3xzZWMi4HpyQjd9qVzqIEy0+6EUM5ppBlVNEqn4ZLj7kDZfy7aUcH2s70\n4lGoh3b0a+Nq9VR6XQCWkqKBgDot1TUuYqQSTKLdnRho2NeugX6xgevmHXSLaYbi\nhVfybN1oYAY9lufwNReA\n=hoWg\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 962ef5f88c82fd8bcdb02d4d9fb616b7cd80a464\nparent ee352a6b67b9a76892f4e234ae2e8e4b2b5d25c4\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795797597 -0800\ncommitter GitHub <noreply@github.com> 1795797597 +0100\n\nFix missing comma in ros2doctor's list of ROS environment variables (#1371)\n\n`'ROS_TRACE_DIR'` was missing a trailing comma, so it was concatenated\nwith the next item into `'ROS_TRACE_DIRRMW_IMPLEMENTATION'`. As a\nresult, the environment report never included `ROS_TRACE_DIR` or\n`RMW_IMPLEMENTATION`, even when they were set. This was introduced in\nhttps://github.com/ros2/ros2cli/pull/1045. Also update the environment\nreport test, which expected `RMW_IMPLEMENTATION` to be missing from\nthe report even though it sets it.\n\nLyrical also has this issue.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T16:39:58Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2cli/commits/4681e2149f41c7747afe118e29654b9a95b43398",
+  "html_url": "https://github.com/ros2/ros2cli/commit/4681e2149f41c7747afe118e29654b9a95b43398",
+  "comments_url": "https://api.github.com/repos/ros2/ros2cli/commits/4681e2149f41c7747afe118e29654b9a95b43398/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "ee352a6b67b9a76892f4e234ae2e8e4b2b5d25c4",
+    "url": "https://api.github.com/repos/ros2/ros2cli/commits/ee352a6b67b9a76892f4e234ae2e8e4b2b5d25c4",
+    "html_url": "https://github.com/ros2/ros2cli/commit/ee352a6b67b9a76892f4e234ae2e8e4b2b5d25c4"
+   }
+  ]
+ },
+ {
+  "sha": "ee352a6b67b9a76892f4e234ae2e8e4b2b5d25c4",
+  "node_id": "C_kwDOBZO9q9oAKGVlMzUyYTZiNjdiOWE3Njg5MmY0ZTIzNGFlMmU4ZTRiMmI1ZDI1YzQ",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T08:55:51Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T08:55:51Z"
+   },
+   "message": "Stop reporting RCUTILS_CONSOLE_STDOUT_LINE_BUFFERED in ros2doctor (#1370)\n\n`RCUTILS_CONSOLE_STDOUT_LINE_BUFFERED` has been ignored by `rcutils`\nsince https://github.com/ros2/rcutils/pull/196 (Foxy), so there is no\npoint in reporting it.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "6cc77b27e2a512ad88ff8faf84c2e1b4c1cd8fe8",
+    "url": "https://api.github.com/repos/ros2/ros2cli/git/trees/6cc77b27e2a512ad88ff8faf84c2e1b4c1cd8fe8"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2cli/git/commits/ee352a6b67b9a76892f4e234ae2e8e4b2b5d25c4",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCUWXCRC1aQ7uu5UhlAAAnRIQAGRKRR42ynTRDEAHmiE0zQut\n0XSvEMILPzsyg0I/1z05OmoRxCQ3IowQniTRI7dsAFFrndHPxoUANQjcMJydmpEE\npimktsn+NG0heN3DJqsPSea2icDI03Ti4xEtRB87yQfJtCc1+r/YhXiwAvf5zfug\n45skLMN4jKOlxeC/8LEZrKdQSWLO8yANHPNp2cw6wuVs+6B3ar2V+qG9TarLu0hN\n/cVVZ7YdoMkGxKti3K3ZQMCJ6hbfiz77MNltVQVA9S9gjsEfzvx1HpEX8fta7WUi\nuQYY+RoxzUMnoP9sbWqRknypWdRAwkSrZ9zUiZIomJTFcOXxVOKn/MGm09gnCVcl\nT4jJfViy1YAMF4BLYFdh4XBbuvZbAeH1kTxveUkKSmxp2+2gGgzj1+3ORHrPqdW8\n5jQ206eKoBEHs6LaIM/edGre+vuOI2epbUTK/4HUI+rdHENAbC2CfrUh9YU53SMV\ndARmajrIem9L3ee8+nnsQBgjGAnsWAN2CmduYZ2BC91LBXS0S39ZdUxrJ1Cnnv5A\nlZRsQeC4RFxtRD0xdFUSZs9qkTzRbeytcxvVfE6kvV+L3pn5umwxXt52qg6gqMgF\nbJZPI0eGbXe6xGBS4t4+rpZGS6x8XDxkixEl2TDy8YGS3ovqc8nag8nI5HwIHaId\nb6Zb5o4KoZJpSxsLapcR\n=/x/Z\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 6cc77b27e2a512ad88ff8faf84c2e1b4c1cd8fe8\nparent 5079830626de199fcd784cca684341646ad865e5\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795769751 -0800\ncommitter GitHub <noreply@github.com> 1795769751 +0100\n\nStop reporting RCUTILS_CONSOLE_STDOUT_LINE_BUFFERED in ros2doctor (#1370)\n\n`RCUTILS_CONSOLE_STDOUT_LINE_BUFFERED` has been ignored by `rcutils`\nsince https://github.com/ros2/rcutils/pull/196 (Foxy), so there is no\npoint in reporting it.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T08:55:51Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2cli/commits/ee352a6b67b9a76892f4e234ae2e8e4b2b5d25c4",
+  "html_url": "https://github.com/ros2/ros2cli/commit/ee352a6b67b9a76892f4e234ae2e8e4b2b5d25c4",
+  "comments_url": "https://api.github.com/repos/ros2/ros2cli/commits/ee352a6b67b9a76892f4e234ae2e8e4b2b5d25c4/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "5079830626de199fcd784cca684341646ad865e5",
+    "url": "https://api.github.com/repos/ros2/ros2cli/commits/5079830626de199fcd784cca684341646ad865e5",
+    "html_url": "https://github.com/ros2/ros2cli/commit/5079830626de199fcd784cca684341646ad865e5"
+   }
+  ]
+ },
+ {
+  "sha": "5079830626de199fcd784cca684341646ad865e5",
+  "node_id": "C_kwDOBZO9q9oAKDUwNzk4MzA2MjZkZTE5OWZjZDc4NGNjYTY4NDM0MTY0NmFkODY1ZTU",
+  "commit": {
+   "author": {
+    "name": "Ayman El Balaa",
+    "email": "84538300+Aymanbalaa@users.noreply.github.com",
+    "date": "2026-11-24T14:41:38Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-24T14:41:38Z"
+   },
+   "message": "Use EventsExecutor in ros2 topic hz (#1365)\n\nros2 topic hz subscribes with raw=True, so its cost is dominated by\nper-message dispatch in the default SingleThreadedExecutor, which caps\nthe observable rate at roughly 5 kHz and makes hz under-report faster\ntopics. Spinning with the EventsExecutor removes that ceiling: a 20 kHz\ntopic now reads ~19 kHz instead of ~4.9 kHz, with lower CPU use.\n\nSigned-off-by: Ayman <aymanbalaa@hotmail.com>",
+   "tree": {
+    "sha": "d489bfafc19467474b44b4c43f3eefed904593c6",
+    "url": "https://api.github.com/repos/ros2/ros2cli/git/trees/d489bfafc19467474b44b4c43f3eefed904593c6"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2cli/git/commits/5079830626de199fcd784cca684341646ad865e5",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBaIiCRC1aQ7uu5UhlAAAVZMQAA5sm+N+DujtwWFgd9MJ3x7k\n5q65vgYiEZLax0IodjwnTbX3sXFiYEe4GdNdckeCPJKhI9nKHdlnrh47R2cbuF8u\n0EJFI9zUuggiJF6MY4CgB+jjokWVtSsvbsdp4833ePnHwkytfR4S8zEouXrG5nkg\nWTqjaR6oZdo4cMDP962eAh1WhXUGGDtZso12sNPUqW21KJM7pc6p+NlYoMpQDhRh\nOj/pULsIw5yzdOtf5vA0kOuWMr7SK9F+Ho6U/Vj/lqXgELKfMV9HrQl7owcS9Na3\nMQ6flCQ3HeDBoc8zQfJFXEA4r4wx8W10BFjwN9p3utlFFGRo8O8WxFGMe8yDzgPO\n5E4Oz4OsJb835J68vuB/ZfjxVDrouqH5l5F6lYnCpLHAYH06OJyFiuP4btXAkCnm\nn3hrID7NmFbfMF3RJdiUawrzeAxdWvIJYQS1C+nn+CiTaPYYkK/GfFBOKeQDxT84\nvfyywlx1XOSpepQohbTzIQwloduf3z+gTJHpJEMVCOJrRcrwHHkRXgtH+VyqQ6Ur\nc2VEWg8QRd7opP69q4Pn/nlzln/glVwALmCF/JqY82+i+dQdGWAVF2hRIcej96fr\nvIKXihmbIiYQ4jd7wZ1q0FIHe86lLjj1iVAyDKO/igE4HvRNy24bPLuHSNkOxVJu\ns745WJ9OpJyjQdyVNBII\n=oSo0\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree d489bfafc19467474b44b4c43f3eefed904593c6\nparent 3fe3eeee54e625e55c0f63269dcb897584c2c5e3\nauthor Ayman El Balaa <84538300+Aymanbalaa@users.noreply.github.com> 1795531298 -0500\ncommitter GitHub <noreply@github.com> 1795531298 +0100\n\nUse EventsExecutor in ros2 topic hz (#1365)\n\nros2 topic hz subscribes with raw=True, so its cost is dominated by\nper-message dispatch in the default SingleThreadedExecutor, which caps\nthe observable rate at roughly 5 kHz and makes hz under-report faster\ntopics. Spinning with the EventsExecutor removes that ceiling: a 20 kHz\ntopic now reads ~19 kHz instead of ~4.9 kHz, with lower CPU use.\n\nSigned-off-by: Ayman <aymanbalaa@hotmail.com>",
+    "verified_at": "2026-11-24T14:41:39Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2cli/commits/5079830626de199fcd784cca684341646ad865e5",
+  "html_url": "https://github.com/ros2/ros2cli/commit/5079830626de199fcd784cca684341646ad865e5",
+  "comments_url": "https://api.github.com/repos/ros2/ros2cli/commits/5079830626de199fcd784cca684341646ad865e5/comments",
+  "author": {
+   "login": "Aymanbalaa",
+   "id": 84538300,
+   "node_id": "MDQ6VXNlcjg0NTM4MzAw",
+   "avatar_url": "https://avatars.githubusercontent.com/u/84538300?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Aymanbalaa",
+   "html_url": "https://github.com/Aymanbalaa",
+   "followers_url": "https://api.github.com/users/Aymanbalaa/followers",
+   "following_url": "https://api.github.com/users/Aymanbalaa/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Aymanbalaa/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Aymanbalaa/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Aymanbalaa/subscriptions",
+   "organizations_url": "https://api.github.com/users/Aymanbalaa/orgs",
+   "repos_url": "https://api.github.com/users/Aymanbalaa/repos",
+   "events_url": "https://api.github.com/users/Aymanbalaa/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Aymanbalaa/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "3fe3eeee54e625e55c0f63269dcb897584c2c5e3",
+    "url": "https://api.github.com/repos/ros2/ros2cli/commits/3fe3eeee54e625e55c0f63269dcb897584c2c5e3",
+    "html_url": "https://github.com/ros2/ros2cli/commit/3fe3eeee54e625e55c0f63269dcb897584c2c5e3"
+   }
+  ]
+ },
+ {
+  "sha": "3fe3eeee54e625e55c0f63269dcb897584c2c5e3",
+  "node_id": "C_kwDOBZO9q9oAKDNmZTNlZWVlNTRlNjI1ZTU1YzBmNjMyNjlkY2I4OTc1ODRjMmM1ZTM",
+  "commit": {
+   "author": {
+    "name": "Chris Lalancette",
+    "email": "clalancette@gmail.com",
+    "date": "2026-11-24T08:26:43Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-24T08:26:43Z"
+   },
+   "message": "Look up the ros2cli entry points only once per command level (#1364)\n\nadd_subparsers_on_demand() called get_entry_points() to find the names\nof the commands or verbs, and then load_entry_points() called it again\nto load the selected one.  Each call scans the metadata of every\ninstalled distribution, which takes about 20 ms in a full workspace.\nThis doesn't seem like much, but it happens for every ros2\ncommand invocation, so it adds up.\n\nPass the entry points that were already looked up through\nget_command_extensions() and instantiate_extensions() to\nload_entry_points(), so each level of the command line is only scanned\nonce.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "a09aa234549ceabe503ce249b9d0aa623bc0af1a",
+    "url": "https://api.github.com/repos/ros2/ros2cli/git/trees/a09aa234549ceabe503ce249b9d0aa623bc0af1a"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2cli/git/commits/3fe3eeee54e625e55c0f63269dcb897584c2c5e3",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBUpDCRC1aQ7uu5UhlAAA8mQQABw6M1WRtvbK9Z6AwiC7qQ5v\npypBzEDxUlYj2pSJAeeMqMcpycliMrqhLs4XiuIqU61qQ7Nry9KwUZTeX4RbbRYb\nPBH96YHNdFzK1SA5VEUS3li1uVjBLNtjjrJHagpbumvFFHjiR7svXnjooBiFe+82\n6LIF1DiksD5RtVAefNLtPpmx+qXhA6GvVT5p1ofwcXNSQ92I8R7Ac3f2MdunQk6q\n44E2R89JEFCCrLx76SipBsiSdvAfbU4nx+vwL2yrxHxbo6uS/a8Y1EHUGTjasSsI\n0YSAIXMhdt8PTcu4zE+oesosN7r8K1y1r8Kw/LC2o/3crVSzrUQE+MoWGwt2co4e\nkLFlaoD0uh9fmf+f9CEOa9JkIl7LqNuc9Zt1XAcqtT6Pz7OoYA5mtCserXCbAUfR\n5hjL7s7PSfIIE5XHyVbrcvO9fLPxDgT9NmpbyI/xfGWYU/F6IFZY9O5RcxUvnNbj\nOCSOsUqAoSXstWjHDljbMlwjLOgfMktfc3JPYoiGWxzhx5G6oso/dYaj+dvW011C\nFZyoE8G1jt8r9/yvx4Ph2xDNWfFCmiM3opZW5pL7ObWxpGFNuW4jOaKz486zqPg4\nS72i7c+1iq0Zk0CgzhirhZ8e1V130eWAz0GxzwmGmrBNqJlVnJiNgrEDEwN6hG8O\n5bxh9M/e51s6OzwfNe1C\n=Q8OI\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree a09aa234549ceabe503ce249b9d0aa623bc0af1a\nparent 562c1ebb07f42ecfcf7ec1d2f8a3ffc29b59b698\nauthor Chris Lalancette <clalancette@gmail.com> 1795508803 -0500\ncommitter GitHub <noreply@github.com> 1795508803 +0900\n\nLook up the ros2cli entry points only once per command level (#1364)\n\nadd_subparsers_on_demand() called get_entry_points() to find the names\nof the commands or verbs, and then load_entry_points() called it again\nto load the selected one.  Each call scans the metadata of every\ninstalled distribution, which takes about 20 ms in a full workspace.\nThis doesn't seem like much, but it happens for every ros2\ncommand invocation, so it adds up.\n\nPass the entry points that were already looked up through\nget_command_extensions() and instantiate_extensions() to\nload_entry_points(), so each level of the command line is only scanned\nonce.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "verified_at": "2026-11-24T08:26:43Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2cli/commits/3fe3eeee54e625e55c0f63269dcb897584c2c5e3",
+  "html_url": "https://github.com/ros2/ros2cli/commit/3fe3eeee54e625e55c0f63269dcb897584c2c5e3",
+  "comments_url": "https://api.github.com/repos/ros2/ros2cli/commits/3fe3eeee54e625e55c0f63269dcb897584c2c5e3/comments",
+  "author": {
+   "login": "clalancette",
+   "id": 163000,
+   "node_id": "MDQ6VXNlcjE2MzAwMA==",
+   "avatar_url": "https://avatars.githubusercontent.com/u/163000?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/clalancette",
+   "html_url": "https://github.com/clalancette",
+   "followers_url": "https://api.github.com/users/clalancette/followers",
+   "following_url": "https://api.github.com/users/clalancette/following{/other_user}",
+   "gists_url": "https://api.github.com/users/clalancette/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/clalancette/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/clalancette/subscriptions",
+   "organizations_url": "https://api.github.com/users/clalancette/orgs",
+   "repos_url": "https://api.github.com/users/clalancette/repos",
+   "events_url": "https://api.github.com/users/clalancette/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/clalancette/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "562c1ebb07f42ecfcf7ec1d2f8a3ffc29b59b698",
+    "url": "https://api.github.com/repos/ros2/ros2cli/commits/562c1ebb07f42ecfcf7ec1d2f8a3ffc29b59b698",
+    "html_url": "https://github.com/ros2/ros2cli/commit/562c1ebb07f42ecfcf7ec1d2f8a3ffc29b59b698"
+   }
+  ]
+ }
+]

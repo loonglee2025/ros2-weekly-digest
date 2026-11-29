@@ -1,0 +1,1314 @@
+[
+ {
+  "sha": "25dc3abe9fe612cfe3b27f0ce3639b608a05d555",
+  "node_id": "C_kwDOBhA3xtoAKDI1ZGMzYWJlOWZlNjEyY2ZlM2IyN2YwY2UzNjM5YjYwOGEwNWQ1NTU",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T16:39:18Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T16:39:18Z"
+   },
+   "message": "Fix out-of-bounds reads in DepthCloud display (#1942)\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "cf829b1d8ee1c5c95e88ea65d8ad4f735665ccf6",
+    "url": "https://api.github.com/repos/ros2/rviz/git/trees/cf829b1d8ee1c5c95e88ea65d8ad4f735665ccf6"
+   },
+   "url": "https://api.github.com/repos/ros2/rviz/git/commits/25dc3abe9fe612cfe3b27f0ce3639b608a05d555",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCbI2CRC1aQ7uu5UhlAAADt4QACP2ZcJ4KDLcpqO/SKdv+48q\nXqx1TdehEfLnFpn1TUE2MCLmT/Yx+2k6xU185jyQ0AtzLh0YqvEHXki1YoAE4S0g\nAamRCR6XPmGwkI35tAVWKmbwmbyFtGnNxAx2Axq+dCDrMG2Zb25m8DN5V8jKMi0L\nol1j4hlBs79c8PLXw21+52DiTBAof6aXYZ3cueY3iSt2bYSW+Jir2yYZ87NBuayb\nySbRGIwljOE43+nPqQXS+Sfuck2lPQE4B1JAirA2rau1FyBABdBb37IEPDQ0LqFj\n4qFPlUt1X9l8nu3aFmGSJZp3B1tF/rWliBkRWQiKVPvPIJEC0G6daJeqAMC1U9rg\nXiWtP7OynDLRiEw78ofPQGT/ikMTHcKvbk0w/rZaWIytcQxGPu0D1vcIfHP56n0X\nWgfGo2xgDi5njFVcAtjKLN2yJ0V1Wu1JSujkH9nu+pyJPOqtvPqRYO6CGxAk6C7t\nDM9b6iW+JLty+zZ7RUlLW87yuolvlcHYa0HMc5Jq9vUJf8CWeur4i1JKrYqYmu6R\nuhugjYvoQVwaacjwyCexH+Fsxsg9rE4JCMOG+h4/2C/i4OS+YlysIpgB+vC0HBt3\nyxnGDe9NDFnDrB7heiAhr54Q5I4EP5iQTEF+oFAXED2lp3I0etgVPmrUfcXEUHpu\nuGSVbErctZvtKFHcZhGp\n=X8Qw\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree cf829b1d8ee1c5c95e88ea65d8ad4f735665ccf6\nparent 0992ffcb0c937a1fdba82bf8400701b3f2036151\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795797558 -0800\ncommitter GitHub <noreply@github.com> 1795797558 +0100\n\nFix out-of-bounds reads in DepthCloud display (#1942)\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T16:39:18Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rviz/commits/25dc3abe9fe612cfe3b27f0ce3639b608a05d555",
+  "html_url": "https://github.com/ros2/rviz/commit/25dc3abe9fe612cfe3b27f0ce3639b608a05d555",
+  "comments_url": "https://api.github.com/repos/ros2/rviz/commits/25dc3abe9fe612cfe3b27f0ce3639b608a05d555/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "0992ffcb0c937a1fdba82bf8400701b3f2036151",
+    "url": "https://api.github.com/repos/ros2/rviz/commits/0992ffcb0c937a1fdba82bf8400701b3f2036151",
+    "html_url": "https://github.com/ros2/rviz/commit/0992ffcb0c937a1fdba82bf8400701b3f2036151"
+   }
+  ]
+ },
+ {
+  "sha": "0992ffcb0c937a1fdba82bf8400701b3f2036151",
+  "node_id": "C_kwDOBhA3xtoAKDA5OTJmZmNiMGM5MzdhMWZkYmE4MmJmODQwMDcwMWIzZjIwMzYxNTE",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T13:00:02Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T13:00:02Z"
+   },
+   "message": "Fix out-of-bounds read in ROSImageTexture::update() (#1943)\n\nAn `Image` with less data than its width and height require makes RViz\nread out of bounds and crash.\n\n`update()` uploads `width * height` pixels from the (possibly converted)\nimage data, but only checks the data size when repacking padded rows.\n`Ogre::Image::loadRawData()` used to reject data of the wrong size, but\nhttps://github.com/ros2/rviz/pull/1740 replaced it with\n`blitFromMemory()`, which does not check it.\n\nReturn `false` if the data is too small for the image dimensions.\n\nNo backport needed: no non-EOL distro has #1740. If it gets backported\n(e.g., https://github.com/ros2/rviz/pull/1835 for Lyrical), this should\nbe backported along with it.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "a1e47e1707cd81258e93dd0cf59469184842088b",
+    "url": "https://api.github.com/repos/ros2/rviz/git/trees/a1e47e1707cd81258e93dd0cf59469184842088b"
+   },
+   "url": "https://api.github.com/repos/ros2/rviz/git/commits/0992ffcb0c937a1fdba82bf8400701b3f2036151",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCX7SCRC1aQ7uu5UhlAAAnjcQADtz24g6UDjy1kWoG/Axqotx\npu63zkAiHmLOLneAGMNo8aSIT4R4uzvm9TJyy1I8YArbPJoJhPQO3shwBEnL+rsY\nhrZAC0uGGKuWuaNpJqzZlz8hK5ux3CnqWAUC2bj/VZFmM9WE8EYYkaSRqr+iNM25\nhcdfZhHRo5arRVKzen1BW26O8zikchQjrLuwkl657uhwUybmNw/Ito/D1AqDZTrT\nERslRyPnLZtFcWqVCi8gdl2hpqITrZPKQZNSDe9eUvkEL9dP3Ay0vo46XSW6IM9m\njowHgNAwPkP77f2T9Cj9niGisuIYW0Af2OaPigHvzS9XGmgXMnAM9K1jT09lTQIg\nV9aOeTOR4MDF5JpJB0uxOTCRVurMwwTlxej0GlLsynJkVET99Ed1aDDObUmSpisu\nDwQCeQrwewaB/vosZ53vlCwQMYmZDXw5TA110rDmvah0PFlzCjU3WaMSWwMezBsc\necsqoLCA5E/FER1GsXb9ASdfGwRSJuSAwgZtkNXZDuSiVHGBoOiiJKIpHVjl1fr2\nhihuJU612M25XdxNa5Gdt0DOhtNgsaclR4S0b0Kbd+cMXbuPJ24N7UK7xPVXsS4D\nG9hwxs3WkpL240C9EN7jr4yiPjNXmx/4gyeJ+xvVcPby1FEMKi9B7YJpOYxWVvcL\np2fe5W443Me/adtzfW52\n=CSd2\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree a1e47e1707cd81258e93dd0cf59469184842088b\nparent 1b2ed3421c4ef7167eb0c58dd9c05bf954ff73f9\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795784402 -0800\ncommitter GitHub <noreply@github.com> 1795784402 +0100\n\nFix out-of-bounds read in ROSImageTexture::update() (#1943)\n\nAn `Image` with less data than its width and height require makes RViz\nread out of bounds and crash.\n\n`update()` uploads `width * height` pixels from the (possibly converted)\nimage data, but only checks the data size when repacking padded rows.\n`Ogre::Image::loadRawData()` used to reject data of the wrong size, but\nhttps://github.com/ros2/rviz/pull/1740 replaced it with\n`blitFromMemory()`, which does not check it.\n\nReturn `false` if the data is too small for the image dimensions.\n\nNo backport needed: no non-EOL distro has #1740. If it gets backported\n(e.g., https://github.com/ros2/rviz/pull/1835 for Lyrical), this should\nbe backported along with it.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T13:00:03Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rviz/commits/0992ffcb0c937a1fdba82bf8400701b3f2036151",
+  "html_url": "https://github.com/ros2/rviz/commit/0992ffcb0c937a1fdba82bf8400701b3f2036151",
+  "comments_url": "https://api.github.com/repos/ros2/rviz/commits/0992ffcb0c937a1fdba82bf8400701b3f2036151/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "1b2ed3421c4ef7167eb0c58dd9c05bf954ff73f9",
+    "url": "https://api.github.com/repos/ros2/rviz/commits/1b2ed3421c4ef7167eb0c58dd9c05bf954ff73f9",
+    "html_url": "https://github.com/ros2/rviz/commit/1b2ed3421c4ef7167eb0c58dd9c05bf954ff73f9"
+   }
+  ]
+ },
+ {
+  "sha": "1b2ed3421c4ef7167eb0c58dd9c05bf954ff73f9",
+  "node_id": "C_kwDOBhA3xtoAKDFiMmVkMzQyMWM0ZWY3MTY3ZWIwYzU4ZGQ5YzA1YmY5NTRmZjczZjk",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T09:26:59Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T09:26:59Z"
+   },
+   "message": "Remove commented-out tf2_ros/message_filter.h include (#1944)\n\nThis include and its TODO have been commented out since rviz was\nported to ROS 2 in 2017. `message_filters` has long been ported, and\nnothing in this header uses `tf2_ros::MessageFilter`. The `.h` header\nitself is also being removed in\nhttps://github.com/ros2/geometry2/pull/1022.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "f2205ed30bbaa7e98abd055e611dcbc61f5aaa28",
+    "url": "https://api.github.com/repos/ros2/rviz/git/trees/f2205ed30bbaa7e98abd055e611dcbc61f5aaa28"
+   },
+   "url": "https://api.github.com/repos/ros2/rviz/git/commits/1b2ed3421c4ef7167eb0c58dd9c05bf954ff73f9",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCUzjCRC1aQ7uu5UhlAAAdNQQABLFiTfqqYssnJzYIr+Wp1Qe\n3yf12FHz2A8shY73SgK5V4cV4+HSaneivcE0U63TLaLJYPAqb+jJdGBDC2lqMYHc\nQBgut7Jh3k3PEmOdGQTjXZZ9N3N9Si50CcSMvZ+eSMDzeS5kBgOAdSayw6IJYS76\nA8NPjzTvqW/nPifVwWwJlQli1KFXdiyX2WKKmkKlNODMcq5kFdymhBoPrXxv6YUm\n1Hzu5W1tIIzd80gHuClM+fVAepBkWIUIvixFDuIIRyqdc46YXG2CNUKrfzcdgDwo\nIGQQ3KdJHmxAawTOf8Hj8mAKYarFCo11DQcXxY1t+PqaTaA+doFDPb3Loz8hVPKP\nNy9A4dNk/sOQ3LMNsO5jPwDdBhIlzDEv4NykhwZpKIIAjw519/Pkje7PDQWgKcUR\naw/8PrLjs46U3LvAgrXtMxnwJMlGCPaYdvNzYNYBWPx2Im9WTaan+Eq9mjQUnD7c\n+zWUrgBZVeNXMiYqa4jeKID7OYvnfJjL6APdHHPsT34YykK+P2Jb5baxD3ylq2DV\npU1Gwz/UuFCshONVQ9YxM8qMy1huJP+tGKVcYyV00lr92jlkf3yf2aJ+swYyWZoP\nh2HNsE1QbDImadDzsD3L+3pBU/0Fvm4bI7UaKpYXoBKEhGFHMqp+/4TiCFaEdWgs\nVXq/oHmBbQmR4w+z0alx\n=Fe/k\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree f2205ed30bbaa7e98abd055e611dcbc61f5aaa28\nparent dee84ff8407d698b12654311ab746baab6d540f7\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795771619 -0800\ncommitter GitHub <noreply@github.com> 1795771619 +0100\n\nRemove commented-out tf2_ros/message_filter.h include (#1944)\n\nThis include and its TODO have been commented out since rviz was\nported to ROS 2 in 2017. `message_filters` has long been ported, and\nnothing in this header uses `tf2_ros::MessageFilter`. The `.h` header\nitself is also being removed in\nhttps://github.com/ros2/geometry2/pull/1022.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T09:27:00Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rviz/commits/1b2ed3421c4ef7167eb0c58dd9c05bf954ff73f9",
+  "html_url": "https://github.com/ros2/rviz/commit/1b2ed3421c4ef7167eb0c58dd9c05bf954ff73f9",
+  "comments_url": "https://api.github.com/repos/ros2/rviz/commits/1b2ed3421c4ef7167eb0c58dd9c05bf954ff73f9/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "dee84ff8407d698b12654311ab746baab6d540f7",
+    "url": "https://api.github.com/repos/ros2/rviz/commits/dee84ff8407d698b12654311ab746baab6d540f7",
+    "html_url": "https://github.com/ros2/rviz/commit/dee84ff8407d698b12654311ab746baab6d540f7"
+   }
+  ]
+ },
+ {
+  "sha": "dee84ff8407d698b12654311ab746baab6d540f7",
+  "node_id": "C_kwDOBhA3xtoAKGRlZTg0ZmY4NDA3ZDY5OGIxMjY1NDMxMWFiNzQ2YmFhYjZkNTQwZjc",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T09:00:03Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T09:00:03Z"
+   },
+   "message": "Fix out-of-bounds read in RGB8 point cloud transformer (#1941)\n\nA `PointCloud2` whose `rgb`/`rgba` field offset points past the end of\nthe point data makes RViz read out of bounds and crash\n(CVE-2026-134048).\n\n`RGB8PCTransformer::transform()` reads 4 bytes at the field offset for\neach point, but nothing validates the offset: the only upstream check\ncompares `data.size()` to `width * height * point_step`.\n\nReturn `false` if the last color read would go past the end of the data.\n\nThis should be backported to Lyrical, Jazzy, and Humble.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "a3f9efafab1a9a8ec101275d95722fbd04373027",
+    "url": "https://api.github.com/repos/ros2/rviz/git/trees/a3f9efafab1a9a8ec101275d95722fbd04373027"
+   },
+   "url": "https://api.github.com/repos/ros2/rviz/git/commits/dee84ff8407d698b12654311ab746baab6d540f7",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCUaTCRC1aQ7uu5UhlAAAKocQAFyNBZHr67JjfvRsSkxUKHaD\n2Qg+Oh3FwWmulEDUYL7DlSPemEqtkhiV0+fI6uVJIVO1jmkU7sfF59Sk5U90aPgT\nySmfQNt9ONw6lPgXwZV+6glUfMe5jgWPfjyZkddZ/g1rd7B+Z2uEwt2h+BHEdb8t\nQoKrDlFd3kzbj8knwQkC88G//Th+lV+t5NwBfTzRtxUUPnpHFaYh75nlyiWDugQS\nUaOmpy3TnAQLp6C4e0jkqihVY/Ez1INwGvio9ISQgMQfEGjlkDJpicjrhmAyB9kn\nT+xziOg9csudFZjnK9l4zDjmvR+TMHw8lVKwReSzsZdwSA2FFnpQ1AyzgL/dc1Ld\nVVLbkWrRin0XTokzNpPLFBBNc0wEoYsSemje21XUuJlJEXn7R5khGc4VpcSFAC2D\nBE5m60n8D0LfDWY9FDnKqJ/XNAWH5ANyA2XbElCC5ovWLIU6eTpfKoJhp+PS4SlT\nScp54fqL5eechYLyrjk0J7VXaQ4E/GAEZuk5KldR6IC6Akfj6jeviVn+Z351LiRm\nWQAio4RUnlu9fTVkTrY6ZxGzrbjHz08gAsUUrC1eihI+eBtXHnzr7W3RsnbhhQh5\nubAIKeOhmN0J6NEJxGtTeRZnBvdTvDrbAeAhu/IWqssPkTmyEcWp89S+NzMKxaib\ngsgcbEKMoWnKluSK0NQQ\n=tqj8\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree a3f9efafab1a9a8ec101275d95722fbd04373027\nparent 235589361e758bf200adde4e6d3b541375350299\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795770003 -0800\ncommitter GitHub <noreply@github.com> 1795770003 +0100\n\nFix out-of-bounds read in RGB8 point cloud transformer (#1941)\n\nA `PointCloud2` whose `rgb`/`rgba` field offset points past the end of\nthe point data makes RViz read out of bounds and crash\n(CVE-2026-134048).\n\n`RGB8PCTransformer::transform()` reads 4 bytes at the field offset for\neach point, but nothing validates the offset: the only upstream check\ncompares `data.size()` to `width * height * point_step`.\n\nReturn `false` if the last color read would go past the end of the data.\n\nThis should be backported to Lyrical, Jazzy, and Humble.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T09:00:03Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rviz/commits/dee84ff8407d698b12654311ab746baab6d540f7",
+  "html_url": "https://github.com/ros2/rviz/commit/dee84ff8407d698b12654311ab746baab6d540f7",
+  "comments_url": "https://api.github.com/repos/ros2/rviz/commits/dee84ff8407d698b12654311ab746baab6d540f7/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "235589361e758bf200adde4e6d3b541375350299",
+    "url": "https://api.github.com/repos/ros2/rviz/commits/235589361e758bf200adde4e6d3b541375350299",
+    "html_url": "https://github.com/ros2/rviz/commit/235589361e758bf200adde4e6d3b541375350299"
+   }
+  ]
+ },
+ {
+  "sha": "235589361e758bf200adde4e6d3b541375350299",
+  "node_id": "C_kwDOBhA3xtoAKDIzNTU4OTM2MWU3NThiZjIwMGFkZGU0ZTZkM2I1NDEzNzUzNTAyOTk",
+  "commit": {
+   "author": {
+    "name": "taeraemon",
+    "email": "127215299+taeraemon@users.noreply.github.com",
+    "date": "2026-11-25T15:07:51Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-25T15:07:51Z"
+   },
+   "message": "Release transformed points once they are in the point cloud (#1904)\n\nCloudInfo::transformed_points_ and the rviz_rendering::PointCloud built\nfrom it held the same points, so every displayed point was kept in RAM\ntwice (28 bytes each), on top of the message.\n\nFree transformed_points_ right after the cloud is built, and read\npositions for selection and the point count for the status from the\ncloud instead (new PointCloud::getPoint() and getNumPoints()). With 1000\naccumulated KITTI scans (121M points) resident memory went from 27.4 to\n25.3 GiB.\n\nSigned-off-by: taeraemon <dbsl0512@naver.com>\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+   "tree": {
+    "sha": "9a62fd890f68cf032262a1b24e6577d34bcb925a",
+    "url": "https://api.github.com/repos/ros2/rviz/git/trees/9a62fd890f68cf032262a1b24e6577d34bcb925a"
+   },
+   "url": "https://api.github.com/repos/ros2/rviz/git/commits/235589361e758bf200adde4e6d3b541375350299",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBvnHCRC1aQ7uu5UhlAAA5mEQABKQ5TWNK9dllZNx6BVc/2kA\n/AsugWtN8jiLwgLtWta8JLuspixW/hwtffx6bKg/2MIQF5moZJoCXe9Oi9Y9f+jM\ne9zakz5trqgveST4+sRDCSIh0FFyarf/zVb3dF9N133H9JBJZ9F1CQcNK8Af/GZ9\nWh3u4YhZrOfAsaix07dNgFE6GJqRMXtYPkr95jx8DzMUuXucr1WC+drXG9eR/Sau\nSNIjgaUcxPV95vn2Dv5wULvTJ3D/t+irbxxF7Yk4Sy/kfCUdTGY4G5yBqB75RNdO\nh+gC+wuYvQ+VpzFX/yfgaTedbwTa3xcPSEoICG/Swsgqdg5GrZxQnd3Irz9tfZks\nfLLIXdT9b7yjABABjXuZGO7mu0S/vjfSHb7qUCW65Ydh2Dh56W8OwvSfO6z0ens9\nakbip/C3kdHb4YQuoWIuvQm3d+ScGdRqHvlhZrtMY1Cx5n2cIP3UV1t7It2uetaz\n66COQNt0SqFb0421GuYQfiTyIaPHWZKqkJAhQki4WkncAga0IhBLwwELfumoFZuR\noYa2/pyyRuJ8yXvXTKi3XkZvogKYfF/DWFtVp9RgezrRXNGmNmW5axYOZNHtNzGh\nhxkAbPtB51yvFP0UEHDPv+8XN55hntLoHrA2/0R5Rl/Pki3t79KQut4l3/Z3vWDJ\nY/e4MIU9eTGMhOgLIqDg\n=lRlo\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 9a62fd890f68cf032262a1b24e6577d34bcb925a\nparent 01945b0b9d9d5d9279dced857cc1ed6d4933ba1b\nauthor taeraemon <127215299+taeraemon@users.noreply.github.com> 1795619271 +0900\ncommitter GitHub <noreply@github.com> 1795619271 +0100\n\nRelease transformed points once they are in the point cloud (#1904)\n\nCloudInfo::transformed_points_ and the rviz_rendering::PointCloud built\nfrom it held the same points, so every displayed point was kept in RAM\ntwice (28 bytes each), on top of the message.\n\nFree transformed_points_ right after the cloud is built, and read\npositions for selection and the point count for the status from the\ncloud instead (new PointCloud::getPoint() and getNumPoints()). With 1000\naccumulated KITTI scans (121M points) resident memory went from 27.4 to\n25.3 GiB.\n\nSigned-off-by: taeraemon <dbsl0512@naver.com>\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+    "verified_at": "2026-11-25T15:07:51Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rviz/commits/235589361e758bf200adde4e6d3b541375350299",
+  "html_url": "https://github.com/ros2/rviz/commit/235589361e758bf200adde4e6d3b541375350299",
+  "comments_url": "https://api.github.com/repos/ros2/rviz/commits/235589361e758bf200adde4e6d3b541375350299/comments",
+  "author": {
+   "login": "taeraemon",
+   "id": 127215299,
+   "node_id": "U_kgDOB5Umww",
+   "avatar_url": "https://avatars.githubusercontent.com/u/127215299?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/taeraemon",
+   "html_url": "https://github.com/taeraemon",
+   "followers_url": "https://api.github.com/users/taeraemon/followers",
+   "following_url": "https://api.github.com/users/taeraemon/following{/other_user}",
+   "gists_url": "https://api.github.com/users/taeraemon/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/taeraemon/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/taeraemon/subscriptions",
+   "organizations_url": "https://api.github.com/users/taeraemon/orgs",
+   "repos_url": "https://api.github.com/users/taeraemon/repos",
+   "events_url": "https://api.github.com/users/taeraemon/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/taeraemon/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "01945b0b9d9d5d9279dced857cc1ed6d4933ba1b",
+    "url": "https://api.github.com/repos/ros2/rviz/commits/01945b0b9d9d5d9279dced857cc1ed6d4933ba1b",
+    "html_url": "https://github.com/ros2/rviz/commit/01945b0b9d9d5d9279dced857cc1ed6d4933ba1b"
+   }
+  ]
+ },
+ {
+  "sha": "01945b0b9d9d5d9279dced857cc1ed6d4933ba1b",
+  "node_id": "C_kwDOBhA3xtoAKDAxOTQ1YjBiOWQ5ZDVkOTI3OWRjZWQ4NTdjYzFlZDZkNDkzM2JhMWI",
+  "commit": {
+   "author": {
+    "name": "taeraemon",
+    "email": "127215299+taeraemon@users.noreply.github.com",
+    "date": "2026-11-25T09:07:07Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-25T09:07:07Z"
+   },
+   "message": "Share materials between point clouds (#1903)\n\nEvery PointCloud cloned six materials (one per style), only so that\nsetAlpha() could switch their blending mode per cloud. Everything else\nthat differs between clouds (size, alpha, highlight, pick colour) is\nalready passed per renderable as custom parameters.\n\nKeep one shared clone per style and blending mode instead. Creating a\ncloud no longer clones and loads six materials, and Ogre can render\nrenderables of many clouds in one pass instead of switching material for\nevery cloud. With 4541 small accumulated clouds (KITTI 00, every 100th\npoint) the median frame time went from 27.3 to 12.6 ms, and resident\nmemory from 1032 to 785 MiB.\n\nSigned-off-by: taeraemon <dbsl0512@naver.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+   "tree": {
+    "sha": "9d112410af2685e0bbc178c0f82fe46fa29e35b3",
+    "url": "https://api.github.com/repos/ros2/rviz/git/trees/9d112410af2685e0bbc178c0f82fe46fa29e35b3"
+   },
+   "url": "https://api.github.com/repos/ros2/rviz/git/commits/01945b0b9d9d5d9279dced857cc1ed6d4933ba1b",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBqU7CRC1aQ7uu5UhlAAA8iIQAHWSowGiLm2WII+rjgjwiYiS\nkgzV5+PqL0BIFDSTleGMce+vdLdeqhJnb1OcsoDo7xlZdMmLLgzZ9LWKBT924A1D\nR3w1vb/XJGl0Sj1WeCa+U1f/DwIRy6wjUCnE5hFFDjSWMgLCJN0+nkbLtDpQTSNt\n20qHkYAA3KbHJzoOZudvrqfY2vAmgWX+MOptW//EXB6RyEvaVAoMw/yAom2msnr2\nNT/XGfusvrHwSzEqbp4kiNQqhOgIwhLYkMJDyErtLzAGJb3oHSTqw66TiD4l9ivC\nGlj3ZS7GAJz39fEACXyRmethKn4xdDP+KkWiZBQ4sgwF03PMbT6/upVqkzWBGm7P\nJ5qE2SiICTRCGukz9Fra51aKeG3XQiMUnWdmCTpg5/U9lMJd1+0ASivJmHfg3R5w\n9EIi+bHm7I4vwY/VbV6V1duvp4kwvmu32AB4GSwaJ6gLbocOBOAcPw7s7FVXrB1L\nuTv9fxHpCEUIJcVNgGMU0mYMfn6qPY8pP/cB07Drco+eXVB2YJkWpwpbQVYGu6JE\nl93t4R49noqiUH2mhGzCKo+4GrTwYt9OSPOlGjthq04wG2QU82hCJx6MDN5um+ud\n+mX9t0Kx7OAeCdByXXg8THDmR+eiKWWAfJafymmuNK9aWAnEEArR0mInY9e8XMW2\naGo6xVKCgnC7f5WUIL7o\n=36MP\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 9d112410af2685e0bbc178c0f82fe46fa29e35b3\nparent d33f525055dc111e874755c5e67ce6c75b740a78\nauthor taeraemon <127215299+taeraemon@users.noreply.github.com> 1795597627 +0900\ncommitter GitHub <noreply@github.com> 1795597627 +0100\n\nShare materials between point clouds (#1903)\n\nEvery PointCloud cloned six materials (one per style), only so that\nsetAlpha() could switch their blending mode per cloud. Everything else\nthat differs between clouds (size, alpha, highlight, pick colour) is\nalready passed per renderable as custom parameters.\n\nKeep one shared clone per style and blending mode instead. Creating a\ncloud no longer clones and loads six materials, and Ogre can render\nrenderables of many clouds in one pass instead of switching material for\nevery cloud. With 4541 small accumulated clouds (KITTI 00, every 100th\npoint) the median frame time went from 27.3 to 12.6 ms, and resident\nmemory from 1032 to 785 MiB.\n\nSigned-off-by: taeraemon <dbsl0512@naver.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+    "verified_at": "2026-11-25T09:07:07Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rviz/commits/01945b0b9d9d5d9279dced857cc1ed6d4933ba1b",
+  "html_url": "https://github.com/ros2/rviz/commit/01945b0b9d9d5d9279dced857cc1ed6d4933ba1b",
+  "comments_url": "https://api.github.com/repos/ros2/rviz/commits/01945b0b9d9d5d9279dced857cc1ed6d4933ba1b/comments",
+  "author": {
+   "login": "taeraemon",
+   "id": 127215299,
+   "node_id": "U_kgDOB5Umww",
+   "avatar_url": "https://avatars.githubusercontent.com/u/127215299?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/taeraemon",
+   "html_url": "https://github.com/taeraemon",
+   "followers_url": "https://api.github.com/users/taeraemon/followers",
+   "following_url": "https://api.github.com/users/taeraemon/following{/other_user}",
+   "gists_url": "https://api.github.com/users/taeraemon/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/taeraemon/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/taeraemon/subscriptions",
+   "organizations_url": "https://api.github.com/users/taeraemon/orgs",
+   "repos_url": "https://api.github.com/users/taeraemon/repos",
+   "events_url": "https://api.github.com/users/taeraemon/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/taeraemon/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "d33f525055dc111e874755c5e67ce6c75b740a78",
+    "url": "https://api.github.com/repos/ros2/rviz/commits/d33f525055dc111e874755c5e67ce6c75b740a78",
+    "html_url": "https://github.com/ros2/rviz/commit/d33f525055dc111e874755c5e67ce6c75b740a78"
+   }
+  ]
+ },
+ {
+  "sha": "d33f525055dc111e874755c5e67ce6c75b740a78",
+  "node_id": "C_kwDOBhA3xtoAKGQzM2Y1MjUwNTVkYzExMWU4NzQ3NTVjNWU2N2NlNmM3NWI3NDBhNzg",
+  "commit": {
+   "author": {
+    "name": "Michael Carroll",
+    "email": "carroll.michael@gmail.com",
+    "date": "2026-11-25T09:05:19Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-25T09:05:19Z"
+   },
+   "message": "Avoid -Warray-bounds warning in createPaddedTriangle (GCC 15) (#1938)\n\nAllocate the full padded size up front and copy the triangle in, instead\nof constructing from the triangle and resizing, which GCC 15 flags as an\nout-of-bounds memset.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "tree": {
+    "sha": "625979ebaff635b132dfcc78bf3d3551e8fd598e",
+    "url": "https://api.github.com/repos/ros2/rviz/git/trees/625979ebaff635b132dfcc78bf3d3551e8fd598e"
+   },
+   "url": "https://api.github.com/repos/ros2/rviz/git/commits/d33f525055dc111e874755c5e67ce6c75b740a78",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBqTPCRC1aQ7uu5UhlAAASnoQAKOvLKsUI36hUrzf/+wzBBQ+\nP5qX4ki2JIdWo7o0l4Mk8gJE+ydVRahMy2PWbj4NQcfWzMi6KfVhoezaDhcyGDKC\nRyo0OMUOVZQbw9mg1WU/DMR2Hnlk784aePyYIRJ1n882DyAqxc6ufJpWhwstXZjj\nfOsq/ya9ssjWViwwsySD2XiC27pHjdoWu9DEqcGx8ueA2/9/rEZte5F3sJjUw3nZ\n7LUC8Gztll0rUwNH8B6Y0jOAzQ+2kTBUMnZdiIbzABSa837kF7PvCcWCFg9dWEuj\nwNCRvmLeX7aEfs2B0qS/IKEvgL/18ZIjlLOYybvI4ZcZ0X/KSkFC9LeXwFAQZo7J\n4UxomqGiR0Np8VSICNWBGJTm5J8EVh1upFiAXWyXQBc+YZVWLm+sqo5YHgIBKuxm\nayuqd9hzVb3X94XA43fy9/smPrd2+mVYNfgaQjUC/e0faX/nA8gMxqx/ps0DB4Oa\nMsQORcte3KGr7xKj8YQ6fnk+/J2D7+EDYS34fpmF/mqghcq0z3YQHtaEJOcf07DQ\nhEWd3I3Ki3CXi5zf1Qw1N38kny1F4sSMHAwg3LALxCB9hX+00NWzUJczQKw9fcqE\nEQUkz4eW5DJkAi9P4wgVnhSgs/6I3Vc/2MDd19E/ROxWsvOF6wHsprujk/lRem+4\nF/MwkAa2i0av9K6/bjeR\n=1coZ\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 625979ebaff635b132dfcc78bf3d3551e8fd598e\nparent f70f0999c79a5df3d73db0c0ac2c34ad599e7062\nauthor Michael Carroll <carroll.michael@gmail.com> 1795597519 -0600\ncommitter GitHub <noreply@github.com> 1795597519 +0100\n\nAvoid -Warray-bounds warning in createPaddedTriangle (GCC 15) (#1938)\n\nAllocate the full padded size up front and copy the triangle in, instead\nof constructing from the triangle and resizing, which GCC 15 flags as an\nout-of-bounds memset.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+    "verified_at": "2026-11-25T09:05:19Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rviz/commits/d33f525055dc111e874755c5e67ce6c75b740a78",
+  "html_url": "https://github.com/ros2/rviz/commit/d33f525055dc111e874755c5e67ce6c75b740a78",
+  "comments_url": "https://api.github.com/repos/ros2/rviz/commits/d33f525055dc111e874755c5e67ce6c75b740a78/comments",
+  "author": {
+   "login": "mjcarroll",
+   "id": 279701,
+   "node_id": "MDQ6VXNlcjI3OTcwMQ==",
+   "avatar_url": "https://avatars.githubusercontent.com/u/279701?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mjcarroll",
+   "html_url": "https://github.com/mjcarroll",
+   "followers_url": "https://api.github.com/users/mjcarroll/followers",
+   "following_url": "https://api.github.com/users/mjcarroll/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mjcarroll/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mjcarroll/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mjcarroll/subscriptions",
+   "organizations_url": "https://api.github.com/users/mjcarroll/orgs",
+   "repos_url": "https://api.github.com/users/mjcarroll/repos",
+   "events_url": "https://api.github.com/users/mjcarroll/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mjcarroll/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "f70f0999c79a5df3d73db0c0ac2c34ad599e7062",
+    "url": "https://api.github.com/repos/ros2/rviz/commits/f70f0999c79a5df3d73db0c0ac2c34ad599e7062",
+    "html_url": "https://github.com/ros2/rviz/commit/f70f0999c79a5df3d73db0c0ac2c34ad599e7062"
+   }
+  ]
+ },
+ {
+  "sha": "f70f0999c79a5df3d73db0c0ac2c34ad599e7062",
+  "node_id": "C_kwDOBhA3xtoAKGY3MGYwOTk5Yzc5YTVkZjNkNzNkYjBjMGFjMmMzNGFkNTk5ZTcwNjI",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-24T18:28:58Z"
+   },
+   "committer": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-24T18:28:58Z"
+   },
+   "message": "17.0.0\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "6a1e7802389540711c9afa00c32e997984dcee47",
+    "url": "https://api.github.com/repos/ros2/rviz/git/trees/6a1e7802389540711c9afa00c32e997984dcee47"
+   },
+   "url": "https://api.github.com/repos/ros2/rviz/git/commits/f70f0999c79a5df3d73db0c0ac2c34ad599e7062",
+   "comment_count": 0,
+   "verification": {
+    "verified": false,
+    "reason": "unsigned",
+    "signature": null,
+    "payload": null,
+    "verified_at": null
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rviz/commits/f70f0999c79a5df3d73db0c0ac2c34ad599e7062",
+  "html_url": "https://github.com/ros2/rviz/commit/f70f0999c79a5df3d73db0c0ac2c34ad599e7062",
+  "comments_url": "https://api.github.com/repos/ros2/rviz/commits/f70f0999c79a5df3d73db0c0ac2c34ad599e7062/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "7d661af29b07f0f996278919cc61a45706cb7618",
+    "url": "https://api.github.com/repos/ros2/rviz/commits/7d661af29b07f0f996278919cc61a45706cb7618",
+    "html_url": "https://github.com/ros2/rviz/commit/7d661af29b07f0f996278919cc61a45706cb7618"
+   }
+  ]
+ },
+ {
+  "sha": "7d661af29b07f0f996278919cc61a45706cb7618",
+  "node_id": "C_kwDOBhA3xtoAKDdkNjYxYWYyOWIwN2YwZjk5NjI3ODkxOWNjNjFhNDU3MDZjYjc2MTg",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-24T18:28:21Z"
+   },
+   "committer": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-24T18:28:21Z"
+   },
+   "message": "Update changelogs\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "3a9d086fc92730bb2cad21026d5cc9c5b2f4cabb",
+    "url": "https://api.github.com/repos/ros2/rviz/git/trees/3a9d086fc92730bb2cad21026d5cc9c5b2f4cabb"
+   },
+   "url": "https://api.github.com/repos/ros2/rviz/git/commits/7d661af29b07f0f996278919cc61a45706cb7618",
+   "comment_count": 0,
+   "verification": {
+    "verified": false,
+    "reason": "unsigned",
+    "signature": null,
+    "payload": null,
+    "verified_at": null
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rviz/commits/7d661af29b07f0f996278919cc61a45706cb7618",
+  "html_url": "https://github.com/ros2/rviz/commit/7d661af29b07f0f996278919cc61a45706cb7618",
+  "comments_url": "https://api.github.com/repos/ros2/rviz/commits/7d661af29b07f0f996278919cc61a45706cb7618/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "dc3937ffd9f608ef667fcfff371cc748b4c2308e",
+    "url": "https://api.github.com/repos/ros2/rviz/commits/dc3937ffd9f608ef667fcfff371cc748b4c2308e",
+    "html_url": "https://github.com/ros2/rviz/commit/dc3937ffd9f608ef667fcfff371cc748b4c2308e"
+   }
+  ]
+ },
+ {
+  "sha": "dc3937ffd9f608ef667fcfff371cc748b4c2308e",
+  "node_id": "C_kwDOBhA3xtoAKGRjMzkzN2ZmZDlmNjA4ZWY2NjdmY2ZmZjM3MWNjNzQ4YjRjMjMwOGU",
+  "commit": {
+   "author": {
+    "name": "Alejandro Hern\u00e1ndez Cordero",
+    "email": "alejandro@openrobotics.org",
+    "date": "2026-11-24T08:51:22Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-24T08:51:22Z"
+   },
+   "message": "Remove ROS 1 leftovers (#1930)\n\n- Remove the dead \"Change Master\" menu option from VisualizationFrame\n- Remove unused members from InteractiveMarker\n- Drop stale porting comments and fix doc comments that mentioned tf:: and ros::\n- Replace ROS 1 wiki links where a ROS 2 page exists\n\nSigned-off-by: Alejandro Hernandez Cordero <acordero@honurobotics.com>\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+   "tree": {
+    "sha": "380c2b27e7acfaa45b70fd865abb762dcded7eee",
+    "url": "https://api.github.com/repos/ros2/rviz/git/trees/380c2b27e7acfaa45b70fd865abb762dcded7eee"
+   },
+   "url": "https://api.github.com/repos/ros2/rviz/git/commits/dc3937ffd9f608ef667fcfff371cc748b4c2308e",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBVAKCRC1aQ7uu5UhlAAA6TEQAGStiSM9qxHEURhaNSEytEFV\nYC1ugcGSyKiCWNjZzuj4QXBdjRL+Pm0dtdEPSzzxDgK8/MiUtOo5uUlowkbQeFZb\nhwpl/HLJ8FSdoyGcCzc9vPnTadY+4Dh06zmYUvBB/YpFQ05IEWMJCFQFv6ot0zvH\n5hAUN0AhWFghwu5/uEy6UEt1KpykUXLt3Jt7aZORSpstOVPhNX2NSno35DG70SNj\ntDc5Cd77JX/AnOPXU0Sh2iEV3Xb6fJPYNUGiM6ILfn5kl4QnrhSkxyywGDr71z5q\nRJeeVbZFmUe/+gBPf5+fQtNGWQFZDft1VMkityjB2dORk2cUd5ZvP22amMtA1/Bi\nU3cfNVAsIgAWYYl6WROsbfKItY2v43Qe1DZM0156Z1Ubxo3ZJ3nLUk548TpB+wyg\nl0/ai4jpUXHoc7OqV+f9yzalvnB1uF23GcbQ0gFZhbRv1AhB18L046/HiFuTNeoY\n5TBxnTZnwj+Pycr6lxazV3LawpG8gX+ZiWZ6qvZQcDqrIfQTWIdni7SHXyB6GypU\n6hecRCjesKDGm/e4BNq8ZYOCfnPCNB5lOoKq/821Zwq5g8d+0Ck0Xwwi8lNE7Ir5\nKCbVH3qK4cSibeVSclGkoB41bm7+yF0rRxLGbHIHS4c15tlowDnGDVLHwn2p5JkF\nkwIbRWage0ZD+x6UfegZ\n=0PE+\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 380c2b27e7acfaa45b70fd865abb762dcded7eee\nparent 55f660480f9c873f799442a74c8c151099ace6ea\nauthor Alejandro Hern\u00e1ndez Cordero <alejandro@openrobotics.org> 1795510282 +0100\ncommitter GitHub <noreply@github.com> 1795510282 +0100\n\nRemove ROS 1 leftovers (#1930)\n\n- Remove the dead \"Change Master\" menu option from VisualizationFrame\n- Remove unused members from InteractiveMarker\n- Drop stale porting comments and fix doc comments that mentioned tf:: and ros::\n- Replace ROS 1 wiki links where a ROS 2 page exists\n\nSigned-off-by: Alejandro Hernandez Cordero <acordero@honurobotics.com>\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+    "verified_at": "2026-11-24T08:51:23Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rviz/commits/dc3937ffd9f608ef667fcfff371cc748b4c2308e",
+  "html_url": "https://github.com/ros2/rviz/commit/dc3937ffd9f608ef667fcfff371cc748b4c2308e",
+  "comments_url": "https://api.github.com/repos/ros2/rviz/commits/dc3937ffd9f608ef667fcfff371cc748b4c2308e/comments",
+  "author": {
+   "login": "ahcorde",
+   "id": 1933907,
+   "node_id": "MDQ6VXNlcjE5MzM5MDc=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/1933907?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/ahcorde",
+   "html_url": "https://github.com/ahcorde",
+   "followers_url": "https://api.github.com/users/ahcorde/followers",
+   "following_url": "https://api.github.com/users/ahcorde/following{/other_user}",
+   "gists_url": "https://api.github.com/users/ahcorde/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/ahcorde/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/ahcorde/subscriptions",
+   "organizations_url": "https://api.github.com/users/ahcorde/orgs",
+   "repos_url": "https://api.github.com/users/ahcorde/repos",
+   "events_url": "https://api.github.com/users/ahcorde/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/ahcorde/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "55f660480f9c873f799442a74c8c151099ace6ea",
+    "url": "https://api.github.com/repos/ros2/rviz/commits/55f660480f9c873f799442a74c8c151099ace6ea",
+    "html_url": "https://github.com/ros2/rviz/commit/55f660480f9c873f799442a74c8c151099ace6ea"
+   }
+  ]
+ },
+ {
+  "sha": "55f660480f9c873f799442a74c8c151099ace6ea",
+  "node_id": "C_kwDOBhA3xtoAKDU1ZjY2MDQ4MGY5Yzg3M2Y3OTk0NDJhNzRjOGMxNTEwOTlhY2U2ZWE",
+  "commit": {
+   "author": {
+    "name": "Tony Najjar",
+    "email": "tony.najjar@dexory.com",
+    "date": "2026-11-23T08:51:45Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-23T08:51:45Z"
+   },
+   "message": "Fix use-after-free when removing displays (emit displayRemoved before beginRemove) (#1925)\n\nDisplayGroupVisibilityProperty reacts to displayRemoved by taking its own\nchild out of the property tree, which calls beginRemove/endRemove on the\nsame PropertyTreeModel. Emitting the signal while the DisplayGroup's own\nbeginRemove is still open nests the removals. In removeAllDisplays this is\nworse: displays deleted in earlier loop iterations are still referenced by\npersistent indexes (selection/expansion), so the nested rowsAboutToBeRemoved\nwalks freed Property objects and segfaults (e.g. when switching configs).\n\nEmit displayRemoved before the model removal starts in removeAllDisplays,\ntakeDisplay and takeChildAt.\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\n\nSigned-off-by: Tony Najjar <tony.najjar@dexory.com>\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\nCo-authored-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+   "tree": {
+    "sha": "86b6730e94ede297181ec74959eefdef0301c747",
+    "url": "https://api.github.com/repos/ros2/rviz/git/trees/86b6730e94ede297181ec74959eefdef0301c747"
+   },
+   "url": "https://api.github.com/repos/ros2/rviz/git/commits/55f660480f9c873f799442a74c8c151099ace6ea",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrA/6hCRC1aQ7uu5UhlAAAil8QAAFXssm1Rw7RridP76DsODlh\ntn7IMzKseGjRBPSdE4jeD/R/ogDBeElAipKs1KTfm1tHACgsRiy8fzIH7I9OI2pt\n15bXYAP/fs4hVXs4GlRp4sIYpVOUoDMXLQZuM65EkT8z4qljLg81xN1BEqcYNeKz\ndL9EUgRlGIhhelydd+Eygl7jvETRMtfOCYr6EN87jACNYgeGcB3v7Afz1qMlTU27\nSuW23RTb3uyllCEq2juNe+LQNmcxKVJrLZUHqv7rqpH4I0YwauE6XKBiXgpGTP1p\nUUbLIrdyBls2g82zrH0cwn4nVPvBzFwu9COQqniTGuJW+0K9mhP2XoTlR/7yFbqy\n2AjX9vt783zWuQxD5gGXz+PBUYGMOPgDVa9rad30101ryo1O5Db9zKwsGN8Hb8ZF\naiGgrtHzT1p6uJ3XYaW/oKQBNAiygv6jbN12v5Fj26lcNUTQZzYseaki2NNPOl2q\nOA+Phgl3BN1j/PCUcVeMJzkdXQ9UOMmFypYh9Suq9g6nJyKmuzcrgcyf4B3rKNoL\nP4hM4cQVUyToTUHIL+2thJN6eN/5s0H0Zi57QjorY5VBfA2+tsnDIHI/D+8XyEw7\n0xWyLIJfUC/1m9j7yZ0JyMHdDfkwAc68LL8YT2OONMKlEOQm8iN8T3l30fZAZE0s\nj7VkYU8C3ojQriBoyVYN\n=m9AN\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 86b6730e94ede297181ec74959eefdef0301c747\nparent 9f724e7e728eb623aea8394559450f61e5ea87a6\nauthor Tony Najjar <tony.najjar@dexory.com> 1795423905 +0100\ncommitter GitHub <noreply@github.com> 1795423905 +0100\n\nFix use-after-free when removing displays (emit displayRemoved before beginRemove) (#1925)\n\nDisplayGroupVisibilityProperty reacts to displayRemoved by taking its own\nchild out of the property tree, which calls beginRemove/endRemove on the\nsame PropertyTreeModel. Emitting the signal while the DisplayGroup's own\nbeginRemove is still open nests the removals. In removeAllDisplays this is\nworse: displays deleted in earlier loop iterations are still referenced by\npersistent indexes (selection/expansion), so the nested rowsAboutToBeRemoved\nwalks freed Property objects and segfaults (e.g. when switching configs).\n\nEmit displayRemoved before the model removal starts in removeAllDisplays,\ntakeDisplay and takeChildAt.\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\n\nSigned-off-by: Tony Najjar <tony.najjar@dexory.com>\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>\nCo-authored-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+    "verified_at": "2026-11-23T08:51:45Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rviz/commits/55f660480f9c873f799442a74c8c151099ace6ea",
+  "html_url": "https://github.com/ros2/rviz/commit/55f660480f9c873f799442a74c8c151099ace6ea",
+  "comments_url": "https://api.github.com/repos/ros2/rviz/commits/55f660480f9c873f799442a74c8c151099ace6ea/comments",
+  "author": {
+   "login": "tonynajjar",
+   "id": 14879660,
+   "node_id": "MDQ6VXNlcjE0ODc5NjYw",
+   "avatar_url": "https://avatars.githubusercontent.com/u/14879660?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/tonynajjar",
+   "html_url": "https://github.com/tonynajjar",
+   "followers_url": "https://api.github.com/users/tonynajjar/followers",
+   "following_url": "https://api.github.com/users/tonynajjar/following{/other_user}",
+   "gists_url": "https://api.github.com/users/tonynajjar/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/tonynajjar/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/tonynajjar/subscriptions",
+   "organizations_url": "https://api.github.com/users/tonynajjar/orgs",
+   "repos_url": "https://api.github.com/users/tonynajjar/repos",
+   "events_url": "https://api.github.com/users/tonynajjar/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/tonynajjar/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "9f724e7e728eb623aea8394559450f61e5ea87a6",
+    "url": "https://api.github.com/repos/ros2/rviz/commits/9f724e7e728eb623aea8394559450f61e5ea87a6",
+    "html_url": "https://github.com/ros2/rviz/commit/9f724e7e728eb623aea8394559450f61e5ea87a6"
+   }
+  ]
+ },
+ {
+  "sha": "9f724e7e728eb623aea8394559450f61e5ea87a6",
+  "node_id": "C_kwDOBhA3xtoAKDlmNzI0ZTdlNzI4ZWI2MjNhZWE4Mzk0NTU5NDUwZjYxZTVlYTg3YTY",
+  "commit": {
+   "author": {
+    "name": "Matthijs van der Burgh",
+    "email": "matthijs.van.der.burgh@vbti.nl",
+    "date": "2026-11-23T08:47:11Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-23T08:47:11Z"
+   },
+   "message": "Destroy point cloud transformers before their factory (#1912)\n\nPointCloudCommon declares transformers_ before transformer_factory_\nand has no destructor, so the factory, and with it the\npluginlib::ClassLoader that created the transformers, is destroyed\nfirst. The transformers are unmanaged instances, so class_loader does\nnot warn: when no other loader holds the plugin library, it is\ndlclose'd and the transformers are destroyed afterwards, running code\nfrom an unloaded library. The built-in transformers are not affected\nbecause librviz_default_plugins stays loaded through rviz's display\nfactory; transformers from other plugin libraries are.\n\nAdd a destructor that clears transformers_ first. The class layout is\nunchanged.\n\nSigned-off-by: Matthijs van der Burgh <matthijs.van.der.burgh@vbti.nl>\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "99a995bb2481cd5bb2ad4a391c04a6c633dcb755",
+    "url": "https://api.github.com/repos/ros2/rviz/git/trees/99a995bb2481cd5bb2ad4a391c04a6c633dcb755"
+   },
+   "url": "https://api.github.com/repos/ros2/rviz/git/commits/9f724e7e728eb623aea8394559450f61e5ea87a6",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrA/2PCRC1aQ7uu5UhlAAAo+IQAFdExzI0iTD8R+pzFcLuQUEz\n4OTE1Z2UB0cg5OXcdsCSpBaIVTq0E3p7eH1+4fEblKibY3NQ4x+4nIhk7y5pxAuz\nyJOEXS3eai8OqJcqp/eO0dcobrrO2Pt6NTmh5us9RheEXTAIKtRwtE398dCG33Ol\nqoZqv5+otjS6fGQlVv/vZaB/aZosLjad8X3wYCGW05Wm9kdK/qO1gI8u9BQ+7R0n\nHMvLCJ78/glOglQbELAVM+QrwfvLf+a2JP8hPiDI5HDkmzXe2a0YhLlLdwrJgfZs\nXS9DplrQ4YR/02mFavjLIV9PstAWmjXZzV3Mbf6jKfJhog+qXVCxVAu4NMInPz3F\nW0R1pUjpUX5eUMHSOPMMiCpY1N7CyEb9M1cBKDhUjls+VpkFWyUWfy/B6pWe2GEt\n6JpTV1vTmITPxoTm3EcdkvOpgKEMD8DFjJqWFlfynezZtsUER4XCDKNBGQRvSMiP\nBw8TfAK0R7i8UZwKyz3Hx37WzcwwgFR8Hdv3tf/sPfWkObYPSrFFNUn6Q1K6QejA\nYQYVoaG6+9pIXXC1W9yX8lWxwU2UPVKG2n0LOG1yPjiAZDQyxT9oKAp3RyPpK7Gi\nFc9hyPDSz+OSxtSGApsqrD++INM8V4qLwHtvHedtdJ0nvg06HODpbnNqaFzFbf/l\nnRhdSNrLaD17iye92y0P\n=bLYq\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 99a995bb2481cd5bb2ad4a391c04a6c633dcb755\nparent 22bab384e5cd1c6ad6ec55741e60889530d06b18\nauthor Matthijs van der Burgh <matthijs.van.der.burgh@vbti.nl> 1795423631 +0100\ncommitter GitHub <noreply@github.com> 1795423631 +0100\n\nDestroy point cloud transformers before their factory (#1912)\n\nPointCloudCommon declares transformers_ before transformer_factory_\nand has no destructor, so the factory, and with it the\npluginlib::ClassLoader that created the transformers, is destroyed\nfirst. The transformers are unmanaged instances, so class_loader does\nnot warn: when no other loader holds the plugin library, it is\ndlclose'd and the transformers are destroyed afterwards, running code\nfrom an unloaded library. The built-in transformers are not affected\nbecause librviz_default_plugins stays loaded through rviz's display\nfactory; transformers from other plugin libraries are.\n\nAdd a destructor that clears transformers_ first. The class layout is\nunchanged.\n\nSigned-off-by: Matthijs van der Burgh <matthijs.van.der.burgh@vbti.nl>\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+    "verified_at": "2026-11-23T08:47:12Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rviz/commits/9f724e7e728eb623aea8394559450f61e5ea87a6",
+  "html_url": "https://github.com/ros2/rviz/commit/9f724e7e728eb623aea8394559450f61e5ea87a6",
+  "comments_url": "https://api.github.com/repos/ros2/rviz/commits/9f724e7e728eb623aea8394559450f61e5ea87a6/comments",
+  "author": {
+   "login": "MatthijsBurgh",
+   "id": 18014833,
+   "node_id": "MDQ6VXNlcjE4MDE0ODMz",
+   "avatar_url": "https://avatars.githubusercontent.com/u/18014833?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/MatthijsBurgh",
+   "html_url": "https://github.com/MatthijsBurgh",
+   "followers_url": "https://api.github.com/users/MatthijsBurgh/followers",
+   "following_url": "https://api.github.com/users/MatthijsBurgh/following{/other_user}",
+   "gists_url": "https://api.github.com/users/MatthijsBurgh/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/MatthijsBurgh/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/MatthijsBurgh/subscriptions",
+   "organizations_url": "https://api.github.com/users/MatthijsBurgh/orgs",
+   "repos_url": "https://api.github.com/users/MatthijsBurgh/repos",
+   "events_url": "https://api.github.com/users/MatthijsBurgh/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/MatthijsBurgh/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "22bab384e5cd1c6ad6ec55741e60889530d06b18",
+    "url": "https://api.github.com/repos/ros2/rviz/commits/22bab384e5cd1c6ad6ec55741e60889530d06b18",
+    "html_url": "https://github.com/ros2/rviz/commit/22bab384e5cd1c6ad6ec55741e60889530d06b18"
+   }
+  ]
+ },
+ {
+  "sha": "22bab384e5cd1c6ad6ec55741e60889530d06b18",
+  "node_id": "C_kwDOBhA3xtoAKDIyYmFiMzg0ZTVjZDFjNmFkNmVjNTU3NDFlNjA4ODk1MzBkMDZiMTg",
+  "commit": {
+   "author": {
+    "name": "Rahul Seervi",
+    "email": "156231451+Rahul-cs50@users.noreply.github.com",
+    "date": "2026-11-23T08:46:51Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-23T08:46:51Z"
+   },
+   "message": "Read signed point cloud fields as signed values (#1910)\n\nvalueFromCloud() shared one case for INT8/UINT8, INT16/UINT16 and\nINT32/UINT32 and read the bytes through the unsigned type, so a\nnegative value such as -1 in an INT32 field came out as 4294967295.\nThis broke the intensity transformer's autocomputed bounds and the\nvalue shown by the selection tool. Give each signed type its own case.\n\nFixes #1873\n\nSigned-off-by: Rahul-cs50 <rahulseervi.dev@gmail.com>",
+   "tree": {
+    "sha": "28ba4aac7842284fa1fe31b47a7995ec2cd7df3a",
+    "url": "https://api.github.com/repos/ros2/rviz/git/trees/28ba4aac7842284fa1fe31b47a7995ec2cd7df3a"
+   },
+   "url": "https://api.github.com/repos/ros2/rviz/git/commits/22bab384e5cd1c6ad6ec55741e60889530d06b18",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrA/17CRC1aQ7uu5UhlAAAihEQALHa6Eb3RwFcC4Su1tbnrr2Q\nXReaK9Y1dfu8H/UYHfwhvCvPJ00yGckua7hDo13+EtuVCGmsdpWBJnixqgfOdZfJ\nXaEFQu92AdXHLSsbGOR9khpclFfTuvhw26s+Q7cKgkL+p5s0J5MHXKhaRhBc85SF\n8Ujg/ujGAteQ6fGc4pBjlhpZ81RxckAhVIZhFIlr330SfzgbIQML2eCVtNB+DBKR\nes4fNdwGro4pgI9GQN/e0jNa0B650y2LwXqXwSPYs/TK6tfhugGoVGzwv5lEGUXw\nOeetxEboPCPD0rMIXT/wrQPN1HfD/aCNqZiaUBIIJb/24z3qjKJrdjEiGVpoBIfz\nCZRN2wzwJHjnBchnIIU07L3mrrNRTNIWEUtEF6o8nDMbpqH5gVyFRLqJkwnQD56l\n1ESolFRJzpcFrLfy05YxY5zuf0GJxl5vcxRcQmARoOgEbilHoyxoABTfcKIE9bdJ\n5P5eSUaa3YpkLlcTCPE5mUnxLFijW5szQ3ISZzfPPI3ZW/RkHEP6I1R1FZ5IdPrs\nmMFYVbfKg07LfRtAOLVTvTOw0a8AsGR0EVih/WizU9fz1FhBLN0BjyemrUDebMe/\nL5ySo5RscTV53J4LxGKWKah0KapBwVnJWPrnkP7S7k3Rg5hr8IBeOwzcl8nOty0N\nQq5Qfx3TSWFaJnwmVs0o\n=pu/X\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 28ba4aac7842284fa1fe31b47a7995ec2cd7df3a\nparent d76b2b161cc8d32ac3877c9ad572ad593f292613\nauthor Rahul Seervi <156231451+Rahul-cs50@users.noreply.github.com> 1795423611 +0530\ncommitter GitHub <noreply@github.com> 1795423611 +0100\n\nRead signed point cloud fields as signed values (#1910)\n\nvalueFromCloud() shared one case for INT8/UINT8, INT16/UINT16 and\nINT32/UINT32 and read the bytes through the unsigned type, so a\nnegative value such as -1 in an INT32 field came out as 4294967295.\nThis broke the intensity transformer's autocomputed bounds and the\nvalue shown by the selection tool. Give each signed type its own case.\n\nFixes #1873\n\nSigned-off-by: Rahul-cs50 <rahulseervi.dev@gmail.com>",
+    "verified_at": "2026-11-23T08:46:52Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rviz/commits/22bab384e5cd1c6ad6ec55741e60889530d06b18",
+  "html_url": "https://github.com/ros2/rviz/commit/22bab384e5cd1c6ad6ec55741e60889530d06b18",
+  "comments_url": "https://api.github.com/repos/ros2/rviz/commits/22bab384e5cd1c6ad6ec55741e60889530d06b18/comments",
+  "author": {
+   "login": "Rahul-cs50",
+   "id": 156231451,
+   "node_id": "U_kgDOCU_nGw",
+   "avatar_url": "https://avatars.githubusercontent.com/u/156231451?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Rahul-cs50",
+   "html_url": "https://github.com/Rahul-cs50",
+   "followers_url": "https://api.github.com/users/Rahul-cs50/followers",
+   "following_url": "https://api.github.com/users/Rahul-cs50/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Rahul-cs50/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Rahul-cs50/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Rahul-cs50/subscriptions",
+   "organizations_url": "https://api.github.com/users/Rahul-cs50/orgs",
+   "repos_url": "https://api.github.com/users/Rahul-cs50/repos",
+   "events_url": "https://api.github.com/users/Rahul-cs50/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Rahul-cs50/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "d76b2b161cc8d32ac3877c9ad572ad593f292613",
+    "url": "https://api.github.com/repos/ros2/rviz/commits/d76b2b161cc8d32ac3877c9ad572ad593f292613",
+    "html_url": "https://github.com/ros2/rviz/commit/d76b2b161cc8d32ac3877c9ad572ad593f292613"
+   }
+  ]
+ },
+ {
+  "sha": "d76b2b161cc8d32ac3877c9ad572ad593f292613",
+  "node_id": "C_kwDOBhA3xtoAKGQ3NmIyYjE2MWNjOGQzMmFjMzg3N2M5YWQ1NzJhZDU5M2YyOTI2MTM",
+  "commit": {
+   "author": {
+    "name": "taeraemon",
+    "email": "127215299+taeraemon@users.noreply.github.com",
+    "date": "2026-11-23T08:41:26Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-23T08:41:26Z"
+   },
+   "message": "Do not attach point cloud renderables to the scene node (#1902)\n\nPointCloud queues its renderables itself in _updateRenderQueue(). When\nrenderables were created while the cloud was already attached to a node\n(any regenerateAll(): style change, setColor(), point selection), they\nwere also attached to that node, and Ogre then queued them a second\ntime, so the cloud was drawn twice from then on (and blended twice with\nalpha < 1).\n\nSigned-off-by: taeraemon <dbsl0512@naver.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "351ea52e0daf4e633a6545bbc6a3582142d22d86",
+    "url": "https://api.github.com/repos/ros2/rviz/git/trees/351ea52e0daf4e633a6545bbc6a3582142d22d86"
+   },
+   "url": "https://api.github.com/repos/ros2/rviz/git/commits/d76b2b161cc8d32ac3877c9ad572ad593f292613",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrA/w2CRC1aQ7uu5UhlAAAV0sQABswqmVvyyH8Z1W6Hx/j5v/K\n0yM8fwlcmYnzRleDtQ9dLTL//RX+DljwRLrO0MtrR7VwHJF3T/FbHQ6KCKliJIVi\nyfeHL1vq43uaHpQrimLsfRaEagIq7Ry3Eil06m0mVTN6QgEjbDRwM1zsR91pptBP\naWA6XuU5ngp3n1vp+hPUWxwqoVHsSh36CYsBiipOf4dCI6SXDK7BIFxcEd/+UyqG\nAnJmhRLpxgtBX0bP+uHs9ejwHn5BAG0pmTI7vEhQG3zUFzAzg0ubjyULA33o6Mor\nLRRv6HQJgriZoGOO3G/PGlMNnb0cT13U9nylTgOo5HK8Krku6JndZ4ThPv9xpjEm\nF5eKztBkAEIpUNOy6/wuIHeD3BAhYd7zzHNZ/xswt3MRY2W90o8C3zrG2Z4jfRg/\nIEmtSoUKUZ+b+1qPZm9FwDQF6DfKRZD0IpjhdL4Ch62ETe8mzAA4CU/S0Nw4R0Hf\nRK67Bb84A/OxF1IDNRxHCL5abnN9mEyTyNicbADocV6oDuC4E6Gc3nFMrwnsKveU\nq1y+IthY518vn2CogYlaPD9TQg7Lc9hJ0wXfnHYlgPktedX/W5w/3iyeh1Js5bVq\nb5ReWPHsNUT+pI1jCpFL3VRDvL+77dJEEMHxtD3rKr0EFkKX5Ryx8r/WzFlyGisD\nGqIkVSCCpEMcqvJ3yZk/\n=qpgt\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 351ea52e0daf4e633a6545bbc6a3582142d22d86\nparent f579e89faa91bb24f1d0bdc04495dcea98dc7c7a\nauthor taeraemon <127215299+taeraemon@users.noreply.github.com> 1795423286 +0900\ncommitter GitHub <noreply@github.com> 1795423286 +0100\n\nDo not attach point cloud renderables to the scene node (#1902)\n\nPointCloud queues its renderables itself in _updateRenderQueue(). When\nrenderables were created while the cloud was already attached to a node\n(any regenerateAll(): style change, setColor(), point selection), they\nwere also attached to that node, and Ogre then queued them a second\ntime, so the cloud was drawn twice from then on (and blended twice with\nalpha < 1).\n\nSigned-off-by: taeraemon <dbsl0512@naver.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "verified_at": "2026-11-23T08:41:26Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rviz/commits/d76b2b161cc8d32ac3877c9ad572ad593f292613",
+  "html_url": "https://github.com/ros2/rviz/commit/d76b2b161cc8d32ac3877c9ad572ad593f292613",
+  "comments_url": "https://api.github.com/repos/ros2/rviz/commits/d76b2b161cc8d32ac3877c9ad572ad593f292613/comments",
+  "author": {
+   "login": "taeraemon",
+   "id": 127215299,
+   "node_id": "U_kgDOB5Umww",
+   "avatar_url": "https://avatars.githubusercontent.com/u/127215299?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/taeraemon",
+   "html_url": "https://github.com/taeraemon",
+   "followers_url": "https://api.github.com/users/taeraemon/followers",
+   "following_url": "https://api.github.com/users/taeraemon/following{/other_user}",
+   "gists_url": "https://api.github.com/users/taeraemon/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/taeraemon/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/taeraemon/subscriptions",
+   "organizations_url": "https://api.github.com/users/taeraemon/orgs",
+   "repos_url": "https://api.github.com/users/taeraemon/repos",
+   "events_url": "https://api.github.com/users/taeraemon/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/taeraemon/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "f579e89faa91bb24f1d0bdc04495dcea98dc7c7a",
+    "url": "https://api.github.com/repos/ros2/rviz/commits/f579e89faa91bb24f1d0bdc04495dcea98dc7c7a",
+    "html_url": "https://github.com/ros2/rviz/commit/f579e89faa91bb24f1d0bdc04495dcea98dc7c7a"
+   }
+  ]
+ },
+ {
+  "sha": "f579e89faa91bb24f1d0bdc04495dcea98dc7c7a",
+  "node_id": "C_kwDOBhA3xtoAKGY1NzllODlmYWE5MWJiMjRmMWQwYmRjMDQ0OTVkY2VhOThkYzdjN2E",
+  "commit": {
+   "author": {
+    "name": "taeraemon",
+    "email": "127215299+taeraemon@users.noreply.github.com",
+    "date": "2026-11-23T08:40:58Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-23T08:40:58Z"
+   },
+   "message": "Expand point cloud billboards and boxes with geometry shaders (#1901)\n\nThe Squares, Flat Squares, Spheres and Boxes point cloud styles only had\n\"nogp\" techniques, so PointCloud wrote 6 vertices per point (36 for boxes),\n28 bytes each, to the vertex buffer. The geometry shader path that rviz1\nused was disabled in #851 and its shaders removed in #1600, although\nPointCloud still supports it (one 16 byte vertex per point).\n\nBring the geometry shaders back as \"gp\" techniques in front of the\nexisting nogp ones in the scripts120 materials. Ogre picks the first\nsupported technique, so drivers without geometry program support (e.g.\nMesa, which does not expose GL_EXT_geometry_shader4 to Ogre 1.12) keep\nusing the nogp techniques exactly as before. That missing fallback is\nlikely why the glsl150 materials failed to load in #851.\n\nThe shaders are fixed to be valid GLSL 1.50 compatibility profile code\n(no gl_PerVertex redeclaration) and use the same billboard orientation,\ntexture coordinates and box shading as the nogp shaders, so rendering and\nselection results are unchanged.\n\nVertex data per point drops from 168 to 16 bytes for squares/spheres and\nfrom 1008 to 16 bytes for boxes. On an RTX 4090 with a 1M point cloud\nstreamed at 10 Hz this raises the frame rate from 30 to 42 FPS (Flat\nSquares) and from 3 to 45 FPS (Boxes); a static 6.5M point cloud uses\n200 MiB of GPU memory instead of 1.1 GiB (Flat Squares) or 6.2 GiB (Boxes).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: taeraemon <dbsl0512@naver.com>\n\n  - Spheres: depth and pick passes use the circle shaders, so picking\n    matches what is drawn\n  - Use point_list as the geometry input type; \"points\" fell back to\n    triangles\n  - Drop all gp techniques if any is unsupported or GLSL < 1.50, so every\n    scheme uses the same vertex layout\n  - Avoid NaN billboards when looking along the Y axis\n  - Share the gp passes and the depth helper instead of copying them\n  - Test that gp techniques match their nogp counterparts and that the\n    program settings match the shader layouts\n\nSigned-off-by: taeraemon <dbsl0512@naver.com>\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+   "tree": {
+    "sha": "a5c4895d8233ea555edd2b90aa88f174e7116096",
+    "url": "https://api.github.com/repos/ros2/rviz/git/trees/a5c4895d8233ea555edd2b90aa88f174e7116096"
+   },
+   "url": "https://api.github.com/repos/ros2/rviz/git/commits/f579e89faa91bb24f1d0bdc04495dcea98dc7c7a",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrA/waCRC1aQ7uu5UhlAAAkeAQAJo5xZUkmFuVpZVk6H9goJgt\n+hboDlJI+6l2AtjzD3G+8dUcygA0n8XLwFG6iHVC7zRkAVyyqAooHL6vqGfWdSuF\nWX6TuenELoYi03HGdFcUqcdsmvVgCK2KABE1FUt3lPuLJ3Czxxkpda9ioRT+DVJA\nD+R2Zq6aWQuVbcsXw5WVBkulUBgdlJKGmYq3Uc4PkNsW0oHRsaMo4qPT0GLbe1+O\nqPJEr1S+vKzNPh0JLnywPYlKT6nQmujpNQLm14Ak3BNtPq68zJHdBSlcpqJm/JXS\nAm1Gs7/yWRrtiBkAAewoytOdDArxKd7oq3TO+wx2GzQryDkO32s6DuZFDmZnSWIN\nAHo7cqOG5iYbhMsb1t2FpB0Uh7qmxh1kgM5HDJ0+do5jS0d+OIRWa36tooGFL9e3\nhsdA7qI+eBUtD7Au1Hg79JkH7sJakCBuhEIZd6R8r4Ut5p7Pa3JYo0oCnmRv3XXV\n7z7rVub5OSFR3ko7Agg3IUinIdCAkbISz6TkxFiQPwCURlQV8SYkaL0dFhp60UCQ\nCKqYOYsUiIXMzNUZo4YXMRcB4z9AySW1Xbk84hwDIAE8w7F+hlkclXih8yi1tYga\nhDKUL7P/wsEnT+KhR/j5wNSL+DhJIj3eywh96REWEGlvaKy10Q+XN5+s35XMgDQP\nnB0oBIhqVV2eAJXV9fJn\n=nz0o\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree a5c4895d8233ea555edd2b90aa88f174e7116096\nparent ea6655835c097b646bfa43941449f4e768ad13f6\nauthor taeraemon <127215299+taeraemon@users.noreply.github.com> 1795423258 +0900\ncommitter GitHub <noreply@github.com> 1795423258 +0100\n\nExpand point cloud billboards and boxes with geometry shaders (#1901)\n\nThe Squares, Flat Squares, Spheres and Boxes point cloud styles only had\n\"nogp\" techniques, so PointCloud wrote 6 vertices per point (36 for boxes),\n28 bytes each, to the vertex buffer. The geometry shader path that rviz1\nused was disabled in #851 and its shaders removed in #1600, although\nPointCloud still supports it (one 16 byte vertex per point).\n\nBring the geometry shaders back as \"gp\" techniques in front of the\nexisting nogp ones in the scripts120 materials. Ogre picks the first\nsupported technique, so drivers without geometry program support (e.g.\nMesa, which does not expose GL_EXT_geometry_shader4 to Ogre 1.12) keep\nusing the nogp techniques exactly as before. That missing fallback is\nlikely why the glsl150 materials failed to load in #851.\n\nThe shaders are fixed to be valid GLSL 1.50 compatibility profile code\n(no gl_PerVertex redeclaration) and use the same billboard orientation,\ntexture coordinates and box shading as the nogp shaders, so rendering and\nselection results are unchanged.\n\nVertex data per point drops from 168 to 16 bytes for squares/spheres and\nfrom 1008 to 16 bytes for boxes. On an RTX 4090 with a 1M point cloud\nstreamed at 10 Hz this raises the frame rate from 30 to 42 FPS (Flat\nSquares) and from 3 to 45 FPS (Boxes); a static 6.5M point cloud uses\n200 MiB of GPU memory instead of 1.1 GiB (Flat Squares) or 6.2 GiB (Boxes).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: taeraemon <dbsl0512@naver.com>\n\n  - Spheres: depth and pick passes use the circle shaders, so picking\n    matches what is drawn\n  - Use point_list as the geometry input type; \"points\" fell back to\n    triangles\n  - Drop all gp techniques if any is unsupported or GLSL < 1.50, so every\n    scheme uses the same vertex layout\n  - Avoid NaN billboards when looking along the Y axis\n  - Share the gp passes and the depth helper instead of copying them\n  - Test that gp techniques match their nogp counterparts and that the\n    program settings match the shader layouts\n\nSigned-off-by: taeraemon <dbsl0512@naver.com>\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+    "verified_at": "2026-11-23T08:40:59Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rviz/commits/f579e89faa91bb24f1d0bdc04495dcea98dc7c7a",
+  "html_url": "https://github.com/ros2/rviz/commit/f579e89faa91bb24f1d0bdc04495dcea98dc7c7a",
+  "comments_url": "https://api.github.com/repos/ros2/rviz/commits/f579e89faa91bb24f1d0bdc04495dcea98dc7c7a/comments",
+  "author": {
+   "login": "taeraemon",
+   "id": 127215299,
+   "node_id": "U_kgDOB5Umww",
+   "avatar_url": "https://avatars.githubusercontent.com/u/127215299?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/taeraemon",
+   "html_url": "https://github.com/taeraemon",
+   "followers_url": "https://api.github.com/users/taeraemon/followers",
+   "following_url": "https://api.github.com/users/taeraemon/following{/other_user}",
+   "gists_url": "https://api.github.com/users/taeraemon/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/taeraemon/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/taeraemon/subscriptions",
+   "organizations_url": "https://api.github.com/users/taeraemon/orgs",
+   "repos_url": "https://api.github.com/users/taeraemon/repos",
+   "events_url": "https://api.github.com/users/taeraemon/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/taeraemon/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "ea6655835c097b646bfa43941449f4e768ad13f6",
+    "url": "https://api.github.com/repos/ros2/rviz/commits/ea6655835c097b646bfa43941449f4e768ad13f6",
+    "html_url": "https://github.com/ros2/rviz/commit/ea6655835c097b646bfa43941449f4e768ad13f6"
+   }
+  ]
+ },
+ {
+  "sha": "ea6655835c097b646bfa43941449f4e768ad13f6",
+  "node_id": "C_kwDOBhA3xtoAKGVhNjY1NTgzNWMwOTdiNjQ2YmZhNDM5NDE0NDlmNGU3NjhhZDEzZjY",
+  "commit": {
+   "author": {
+    "name": "Akhmad",
+    "email": "142459419+firuzakhmad@users.noreply.github.com",
+    "date": "2026-11-23T08:40:10Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-23T08:40:10Z"
+   },
+   "message": "Support embedded meshes in MESH_RESOURCE markers (#1900)\n\nSigned-off-by: Akhmad <firuzakhmad@gmail.com>\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\nCo-authored-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+   "tree": {
+    "sha": "f6d3e5424c37e2498be9f6b27273e3a24245ec40",
+    "url": "https://api.github.com/repos/ros2/rviz/git/trees/f6d3e5424c37e2498be9f6b27273e3a24245ec40"
+   },
+   "url": "https://api.github.com/repos/ros2/rviz/git/commits/ea6655835c097b646bfa43941449f4e768ad13f6",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrA/vqCRC1aQ7uu5UhlAAAaQUQAFXxSSBejHFLaR5FuF8Mq1ey\nIRXOc12yo+NOuxKi5lHVAyhmJSR8Do33GkTfMWl/8PpgxYwTCNy2iCjVPfEPNuxX\nrPMMJM1U8TkpYXadFFQUcp0WQi8l8aATQbiSqefxGzmV+1/BrMTbw4G+KqRbb9T0\nqrSTvcJBBgQcBNT6CIfdpMdj5sQhM9H7IrgxpjSJnC6udch1WJVunsmG+FH5hlvZ\nGFRiZaLovDrS1vCMTVJS9elgPp87BuU4gdnB/tZo7+EsD+0i7uyJDGgQ8laNkHkm\nGqKqluVtudtSHPsPpr2X6jpTfwGYFmHORTfF7sFSIKnTT8zAWLEC1FeJVlrePsZA\n2vYYxae3mbOlu+zkFW+gfMS73Eyr8ki5m69fJlSyMCMKZWJH0hEOnrUlg6Kx5lHT\n+8qnrfbUFY13pA6N0ioxxcoTM9gHNAsi9ywD/lbOxpTMT/YX2qvTWEiJuUcBRKZD\nt4Ft0xNqtoETkYODHuJ6/8fWwDT0c8yD1fqTogxqv5bHgS/VG73pZ8RFX/8mWaXO\n+X1y7MThE+RLE+m59Ajgn3ASJTpWDsMVivuGXunQ6rU9gr/whyo8E/lYXcxoVxoK\nTyoAiBBwAunkQPW5GnubuZh5LEjfS6u4hvErDtFbsfP4pzHr/gpv+AFH/CDSKdFz\nn173D83ndzAbagmy2sp9\n=Yf5h\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree f6d3e5424c37e2498be9f6b27273e3a24245ec40\nparent e25c2eaa0f82f7d1a180bc34799867473b5fffba\nauthor Akhmad <142459419+firuzakhmad@users.noreply.github.com> 1795423210 -0800\ncommitter GitHub <noreply@github.com> 1795423210 +0100\n\nSupport embedded meshes in MESH_RESOURCE markers (#1900)\n\nSigned-off-by: Akhmad <firuzakhmad@gmail.com>\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\nCo-authored-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>",
+    "verified_at": "2026-11-23T08:40:11Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rviz/commits/ea6655835c097b646bfa43941449f4e768ad13f6",
+  "html_url": "https://github.com/ros2/rviz/commit/ea6655835c097b646bfa43941449f4e768ad13f6",
+  "comments_url": "https://api.github.com/repos/ros2/rviz/commits/ea6655835c097b646bfa43941449f4e768ad13f6/comments",
+  "author": {
+   "login": "firuzakhmad",
+   "id": 142459419,
+   "node_id": "U_kgDOCH3CGw",
+   "avatar_url": "https://avatars.githubusercontent.com/u/142459419?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/firuzakhmad",
+   "html_url": "https://github.com/firuzakhmad",
+   "followers_url": "https://api.github.com/users/firuzakhmad/followers",
+   "following_url": "https://api.github.com/users/firuzakhmad/following{/other_user}",
+   "gists_url": "https://api.github.com/users/firuzakhmad/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/firuzakhmad/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/firuzakhmad/subscriptions",
+   "organizations_url": "https://api.github.com/users/firuzakhmad/orgs",
+   "repos_url": "https://api.github.com/users/firuzakhmad/repos",
+   "events_url": "https://api.github.com/users/firuzakhmad/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/firuzakhmad/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "e25c2eaa0f82f7d1a180bc34799867473b5fffba",
+    "url": "https://api.github.com/repos/ros2/rviz/commits/e25c2eaa0f82f7d1a180bc34799867473b5fffba",
+    "html_url": "https://github.com/ros2/rviz/commit/e25c2eaa0f82f7d1a180bc34799867473b5fffba"
+   }
+  ]
+ }
+]

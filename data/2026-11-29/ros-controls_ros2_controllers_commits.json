@@ -1,0 +1,658 @@
+[
+ {
+  "sha": "081133ce211feb0ac6a32480c33a88c0f5b55736",
+  "node_id": "C_kwDOBiM5X9oAKDA4MTEzM2NlMjExZmViMGFjNmEzMjQ4MGMzM2E4OGMwZjViNTU3MzY",
+  "commit": {
+   "author": {
+    "name": "Christoph Fr\u00f6hlich",
+    "email": "christophfroehlich@users.noreply.github.com",
+    "date": "2026-11-27T18:53:06Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T18:53:06Z"
+   },
+   "message": "rqt-jtc: reuse is_shutdown_context_error when publishing commands (#2740)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "f92778890df9d644f90b0ad11dbbfec9353e18ec",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/trees/f92778890df9d644f90b0ad11dbbfec9353e18ec"
+   },
+   "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/commits/081133ce211feb0ac6a32480c33a88c0f5b55736",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCdGSCRC1aQ7uu5UhlAAAqo8QAHR+dB8gfRcNqpLmj14CEd0/\niiEic2TDVUQ5YkJPqGsWp+kDl9QpphStCEBQFObour+sRmMYkeTqhwLTuVt6XvIl\nCmlk57IuaW7K6pyUyiGLcocJY1BGU/vhqCzvif5kE0NJX1H9Hnja2v9fSnmRQQVv\ncKGhFsp5FBC1E2q/t+uCMjm9LCLQKv2qrqm9C6oxS31T6dXeyxD76nXtGCT0jyNo\n6DmekA/da+hnXAWEqNg+AV9Wxdve4EHjYnEvyVfxeN2zXC5GNmfhqebvCXDVBUmZ\nzOT/GKHSB7T7gZ6VZQ+Fjh8pnDl8pQ0GimODWm/KYXlLMxBqFKXnI+iMo2Thcy5Y\nV9uLbY/N9jec6d14Ou0bZI8nCf0tA13xLrQ2Et8DTR7U6kag/bcBvRG4BTsGShtY\nvyQTEb+I3yB8asXt2SRCkYgCqcfu0biTybCAldXdTy8wRssjUfrv2rIkeRRB+Vnp\nToj6MfjWcmojlz4oD8BYvC4QJsHbz+7YeYAUAGlwq7IrV0jMMWUKuceZ8itkD0+n\nxJthEre9SzfvX5rT8+WgUQtjn3q+1yDlidODvpTYMJoRK9aIKACAa+1z4Lfk8y6K\nilKqZedyml74rINHmkshEJaNRMIapU0PHpPmjfZFfGVJDHj4HF5BWrcmjgcDk+z/\nSSp71N6el/mY1cADNacI\n=O1b4\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree f92778890df9d644f90b0ad11dbbfec9353e18ec\nparent fa3f7edfabc5ff7c34520fbffd63d74eaf38a3db\nauthor Christoph Fr\u00f6hlich <christophfroehlich@users.noreply.github.com> 1795805586 +0100\ncommitter GitHub <noreply@github.com> 1795805586 +0000\n\nrqt-jtc: reuse is_shutdown_context_error when publishing commands (#2740)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "verified_at": "2026-11-27T18:53:07Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/081133ce211feb0ac6a32480c33a88c0f5b55736",
+  "html_url": "https://github.com/ros-controls/ros2_controllers/commit/081133ce211feb0ac6a32480c33a88c0f5b55736",
+  "comments_url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/081133ce211feb0ac6a32480c33a88c0f5b55736/comments",
+  "author": {
+   "login": "christophfroehlich",
+   "id": 3367244,
+   "node_id": "MDQ6VXNlcjMzNjcyNDQ=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3367244?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophfroehlich",
+   "html_url": "https://github.com/christophfroehlich",
+   "followers_url": "https://api.github.com/users/christophfroehlich/followers",
+   "following_url": "https://api.github.com/users/christophfroehlich/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophfroehlich/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophfroehlich/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophfroehlich/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophfroehlich/orgs",
+   "repos_url": "https://api.github.com/users/christophfroehlich/repos",
+   "events_url": "https://api.github.com/users/christophfroehlich/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophfroehlich/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "fa3f7edfabc5ff7c34520fbffd63d74eaf38a3db",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/fa3f7edfabc5ff7c34520fbffd63d74eaf38a3db",
+    "html_url": "https://github.com/ros-controls/ros2_controllers/commit/fa3f7edfabc5ff7c34520fbffd63d74eaf38a3db"
+   }
+  ]
+ },
+ {
+  "sha": "fa3f7edfabc5ff7c34520fbffd63d74eaf38a3db",
+  "node_id": "C_kwDOBiM5X9oAKGZhM2Y3ZWRmYWJjNWZmN2MzNDUyMGZiZmZkNjNkNzRlYWYzOGEzZGI",
+  "commit": {
+   "author": {
+    "name": "Christoph Fr\u00f6hlich",
+    "email": "christophfroehlich@users.noreply.github.com",
+    "date": "2026-11-27T18:07:18Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T18:07:18Z"
+   },
+   "message": "rqt-jtc: remove unused utils (#2739)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "a8f5b89a31834d27e20338f30fb9ffbb90d8dc97",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/trees/a8f5b89a31834d27e20338f30fb9ffbb90d8dc97"
+   },
+   "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/commits/fa3f7edfabc5ff7c34520fbffd63d74eaf38a3db",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCcbWCRC1aQ7uu5UhlAAAyu8QAK0N1YDqN4oPQUfIzZcNIP9n\neWUNorBQAOb10fCCDtDwGDOy2vqTZKGS8N6py4GGnZfciKF3mUsH0V7sNkSui29d\nL0Zrr60WNWuR3XcMCLTImjJGW3dzle+F7+Ka0tPD3CE0LRE/xC5ukz45mWjuEll6\nmqwRdNtoGVCuDFleiM4r6xHqsQMKlX4y/5+Izk+rUj+6VOodAKGa72DfGupUakyO\nbDjH8EaCVWCL2OKMtMZk6RJWmWjUZe3IYM1WrV9Zc8hbGU2iPqtz1VQqSUl0kBKG\nSU7GjF77Z5eoxk6GaRRLnIFXviq6EgvwRSIEaawHc0Sv8Mw4V0DMeR6nZ7ghmvLY\njcZUzBOfsnZVMpZZS4R0bcUAfuOpy4f4JALq9D2ogNMH8oceNbhbaxvIyl+Ug3p0\ntyvOF+he7Mjtn9kc2Qubc/ffwRAcFsdSwoXh2ZppBzg+1hSxE8vI78O5TOL3bBNg\nEYgJK8qczvhJeUmuiR8KYNUdb0DUs5AbmvIPhq+JQTyYaNul3BtTFQZlB1Z0fdmH\nopd7wj1kDsX0B8kopDx/Aal6OJ43gg/AbNdZLd+km0mRbmmgh6bPFKKVvhgdWyDv\nZxum4v3her+zA9D3raIsUWNy2zRYvVqB+2t7x85OL+eqq7FQ9nCaD8AOAaJJLeim\nhIC6EXfcg5QyxfcTliLa\n=WWwM\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree a8f5b89a31834d27e20338f30fb9ffbb90d8dc97\nparent fddfb662462e84a1d954e0597beaec37ca9ed8e4\nauthor Christoph Fr\u00f6hlich <christophfroehlich@users.noreply.github.com> 1795802838 +0100\ncommitter GitHub <noreply@github.com> 1795802838 +0000\n\nrqt-jtc: remove unused utils (#2739)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "verified_at": "2026-11-27T18:07:18Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/fa3f7edfabc5ff7c34520fbffd63d74eaf38a3db",
+  "html_url": "https://github.com/ros-controls/ros2_controllers/commit/fa3f7edfabc5ff7c34520fbffd63d74eaf38a3db",
+  "comments_url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/fa3f7edfabc5ff7c34520fbffd63d74eaf38a3db/comments",
+  "author": {
+   "login": "christophfroehlich",
+   "id": 3367244,
+   "node_id": "MDQ6VXNlcjMzNjcyNDQ=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3367244?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophfroehlich",
+   "html_url": "https://github.com/christophfroehlich",
+   "followers_url": "https://api.github.com/users/christophfroehlich/followers",
+   "following_url": "https://api.github.com/users/christophfroehlich/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophfroehlich/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophfroehlich/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophfroehlich/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophfroehlich/orgs",
+   "repos_url": "https://api.github.com/users/christophfroehlich/repos",
+   "events_url": "https://api.github.com/users/christophfroehlich/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophfroehlich/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "fddfb662462e84a1d954e0597beaec37ca9ed8e4",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/fddfb662462e84a1d954e0597beaec37ca9ed8e4",
+    "html_url": "https://github.com/ros-controls/ros2_controllers/commit/fddfb662462e84a1d954e0597beaec37ca9ed8e4"
+   }
+  ]
+ },
+ {
+  "sha": "fddfb662462e84a1d954e0597beaec37ca9ed8e4",
+  "node_id": "C_kwDOBiM5X9oAKGZkZGZiNjYyNDYyZTg0YTFkOTU0ZTA1OTdiZWFlYzM3Y2E5ZWQ4ZTQ",
+  "commit": {
+   "author": {
+    "name": "Christoph Fr\u00f6hlich",
+    "email": "christophfroehlich@users.noreply.github.com",
+    "date": "2026-11-27T17:58:20Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T17:58:20Z"
+   },
+   "message": "rqt-jtc: read the joint limits of all joints, including incomplete ones (#2738)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: Bence Magyar <bence.magyar.robotics@gmail.com>",
+   "tree": {
+    "sha": "eb703911a380831decee6af16cc96cc2f0d9658c",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/trees/eb703911a380831decee6af16cc96cc2f0d9658c"
+   },
+   "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/commits/fddfb662462e84a1d954e0597beaec37ca9ed8e4",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCcS8CRC1aQ7uu5UhlAAAOFUQAFT6nCh5xfcG0XvBZFncL5Kl\n/8NzuDTdZVjPDpOFhKH6iXZQuZzJf9xEvEQ/eY+85v0p7cXBmBTRaxkR3Isyagod\na6RanFsHeK62psWMC3+yLBmKm+mUKt0NJ/KmjtVluX5LWURxLTJkAZybRhslew6a\nqkGyzAe4rQa1mpdBnVaCtcxa8XGgIY7hJ2+aSUi8nD4w/5uQAYDH9KOgX5iS8Ga7\nRa7z8T+iq5KwwtLpkfo1PIq0T/Lt0fCH49vHWuV0MJEbvWROKiJ9NPFMQVD2ZTXj\nnMoECXGm3zyoChE4BSkgb6nrexWYV7gdApPSRBwEW1/XzhFtZWjSP3m+2rPs0Yrv\nwRJfCpJoHyvKWZeVHDnRY7kncQEY66uMAGeaZvZcbxyUVAr8HfN302AdbzrTxeEW\nXaATsmGDGiw/rrdmGmY5B5zNs98QWxymTkLLcH7Yytw3z5dx9EnOz1zFJJbeU1ki\ny8lhSr92JTOdgxQO6r/8msPhe0qpcUBkGQ83lPLXYbw4vYwMSeagoXfAKo7LTeL7\nH48nCejv8deV4mKgJQ7TLiK1SJ34R3IpyHLzlCsnrXzgHV3nmZuSMGcdQRWE5stW\nbxfaVfirFZFsyuHaK9+GsGitJWzJm9cPDzqQXiI5CjJMgu95KPqyskITkobuqC/J\nRpLQ6qTW9spY4Y1FW3m+\n=xvz2\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree eb703911a380831decee6af16cc96cc2f0d9658c\nparent 2c87dbb5e13f0fcfc3c894b836963a674acb9b1d\nauthor Christoph Fr\u00f6hlich <christophfroehlich@users.noreply.github.com> 1795802300 +0100\ncommitter GitHub <noreply@github.com> 1795802300 +0000\n\nrqt-jtc: read the joint limits of all joints, including incomplete ones (#2738)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: Bence Magyar <bence.magyar.robotics@gmail.com>",
+    "verified_at": "2026-11-27T17:58:20Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/fddfb662462e84a1d954e0597beaec37ca9ed8e4",
+  "html_url": "https://github.com/ros-controls/ros2_controllers/commit/fddfb662462e84a1d954e0597beaec37ca9ed8e4",
+  "comments_url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/fddfb662462e84a1d954e0597beaec37ca9ed8e4/comments",
+  "author": {
+   "login": "christophfroehlich",
+   "id": 3367244,
+   "node_id": "MDQ6VXNlcjMzNjcyNDQ=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3367244?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophfroehlich",
+   "html_url": "https://github.com/christophfroehlich",
+   "followers_url": "https://api.github.com/users/christophfroehlich/followers",
+   "following_url": "https://api.github.com/users/christophfroehlich/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophfroehlich/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophfroehlich/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophfroehlich/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophfroehlich/orgs",
+   "repos_url": "https://api.github.com/users/christophfroehlich/repos",
+   "events_url": "https://api.github.com/users/christophfroehlich/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophfroehlich/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "2c87dbb5e13f0fcfc3c894b836963a674acb9b1d",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/2c87dbb5e13f0fcfc3c894b836963a674acb9b1d",
+    "html_url": "https://github.com/ros-controls/ros2_controllers/commit/2c87dbb5e13f0fcfc3c894b836963a674acb9b1d"
+   }
+  ]
+ },
+ {
+  "sha": "2c87dbb5e13f0fcfc3c894b836963a674acb9b1d",
+  "node_id": "C_kwDOBiM5X9oAKDJjODdkYmI1ZTEzZjBmY2ZjM2M4OTRiODM2OTYzYTY3NGFjYjliMWQ",
+  "commit": {
+   "author": {
+    "name": "Vladimir Fokow",
+    "email": "57260995+VladimirFokow@users.noreply.github.com",
+    "date": "2026-11-26T13:28:56Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-26T13:28:56Z"
+   },
+   "message": "[admittance_controller] With rmw_zenoh tests abort at exit (#2772)",
+   "tree": {
+    "sha": "0398f5736896d96746e066e8baa7dea1a2ada567",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/trees/0398f5736896d96746e066e8baa7dea1a2ada567"
+   },
+   "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/commits/2c87dbb5e13f0fcfc3c894b836963a674acb9b1d",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCDQYCRC1aQ7uu5UhlAAAc9oQAC+IWO0MTHehAHa7RYfRj5Zz\nYvg9W9FLB/1sgILw9+R2pgciQTDJx69XX3ZeHGhd+RBBjYCR2iZRdENmcbV0dUld\nM06RQYIB0gXjPf1QHMnJMYwsKmVgVIDS/0vBnsiK0MGRMkMTX6GIvh1Y5PIi38j5\ndMtvLgjNgdKUoB3EHGNUDZ2rUcp+XUjifQizVu09c+7X0qdI6glevJ+V1XuQ3OU0\nt1zG843NNwyGSoGiFK8IFcH0Q3vtembdJwQ53hBOW6RqhJ46B35QKTyRYu+hHYJk\nuZ9biE4zVfk7x9d3BQRTblKeK7ZOtQAJR2+rbnbGMwCnkuaThrB9cukaqj9Iaelg\nLiMtr0ZEqU75hGMFs3I7U4i92Maz0aBryCzPuYfOwQZAZhNayNz3tkq8vzG7U5NU\n+p96KvLZPrFYeiqPMoqlVRDRHPOg8Cvv2CdX2iMsgeiWSFF+J5VqnK09RJFPwA7D\nhr6F1ygg0pZNz8NCr37gt58Ftjq2Q1PDCT3fDyNyPpCH72ZESOebAwdwwKqeJGsU\nBh3pQAUU4xbWxabgopS2h7czyaIvzq0/VBE1hYYfzSBjj2OB4/RNQCCMuxw2sD9/\n/X2EzwwzvfwK8tdzBpDgQcwitqhCl5oDGo/ROlbmfabwFyxJlbkX2yrVpR892/vd\n1jhNWcCf3BYBBFgOCZls\n=AouI\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 0398f5736896d96746e066e8baa7dea1a2ada567\nparent dd12289252779d1d5842fb088a07bb46ea4c3fa0\nauthor Vladimir Fokow <57260995+VladimirFokow@users.noreply.github.com> 1795699736 +0100\ncommitter GitHub <noreply@github.com> 1795699736 +0100\n\n[admittance_controller] With rmw_zenoh tests abort at exit (#2772)",
+    "verified_at": "2026-11-26T13:28:56Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/2c87dbb5e13f0fcfc3c894b836963a674acb9b1d",
+  "html_url": "https://github.com/ros-controls/ros2_controllers/commit/2c87dbb5e13f0fcfc3c894b836963a674acb9b1d",
+  "comments_url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/2c87dbb5e13f0fcfc3c894b836963a674acb9b1d/comments",
+  "author": {
+   "login": "VladimirFokow",
+   "id": 57260995,
+   "node_id": "MDQ6VXNlcjU3MjYwOTk1",
+   "avatar_url": "https://avatars.githubusercontent.com/u/57260995?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/VladimirFokow",
+   "html_url": "https://github.com/VladimirFokow",
+   "followers_url": "https://api.github.com/users/VladimirFokow/followers",
+   "following_url": "https://api.github.com/users/VladimirFokow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/VladimirFokow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/VladimirFokow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/VladimirFokow/subscriptions",
+   "organizations_url": "https://api.github.com/users/VladimirFokow/orgs",
+   "repos_url": "https://api.github.com/users/VladimirFokow/repos",
+   "events_url": "https://api.github.com/users/VladimirFokow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/VladimirFokow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "dd12289252779d1d5842fb088a07bb46ea4c3fa0",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/dd12289252779d1d5842fb088a07bb46ea4c3fa0",
+    "html_url": "https://github.com/ros-controls/ros2_controllers/commit/dd12289252779d1d5842fb088a07bb46ea4c3fa0"
+   }
+  ]
+ },
+ {
+  "sha": "dd12289252779d1d5842fb088a07bb46ea4c3fa0",
+  "node_id": "C_kwDOBiM5X9oAKGRkMTIyODkyNTI3NzlkMWQ1ODQyZmIwODhhMDdiYjQ2ZWE0YzNmYTA",
+  "commit": {
+   "author": {
+    "name": "Marq Rasmussen",
+    "email": "marq.razz@gmail.com",
+    "date": "2026-11-25T21:37:17Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-25T21:37:17Z"
+   },
+   "message": "[JTC] Anchor the cancel stop to the last command, and guard the hold against non-finite state (#2587)",
+   "tree": {
+    "sha": "fb9336a28f40619302f08c75832db9677f8600d2",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/trees/fb9336a28f40619302f08c75832db9677f8600d2"
+   },
+   "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/commits/dd12289252779d1d5842fb088a07bb46ea4c3fa0",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrB1UNCRC1aQ7uu5UhlAAAq34QAGJZFmC6AvzMzvKdFF0eTIZw\n9qGf1BEN2BykJslXNlQei0N4/z4P1/Ce0Ps1b7mnH4Ui79duyG29+RdRF0FG3gkZ\na76exhX7girbqC6XGELgR05azmmjB3MnRPz3EgQnhnEzwMyNSM2svDE/c05WrUQ1\nSTrmUxPhqU2uEQlPrMfXDpKgfXTyIZkfTSV/rSK/vuKbLq7esH+8LD2YiJiGiFsv\nmrk06spoELQ272M9EieEPqYv8rH2yrjHcgPlsRdn4ZxGzlBMKaJ2O3bTc/pIDUKp\n5tCTrMHbP8Avfa3trQIeV+Knb+MfnwMlc51sv1ffUfaxW9Juhcyu22lHSzYWAV/P\niyR60mFRMYjB8O3JrakcYT5A/1zTXgEPXIopkc4uSO2TDf2IPnf1Nzl6rnn0qp/S\nusclHnSg0aai8C0/fHeKke9cvDsc+EB7+rZ6wkV2kJvUX7+ZyxO0siIFacvuTPRz\naTG/5rRQvkeHocu3D23VjvtLgi67S6L/lGlcmIw6zrrJkSSuL7ZCk/p2nbV6z+Wu\nUeQfq+G7itRYTupObY7WnHlRYhw3ZzTIf68ZYAxKVA2XQAbFcAh9W/9fxIvz9KgW\nCmzRdrO1C6yuMz/bXHs6EN3CbfM2t2L65hdkL+GREZSqQyjB14Fj1m9Jz+fh2qQ2\nCxyGk97XEAON5RcL1Qvd\n=C5a6\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree fb9336a28f40619302f08c75832db9677f8600d2\nparent 67995ae2d36cbde1a69dad4d86af7bf07af29c7e\nauthor Marq Rasmussen <marq.razz@gmail.com> 1795642637 -0700\ncommitter GitHub <noreply@github.com> 1795642637 +0100\n\n[JTC] Anchor the cancel stop to the last command, and guard the hold against non-finite state (#2587)",
+    "verified_at": "2026-11-25T21:37:18Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/dd12289252779d1d5842fb088a07bb46ea4c3fa0",
+  "html_url": "https://github.com/ros-controls/ros2_controllers/commit/dd12289252779d1d5842fb088a07bb46ea4c3fa0",
+  "comments_url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/dd12289252779d1d5842fb088a07bb46ea4c3fa0/comments",
+  "author": {
+   "login": "MarqRazz",
+   "id": 25058794,
+   "node_id": "MDQ6VXNlcjI1MDU4Nzk0",
+   "avatar_url": "https://avatars.githubusercontent.com/u/25058794?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/MarqRazz",
+   "html_url": "https://github.com/MarqRazz",
+   "followers_url": "https://api.github.com/users/MarqRazz/followers",
+   "following_url": "https://api.github.com/users/MarqRazz/following{/other_user}",
+   "gists_url": "https://api.github.com/users/MarqRazz/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/MarqRazz/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/MarqRazz/subscriptions",
+   "organizations_url": "https://api.github.com/users/MarqRazz/orgs",
+   "repos_url": "https://api.github.com/users/MarqRazz/repos",
+   "events_url": "https://api.github.com/users/MarqRazz/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/MarqRazz/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "67995ae2d36cbde1a69dad4d86af7bf07af29c7e",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/67995ae2d36cbde1a69dad4d86af7bf07af29c7e",
+    "html_url": "https://github.com/ros-controls/ros2_controllers/commit/67995ae2d36cbde1a69dad4d86af7bf07af29c7e"
+   }
+  ]
+ },
+ {
+  "sha": "67995ae2d36cbde1a69dad4d86af7bf07af29c7e",
+  "node_id": "C_kwDOBiM5X9oAKDY3OTk1YWUyZDM2Y2JkZTFhNjlkYWQ0ZDg2YWY3YmYwN2FmMjljN2U",
+  "commit": {
+   "author": {
+    "name": "Christoph Fr\u00f6hlich",
+    "email": "christophfroehlich@users.noreply.github.com",
+    "date": "2026-11-23T17:19:27Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-23T17:19:27Z"
+   },
+   "message": "rqt-jtc: log which joint widget could not be created and why (#2737)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: Bence Magyar <bence.magyar.robotics@gmail.com>",
+   "tree": {
+    "sha": "1aac59923ed58246b3bcbaa10337cd034186a6ae",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/trees/1aac59923ed58246b3bcbaa10337cd034186a6ae"
+   },
+   "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/commits/67995ae2d36cbde1a69dad4d86af7bf07af29c7e",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBHWfCRC1aQ7uu5UhlAAAensQAFCU9oddj8zWykngLjz8O7La\npNSqhwjFE+jRzU5uMVsW8N0MmykCtbamMKoSuzinSwFN23tCxCMJuDUPSiUjkx4m\n7Pt3JWAe7eRns7uGurbxxRwI8mj1e68PNZVULAHR6Ve+Fw6IRRYcvVnN93I+kVEG\n7UvWDB6jOhPS19NJA5Qa8OcRs77d/jZq7r819OdLtFSEWNFT6vsz8aa1K8lBFSSH\nF3DOnkEcPsHlbsM+DFlFaLrOZBoduognKV+WmAxPYYymqzF2dd/lkSaQBd5uYC00\nfiLEx/6NqVnCUJGa6sJXFolgdlYNV06XrfJiW3PnpN4TiGjfZEwnJrCSGQjzKHlO\nFOqgZPAnPem4XJlVLxuFMklGwcJDxqSiLK/+zfbHEavV8rpxvlssxiry163wSDZy\npE47dgCxoLjxQEJj9UaPZfbrywH9uweYaKUOKlBtf9QXO7AS1VYASAX+HF+K5sAw\ntzaMcrUKtcf5rWoovqIrAVTrqlFr4cRl7oRfjcpSoDFPw24+2qkSJnWUnddx5V7n\nJmia7c6QVs/2RDX0SvACF33u5fo61+LNxHxiIuIz+3VSvEHWHOhPrGs7iosGtaf3\n6zqjtACCwKlfF3Bbs6TAgsgnhQhnTUCWN0vioNuaAiGCPswpPprGKDDudfra5qnZ\nDPN9O3jhgWfkepj1Hi7c\n=QCE2\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 1aac59923ed58246b3bcbaa10337cd034186a6ae\nparent 50191b992dc1cbcbcb0fb806af8d85cb35cda125\nauthor Christoph Fr\u00f6hlich <christophfroehlich@users.noreply.github.com> 1795454367 +0100\ncommitter GitHub <noreply@github.com> 1795454367 +0000\n\nrqt-jtc: log which joint widget could not be created and why (#2737)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: Bence Magyar <bence.magyar.robotics@gmail.com>",
+    "verified_at": "2026-11-23T17:19:27Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/67995ae2d36cbde1a69dad4d86af7bf07af29c7e",
+  "html_url": "https://github.com/ros-controls/ros2_controllers/commit/67995ae2d36cbde1a69dad4d86af7bf07af29c7e",
+  "comments_url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/67995ae2d36cbde1a69dad4d86af7bf07af29c7e/comments",
+  "author": {
+   "login": "christophfroehlich",
+   "id": 3367244,
+   "node_id": "MDQ6VXNlcjMzNjcyNDQ=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3367244?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophfroehlich",
+   "html_url": "https://github.com/christophfroehlich",
+   "followers_url": "https://api.github.com/users/christophfroehlich/followers",
+   "following_url": "https://api.github.com/users/christophfroehlich/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophfroehlich/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophfroehlich/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophfroehlich/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophfroehlich/orgs",
+   "repos_url": "https://api.github.com/users/christophfroehlich/repos",
+   "events_url": "https://api.github.com/users/christophfroehlich/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophfroehlich/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "50191b992dc1cbcbcb0fb806af8d85cb35cda125",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/50191b992dc1cbcbcb0fb806af8d85cb35cda125",
+    "html_url": "https://github.com/ros-controls/ros2_controllers/commit/50191b992dc1cbcbcb0fb806af8d85cb35cda125"
+   }
+  ]
+ },
+ {
+  "sha": "50191b992dc1cbcbcb0fb806af8d85cb35cda125",
+  "node_id": "C_kwDOBiM5X9oAKDUwMTkxYjk5MmRjMWNiY2JjYjBmYjgwNmFmOGQ4NWNiMzVjZGExMjU",
+  "commit": {
+   "author": {
+    "name": "Christoph Fr\u00f6hlich",
+    "email": "christophfroehlich@users.noreply.github.com",
+    "date": "2026-11-23T16:14:45Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-23T16:14:45Z"
+   },
+   "message": "rqt-jtc: do not send commands before the first controller state (#2736)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: Bence Magyar <bence.magyar.robotics@gmail.com>",
+   "tree": {
+    "sha": "f6580d0ffafa2a87aa3289ec909ce81b3e2ec047",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/trees/f6580d0ffafa2a87aa3289ec909ce81b3e2ec047"
+   },
+   "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/commits/50191b992dc1cbcbcb0fb806af8d85cb35cda125",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBGZ1CRC1aQ7uu5UhlAAA1hAQAFZ4KqixLJ9ZeNaFsUYIcdmT\n68iaeTCQGoNYBFH/vIZNt6edtVJT2oP407FVqn9WLBwYXZfs3pRrMGVMzInfaAX6\nqb63AmwsN0y5wHNdSdUkEZATPbYtjNH21VvW0+C6IAdMxcs61jnR0jzGRO7BbAUT\n9xQAqEo0+DiM+Fru7lsFjZE+HzaTfHwHGZq6hdbrfxckDnJRomts+StGtUS/mpGQ\nD8YugNsh/ea/lzXvocc7g5HWbhkLCuAfftHVg1eiPDbJUi94cLbzIfb7xjUprkJo\niK1CzMgj+j+LvFzT0TVbgSAomh0yMJ7fuzvWlCtOgeqxFAiFazCO5BBnrBPNu52h\nAllq0pO1HIB4/n/FwMbSVtnyNGNtDV7+o+730QPtkJ2SJfBPiEqyelXYBZqENPWZ\nf43l3m5QjtBZ7++ayN9YNoqlfQ7svXlWd1iksa6d7ibKpgEt19sL9EYNV+67lQgy\nr6+bcDeYDAkKZcHvZDbdAXpBRewImz6UMg98sX5rkBR2N5KAHlTG29ipJaDdEv7j\n/SxzJT7O2E0f4JAUxHTZV3Zn5qNEZ1cVoeV1WU8F2xnMJ4z+yOdH9jMvCAKiHrIG\nAh0e7zWT4e4UamwJHVbbDVxPsAQbReDEanV/AY+1RvKgFaaLdMXIOUlxyybYK2gU\nWsm6K5wKYPwh1oCD7i0z\n=mvjf\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree f6580d0ffafa2a87aa3289ec909ce81b3e2ec047\nparent 22f9df5a3c193abd5d157bf0fcd6f49d59d2acff\nauthor Christoph Fr\u00f6hlich <christophfroehlich@users.noreply.github.com> 1795450485 +0100\ncommitter GitHub <noreply@github.com> 1795450485 +0000\n\nrqt-jtc: do not send commands before the first controller state (#2736)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: Bence Magyar <bence.magyar.robotics@gmail.com>",
+    "verified_at": "2026-11-23T16:14:46Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/50191b992dc1cbcbcb0fb806af8d85cb35cda125",
+  "html_url": "https://github.com/ros-controls/ros2_controllers/commit/50191b992dc1cbcbcb0fb806af8d85cb35cda125",
+  "comments_url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/50191b992dc1cbcbcb0fb806af8d85cb35cda125/comments",
+  "author": {
+   "login": "christophfroehlich",
+   "id": 3367244,
+   "node_id": "MDQ6VXNlcjMzNjcyNDQ=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3367244?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophfroehlich",
+   "html_url": "https://github.com/christophfroehlich",
+   "followers_url": "https://api.github.com/users/christophfroehlich/followers",
+   "following_url": "https://api.github.com/users/christophfroehlich/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophfroehlich/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophfroehlich/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophfroehlich/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophfroehlich/orgs",
+   "repos_url": "https://api.github.com/users/christophfroehlich/repos",
+   "events_url": "https://api.github.com/users/christophfroehlich/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophfroehlich/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "22f9df5a3c193abd5d157bf0fcd6f49d59d2acff",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/22f9df5a3c193abd5d157bf0fcd6f49d59d2acff",
+    "html_url": "https://github.com/ros-controls/ros2_controllers/commit/22f9df5a3c193abd5d157bf0fcd6f49d59d2acff"
+   }
+  ]
+ },
+ {
+  "sha": "22f9df5a3c193abd5d157bf0fcd6f49d59d2acff",
+  "node_id": "C_kwDOBiM5X9oAKDIyZjlkZjVhM2MxOTNhYmQ1ZDE1N2JmMGZjZDZmNDlkNTlkMmFjZmY",
+  "commit": {
+   "author": {
+    "name": "Sai Kishor Kothakota",
+    "email": "sai.kishor@pal-robotics.com",
+    "date": "2026-11-23T14:43:49Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-23T14:43:49Z"
+   },
+   "message": "Optimize joint state broadcaster execution time (#2159)",
+   "tree": {
+    "sha": "808dd64ea06e85c620b39e1105d98349ae1dd601",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/trees/808dd64ea06e85c620b39e1105d98349ae1dd601"
+   },
+   "url": "https://api.github.com/repos/ros-controls/ros2_controllers/git/commits/22f9df5a3c193abd5d157bf0fcd6f49d59d2acff",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBFElCRC1aQ7uu5UhlAAAUGAQAF0hnW/zOyX5fGLj4DtWtLp+\n77nulmelYJFZQl7V5mBYt7E0abitPkWCaKCK1Wu1oCiQPxCv8rJmew38EGXVH0j1\nhTxPdicRQkVF5gPlB//gBHXuXDqaspHFZnn5uBM9OhiPMUK5NxZFrj1vZ7A4G873\ntm9It6LQ/HuW9pf66qAhyAS0C0+97F0Ak2O0H09mfqI7C7LS6N/FFHEgmyoxpf2O\nhIvsgEqem2zFt9leoxRAenDO4dOskcZK57BpLnB8g96ydtnJLGdC/zAm1bV7911F\nnsJCCLJGRF6e5q/5BGNZIwPpfvVBsq/qnmKRXsgvrvCKy4NoJOBwzUlIKmNk3Cjh\nStbbNaCyh6tG+UAlSifEctXE+RttjluBouza2wCnPWuYEShxLC8cWeXRuBRCRwnP\nXohpDrZiBVD18z7P7UpMfcGCvsLVXtkaf3HNGovsNJsqqcH8xYLqyctcgO7WmL4U\nWeEnjc074T+TwojkvDMP4E44nvx6X/Wyf2q7qUGSa2D1n7+yyNxKJKl3BDZkbbLj\nyGwccAjil6kmfg3fZW47AinP+fsQ+ZPdVz/i7rqXdlK6pYQIrFBfvqNuOdRLTs7y\n1enISzWG1Yx21kARYPSs3WhW/d/SZUhInvKnjE5YYOqFFC++B7EMn00Vlb78D2si\njOVM5HdkRvkKRELQch3e\n=jo6m\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 808dd64ea06e85c620b39e1105d98349ae1dd601\nparent 00ea8f5d80f6db3b93bc9b3e1451fc1c75fd5dd6\nauthor Sai Kishor Kothakota <sai.kishor@pal-robotics.com> 1795445029 +0100\ncommitter GitHub <noreply@github.com> 1795445029 +0000\n\nOptimize joint state broadcaster execution time (#2159)",
+    "verified_at": "2026-11-23T14:43:49Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/22f9df5a3c193abd5d157bf0fcd6f49d59d2acff",
+  "html_url": "https://github.com/ros-controls/ros2_controllers/commit/22f9df5a3c193abd5d157bf0fcd6f49d59d2acff",
+  "comments_url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/22f9df5a3c193abd5d157bf0fcd6f49d59d2acff/comments",
+  "author": {
+   "login": "saikishor",
+   "id": 10082428,
+   "node_id": "MDQ6VXNlcjEwMDgyNDI4",
+   "avatar_url": "https://avatars.githubusercontent.com/u/10082428?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/saikishor",
+   "html_url": "https://github.com/saikishor",
+   "followers_url": "https://api.github.com/users/saikishor/followers",
+   "following_url": "https://api.github.com/users/saikishor/following{/other_user}",
+   "gists_url": "https://api.github.com/users/saikishor/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/saikishor/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/saikishor/subscriptions",
+   "organizations_url": "https://api.github.com/users/saikishor/orgs",
+   "repos_url": "https://api.github.com/users/saikishor/repos",
+   "events_url": "https://api.github.com/users/saikishor/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/saikishor/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "00ea8f5d80f6db3b93bc9b3e1451fc1c75fd5dd6",
+    "url": "https://api.github.com/repos/ros-controls/ros2_controllers/commits/00ea8f5d80f6db3b93bc9b3e1451fc1c75fd5dd6",
+    "html_url": "https://github.com/ros-controls/ros2_controllers/commit/00ea8f5d80f6db3b93bc9b3e1451fc1c75fd5dd6"
+   }
+  ]
+ }
+]

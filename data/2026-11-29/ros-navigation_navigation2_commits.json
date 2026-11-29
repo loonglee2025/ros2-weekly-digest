@@ -1,0 +1,1232 @@
+[
+ {
+  "sha": "5de31cd03c388cd0eb8bbd6937fc531ff5aa08a5",
+  "node_id": "C_kwDOCBF7SNoAKDVkZTMxY2QwM2MzODhjZDBlYjhiYmQ2OTM3ZmM1MzFmZjVhYTA4YTU",
+  "commit": {
+   "author": {
+    "name": "suchetanrs",
+    "email": "79915569+suchetanrs@users.noreply.github.com",
+    "date": "2026-11-27T20:32:21Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T20:32:21Z"
+   },
+   "message": "nav2_mppi_controller: clear fail_flag before each evalControl attempt (#6865)\n\n* nav2_mppi_controller: clear fail_flag before each evalControl attempt\n\nOptimizer::evalControl retries after fallback(), but critics_data_.fail_flag\n(set by CostCritic when all samples collide) is only cleared in prepare().\nCriticManager::evalTrajectoriesScores skips every critic while it is set, so\nthe retry scores nothing and always throws NoValidControl: the controller\nsends 0 mid-motion after a trajectory-validator soft reset.\n\nSigned-off-by: suchetanrs <suchetan.saravanan@gmail.com>\n\n* Update nav2_mppi_controller/src/optimizer.cpp\n\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\n\n* nav2_mppi_controller: restore the fail_flag reset, drop the comment\n\nSigned-off-by: suchetanrs <suchetan.saravanan@gmail.com>\n\n---------\n\nSigned-off-by: suchetanrs <suchetan.saravanan@gmail.com>\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\nCo-authored-by: Steve Macenski <stevenmacenski@gmail.com>",
+   "tree": {
+    "sha": "30da6cf6cdc9a6000ab01a55d6071ab75b96a04e",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/30da6cf6cdc9a6000ab01a55d6071ab75b96a04e"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/5de31cd03c388cd0eb8bbd6937fc531ff5aa08a5",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCejVCRC1aQ7uu5UhlAAAAA0QAGfTnpJpyws5NTYl7JdqVyrZ\nUvTvbqAul3K9B1gVcYFe6K3AVCPA9e+4nXsEt0SgGBiU8S/0kChVrI2uvRiaPfl6\nd4ihpKZ+OkK73Nt9JBp4WGFuyPytgRYKwvzsnvOjlHHqDZQkfm2U/ar18AiYRlBQ\nIkvtLMr7JdicpWDu56mgUcVC1Vdau4xdipMCgnRu2LxPPVBndVbbAFMKe0WXPnTG\nNrFUBI6HjoQ5MKkyFqyvwh1b2jCgQP/iIZEQfs5ftFCU0W1034XdHOe34wqOWtLX\nWs0NkosJGAuLbfIKPZKRB/XM3FfqYwyoLkFRVmJ/U85vIwo2BKej75furOPax7sK\n4oaFQurGmzQM3DUPQnhk6MBZEwefv/Re2KchE7ApOcHKHO93On65MpNmwZ4H/d+l\nXw5NEFsAg7b+D4/eyY/4PRQFQhNvgcY3Ok/BrNxOmAVoWEbYg/hGK/rubIfaTj99\n4IM2zrcvRHMUp4IfaJ7CdFSnGCHEnNHKBaTwnw+dkvdXnlwDC6XpMFD1JWMaCQfL\nP3BPRnjfhgjTlA0HeZYo4gE9d3mNbv3W+KEQ26w6EJXPCwplpPZ/8VR5Cm+++Pe/\nffym/3rIliiyYCYwXKfJGSqnbnvEDc/WaNAwagYvXdtzB9TZ+8v2qnedxLkmwPcm\nMs0A/lI3+KGTSKDQIupN\n=w5RV\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 30da6cf6cdc9a6000ab01a55d6071ab75b96a04e\nparent c3dea921ad128ec19f9dbc2f120b5266bac79c45\nauthor suchetanrs <79915569+suchetanrs@users.noreply.github.com> 1795811541 +0530\ncommitter GitHub <noreply@github.com> 1795811541 -0800\n\nnav2_mppi_controller: clear fail_flag before each evalControl attempt (#6865)\n\n* nav2_mppi_controller: clear fail_flag before each evalControl attempt\n\nOptimizer::evalControl retries after fallback(), but critics_data_.fail_flag\n(set by CostCritic when all samples collide) is only cleared in prepare().\nCriticManager::evalTrajectoriesScores skips every critic while it is set, so\nthe retry scores nothing and always throws NoValidControl: the controller\nsends 0 mid-motion after a trajectory-validator soft reset.\n\nSigned-off-by: suchetanrs <suchetan.saravanan@gmail.com>\n\n* Update nav2_mppi_controller/src/optimizer.cpp\n\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\n\n* nav2_mppi_controller: restore the fail_flag reset, drop the comment\n\nSigned-off-by: suchetanrs <suchetan.saravanan@gmail.com>\n\n---------\n\nSigned-off-by: suchetanrs <suchetan.saravanan@gmail.com>\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\nCo-authored-by: Steve Macenski <stevenmacenski@gmail.com>",
+    "verified_at": "2026-11-27T20:32:22Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/5de31cd03c388cd0eb8bbd6937fc531ff5aa08a5",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/5de31cd03c388cd0eb8bbd6937fc531ff5aa08a5",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/5de31cd03c388cd0eb8bbd6937fc531ff5aa08a5/comments",
+  "author": {
+   "login": "suchetanrs",
+   "id": 79915569,
+   "node_id": "MDQ6VXNlcjc5OTE1NTY5",
+   "avatar_url": "https://avatars.githubusercontent.com/u/79915569?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/suchetanrs",
+   "html_url": "https://github.com/suchetanrs",
+   "followers_url": "https://api.github.com/users/suchetanrs/followers",
+   "following_url": "https://api.github.com/users/suchetanrs/following{/other_user}",
+   "gists_url": "https://api.github.com/users/suchetanrs/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/suchetanrs/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/suchetanrs/subscriptions",
+   "organizations_url": "https://api.github.com/users/suchetanrs/orgs",
+   "repos_url": "https://api.github.com/users/suchetanrs/repos",
+   "events_url": "https://api.github.com/users/suchetanrs/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/suchetanrs/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "c3dea921ad128ec19f9dbc2f120b5266bac79c45",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/c3dea921ad128ec19f9dbc2f120b5266bac79c45",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/c3dea921ad128ec19f9dbc2f120b5266bac79c45"
+   }
+  ]
+ },
+ {
+  "sha": "c3dea921ad128ec19f9dbc2f120b5266bac79c45",
+  "node_id": "C_kwDOCBF7SNoAKGMzZGVhOTIxYWQxMjhlYzE5ZjlkYmMyZjEyMGI1MjY2YmFjNzljNDU",
+  "commit": {
+   "author": {
+    "name": "Xia Chao",
+    "email": "shapirolutts@gmail.com",
+    "date": "2026-11-26T18:38:07Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-26T18:38:07Z"
+   },
+   "message": "Expose operations triggered in the ComputeAndTrackRoute node (#6864)\n\nAdd an output port for the feedback field the action already publishes.\nCover it in the existing tick test.\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>",
+   "tree": {
+    "sha": "da4344986d6c0e4fafe0a645605d269453cb7a71",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/da4344986d6c0e4fafe0a645605d269453cb7a71"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/c3dea921ad128ec19f9dbc2f120b5266bac79c45",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCHyPCRC1aQ7uu5UhlAAA1JgQAE6c9PA47LiZx+SiLLtyzuT9\nTdc9bK//TdnRWZO+hZJ7wd40wvW0Cs9LYDAlu4yhX+0d1j8l4dqYnNG1ehao9FdZ\ncs5YxdsPzA5WEqmlUU4OMDL1tp5OwKZcRO97Br0ztxcEnbk95rxe5cy3MMGz4MzC\nNpMTUj8h9pcl25qfbTSQ5zHYzjBF548FHtWMsNpeiKox80d2rtK19MXWrMZeTqBV\npWrSnyjeV7C5Kg+VXuwzc4D7oHScpIKW7sAbw36zIl2PYCWWL5vKiRfZNMU2PMaK\n56i/kLU0p1RKyTMOhtDo5kQHeLSVk1NrlyAnHhn73H2hpAWRiEhti98g/MHo+uWZ\nqyQvE1X2Yc0nGGavLtlu80KqHmcYvRDycOD32KR8IQIs93UDgg2tzqyp93ZZ+ay1\nJ0gHhgMFSNq24CZtcNsM6VACwo809NWVFyMlaYOiEyCVb1H6TesLNxuNozh8UQUd\n9MCxMghMZaX656sVJ7gkQlG78ZBTuTs+6VCgUnw+pMoY/TrQVkoLn8kosgI39XSN\ntC84m+kGYRpt7Lxn7YwOiH8CLFk3r7JtO8pX2udc1Vp49KEHezNJ3ZsQi4WIOj/J\nBZr95I5Mtze+/67RPyj3hw9ufw+r3IbI1F+MCufYLv1z0hF/AsZG1q5UnSlqimxb\nA5tUWl/7AyeBD1U6kr0K\n=bwj7\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree da4344986d6c0e4fafe0a645605d269453cb7a71\nparent 387ad5b7404d43e20ae3af1e11e5e63e1d72fad7\nauthor Xia Chao <shapirolutts@gmail.com> 1795718287 -0800\ncommitter GitHub <noreply@github.com> 1795718287 -0800\n\nExpose operations triggered in the ComputeAndTrackRoute node (#6864)\n\nAdd an output port for the feedback field the action already publishes.\nCover it in the existing tick test.\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>",
+    "verified_at": "2026-11-26T18:38:08Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/c3dea921ad128ec19f9dbc2f120b5266bac79c45",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/c3dea921ad128ec19f9dbc2f120b5266bac79c45",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/c3dea921ad128ec19f9dbc2f120b5266bac79c45/comments",
+  "author": {
+   "login": "xia-chao",
+   "id": 236466140,
+   "node_id": "U_kgDODhgv3A",
+   "avatar_url": "https://avatars.githubusercontent.com/u/236466140?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/xia-chao",
+   "html_url": "https://github.com/xia-chao",
+   "followers_url": "https://api.github.com/users/xia-chao/followers",
+   "following_url": "https://api.github.com/users/xia-chao/following{/other_user}",
+   "gists_url": "https://api.github.com/users/xia-chao/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/xia-chao/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/xia-chao/subscriptions",
+   "organizations_url": "https://api.github.com/users/xia-chao/orgs",
+   "repos_url": "https://api.github.com/users/xia-chao/repos",
+   "events_url": "https://api.github.com/users/xia-chao/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/xia-chao/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "387ad5b7404d43e20ae3af1e11e5e63e1d72fad7",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/387ad5b7404d43e20ae3af1e11e5e63e1d72fad7",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/387ad5b7404d43e20ae3af1e11e5e63e1d72fad7"
+   }
+  ]
+ },
+ {
+  "sha": "387ad5b7404d43e20ae3af1e11e5e63e1d72fad7",
+  "node_id": "C_kwDOCBF7SNoAKDM4N2FkNWI3NDA0ZDQzZTIwYWUzYWYxZTExZTVlNjNlMWQ3MmZhZDc",
+  "commit": {
+   "author": {
+    "name": "Xia Chao",
+    "email": "shapirolutts@gmail.com",
+    "date": "2026-11-26T18:37:14Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-26T18:37:14Z"
+   },
+   "message": "Return false when the graph file cannot be written (#6863)\n\nCheck the stream after writing and closing.\nCover saving to a directory.\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>",
+   "tree": {
+    "sha": "d855c1cb61e9ed9e8bdaa7344c2cd71620a303f9",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/d855c1cb61e9ed9e8bdaa7344c2cd71620a303f9"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/387ad5b7404d43e20ae3af1e11e5e63e1d72fad7",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCHxaCRC1aQ7uu5UhlAAAGikQAA2Qcay1EGvwZc6gY0j/OweI\n59TKzsvEJt+9nAWJkJwfui2SE5cEjllrHuoDi+u/FDZhYdIyeZXxtvcZ18HF3u2t\nj6PoVGNTagMuzFu9LiAs4MHQi4EGmnBoiCz88613zOeDB7Sp460h+Jnu0rg0jZCV\nKomM2Lia+UHCKrcVuvQ7uqVhT5UburHCU70hZS3Y3X/IYhVwUvBCmfF0T0KeSIBt\nTz+/nJtNXufPQu9Wnq6KClfGqNaL+ZTQmC49mLLzp4s0VbXZXboKcfHSoL5YkAib\n9b7MALqVqPGdc/kxBPWm+nRdHF6s5DK+fJFDry396UiQJ1XNR7hbbz0u/h8F9Uom\nlDxdf8+ySXaJoHnv8v4+2vsxjcaI60p34vRuktMZKRg7N3WEbDYogclAnpT2gjec\nGHs/03gIgipIlm1lVF9tV8UMQY9fL8nW+sCLAcjnZQbTaPARHUUdhc3/PHCMt1+8\npHOPa1salHE7PrSYMP81CIp6WjHNt3ie6pe6tRL1lFmC2aWpf/aNIeLiLEhuEs4N\nwIGIpq5bN2ekS2Khb7LNENpE7Odye0kHLHAfEpIJUNrCF+26R3+2UQTxZeNV8oeT\nHsRSm7M9RdDmNciCB7j5+HQ8gJjY4lTucQRs+deNKTyq8i3830C/tVPivKs6I/++\nR5KBwJn/GGjK7x7evvuK\n=HebE\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree d855c1cb61e9ed9e8bdaa7344c2cd71620a303f9\nparent eb5de6c856afe5224c3cc1cc41e2b38e5a080a93\nauthor Xia Chao <shapirolutts@gmail.com> 1795718234 -0800\ncommitter GitHub <noreply@github.com> 1795718234 -0800\n\nReturn false when the graph file cannot be written (#6863)\n\nCheck the stream after writing and closing.\nCover saving to a directory.\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>",
+    "verified_at": "2026-11-26T18:37:15Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/387ad5b7404d43e20ae3af1e11e5e63e1d72fad7",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/387ad5b7404d43e20ae3af1e11e5e63e1d72fad7",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/387ad5b7404d43e20ae3af1e11e5e63e1d72fad7/comments",
+  "author": {
+   "login": "xia-chao",
+   "id": 236466140,
+   "node_id": "U_kgDODhgv3A",
+   "avatar_url": "https://avatars.githubusercontent.com/u/236466140?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/xia-chao",
+   "html_url": "https://github.com/xia-chao",
+   "followers_url": "https://api.github.com/users/xia-chao/followers",
+   "following_url": "https://api.github.com/users/xia-chao/following{/other_user}",
+   "gists_url": "https://api.github.com/users/xia-chao/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/xia-chao/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/xia-chao/subscriptions",
+   "organizations_url": "https://api.github.com/users/xia-chao/orgs",
+   "repos_url": "https://api.github.com/users/xia-chao/repos",
+   "events_url": "https://api.github.com/users/xia-chao/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/xia-chao/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "eb5de6c856afe5224c3cc1cc41e2b38e5a080a93",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/eb5de6c856afe5224c3cc1cc41e2b38e5a080a93",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/eb5de6c856afe5224c3cc1cc41e2b38e5a080a93"
+   }
+  ]
+ },
+ {
+  "sha": "eb5de6c856afe5224c3cc1cc41e2b38e5a080a93",
+  "node_id": "C_kwDOCBF7SNoAKGViNWRlNmM4NTZhZmU1MjI0YzNjYzFjYzQxZTJiMzhlNWEwODBhOTM",
+  "commit": {
+   "author": {
+    "name": "itsmeyash1309",
+    "email": "yashmahajan1313@gmail.com",
+    "date": "2026-11-25T22:58:20Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-25T22:58:20Z"
+   },
+   "message": "Use smoothed twist instead of raw twist in controller, docking, and following servers (#6845)\n\n* Use smoothed twist instead of raw twist in controller, docking, and following servers\n\nSigned-off-by: itsmeyash1309 <yashmahajan1313@gmail.com>\n\n* Use getTwistStamped in CheckStopStatus action and update tests\n\nSigned-off-by: itsmeyash1309 <yashmahajan1313@gmail.com>\n\n* Use TestOdomSmoother to inject odometry directly in CheckStopStatus test\n\nSigned-off-by: itsmeyash1309 <yashmahajan1313@gmail.com>\n\n* Use fake clock override to remove sleep calls from CheckStopStatus test\n\nSigned-off-by: itsmeyash1309 <yashmahajan1313@gmail.com>\n\n* Fix uncrustify formatting by using fixture setClock method\n\nSigned-off-by: itsmeyash1309 <yashmahajan1313@gmail.com>\n\n* Cast rcl_enable_ros_time_override return value to void to prevent unused-result warning\n\nSigned-off-by: itsmeyash1309 <yashmahajan1313@gmail.com>\n\n* Remove verbose comments in test_check_stop_status_action\n\nSigned-off-by: itsmeyash1309 <yashmahajan1313@gmail.com>\n\n---------\n\nSigned-off-by: itsmeyash1309 <yashmahajan1313@gmail.com>",
+   "tree": {
+    "sha": "041807a06346b8b2d1c603b8f8f1d620c159de8d",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/041807a06346b8b2d1c603b8f8f1d620c159de8d"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/eb5de6c856afe5224c3cc1cc41e2b38e5a080a93",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrB2gMCRC1aQ7uu5UhlAAAk9sQAAWsO0BRa4UOB4nipl066Ooj\nytoXKukPyyfcDJ6wp/X/1M1Ygc9uGlOkZd5tjY+RmpdP0n7zg+wTxzzJO0RSaspK\ns9ZGJQaZU6lEhY+eS70LcnNCIzOrMSFlM5u/zG23ucRVxmms57/j4UcH4TKqzK6M\nKFcQrEi3fzWxGehMhilmMFD7AVs5+QlbvMXTSwoYuCGjzeTqWCfQDAN0y+T0BcS2\nGuzaIvBgpj5MoESdYuHYQBlIacTjz6yNSHfwJxRkpIYRYEepwMxJtKOyX5LsYfxh\nJxFHHdvrP3zwXekcrMAbrqPeOWuI9EdpCz/443olGVWaP9etBKE75actlLwwNgJK\n45CVt/EY3uhaA+ERYKbmoyI0C6l4TdiiAHdG0Zce5snCG0ai6VwgyDP9Z3Vi9Fcf\n0XFFEJlPP4qXJFcunqmpUDe6soNPQQcaiuK6+uoMuYMPXuXSykw99UgQGUA1tP4D\nvLcDzfyxKJhY6EEEtUyoR9r6kJXWVuzEuIBVcRS7ukbjAOij29eITcpZMDqxS2N0\nWGMwbfVV7nAQ3IoGQEbSVmUTbCCuk6dnYYMVdeuZ4iAr1+Fvl3lciCMkglfn2jrd\nlrA+2CzdJ0hfhRouTNxe7JtJI93SspIaL/Wu7vjEBE8zVM4u2D67S9xxjUKK+yOn\n+UtiyY9XiDMflsWDHMXG\n=ZXyD\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 041807a06346b8b2d1c603b8f8f1d620c159de8d\nparent 5fc7be40680b6dbd196c4a9e74c8fd8d5875a10f\nauthor itsmeyash1309 <yashmahajan1313@gmail.com> 1795647500 +0530\ncommitter GitHub <noreply@github.com> 1795647500 -0500\n\nUse smoothed twist instead of raw twist in controller, docking, and following servers (#6845)\n\n* Use smoothed twist instead of raw twist in controller, docking, and following servers\n\nSigned-off-by: itsmeyash1309 <yashmahajan1313@gmail.com>\n\n* Use getTwistStamped in CheckStopStatus action and update tests\n\nSigned-off-by: itsmeyash1309 <yashmahajan1313@gmail.com>\n\n* Use TestOdomSmoother to inject odometry directly in CheckStopStatus test\n\nSigned-off-by: itsmeyash1309 <yashmahajan1313@gmail.com>\n\n* Use fake clock override to remove sleep calls from CheckStopStatus test\n\nSigned-off-by: itsmeyash1309 <yashmahajan1313@gmail.com>\n\n* Fix uncrustify formatting by using fixture setClock method\n\nSigned-off-by: itsmeyash1309 <yashmahajan1313@gmail.com>\n\n* Cast rcl_enable_ros_time_override return value to void to prevent unused-result warning\n\nSigned-off-by: itsmeyash1309 <yashmahajan1313@gmail.com>\n\n* Remove verbose comments in test_check_stop_status_action\n\nSigned-off-by: itsmeyash1309 <yashmahajan1313@gmail.com>\n\n---------\n\nSigned-off-by: itsmeyash1309 <yashmahajan1313@gmail.com>",
+    "verified_at": "2026-11-25T22:58:20Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/eb5de6c856afe5224c3cc1cc41e2b38e5a080a93",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/eb5de6c856afe5224c3cc1cc41e2b38e5a080a93",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/eb5de6c856afe5224c3cc1cc41e2b38e5a080a93/comments",
+  "author": {
+   "login": "itsmeyash1309",
+   "id": 182538941,
+   "node_id": "U_kgDOCuFSvQ",
+   "avatar_url": "https://avatars.githubusercontent.com/u/182538941?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/itsmeyash1309",
+   "html_url": "https://github.com/itsmeyash1309",
+   "followers_url": "https://api.github.com/users/itsmeyash1309/followers",
+   "following_url": "https://api.github.com/users/itsmeyash1309/following{/other_user}",
+   "gists_url": "https://api.github.com/users/itsmeyash1309/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/itsmeyash1309/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/itsmeyash1309/subscriptions",
+   "organizations_url": "https://api.github.com/users/itsmeyash1309/orgs",
+   "repos_url": "https://api.github.com/users/itsmeyash1309/repos",
+   "events_url": "https://api.github.com/users/itsmeyash1309/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/itsmeyash1309/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "5fc7be40680b6dbd196c4a9e74c8fd8d5875a10f",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/5fc7be40680b6dbd196c4a9e74c8fd8d5875a10f",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/5fc7be40680b6dbd196c4a9e74c8fd8d5875a10f"
+   }
+  ]
+ },
+ {
+  "sha": "5fc7be40680b6dbd196c4a9e74c8fd8d5875a10f",
+  "node_id": "C_kwDOCBF7SNoAKDVmYzdiZTQwNjgwYjZkYmQxOTZjNGE5ZTc0YzhmZDhkNTg3NWExMGY",
+  "commit": {
+   "author": {
+    "name": "Xia Chao",
+    "email": "shapirolutts@gmail.com",
+    "date": "2026-11-25T22:32:35Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-25T22:32:35Z"
+   },
+   "message": "Skip edges attached to deleted nodes when saving the route graph (#6848)\n\n* Skip edges attached to deleted nodes when saving the route graph\n\nThe saver skipped deleted nodes but kept writing their edges.\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>\n\n* Check deleted node edges are skipped in the saver test\n\nCall the saver's edge conversion directly from a test wrapper and\nassert only the edge between the remaining nodes is produced.\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>\n\n---------\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>",
+   "tree": {
+    "sha": "71f74e774345d250ee5049672407626ef811801d",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/71f74e774345d250ee5049672407626ef811801d"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/5fc7be40680b6dbd196c4a9e74c8fd8d5875a10f",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrB2IDCRC1aQ7uu5UhlAAAVqkQACaNo2S+gkW7p6a/eyXz4sE6\nMtQ0HTXoxYumA7Laieq+Uk/RYckMGJ6UAKfnhgOGvFpmMMoJ75EF/To5sZRA1CH3\nLHykuKUXFAB8c2EUT/R5anMERE7tjjKPPWYMprh55G6VuOR/+mk7M6ib6xXynzZP\nKAbPIJiC+80qRMVYQW2LV+ML0MpQ6PqDuCCHTU7xFKhccKJaHfUeZI2M1Rrlynr3\n2RPMT0PRt7QJZ9l0kcVpADdTk8I9G355XvTJtPF0HgLmyWHLovTMATFSsdKky+Nm\n7QBPHpvDl6vM50M+pMY73XPhPc2BbYBVKBTzwI2XcWpYdWPjm8H5izoKPrxhBCZs\nw36vO9tbrJ+8QytBag2/rfNUteaJg8MF+42pc7obBysYwH2yXQfYShCne9j1otSH\nQYArPKqDK9N27O4Bj0rppdSaIGuj9JZ4m1HNTg2/cw7nYxjylCH+sH5VMLGICEW0\nXAjXNFskgH7c5//WNTAceysMu3hHqMy+D4eoAgeRfrhN71CW9fw56/TEJqhj3nEI\n2NJEsTZmrJxtMQaWcCKDOJsGUCFVQQhlKPfBLBTNGBmrzfiYHG/RiHiAXWAg/V7b\nmsxfjVYdH+iXokYjaTHjSBxbWdRZt98eOaqtQcec+QgEY9fmOp5A7RcIgm7N/Vkh\nFrYqErfmXHt2dovON3Xq\n=vScB\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 71f74e774345d250ee5049672407626ef811801d\nparent 6d17260133b334da3a32f6ede2667387120f22c1\nauthor Xia Chao <shapirolutts@gmail.com> 1795645955 -0800\ncommitter GitHub <noreply@github.com> 1795645955 -0500\n\nSkip edges attached to deleted nodes when saving the route graph (#6848)\n\n* Skip edges attached to deleted nodes when saving the route graph\n\nThe saver skipped deleted nodes but kept writing their edges.\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>\n\n* Check deleted node edges are skipped in the saver test\n\nCall the saver's edge conversion directly from a test wrapper and\nassert only the edge between the remaining nodes is produced.\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>\n\n---------\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>",
+    "verified_at": "2026-11-25T22:32:35Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/5fc7be40680b6dbd196c4a9e74c8fd8d5875a10f",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/5fc7be40680b6dbd196c4a9e74c8fd8d5875a10f",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/5fc7be40680b6dbd196c4a9e74c8fd8d5875a10f/comments",
+  "author": {
+   "login": "xia-chao",
+   "id": 236466140,
+   "node_id": "U_kgDODhgv3A",
+   "avatar_url": "https://avatars.githubusercontent.com/u/236466140?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/xia-chao",
+   "html_url": "https://github.com/xia-chao",
+   "followers_url": "https://api.github.com/users/xia-chao/followers",
+   "following_url": "https://api.github.com/users/xia-chao/following{/other_user}",
+   "gists_url": "https://api.github.com/users/xia-chao/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/xia-chao/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/xia-chao/subscriptions",
+   "organizations_url": "https://api.github.com/users/xia-chao/orgs",
+   "repos_url": "https://api.github.com/users/xia-chao/repos",
+   "events_url": "https://api.github.com/users/xia-chao/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/xia-chao/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "6d17260133b334da3a32f6ede2667387120f22c1",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/6d17260133b334da3a32f6ede2667387120f22c1",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/6d17260133b334da3a32f6ede2667387120f22c1"
+   }
+  ]
+ },
+ {
+  "sha": "6d17260133b334da3a32f6ede2667387120f22c1",
+  "node_id": "C_kwDOCBF7SNoAKDZkMTcyNjAxMzNiMzM0ZGEzYTMyZjZlZGUyNjY3Mzg3MTIwZjIyYzE",
+  "commit": {
+   "author": {
+    "name": "Xia Chao",
+    "email": "shapirolutts@gmail.com",
+    "date": "2026-11-25T18:39:40Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-25T18:39:40Z"
+   },
+   "message": "Refuse route graph replacement while a route request is running (#6835)\n\n* Refuse route graph replacement while a route request is running\n\nThe graph is swapped out under a running route, which still\npoints at the old nodes.\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>\n\n* Simplify the graph swap test and remove the mutex comment\n\nPublish the test pose from a wall timer instead of a thread.\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>\n\n---------\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>",
+   "tree": {
+    "sha": "b92274939ca36ab46e0eb87d76429e02282a2993",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/b92274939ca36ab46e0eb87d76429e02282a2993"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/6d17260133b334da3a32f6ede2667387120f22c1",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBytsCRC1aQ7uu5UhlAAAb58QAEl9zIP662coYNYibOYyzDs0\n5mUXbA0UeiywKfN6U+LTaiQrP/BxhaJzcJFYZXz8KWWlx/4/W3gnMKz2TWmZlrOQ\nqptUpXWdCRP5KMmhsb8437JVyLXNhA8y9T1CupWQOBo9ZOsJNIQmMJFtF3NGFfmE\nObuhGEL0Ps0AuROJsdgrEwLl/ymmAw7fPtB6L+A1YCrqpNywFO0l0fyuD3S7FUYr\nfA5wbXFg3mhkz047b3nn3KrRMrA8dYq0yHqSq6Oc8HeE3A9MXehOGnQ5eBXYoodV\nxfgoyZ2pD7u2AZn+BSAhkbNfRWW/Rh7MjtLBYDYeOshiQZa8o+/bR5+Ydznld6q0\n75Rxp4c5lM59/D9Tk+8/4Fhz9IzInsZiOzfJcHm0UPacIhsWrqHajGZeRxkUwAin\nXZLUQtLJCwF57bBNVo40r8sKoLm0770/0lf6DvrHxQLwrCKQkp8p0eAxNznRIzrb\nWT0Ms8icaDAGQprIxPeMSJM3V7lZ+8zmcLDU0CcjugC8zRYqaBPzbVBWOoS42ubv\nOrmavLF8q0PFxUO97vfKsrNjjb8t7kcAX4uGm69TSwNIPzGth8FzLSKEK3WaEcjJ\nRIpXdQyBwCzwH0qkoECLUdnY3SRiDc2RcGIVPIYDzVQ2tVa/TavkRyoFaMC1RfqK\nI16vwUtnbJHy+VpriXd5\n=wQjL\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree b92274939ca36ab46e0eb87d76429e02282a2993\nparent 346bd05f40b62ae60b96ba86e02eb491c8dba444\nauthor Xia Chao <shapirolutts@gmail.com> 1795631980 -0800\ncommitter GitHub <noreply@github.com> 1795631980 -0500\n\nRefuse route graph replacement while a route request is running (#6835)\n\n* Refuse route graph replacement while a route request is running\n\nThe graph is swapped out under a running route, which still\npoints at the old nodes.\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>\n\n* Simplify the graph swap test and remove the mutex comment\n\nPublish the test pose from a wall timer instead of a thread.\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>\n\n---------\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>",
+    "verified_at": "2026-11-25T18:39:40Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/6d17260133b334da3a32f6ede2667387120f22c1",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/6d17260133b334da3a32f6ede2667387120f22c1",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/6d17260133b334da3a32f6ede2667387120f22c1/comments",
+  "author": {
+   "login": "xia-chao",
+   "id": 236466140,
+   "node_id": "U_kgDODhgv3A",
+   "avatar_url": "https://avatars.githubusercontent.com/u/236466140?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/xia-chao",
+   "html_url": "https://github.com/xia-chao",
+   "followers_url": "https://api.github.com/users/xia-chao/followers",
+   "following_url": "https://api.github.com/users/xia-chao/following{/other_user}",
+   "gists_url": "https://api.github.com/users/xia-chao/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/xia-chao/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/xia-chao/subscriptions",
+   "organizations_url": "https://api.github.com/users/xia-chao/orgs",
+   "repos_url": "https://api.github.com/users/xia-chao/repos",
+   "events_url": "https://api.github.com/users/xia-chao/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/xia-chao/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "346bd05f40b62ae60b96ba86e02eb491c8dba444",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/346bd05f40b62ae60b96ba86e02eb491c8dba444",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/346bd05f40b62ae60b96ba86e02eb491c8dba444"
+   }
+  ]
+ },
+ {
+  "sha": "346bd05f40b62ae60b96ba86e02eb491c8dba444",
+  "node_id": "C_kwDOCBF7SNoAKDM0NmJkMDVmNDBiNjJhZTYwYjk2YmE4NmUwMmViNDkxYzhkYmE0NDQ",
+  "commit": {
+   "author": {
+    "name": "Oke Iyanuoluwa Enoch",
+    "email": "70354778+Iyanuoluwa007@users.noreply.github.com",
+    "date": "2026-11-25T15:27:51Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-25T15:27:51Z"
+   },
+   "message": "Smac smoother: check robot footprint in boundary expansions (#6757)\n\n* Smac smoother: check robot footprint in boundary expansions\n\nfindBoundaryExpansion only checked the cell under the robot origin, so\na curve could be accepted while the rest of a non-circular footprint\noverlapped an obstacle. Pass the footprint already given to smooth()\nthrough the boundary condition methods and use it when set.\n\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\n\n* Smac smoother: test footprint check on reversing segments\n\nCover the reversing branches of the start and end boundary conditions,\nso a footprint which is dropped on those branches fails a test.\n\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\n\n* Smac smoother: set the footprint checker costmap once per smooth call\n\nSet it at the start of smooth() rather than in each smoothing iteration and boundary expansion.\n\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\n\n* Smac smoother: rely on the max cost check for the boundary center cost\n\nThe max cost check already rejects inscribed and lethal center costs, so only the footprint is checked separately. Off-map points stay in collision. Also removes a blank line flagged by cpplint.\n\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\n\n* Smac smoother: use the interpolated heading for the boundary footprint check\n\nMain no longer keeps a normalized theta in findBoundaryExpansion, so pass\nreals[2] to footprintCostAtPose, matching the stored point.\n\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\n\n* Retrigger CI\n\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\n\n---------\n\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>",
+   "tree": {
+    "sha": "3c1e3d8fd7c8f5e20e3088cdf86811dccd0eaa2d",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/3c1e3d8fd7c8f5e20e3088cdf86811dccd0eaa2d"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/346bd05f40b62ae60b96ba86e02eb491c8dba444",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBv53CRC1aQ7uu5UhlAAA5/QQAC+3xHo1b4xxV1IJ/cjCRR7j\noHkxBdhczHVnqbPQn3EQKKlhVS5AVYPFdarQ17hG7CVSAitdUFNyPILgbgsLsVf7\n4CRsZn9xQHZdCni8thxkxc/BdZPm/xaYaY5gVFl3vqqyHyWDMKjfgmM273oU7eQ1\n7+4Jr7mfW+dGi80pL/HqZmp5FktMBT4LgC4C9D868776Y/w5I/8AGXoYnADb8Kf4\nxqIJaok08MNGi+0AfTD4t0OUN4NKzG53v5IMD3dg0SZORvgv44tN6RGLhoO7mYRt\nQHffGb8rGC1RmBwpRKMz4Nt0fDF3GPCmbw367IV1yuDI0AytDYn5KbmlrG4mSvp8\ndJlMgjuvtNweGniLu0QdJ60maOh84AztCkvMCrTljU6r8fr5lVsbuZwWP1vCW8ur\nZGHkjP60YsQmNeUpa1SmS6T5l8slPxCJgfD7VacTnT+qKiH/NUXsBwj7s89jOwKk\n3O972lrSZBVvBff1dcSqmHH7l6txGwnuQrh4JWO4TQa+Sn9V95V2VaMGpI6g0Hhy\nMOzhMD1vapA8eMDu/n/DsUILdkq2bAYbkwelkOukRW/GLHaOgANB1uZRV3i27W2g\n0dBrKUpaY3lZIvfPhzObzZ4D7N2F+GJaGkz4VDfKdYA6Ss/By4GDDjqnAGU10mKg\nu4ZVyrZuYlSqgCCZ6HPp\n=AMpX\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 3c1e3d8fd7c8f5e20e3088cdf86811dccd0eaa2d\nparent 32d3136eea29544b15908859974f4feddf866fe6\nauthor Oke Iyanuoluwa Enoch <70354778+Iyanuoluwa007@users.noreply.github.com> 1795620471 +0000\ncommitter GitHub <noreply@github.com> 1795620471 -0500\n\nSmac smoother: check robot footprint in boundary expansions (#6757)\n\n* Smac smoother: check robot footprint in boundary expansions\n\nfindBoundaryExpansion only checked the cell under the robot origin, so\na curve could be accepted while the rest of a non-circular footprint\noverlapped an obstacle. Pass the footprint already given to smooth()\nthrough the boundary condition methods and use it when set.\n\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\n\n* Smac smoother: test footprint check on reversing segments\n\nCover the reversing branches of the start and end boundary conditions,\nso a footprint which is dropped on those branches fails a test.\n\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\n\n* Smac smoother: set the footprint checker costmap once per smooth call\n\nSet it at the start of smooth() rather than in each smoothing iteration and boundary expansion.\n\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\n\n* Smac smoother: rely on the max cost check for the boundary center cost\n\nThe max cost check already rejects inscribed and lethal center costs, so only the footprint is checked separately. Off-map points stay in collision. Also removes a blank line flagged by cpplint.\n\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\n\n* Smac smoother: use the interpolated heading for the boundary footprint check\n\nMain no longer keeps a normalized theta in findBoundaryExpansion, so pass\nreals[2] to footprintCostAtPose, matching the stored point.\n\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\n\n* Retrigger CI\n\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\n\n---------\n\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>",
+    "verified_at": "2026-11-25T15:27:52Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/346bd05f40b62ae60b96ba86e02eb491c8dba444",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/346bd05f40b62ae60b96ba86e02eb491c8dba444",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/346bd05f40b62ae60b96ba86e02eb491c8dba444/comments",
+  "author": {
+   "login": "Iyanuoluwa007",
+   "id": 70354778,
+   "node_id": "MDQ6VXNlcjcwMzU0Nzc4",
+   "avatar_url": "https://avatars.githubusercontent.com/u/70354778?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Iyanuoluwa007",
+   "html_url": "https://github.com/Iyanuoluwa007",
+   "followers_url": "https://api.github.com/users/Iyanuoluwa007/followers",
+   "following_url": "https://api.github.com/users/Iyanuoluwa007/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Iyanuoluwa007/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Iyanuoluwa007/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Iyanuoluwa007/subscriptions",
+   "organizations_url": "https://api.github.com/users/Iyanuoluwa007/orgs",
+   "repos_url": "https://api.github.com/users/Iyanuoluwa007/repos",
+   "events_url": "https://api.github.com/users/Iyanuoluwa007/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Iyanuoluwa007/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "32d3136eea29544b15908859974f4feddf866fe6",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/32d3136eea29544b15908859974f4feddf866fe6",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/32d3136eea29544b15908859974f4feddf866fe6"
+   }
+  ]
+ },
+ {
+  "sha": "32d3136eea29544b15908859974f4feddf866fe6",
+  "node_id": "C_kwDOCBF7SNoAKDMyZDMxMzZlZWEyOTU0NGIxNTkwODg1OTk3NGY0ZmVkZGY4NjZmZTY",
+  "commit": {
+   "author": {
+    "name": "Marco Bassa",
+    "email": "bassamarco91@gmail.com",
+    "date": "2026-11-24T21:00:18Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-24T21:00:18Z"
+   },
+   "message": "Feat/using new tf manager (#6651)\n\n* Adding proposal for new tf utils\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Using optional for return instead of bool, removing default values for transform_tolerance\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Replacing all accesses to tf buffer with new tf utils\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Using new tf buffer\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Internalizing tf listener in tf buffer\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Fixing error handling when start_pose can not be fetched\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Shortening README\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Unifyting buffer, listener and broadcaster into a TfManager object\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Making listener stop explicit on tf manager reset, fixing shutdown race condition in costmap 2d\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Adapt upstream graceful controller tests to TF manager\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Updating semgrep rules\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Replacing instances of tf_buffer with tf_manager\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Replacing calls to manager static methods with calls using the manager instance\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Renaming getter functions for getBuffer and reltated variables to tf_mangager\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Using double for transform tolerance\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Removing transform tolerance where unused\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Renaming tf_ objects to tf_manager_\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Using staleness threshold while waiting for transforms in costmap\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Using transformPoseToFrame instead of zero stamped transform\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Removing usages of setUsingDedicatedThread\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Removing usages of setUsingDedicatedThread\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Keep TF buffers alive through message filter cleanup\n\nAdd filter lifetime and cleanup ordering regressions.\n\nSigned-off-by: Marco Matteo Bassa <bassamarco91@gmail.com>\n\n* Optionally reporting details on errors from the tf manager as strings\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Adding transforms staleness check for polygon lookups in collision monitor\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Removing APIs to start-stop listeners in tf manager and their usages\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Cleanup of tf to tf_manager\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Fixing possible race condition on AMCL deactivation, adjusting expectations on listener thread survival on manager destruction\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Renaming tf_buffer bb entries to tf_manager\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Simplifying canWaitForTransform guard in tf manager\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Removing thread safe guards for broadcasters, adding Doxygen for new methods\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Removing internal logging for tf manager APIs\n\nSigned-off-by: Marco Matteo Bassa <bassamarco91@gmail.com>\n\n* Keeping only one method to access the tf manager internal buffer as shared pointer\n\nSigned-off-by: Marco Matteo Bassa <bassamarco91@gmail.com>\n\n* Simplifying tests in collision monitor\n\nSigned-off-by: Marco Matteo Bassa <bassamarco91@gmail.com>\n\n* Removing duplicatede staleness tests on nav2 collision monitor\n\nSigned-off-by: Marco Matteo Bassa <bassamarco91@gmail.com>\n\n* Fixing tf namespaces for costmaps and fixes for system tests\n\nSigned-off-by: Marco Matteo Bassa <bassamarco91@gmail.com>\n\n* Bumping cache keys to force rebuild without cache\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Making graph loading resilient against dealys in tf deliveries\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Update nav2_rotation_shim_controller/src/nav2_rotation_shim_controller.cpp\n\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\n\n* Using an internal node for costmap's tf topics resolution\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Removing unused test method\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Renaming getCurrentPoseChecked to getLatestPose\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Using getStampedTransform on ts 0 in graph loader\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Not using lambdas to initialize broadcasters in tf manager\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Updating Tf manager readme\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Removing unused instances of clock after manager refactor\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Initializing tf tolerance and staleness threshold in header files\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Throttling tf warn in simple charging dock\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Avoiding clock advances in collision monitor tests by backdating the tf samples\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Adapt new upstream TF consumers to TransformManager\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Updating README and renaming tf_buffer variables\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Fixing renaming on tests\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Removing fix for race condition on costmap configuration\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n---------\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\nSigned-off-by: Marco Matteo Bassa <bassamarco91@gmail.com>\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\nCo-authored-by: Steve Macenski <stevenmacenski@gmail.com>",
+   "tree": {
+    "sha": "b47f3bbd5b9ce7ee81ac3c8b8b0b6c5c24d460fb",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/b47f3bbd5b9ce7ee81ac3c8b8b0b6c5c24d460fb"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/32d3136eea29544b15908859974f4feddf866fe6",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBfriCRC1aQ7uu5UhlAAASwQQAJFQBVkcl/j2ObwH1bpbVefU\n+t3zwtIEKqFnicFIvUHkgVOUT+0Qe/VGzxQLniQ0F1i7lgG/oIB0Llc4c3zdiBZ+\nV094MAEezG8kN83555qJ1wMW2qYXP2i/qyzB0sKfH9VOEy47Zpi0igwYnAuuLgzc\n5EVbnenDA4gYilwDDNzrXEfUJXbxSicJ8FPwBRAdtbLQEK7iwbwPIPUiXcLXAnSB\neoRySlWNEjcfrgbUHhYKRz+BNBTUs3I8zMza2PbBGITG7VQBepQfeX5VD5/gIN7l\nmkjs/10XTrSR7oorhM0IXozbQWpdw7mc6Ji7cVN4TKMqacqK9RqzMkfRzwF2tBGV\nTuqKNb30xUntW5G6zAA6an1cMvktx9Gg9zj6S8YmuCxLSuVAvFKsRKVKl3BueSGd\nusRhYzIvmVVWXFCW2HJmO613zhmA5vvbM4hx06AQggoAYTehx4Rx06P8R+hX8/ic\nF2fuyn91r7idIiRczmxL6jGc0ame9adLHZ4TIepniF5/tsO4XG+o+CQ3qGv1YfI3\n0LF1cn8/S/pG+4bpiCzab+1p/jLIfFYYkZox5qXaKkwcrDaHuBSVK/7ytP8lnVDe\n9BK9+TesUPHpue1Zgdr7AzNnal1wJywrHZDtzvJ7TrgLrVQbElhvqHV0gH4qQGi4\nMDJcizdRPbICoQ9pZ8x3\n=KEcj\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree b47f3bbd5b9ce7ee81ac3c8b8b0b6c5c24d460fb\nparent 53f453c1aa6e7b31716946c395d4beb1f83d5a29\nauthor Marco Bassa <bassamarco91@gmail.com> 1795554018 +0100\ncommitter GitHub <noreply@github.com> 1795554018 -0800\n\nFeat/using new tf manager (#6651)\n\n* Adding proposal for new tf utils\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Using optional for return instead of bool, removing default values for transform_tolerance\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Replacing all accesses to tf buffer with new tf utils\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Using new tf buffer\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Internalizing tf listener in tf buffer\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Fixing error handling when start_pose can not be fetched\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Shortening README\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Unifyting buffer, listener and broadcaster into a TfManager object\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Making listener stop explicit on tf manager reset, fixing shutdown race condition in costmap 2d\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Adapt upstream graceful controller tests to TF manager\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Updating semgrep rules\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Replacing instances of tf_buffer with tf_manager\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Replacing calls to manager static methods with calls using the manager instance\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Renaming getter functions for getBuffer and reltated variables to tf_mangager\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Using double for transform tolerance\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Removing transform tolerance where unused\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Renaming tf_ objects to tf_manager_\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Using staleness threshold while waiting for transforms in costmap\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Using transformPoseToFrame instead of zero stamped transform\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Removing usages of setUsingDedicatedThread\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Removing usages of setUsingDedicatedThread\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Keep TF buffers alive through message filter cleanup\n\nAdd filter lifetime and cleanup ordering regressions.\n\nSigned-off-by: Marco Matteo Bassa <bassamarco91@gmail.com>\n\n* Optionally reporting details on errors from the tf manager as strings\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Adding transforms staleness check for polygon lookups in collision monitor\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Removing APIs to start-stop listeners in tf manager and their usages\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Cleanup of tf to tf_manager\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Fixing possible race condition on AMCL deactivation, adjusting expectations on listener thread survival on manager destruction\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Renaming tf_buffer bb entries to tf_manager\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Simplifying canWaitForTransform guard in tf manager\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Removing thread safe guards for broadcasters, adding Doxygen for new methods\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Removing internal logging for tf manager APIs\n\nSigned-off-by: Marco Matteo Bassa <bassamarco91@gmail.com>\n\n* Keeping only one method to access the tf manager internal buffer as shared pointer\n\nSigned-off-by: Marco Matteo Bassa <bassamarco91@gmail.com>\n\n* Simplifying tests in collision monitor\n\nSigned-off-by: Marco Matteo Bassa <bassamarco91@gmail.com>\n\n* Removing duplicatede staleness tests on nav2 collision monitor\n\nSigned-off-by: Marco Matteo Bassa <bassamarco91@gmail.com>\n\n* Fixing tf namespaces for costmaps and fixes for system tests\n\nSigned-off-by: Marco Matteo Bassa <bassamarco91@gmail.com>\n\n* Bumping cache keys to force rebuild without cache\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Making graph loading resilient against dealys in tf deliveries\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Update nav2_rotation_shim_controller/src/nav2_rotation_shim_controller.cpp\n\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\n\n* Using an internal node for costmap's tf topics resolution\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Removing unused test method\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Renaming getCurrentPoseChecked to getLatestPose\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Using getStampedTransform on ts 0 in graph loader\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Not using lambdas to initialize broadcasters in tf manager\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Updating Tf manager readme\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Removing unused instances of clock after manager refactor\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Initializing tf tolerance and staleness threshold in header files\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Throttling tf warn in simple charging dock\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Avoiding clock advances in collision monitor tests by backdating the tf samples\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Adapt new upstream TF consumers to TransformManager\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Updating README and renaming tf_buffer variables\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Fixing renaming on tests\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n* Removing fix for race condition on costmap configuration\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\n\n---------\n\nSigned-off-by: Marco Bassa <bassamarco91@gmail.com>\nSigned-off-by: Marco Matteo Bassa <bassamarco91@gmail.com>\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\nCo-authored-by: Steve Macenski <stevenmacenski@gmail.com>",
+    "verified_at": "2026-11-24T21:00:18Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/32d3136eea29544b15908859974f4feddf866fe6",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/32d3136eea29544b15908859974f4feddf866fe6",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/32d3136eea29544b15908859974f4feddf866fe6/comments",
+  "author": {
+   "login": "nirwester",
+   "id": 9111641,
+   "node_id": "MDQ6VXNlcjkxMTE2NDE=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/9111641?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/nirwester",
+   "html_url": "https://github.com/nirwester",
+   "followers_url": "https://api.github.com/users/nirwester/followers",
+   "following_url": "https://api.github.com/users/nirwester/following{/other_user}",
+   "gists_url": "https://api.github.com/users/nirwester/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/nirwester/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/nirwester/subscriptions",
+   "organizations_url": "https://api.github.com/users/nirwester/orgs",
+   "repos_url": "https://api.github.com/users/nirwester/repos",
+   "events_url": "https://api.github.com/users/nirwester/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/nirwester/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "53f453c1aa6e7b31716946c395d4beb1f83d5a29",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/53f453c1aa6e7b31716946c395d4beb1f83d5a29",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/53f453c1aa6e7b31716946c395d4beb1f83d5a29"
+   }
+  ]
+ },
+ {
+  "sha": "53f453c1aa6e7b31716946c395d4beb1f83d5a29",
+  "node_id": "C_kwDOCBF7SNoAKDUzZjQ1M2MxYWE2ZTdiMzE3MTY5NDZjMzk1ZDRiZWIxZjgzZDVhMjk",
+  "commit": {
+   "author": {
+    "name": "Matthew Shields",
+    "email": "52541797+MShields1986@users.noreply.github.com",
+    "date": "2026-11-24T20:17:23Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-24T20:17:23Z"
+   },
+   "message": "collision monitor: name the triggering sources in action logs (#6849)\n\n* collision monitor: name the triggering sources in action logs\n\nAppend \"triggered by: <source> (<n> points), ...\" to the stop, slowdown,\nlimit and approach log lines, add the polygon name to the approach line,\nand name the stale source in the \"invalid source\" stop warning.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: MShields1986 <matthew.shields@dexory.com>\n\n* collision monitor: tighten comments\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: MShields1986 <matthew.shields@dexory.com>\n\n---------\n\nSigned-off-by: MShields1986 <matthew.shields@dexory.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "4c1207df777a739912e7396367bd69d30cb65cbd",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/4c1207df777a739912e7396367bd69d30cb65cbd"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/53f453c1aa6e7b31716946c395d4beb1f83d5a29",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBfDTCRC1aQ7uu5UhlAAAUk0QAFW+FBgg63DMNn5x7vQg2K4n\nc86R5UV2apg0NuriPhLuSkduS0icew0bVmj2nYJ3q/VYYxQcJD5nNzICqAQshe4y\nJGC8of2A9K9uFxjU56/OAYFnLtxJuBM/sSE5Tr007VjOekrG2MZh6qtbFD+uZoC9\nd5WCbpbVcr2cj6IEaDbFOv3hZ5vVMjE5hqoiaaHwBgVQIxGXEhH9G0qmqD4uwovq\nvba38Kx0ZzeoW/MsUDo64n+yRYDi2A8i0hXPh1ZjuOwSxHPyfLQ2+9HvL5+/BBHb\neHmQm/5BV/knmXq6josae12mCpSw9X87f6iRcq1tfy3D12lTTyvssbPNnWQjlPG2\nQUAHGPNAL+nnfXybdTSdx33a+BmfnE5V4qZ3titVVqjbfM0TdThv3nZg9WB5ajom\nQVCdg6nbMjAMmp9ZL79CP5/QhQyf555x3+2zJE7L/RA/KOquh2yV6ZZPh/2qSl5+\nX0izOVZ45KmKUwTURPjSRA0z2x2b3rzAC/Vgde0kIcWFRW8WVck4Q6aj5Rn3HBRy\nAD+Ow0n8mMmZ6VLBhwPbFI92K4cdGC4maeHHOoQlyt0cZY72jatiACx4gS9MEzPO\nb/7jpOiHvX2lc+GMaKRn3dWsgwV5f/MEi1jAX9NZNljWQNfVVDpla3pFnPYp1t7Y\nYO2hWHew9o3uP9dwNMes\n=/noX\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 4c1207df777a739912e7396367bd69d30cb65cbd\nparent e70dc37338e9ecba3e0ffc153171fdbba76fd2c8\nauthor Matthew Shields <52541797+MShields1986@users.noreply.github.com> 1795551443 +0000\ncommitter GitHub <noreply@github.com> 1795551443 -0800\n\ncollision monitor: name the triggering sources in action logs (#6849)\n\n* collision monitor: name the triggering sources in action logs\n\nAppend \"triggered by: <source> (<n> points), ...\" to the stop, slowdown,\nlimit and approach log lines, add the polygon name to the approach line,\nand name the stale source in the \"invalid source\" stop warning.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: MShields1986 <matthew.shields@dexory.com>\n\n* collision monitor: tighten comments\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: MShields1986 <matthew.shields@dexory.com>\n\n---------\n\nSigned-off-by: MShields1986 <matthew.shields@dexory.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "verified_at": "2026-11-24T20:17:23Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/53f453c1aa6e7b31716946c395d4beb1f83d5a29",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/53f453c1aa6e7b31716946c395d4beb1f83d5a29",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/53f453c1aa6e7b31716946c395d4beb1f83d5a29/comments",
+  "author": {
+   "login": "MShields1986",
+   "id": 52541797,
+   "node_id": "MDQ6VXNlcjUyNTQxNzk3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/52541797?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/MShields1986",
+   "html_url": "https://github.com/MShields1986",
+   "followers_url": "https://api.github.com/users/MShields1986/followers",
+   "following_url": "https://api.github.com/users/MShields1986/following{/other_user}",
+   "gists_url": "https://api.github.com/users/MShields1986/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/MShields1986/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/MShields1986/subscriptions",
+   "organizations_url": "https://api.github.com/users/MShields1986/orgs",
+   "repos_url": "https://api.github.com/users/MShields1986/repos",
+   "events_url": "https://api.github.com/users/MShields1986/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/MShields1986/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "e70dc37338e9ecba3e0ffc153171fdbba76fd2c8",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/e70dc37338e9ecba3e0ffc153171fdbba76fd2c8",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/e70dc37338e9ecba3e0ffc153171fdbba76fd2c8"
+   }
+  ]
+ },
+ {
+  "sha": "e70dc37338e9ecba3e0ffc153171fdbba76fd2c8",
+  "node_id": "C_kwDOCBF7SNoAKGU3MGRjMzczMzhlOWVjYmEzZTBmZmMxNTMxNzFmZGJiYTc2ZmQyYzg",
+  "commit": {
+   "author": {
+    "name": "Nandini Thakur",
+    "email": "nandini.s.thakur@gmail.com",
+    "date": "2026-11-24T20:06:05Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-24T20:06:05Z"
+   },
+   "message": "nav2_graceful_controller: clamp (#6851)\n\nrotateToTarget to v_angular_max\n\nrotateToTarget applied only a lower bound, via std::max against v_angular_min_in_place, so nothing limited the command from above. With rotation_scaling_factor and\n  v_angular_max both 1.0 the result is the heading error in radians: a 160 degree error commands 2.8 rad/s against a configured maximum of 1.0.\n\ncalculateRegularVelocity in the same file already\n  clamps to v_angular_max; only the in-place rotation path was missing it.\n\nObserved on a differential drive robot, where the final in-place turn ran saturated and overshot the yaw goal tolerance.\n\nSigned-off-by: Nandini Thakur <nandini.s.thakur@gmail.com>",
+   "tree": {
+    "sha": "9daef2505259865b476fd16205076c76c6652de9",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/9daef2505259865b476fd16205076c76c6652de9"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/e70dc37338e9ecba3e0ffc153171fdbba76fd2c8",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBe4tCRC1aQ7uu5UhlAAAu6gQAAvHpzhaBE8EKoY/SybH43qo\ntMV9+54lyyS1IfpI5U97Nuz3cwvfGtINaypVv1z/X9+RJwOAJwjtgLkL6iXljxyz\nTgdizsOyNhTTU2T45F2sF5q+qA31JgWC7P2mhxgk/lXGSFm/MJ4wLrBspSOeAFVe\nn8X51uwQfbq3qg0/WipAth7IbPLjxkvDqvbLsJMNkgO+am21aC+Lp8dw1w4ye+4N\nfhyQqXoI8P9GBwETPjUmenZK8nWs7ZexMXY4EGJ04MSaSm9D/rrRO9m+qABIGT2W\nBPci+tXrOdIO5bLKWkUixzX4v3P++2QKjCXaGt6KwwW9v9iI19P2yj8HpUpKTiWt\nPdzI4srLEnZVREg1+MmSaGtF48dsIfayzUiNWXVECmHEC752Fs5KEkfHIRAPKwiM\nGRThMdHYJXpTlJUGIXn/yEgApas1YrIt2SgH42b3OAz7quikowqGALAK+uChrrdZ\ns5lODiB5EWlx+pKmSOn6VSn9xTU4Q2tYr20bdb4WS77GwuQ127RavQsjP5txIYXM\nr5o48/F1yukcNA0D07bNxXhUCr+/HFPEf3leznETmxXr2kMpANh7Nap0H06dLtWS\nhXJ4R32VvxpW1f3g8R3sajYBEZQfEHxX3afxmGCjgGIXsnuL+zi6kwqutjGv+Pl5\n5NXV8aVOVwc+xlTTT2qb\n=c+OC\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 9daef2505259865b476fd16205076c76c6652de9\nparent 2b7ee2eba3d039c26b24349bf99c579ea2ecb815\nauthor Nandini Thakur <nandini.s.thakur@gmail.com> 1795550765 -0800\ncommitter GitHub <noreply@github.com> 1795550765 -0800\n\nnav2_graceful_controller: clamp (#6851)\n\nrotateToTarget to v_angular_max\n\nrotateToTarget applied only a lower bound, via std::max against v_angular_min_in_place, so nothing limited the command from above. With rotation_scaling_factor and\n  v_angular_max both 1.0 the result is the heading error in radians: a 160 degree error commands 2.8 rad/s against a configured maximum of 1.0.\n\ncalculateRegularVelocity in the same file already\n  clamps to v_angular_max; only the in-place rotation path was missing it.\n\nObserved on a differential drive robot, where the final in-place turn ran saturated and overshot the yaw goal tolerance.\n\nSigned-off-by: Nandini Thakur <nandini.s.thakur@gmail.com>",
+    "verified_at": "2026-11-24T20:06:05Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/e70dc37338e9ecba3e0ffc153171fdbba76fd2c8",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/e70dc37338e9ecba3e0ffc153171fdbba76fd2c8",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/e70dc37338e9ecba3e0ffc153171fdbba76fd2c8/comments",
+  "author": {
+   "login": "nthakur7",
+   "id": 22534616,
+   "node_id": "MDQ6VXNlcjIyNTM0NjE2",
+   "avatar_url": "https://avatars.githubusercontent.com/u/22534616?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/nthakur7",
+   "html_url": "https://github.com/nthakur7",
+   "followers_url": "https://api.github.com/users/nthakur7/followers",
+   "following_url": "https://api.github.com/users/nthakur7/following{/other_user}",
+   "gists_url": "https://api.github.com/users/nthakur7/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/nthakur7/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/nthakur7/subscriptions",
+   "organizations_url": "https://api.github.com/users/nthakur7/orgs",
+   "repos_url": "https://api.github.com/users/nthakur7/repos",
+   "events_url": "https://api.github.com/users/nthakur7/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/nthakur7/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "2b7ee2eba3d039c26b24349bf99c579ea2ecb815",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/2b7ee2eba3d039c26b24349bf99c579ea2ecb815",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/2b7ee2eba3d039c26b24349bf99c579ea2ecb815"
+   }
+  ]
+ },
+ {
+  "sha": "2b7ee2eba3d039c26b24349bf99c579ea2ecb815",
+  "node_id": "C_kwDOCBF7SNoAKDJiN2VlMmViYTNkMDM5YzI2YjI0MzQ5YmY5OWM1NzllYTJlY2I4MTU",
+  "commit": {
+   "author": {
+    "name": "Oke Iyanuoluwa Enoch",
+    "email": "70354778+Iyanuoluwa007@users.noreply.github.com",
+    "date": "2026-11-24T19:14:46Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-24T19:14:46Z"
+   },
+   "message": "Smac collision checker: check collisions at continuous poses (#6777)\n\n* Check Smac collisions at continuous poses\n\nSigned-off-by: bigboateng <bigboateng2011@gmail.com>\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\n\n* Update lattice search collision witness\n\nSigned-off-by: bigboateng <bigboateng2011@gmail.com>\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\n\n* Smac collision checker: tidy comments\n\nDescribe the continuous pose check and the updated expansion count in\nthe tests without referring to how the change was written.\n\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\n\n* Smac planner: restore the lattice test iteration count\n\nThe count matches main, so the test file no longer differs from it.\n\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\n\n* Add Costmap2D::mapToWorldContinuous and use it in the Smac collision checker\n\nAdd the inverse of worldToMapContinuous and use it to place the footprint\nat the continuous pose. The center cost lookup is back to the version on\nmain.\n\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\n\n* Update nav2_costmap_2d/include/nav2_costmap_2d/costmap_2d.hpp\n\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\n\n---------\n\nSigned-off-by: bigboateng <bigboateng2011@gmail.com>\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\nCo-authored-by: bigboateng <bigboateng2011@gmail.com>\nCo-authored-by: Steve Macenski <stevenmacenski@gmail.com>",
+   "tree": {
+    "sha": "67f5212dedefa86236164e969ddba65cb212755d",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/67f5212dedefa86236164e969ddba65cb212755d"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/2b7ee2eba3d039c26b24349bf99c579ea2ecb815",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBeImCRC1aQ7uu5UhlAAA3ssQAKk/t59hkzsQI3P4CY0LLA8S\nqcSep054HCnfYN4JJXlgv3CSRth8OscM+RY+MbW/mHJiuwfVQsLgjzA1THH7+XMw\nWdHPAfyOLYM1nDo+wfdxvkggL9z50nnAg8COUqsf+DuLclSjCxXZ96kAaX6vQbnV\nzmxPIs78cexhCQrtyiaBkazFw4D4rIpt2h65N3zkPoEvm1F3aDuUnNYO+QGpQ9lr\nXJ37SGAz4R0wbDPv4Nbg5g3DE4+gH+j2SxHCcj2TASlX+k/wBQHnmnEUEZIEMF7F\nO3xL1kPL42b7pyr7Q79wP8cVADDwS85YEjbor3Z0LHu4B6GoHsxP/F+lsMh4vHc2\n0QLn3g8zrXuGiV5/kNRVxPm/VQhuvbXhtDh9w4OHnd+KAzxviw6FiimbCjLX7nCL\nAs+nCv9k1k6J+Dsq0vQLgcIaBwIsOBbx1egtKgmIDNn4r8VoCxe+ddEvkGUbEvPm\nWisnF+H67grKoHPuBX6AuSF1cvVqr9RkLUO0aFAG85iF9Pf1DUCG6Y8PDamEGIrr\nFPfYRDjypfwthGFV+kQqPlb4wgJyEUEKWxpSwwRoo7A3TshNQvXxxDkgOTSO6jFm\n2ZBjcll4JSWRMJV/acNuOJGzBwPpK6MhuyBPbg7nfdhouTACRIZimLg7ZwBHTh9H\noXVCjXnBrCpd96dqoVKs\n=ZvDk\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 67f5212dedefa86236164e969ddba65cb212755d\nparent 86c1fca0646e77a314aec1e83fbef7843293d4a1\nauthor Oke Iyanuoluwa Enoch <70354778+Iyanuoluwa007@users.noreply.github.com> 1795547686 +0000\ncommitter GitHub <noreply@github.com> 1795547686 -0800\n\nSmac collision checker: check collisions at continuous poses (#6777)\n\n* Check Smac collisions at continuous poses\n\nSigned-off-by: bigboateng <bigboateng2011@gmail.com>\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\n\n* Update lattice search collision witness\n\nSigned-off-by: bigboateng <bigboateng2011@gmail.com>\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\n\n* Smac collision checker: tidy comments\n\nDescribe the continuous pose check and the updated expansion count in\nthe tests without referring to how the change was written.\n\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\n\n* Smac planner: restore the lattice test iteration count\n\nThe count matches main, so the test file no longer differs from it.\n\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\n\n* Add Costmap2D::mapToWorldContinuous and use it in the Smac collision checker\n\nAdd the inverse of worldToMapContinuous and use it to place the footprint\nat the continuous pose. The center cost lookup is back to the version on\nmain.\n\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\n\n* Update nav2_costmap_2d/include/nav2_costmap_2d/costmap_2d.hpp\n\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\n\n---------\n\nSigned-off-by: bigboateng <bigboateng2011@gmail.com>\nSigned-off-by: Oke Iyanuoluwa E. <oke.iyanuoluwa12@gmail.com>\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\nCo-authored-by: bigboateng <bigboateng2011@gmail.com>\nCo-authored-by: Steve Macenski <stevenmacenski@gmail.com>",
+    "verified_at": "2026-11-24T19:14:47Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/2b7ee2eba3d039c26b24349bf99c579ea2ecb815",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/2b7ee2eba3d039c26b24349bf99c579ea2ecb815",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/2b7ee2eba3d039c26b24349bf99c579ea2ecb815/comments",
+  "author": {
+   "login": "Iyanuoluwa007",
+   "id": 70354778,
+   "node_id": "MDQ6VXNlcjcwMzU0Nzc4",
+   "avatar_url": "https://avatars.githubusercontent.com/u/70354778?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/Iyanuoluwa007",
+   "html_url": "https://github.com/Iyanuoluwa007",
+   "followers_url": "https://api.github.com/users/Iyanuoluwa007/followers",
+   "following_url": "https://api.github.com/users/Iyanuoluwa007/following{/other_user}",
+   "gists_url": "https://api.github.com/users/Iyanuoluwa007/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/Iyanuoluwa007/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/Iyanuoluwa007/subscriptions",
+   "organizations_url": "https://api.github.com/users/Iyanuoluwa007/orgs",
+   "repos_url": "https://api.github.com/users/Iyanuoluwa007/repos",
+   "events_url": "https://api.github.com/users/Iyanuoluwa007/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/Iyanuoluwa007/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "86c1fca0646e77a314aec1e83fbef7843293d4a1",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/86c1fca0646e77a314aec1e83fbef7843293d4a1",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/86c1fca0646e77a314aec1e83fbef7843293d4a1"
+   }
+  ]
+ },
+ {
+  "sha": "86c1fca0646e77a314aec1e83fbef7843293d4a1",
+  "node_id": "C_kwDOCBF7SNoAKDg2YzFmY2EwNjQ2ZTc3YTMxNGFlYzFlODNmYmVmNzg0MzI5M2Q0YTE",
+  "commit": {
+   "author": {
+    "name": "Xia Chao",
+    "email": "shapirolutts@gmail.com",
+    "date": "2026-11-24T13:25:48Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-24T13:25:48Z"
+   },
+   "message": "Apply max_nn_search_iterations to the goal nearest node search (#6840)\n\n* Apply max_nn_search_iterations to the goal nearest node search\n\nThe goal search ignores the configured iteration budget.\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>\n\n* Simplify the goal search budget test\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>\n\n---------\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>",
+   "tree": {
+    "sha": "72deae5580a4e1e3384b201b53b5cd7f752393b0",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/72deae5580a4e1e3384b201b53b5cd7f752393b0"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/86c1fca0646e77a314aec1e83fbef7843293d4a1",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBZBcCRC1aQ7uu5UhlAAAa6kQAAdQPo0HvaKd0M/vBzH3wi+m\ngCrr/l7BR0XcD9HjVBoboOOuG7zEPfLjHqITBaUVz/frl5vNaxX89xYy/F1XvegP\nvjCz8E86nJxr2xGDiVU924OqqfvveVvht0lKCQZOQedQawV9ynT/Zt+nSLCdkTnP\n8Q9kuxsSfAzPnza/AhCpDSOYKt7610k2dwFnaJ/lYJlw7kVJUJPrydpfUzTt4JwD\nJC2q945/KxKPxUF5f2rnM1dHzH9WzB7a/cQ5V7MZ2aEeErsERcd59oEXuGtrTZo/\nTjfNQWdX+7VP/rtdOxk5Weuhrlt3+HrNKGhAGIIVOWUPv+mrUQNqJN8lj59IZJxP\nGv0u4yB8COfxDF+HzpNeCOhgABiWqS5CA0oFwCrn7AplXw1hogIX/xn0eXnQEVkP\noGHpT7UDrRSsjZgPtJ0IQbQ7kiBRTfoKawYqFbOCpkubs2EjM7nxJHupl6+aYO9Q\nD1tDVYbuwYddXe5kabfghIY3M1zNBVj6o21VhHW6rc77zOWGXwYbULWzIAWDm3Po\n5mM+PsZ3fafwLhk5eR8XbHiZ1pKRs8XWPlLtCb0/nGNlIpp5UIFZSQzoCG0zCuAM\nkNiz0PVhCrDm7Hvipg2AKH5eUVpRHa4pumnbPiSqZfw0uV++XnMRXbJHEs45mfbr\n5Om6sW0edUdOxEqrmMzb\n=Uv/o\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 72deae5580a4e1e3384b201b53b5cd7f752393b0\nparent bea5678e7e373b2feab8c9fc728b26545be6d37f\nauthor Xia Chao <shapirolutts@gmail.com> 1795526748 -0800\ncommitter GitHub <noreply@github.com> 1795526748 -0500\n\nApply max_nn_search_iterations to the goal nearest node search (#6840)\n\n* Apply max_nn_search_iterations to the goal nearest node search\n\nThe goal search ignores the configured iteration budget.\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>\n\n* Simplify the goal search budget test\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>\n\n---------\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>",
+    "verified_at": "2026-11-24T13:25:48Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/86c1fca0646e77a314aec1e83fbef7843293d4a1",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/86c1fca0646e77a314aec1e83fbef7843293d4a1",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/86c1fca0646e77a314aec1e83fbef7843293d4a1/comments",
+  "author": {
+   "login": "xia-chao",
+   "id": 236466140,
+   "node_id": "U_kgDODhgv3A",
+   "avatar_url": "https://avatars.githubusercontent.com/u/236466140?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/xia-chao",
+   "html_url": "https://github.com/xia-chao",
+   "followers_url": "https://api.github.com/users/xia-chao/followers",
+   "following_url": "https://api.github.com/users/xia-chao/following{/other_user}",
+   "gists_url": "https://api.github.com/users/xia-chao/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/xia-chao/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/xia-chao/subscriptions",
+   "organizations_url": "https://api.github.com/users/xia-chao/orgs",
+   "repos_url": "https://api.github.com/users/xia-chao/repos",
+   "events_url": "https://api.github.com/users/xia-chao/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/xia-chao/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "bea5678e7e373b2feab8c9fc728b26545be6d37f",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/bea5678e7e373b2feab8c9fc728b26545be6d37f",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/bea5678e7e373b2feab8c9fc728b26545be6d37f"
+   }
+  ]
+ },
+ {
+  "sha": "bea5678e7e373b2feab8c9fc728b26545be6d37f",
+  "node_id": "C_kwDOCBF7SNoAKGJlYTU2NzhlN2UzNzNiMmZlYWI4YzlmYzcyOGIyNjU0NWJlNmQzN2Y",
+  "commit": {
+   "author": {
+    "name": "Joshua Wallace",
+    "email": "josho.wallace@gmail.com",
+    "date": "2026-11-24T13:16:42Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-24T13:16:42Z"
+   },
+   "message": "clear registered behavior trees (#6841)",
+   "tree": {
+    "sha": "0019b8de4202412e30399b3adbeaab884c65d381",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/0019b8de4202412e30399b3adbeaab884c65d381"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/bea5678e7e373b2feab8c9fc728b26545be6d37f",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBY46CRC1aQ7uu5UhlAAAQZUQAA1HBKN110yISO6hOzfAJcQv\nbPPuvBBiZ7zgLocjlSUZ2H6MSBK5J/uAVVsjsne/qOgWEf6UV422rR9zuY9svGY2\nqI3flJdiiZGm8+VEvQkvb/+CDPDAsMRDLWswTIpQIhh6PieUrzF37q0nCiVPG+Fv\nbC861wK+rusqQUriq/SgJ0r3ZKXSZQLdwA2KsUXEMoZkvfFwdpC93k+b1K5UDzH1\nhS2QnS7rk5wZRYIwy9VWcFXx3T/W5xKbjK/9FElFDPXD6nyouW2mRei8dc2zh7zr\nueWQVQxQIN9qY52TCwTbMRBNIZc5KhgNIll1okzyNiwpQpImjKi8oGIsWd7QyDys\nohVHmKDn8Z6pC4oZVT2rz6UyP1y0mtIzsOGJbuHA/jgbnxaXTkemCKJ8jCjgZasZ\nXjaiZsbEDLQq8/qd7jEQbdBx3PXbZO4C9Bja+eraU+1dVblNjXRDh+jA5ZtEKpfp\n2ndvID4J7zjuhahOYbplYW0LguZH2Bb3LF+Gp6GPhaLIhovh5uLBESM7JiCJp7BV\nMuPApKTTet56ALso6OYOsoUc2CPh3n6Gy+sNKGDns9FiHZF+3CLUNPM45blB+D5Q\nHAdyfli0MJFCKiny+3+xosYWuNgC7Mzy3MXis03LFJZQk3c31HfijOnRumQP7mCk\n4Dl9Lpzqjf2uIj9XFKnU\n=Zuyw\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 0019b8de4202412e30399b3adbeaab884c65d381\nparent 64d5227338a6a8fef50bbae47e704cc9957e2baf\nauthor Joshua Wallace <josho.wallace@gmail.com> 1795526202 -0500\ncommitter GitHub <noreply@github.com> 1795526202 -0500\n\nclear registered behavior trees (#6841)",
+    "verified_at": "2026-11-24T13:16:43Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/bea5678e7e373b2feab8c9fc728b26545be6d37f",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/bea5678e7e373b2feab8c9fc728b26545be6d37f",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/bea5678e7e373b2feab8c9fc728b26545be6d37f/comments",
+  "author": {
+   "login": "jwallace42",
+   "id": 47819219,
+   "node_id": "MDQ6VXNlcjQ3ODE5MjE5",
+   "avatar_url": "https://avatars.githubusercontent.com/u/47819219?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/jwallace42",
+   "html_url": "https://github.com/jwallace42",
+   "followers_url": "https://api.github.com/users/jwallace42/followers",
+   "following_url": "https://api.github.com/users/jwallace42/following{/other_user}",
+   "gists_url": "https://api.github.com/users/jwallace42/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/jwallace42/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/jwallace42/subscriptions",
+   "organizations_url": "https://api.github.com/users/jwallace42/orgs",
+   "repos_url": "https://api.github.com/users/jwallace42/repos",
+   "events_url": "https://api.github.com/users/jwallace42/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/jwallace42/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "64d5227338a6a8fef50bbae47e704cc9957e2baf",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/64d5227338a6a8fef50bbae47e704cc9957e2baf",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/64d5227338a6a8fef50bbae47e704cc9957e2baf"
+   }
+  ]
+ },
+ {
+  "sha": "64d5227338a6a8fef50bbae47e704cc9957e2baf",
+  "node_id": "C_kwDOCBF7SNoAKDY0ZDUyMjczMzhhNmE4ZmVmNTBiYmFlNDdlNzA0Y2M5OTU3ZTJiYWY",
+  "commit": {
+   "author": {
+    "name": "Xia Chao",
+    "email": "shapirolutts@gmail.com",
+    "date": "2026-11-23T14:13:14Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-23T14:13:14Z"
+   },
+   "message": "Return the candidate list index from the goal intent search (#6801)\n\nSkipped candidates shifted the returned index away from the caller's list; keep both in one vector of pairs.\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>",
+   "tree": {
+    "sha": "44675eace9901dc79a4e78f8c5d9b681a9b12121",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/44675eace9901dc79a4e78f8c5d9b681a9b12121"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/64d5227338a6a8fef50bbae47e704cc9957e2baf",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBEn6CRC1aQ7uu5UhlAAAcRYQAG5zI2W3QzYFD21ktSyirPZe\nLbrwctlRc2c/ygh6sjZtHBjfE7o4R0GilLp3wPhb+pvx2wTOxCIaLhMaAnoHqxQn\nVXsJztA33Ndt/A40h7EbI37ipnNtgFooj9rFz8uL/5qXxLdg52BQW5pPUksgf72u\no3Lu06FtFMvvx1C6YgmFCsgatJDLegDY7yedgj3Cmg992tXcnHgyCEFVP7R0YYNl\nDjmM0NX4pwKWXBWQuNXpqRU1k3+Ht2FuNj8O0UPhKUIoiFTKBd2M+j6z9oO7TRqa\nfweoJMydRpGnsThiLUsyF4FNiBGFHqn6VI6OwigZMIE6+a4svF6VWyEDD9O8sLQJ\ncE2D+IXg54ErWB0fz8N3GA2no78UEpS6qhGtIPqDsry23GgZWx2rWtcRtF1rxWkc\ntQ8izYDkXyz7RtxgNRkkQp2P5voWBfTabYAbyHtXPXvgVdrLk06hUG9aFXdOSszh\nyCt7oMSiZfDYOtlstfTpYQaoMFx9jbskEFxCjP32SjYlGX/uQG9CGTmSqBXX7RQY\nsn+aSShKKdP9i3++FBuDV2//W+SGMtDrfK16KVF2WIf8cXmtXJuKjgu6GdfYw+4f\n27JDvdiYbf5y0F0J/QMT8LhaujJ3lhfUc9faxJ1HYqu1drH626X8mCm+flVtyz1L\ngbkI4S/vwNpnM3KvBjkB\n=vSoL\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 44675eace9901dc79a4e78f8c5d9b681a9b12121\nparent 9113449e1d855592fe7fc410a41ceced4871a928\nauthor Xia Chao <shapirolutts@gmail.com> 1795443194 -0800\ncommitter GitHub <noreply@github.com> 1795443194 -0500\n\nReturn the candidate list index from the goal intent search (#6801)\n\nSkipped candidates shifted the returned index away from the caller's list; keep both in one vector of pairs.\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>",
+    "verified_at": "2026-11-23T14:13:15Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/64d5227338a6a8fef50bbae47e704cc9957e2baf",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/64d5227338a6a8fef50bbae47e704cc9957e2baf",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/64d5227338a6a8fef50bbae47e704cc9957e2baf/comments",
+  "author": {
+   "login": "xia-chao",
+   "id": 236466140,
+   "node_id": "U_kgDODhgv3A",
+   "avatar_url": "https://avatars.githubusercontent.com/u/236466140?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/xia-chao",
+   "html_url": "https://github.com/xia-chao",
+   "followers_url": "https://api.github.com/users/xia-chao/followers",
+   "following_url": "https://api.github.com/users/xia-chao/following{/other_user}",
+   "gists_url": "https://api.github.com/users/xia-chao/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/xia-chao/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/xia-chao/subscriptions",
+   "organizations_url": "https://api.github.com/users/xia-chao/orgs",
+   "repos_url": "https://api.github.com/users/xia-chao/repos",
+   "events_url": "https://api.github.com/users/xia-chao/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/xia-chao/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "9113449e1d855592fe7fc410a41ceced4871a928",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/9113449e1d855592fe7fc410a41ceced4871a928",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/9113449e1d855592fe7fc410a41ceced4871a928"
+   }
+  ]
+ },
+ {
+  "sha": "9113449e1d855592fe7fc410a41ceced4871a928",
+  "node_id": "C_kwDOCBF7SNoAKDkxMTM0NDllMWQ4NTU1OTJmZTdmYzQxMGE0MWNlY2VkNDg3MWE5Mjg",
+  "commit": {
+   "author": {
+    "name": "s-hall",
+    "email": "42918002+s-hall@users.noreply.github.com",
+    "date": "2026-11-23T13:59:45Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-23T13:59:45Z"
+   },
+   "message": "(opennav_docking) Account for projection when checking dock_collision_threshold (#6719)\n\n* Account for projection when checking dock_collision_threshold\n\nSigned-off-by: Steven Hall <steven.kri.hall@gmail.com>\n\n* Update nav2_docking/opennav_docking/src/docking_server.cpp\n\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\n\n---------\n\nSigned-off-by: Steven Hall <steven.kri.hall@gmail.com>\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\nCo-authored-by: Steve Macenski <stevenmacenski@gmail.com>",
+   "tree": {
+    "sha": "cca528fa5bc627a768bea298d2c9f307d2bfc490",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/git/trees/cca528fa5bc627a768bea298d2c9f307d2bfc490"
+   },
+   "url": "https://api.github.com/repos/ros-navigation/navigation2/git/commits/9113449e1d855592fe7fc410a41ceced4871a928",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBEbRCRC1aQ7uu5UhlAAAIWAQAAma1rt1hYYCq2EJbFz9z5Ky\njoOFJHgh3jvf18WKuehoLokTTSexqNB1SFrARlnx+Et+76UrnWZlMUYoZAj7MAXu\nCMIdHEGxGw5rB/GDkeBZBJAX+wKNrImWEGwpxrLalmr8KQY/oE8rS7uc7nSDBWnX\nAQ6PQmnSnsahTZeHXeL4pji9B98JlI1TcQ9GoOtXwlKPaT2xOV8If95WIpFW8JcA\nYy4fq9/27+z9mQiI0pEHWUIwn/9/J80Lh5LCRxWmH1cbxBOWVbXDxY7DRGcep60l\n6JtqYXhyCaO3PuB4VXdeep/cmMF9LHgykmwgSC0IVvAabVEvTfQKUDw0NYCwPYVd\nURpPqWFD4D+xyEAH1ZDRW+/PeH9pppLXrlvFq8loMGxEM1uqGjoIfmAr/tsBbDCR\nTkUYsD4W+jg+NBn9Iato1a/e2IWaecofzhhNJ7cS6B611PO0eKSCIaCQAvBVRWrI\ng72HY86C8qH+wtxsJH3fvd0um7+mWbkTZTbRsLe5yR3erbxMaF0g/vEjLn6bIhkU\ndYOieXaLg/i58J8zUd2vT8mtNFpKDiUd8uyYOpWeSEH5bICdjkFHn7rfCvpk9CBR\nMhLSpNb7tASlDPLlnWPuoN8VlRW1R9S/BVe66LZfvQWZDc8VYiG4Xjk01/c4KdNV\n6x4TpuD69K7QNHLj1sBJ\n=a5UT\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree cca528fa5bc627a768bea298d2c9f307d2bfc490\nparent bdb75f435ecb79d92266060801ba6d95e23447db\nauthor s-hall <42918002+s-hall@users.noreply.github.com> 1795442385 -0500\ncommitter GitHub <noreply@github.com> 1795442385 -0500\n\n(opennav_docking) Account for projection when checking dock_collision_threshold (#6719)\n\n* Account for projection when checking dock_collision_threshold\n\nSigned-off-by: Steven Hall <steven.kri.hall@gmail.com>\n\n* Update nav2_docking/opennav_docking/src/docking_server.cpp\n\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\n\n---------\n\nSigned-off-by: Steven Hall <steven.kri.hall@gmail.com>\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>\nCo-authored-by: Steve Macenski <stevenmacenski@gmail.com>",
+    "verified_at": "2026-11-23T13:59:46Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/9113449e1d855592fe7fc410a41ceced4871a928",
+  "html_url": "https://github.com/ros-navigation/navigation2/commit/9113449e1d855592fe7fc410a41ceced4871a928",
+  "comments_url": "https://api.github.com/repos/ros-navigation/navigation2/commits/9113449e1d855592fe7fc410a41ceced4871a928/comments",
+  "author": {
+   "login": "s-hall",
+   "id": 42918002,
+   "node_id": "MDQ6VXNlcjQyOTE4MDAy",
+   "avatar_url": "https://avatars.githubusercontent.com/u/42918002?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/s-hall",
+   "html_url": "https://github.com/s-hall",
+   "followers_url": "https://api.github.com/users/s-hall/followers",
+   "following_url": "https://api.github.com/users/s-hall/following{/other_user}",
+   "gists_url": "https://api.github.com/users/s-hall/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/s-hall/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/s-hall/subscriptions",
+   "organizations_url": "https://api.github.com/users/s-hall/orgs",
+   "repos_url": "https://api.github.com/users/s-hall/repos",
+   "events_url": "https://api.github.com/users/s-hall/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/s-hall/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "bdb75f435ecb79d92266060801ba6d95e23447db",
+    "url": "https://api.github.com/repos/ros-navigation/navigation2/commits/bdb75f435ecb79d92266060801ba6d95e23447db",
+    "html_url": "https://github.com/ros-navigation/navigation2/commit/bdb75f435ecb79d92266060801ba6d95e23447db"
+   }
+  ]
+ }
+]

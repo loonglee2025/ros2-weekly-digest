@@ -1,0 +1,904 @@
+[
+ {
+  "sha": "915f9f5f8d28c98fe42d1e960ee5421f8c1a7bd2",
+  "node_id": "C_kwDOCNWCptoAKDkxNWY5ZjVmOGQyOGM5OGZlNDJkMWU5NjBlZTU0MjFmOGMxYTdiZDI",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T22:17:03Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T22:17:03Z"
+   },
+   "message": "Add 'console' to code-block in macos dev setup page (#7541)\n\nSee https://docs.ros.org/en/rolling/The-ROS2-Project/Contributing/Documentation/Documentation-guidelines.html#console.\n\nFollow-up to #7517. Backport to all distros.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "d60ac7a260ddf3d6e6152d824ea8514dfc5e4ac6",
+    "url": "https://api.github.com/repos/ros2/ros2_documentation/git/trees/d60ac7a260ddf3d6e6152d824ea8514dfc5e4ac6"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2_documentation/git/commits/915f9f5f8d28c98fe42d1e960ee5421f8c1a7bd2",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCgFfCRC1aQ7uu5UhlAAAAj0QAAiPbAUlUVoEC/Dgx9DYP+nv\nGxJgf4+HrBpe46vfAOh5Bi0H+TZgfeyFkbtEubjum93wRy4/0E0bITdX/tv3cEjg\nv9f6rnMuZPqKnWE2rDToBEeYtuf2mU3JM6oS/eBAXxB8k4MsAQTV/rnm1Fl1uSs5\nh8VemyOH7/Ytwl2GCnkZR3n0Qa5Q550+1gzVZKxXxNsH2cudMlczdYNXyO8uzOli\n94NVB3TTTxOGaQHFG+r5Sq7bs8DlZYyiouHVc489kuEr7C2I46/TM4V5vqT8lodY\nBrsGHWLtZhbAGk7GTnuELQpy2Hu50mmTxHKxIwvFRkkJc7vdlOF+N1frE+L4NmRc\njks7iX+bMw0Bm1vCATSyoTWoHNwdUjjGfX8Z99pbu3muZs/R9gcwUqLM9zQQtzcr\n2Eu9YA/zjJVO36BSwyj37jJRLaiibi/NrBU39Z1Bv4Jo3XCHJ2XB6q14Opbnnpus\neCxEegRGo4RBlcwGNCt8TJKZJZiVZXb2o9/AkNl+qrFNr30W7NJaUJ2w1KFF2Fvy\nVucs0qDv+Vl9/Ybkndm2l/dYoKKpUGcjvaXDU0BbI+5QGjLBMsIAJLcV2nCcqu9a\nIa5aM3z7UXxK03z2fkAleRfpA3Apns3NKc7VbqFWUzz2NoLyH3omSRHjPQ8ZORmB\npKA3AR9o6n1S8UVD17jH\n=ztrx\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree d60ac7a260ddf3d6e6152d824ea8514dfc5e4ac6\nparent 6c90829038008fc256143e138b1de6553e505235\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795817823 -0800\ncommitter GitHub <noreply@github.com> 1795817823 +0100\n\nAdd 'console' to code-block in macos dev setup page (#7541)\n\nSee https://docs.ros.org/en/rolling/The-ROS2-Project/Contributing/Documentation/Documentation-guidelines.html#console.\n\nFollow-up to #7517. Backport to all distros.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T22:17:03Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2_documentation/commits/915f9f5f8d28c98fe42d1e960ee5421f8c1a7bd2",
+  "html_url": "https://github.com/ros2/ros2_documentation/commit/915f9f5f8d28c98fe42d1e960ee5421f8c1a7bd2",
+  "comments_url": "https://api.github.com/repos/ros2/ros2_documentation/commits/915f9f5f8d28c98fe42d1e960ee5421f8c1a7bd2/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "6c90829038008fc256143e138b1de6553e505235",
+    "url": "https://api.github.com/repos/ros2/ros2_documentation/commits/6c90829038008fc256143e138b1de6553e505235",
+    "html_url": "https://github.com/ros2/ros2_documentation/commit/6c90829038008fc256143e138b1de6553e505235"
+   }
+  ]
+ },
+ {
+  "sha": "6c90829038008fc256143e138b1de6553e505235",
+  "node_id": "C_kwDOCNWCptoAKDZjOTA4MjkwMzgwMDhmYzI1NjE0M2UxMzhiMWRlNjU1M2U1MDUyMzU",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T09:24:25Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T09:24:25Z"
+   },
+   "message": "Use ConstSharedPtr in the buffer backend subscription examples (#7532)\n\nSubscription callbacks taking a `std::shared_ptr` to a non-const\nmessage have been deprecated since\nhttps://github.com/ros2/rclcpp/pull/2975 (Lyrical), and they are being\nremoved in Rolling by https://github.com/ros2/rclcpp/pull/3449. These\ncallbacks do not modify the message, and `from_input_tensor_msg()`\ntakes a `const` reference.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "a8a3519fb96ce61e650043f37372b325a330a278",
+    "url": "https://api.github.com/repos/ros2/ros2_documentation/git/trees/a8a3519fb96ce61e650043f37372b325a330a278"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2_documentation/git/commits/6c90829038008fc256143e138b1de6553e505235",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCUxJCRC1aQ7uu5UhlAAAFG0QAEbcCnHhVXOPkDRh+Cjo6/rm\noes7SDwDrMwaAKrJMBJs4QQvjvKr7CyS07DdYWKtyMketPFlNkiOJaaIid8/h+97\nD3X7Yu5MNlAbXyvO60f4kResdqXjgxclOjuwrdXIXXtSyqT82QU0vz/CgzNErfN5\nyjutoxYjvdNUuRZeOtURW2nUl2WQgQyV4twzb5JiHUKogNHIhQg11/TOlszQkBYe\n6UNiUK+XixYOXWDuB4Sqmt4tSs+uGx5uNCMCwNgmlDgT9uYaWugwrBDGrC6S3f8O\nVmk7O1dqksH8Hj27mkQ9+A3JQ4iiF5qCv+NsGVoBieWVqzoxPF9cRAZt4uAoUiDd\nIBMGEstJvXX6XVqWst59EH/WuhS6CN+Vi7n4A6qSucPneug116X3n4Tk0KAj7ivs\nNLuURWqyJDKBF0ftEjYl8xkKGU1nGGbuuEb24iQKsUIAVcmG43Mpw+3z1GdPkiU/\noy7DSXprKxWjbXu7px011IY377IyrNeYP+JvX/YwUUzpm1kuqAAhXuIYquj9Db+x\nKb+I9jYx8+m05Dbc0nThpzVX760loFUaudNjwWaidzKNVnTMZ7XMCrJ3Fnc4MI0V\nSbDnvM0SoKJEe2jAlSWYs8oMYgjY3YWq/2KEHBPhXsAjMtD+/5rejejX9ZdOHSm2\n7CiBeQsj5W8kc1WZbZGN\n=I7Do\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree a8a3519fb96ce61e650043f37372b325a330a278\nparent 329b15528f0595a23c9fa2dd472c47691d926342\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795771465 -0800\ncommitter GitHub <noreply@github.com> 1795771465 +0100\n\nUse ConstSharedPtr in the buffer backend subscription examples (#7532)\n\nSubscription callbacks taking a `std::shared_ptr` to a non-const\nmessage have been deprecated since\nhttps://github.com/ros2/rclcpp/pull/2975 (Lyrical), and they are being\nremoved in Rolling by https://github.com/ros2/rclcpp/pull/3449. These\ncallbacks do not modify the message, and `from_input_tensor_msg()`\ntakes a `const` reference.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T09:24:25Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2_documentation/commits/6c90829038008fc256143e138b1de6553e505235",
+  "html_url": "https://github.com/ros2/ros2_documentation/commit/6c90829038008fc256143e138b1de6553e505235",
+  "comments_url": "https://api.github.com/repos/ros2/ros2_documentation/commits/6c90829038008fc256143e138b1de6553e505235/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "329b15528f0595a23c9fa2dd472c47691d926342",
+    "url": "https://api.github.com/repos/ros2/ros2_documentation/commits/329b15528f0595a23c9fa2dd472c47691d926342",
+    "html_url": "https://github.com/ros2/ros2_documentation/commit/329b15528f0595a23c9fa2dd472c47691d926342"
+   }
+  ]
+ },
+ {
+  "sha": "329b15528f0595a23c9fa2dd472c47691d926342",
+  "node_id": "C_kwDOCNWCptoAKDMyOWIxNTUyOGYwNTk1YTIzYzlmYTJkZDQ3MmM0NzY5MWQ5MjYzNDI",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T09:20:12Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T09:20:12Z"
+   },
+   "message": "Use rosbag2_py read_next_ext() in the Python bag reading tutorial (#7531)\n\n`rosbag2_py`'s `Reader.read_next()` has been deprecated since\nhttps://github.com/ros2/rosbag2/pull/2061 (Lyrical) in favor of\n`read_next_ext()`, which also returns the send timestamp, and it is\nbeing removed in Rolling by https://github.com/ros2/rosbag2/pull/2572.\nThe topic name and serialized data are still the first two elements of\nthe returned tuple, so the rest of the code does not change.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "9e2f84aa2c2517e1f08bc858ab9ec50a5f64a0d9",
+    "url": "https://api.github.com/repos/ros2/ros2_documentation/git/trees/9e2f84aa2c2517e1f08bc858ab9ec50a5f64a0d9"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2_documentation/git/commits/329b15528f0595a23c9fa2dd472c47691d926342",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCUtNCRC1aQ7uu5UhlAAABLsQAIxzYZRQ3PMADFwte3a1N2rj\n/F6JciEwmOGrVCcbvYHc3ewW/chCcqCjhrNqnRZNSXEmueImQBgdFB0iikjE2jXi\npcRKD0fBC5WaX2l9ryr9KxM4lvCqMBoQIn8WbO6RSwi+mOjuQzs35s2ZlQQ+P1Pu\n79dHBw9ownwU9/QQXzF8viwXwOmeHUkV+JSrVnj95qa5YiY8BwvW4TKT/SZY1mhI\n+5Bj0A+/WnAkJDBBPVvreX+2SHDhR8HICdSo6LE2f/Vl84wwbGFa5Mpi1hgCgUUH\n5VeALGCaG64RfVV/ELsVR7kSCv0TI9wMKiZEQwYQ1PWUnsbQfDWSrvKkWHtWhojd\nUxgjU4M1TEyInDnqIceM8x3I2IABn4R4Y2HvxWYdIxkEMvrR+eFCZuwmqzxd6kCw\nZwMdRBnDmygfHBdhmvr42XDSpXYG8ziMvW+QkpUCiwDpr2fUAHbu0zblxHUFQMPS\n3PvPiZGTL9sRjyBUAoRHVbD3IopQpu8/gLJNQzlmHtF4VTCTSNUbRykoYVCFqr4J\nx/60RkPi1mYLN/dhdh+j7jV8Pb3hg+Lfclt+g6A2vH/q77Wmb+pxcKFzcz4XJtk7\nFqhCnsv7eA+AGjg31kw/cM/Pq7IiaWL6XpSLmZqciBMLGCibBOJnQSp7Xr+krm9T\nzOqLTl7wOe40oOWeVt/j\n=8RXm\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 9e2f84aa2c2517e1f08bc858ab9ec50a5f64a0d9\nparent 94e4044e584c3cb62d2c541665958771a9b4d4a6\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795771212 -0800\ncommitter GitHub <noreply@github.com> 1795771212 +0100\n\nUse rosbag2_py read_next_ext() in the Python bag reading tutorial (#7531)\n\n`rosbag2_py`'s `Reader.read_next()` has been deprecated since\nhttps://github.com/ros2/rosbag2/pull/2061 (Lyrical) in favor of\n`read_next_ext()`, which also returns the send timestamp, and it is\nbeing removed in Rolling by https://github.com/ros2/rosbag2/pull/2572.\nThe topic name and serialized data are still the first two elements of\nthe returned tuple, so the rest of the code does not change.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T09:20:13Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2_documentation/commits/329b15528f0595a23c9fa2dd472c47691d926342",
+  "html_url": "https://github.com/ros2/ros2_documentation/commit/329b15528f0595a23c9fa2dd472c47691d926342",
+  "comments_url": "https://api.github.com/repos/ros2/ros2_documentation/commits/329b15528f0595a23c9fa2dd472c47691d926342/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "94e4044e584c3cb62d2c541665958771a9b4d4a6",
+    "url": "https://api.github.com/repos/ros2/ros2_documentation/commits/94e4044e584c3cb62d2c541665958771a9b4d4a6",
+    "html_url": "https://github.com/ros2/ros2_documentation/commit/94e4044e584c3cb62d2c541665958771a9b4d4a6"
+   }
+  ]
+ },
+ {
+  "sha": "94e4044e584c3cb62d2c541665958771a9b4d4a6",
+  "node_id": "C_kwDOCNWCptoAKDk0ZTQwNDRlNTg0YzNjYjYyZDJjNTQxNjY1OTU4NzcxYTliNGQ0YTY",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T09:18:02Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T09:18:02Z"
+   },
+   "message": "Use tf2_ros .hpp headers in the tf2 C++ tutorials (#7530)\n\nThe `tf2_ros` `.h` headers have been deprecated since\nhttps://github.com/ros2/geometry2/pull/805 (Lyrical) in favor of the\n`.hpp` headers, and they are being removed in Rolling by\nhttps://github.com/ros2/geometry2/pull/1022. The tutorial code in\n`ros/geometry_tutorials` already includes the `.hpp` headers.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "8f79eecbc410e6fda7c616f58e1783efe73e3155",
+    "url": "https://api.github.com/repos/ros2/ros2_documentation/git/trees/8f79eecbc410e6fda7c616f58e1783efe73e3155"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2_documentation/git/commits/94e4044e584c3cb62d2c541665958771a9b4d4a6",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCUrKCRC1aQ7uu5UhlAAAnBQQAIjV10mRN3kU26G2NzBiyCG+\n0E6C5h5BU+O2vpP4dFgMlx3XKE6z7D7UOhmBx/2w0ZoJGEQbstm+/WrfcdOkp04r\nbEv4tEQQdwPaldTmFS+h6EqcfG5jfAA85moY5v/g+4ZMejLHqeNayNxQ4LILJzG5\n3B51IGfo/hB0aaHPHxtX2AOmK9ueJRRaCq7lhR51Ts7llPm6xYXiDF48QWJRu2ZC\nNoPNdragkUAV88ITmYvKYelpOOiK4evBzds387sr9hs2OT0MYIfmqPHRHZmeESFO\ntAORV7nPRwYq+MTkH5ybQ9KE/PH5KzDCBAfxJkGABykTJHrMwCtsdZsY3DJArSLo\nBSj+8/WgFDCdaarFPY9iO6EdNkfnfYtq/chQbOEicS2Tbwuk+hvYqABTNKoDZucH\nf7LMRDzL6axleT2w56BY8xETsPIphVPxg81afrVDXoJYpqjXKQaXCWerZBDZ+kdI\no9pzkZE/WAE7m77VFzIgbDpjlXH9rngL/uevamETPYSkBMDapcRLUhcA12XaUhL4\nxJooXgYQ/u8cQkG29NiNJjIBLZgl1+czfc7H+51kUPc7JFBBBa4kNusVKdJygIak\nxr8mVQQuXTwXO0IS7xii/V4cRFXFt1D+q1VmpHzpZpLl4hZIx+NWC7DrNLWROq5o\n572OWQEk6+WMQtgSfZVn\n=HFLN\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 8f79eecbc410e6fda7c616f58e1783efe73e3155\nparent a27b98af608a6fab944ea62ff0329154c9918601\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795771082 -0800\ncommitter GitHub <noreply@github.com> 1795771082 +0100\n\nUse tf2_ros .hpp headers in the tf2 C++ tutorials (#7530)\n\nThe `tf2_ros` `.h` headers have been deprecated since\nhttps://github.com/ros2/geometry2/pull/805 (Lyrical) in favor of the\n`.hpp` headers, and they are being removed in Rolling by\nhttps://github.com/ros2/geometry2/pull/1022. The tutorial code in\n`ros/geometry_tutorials` already includes the `.hpp` headers.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T09:18:02Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2_documentation/commits/94e4044e584c3cb62d2c541665958771a9b4d4a6",
+  "html_url": "https://github.com/ros2/ros2_documentation/commit/94e4044e584c3cb62d2c541665958771a9b4d4a6",
+  "comments_url": "https://api.github.com/repos/ros2/ros2_documentation/commits/94e4044e584c3cb62d2c541665958771a9b4d4a6/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "a27b98af608a6fab944ea62ff0329154c9918601",
+    "url": "https://api.github.com/repos/ros2/ros2_documentation/commits/a27b98af608a6fab944ea62ff0329154c9918601",
+    "html_url": "https://github.com/ros2/ros2_documentation/commit/a27b98af608a6fab944ea62ff0329154c9918601"
+   }
+  ]
+ },
+ {
+  "sha": "a27b98af608a6fab944ea62ff0329154c9918601",
+  "node_id": "C_kwDOCNWCptoAKGEyN2I5OGFmNjA4YTZmYWI5NDRlYTYyZmYwMzI5MTU0Yzk5MTg2MDE",
+  "commit": {
+   "author": {
+    "name": "Tomoya Fujita",
+    "email": "fujita.tomoya@triorb.co.jp",
+    "date": "2026-11-27T09:07:36Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T09:07:36Z"
+   },
+   "message": "Fail lint on committed merge conflict markers (#7529)\n\nWhen a Mergify backport cherry-pick conflicts, the conflict markers are\ncommitted as-is. They parse as valid reStructuredText (the marker lines\nmerge with the adjacent heading into a plain paragraph), so sphinx -W,\ndoc8, sphinx-lint and codespell all pass, as seen in #7528.\n\nAdd a git grep to the lint target that fails when a tracked file under\nsource has a line starting with a conflict start or end marker.\n\nSigned-off-by: Tomoya.Fujita <fujita.tomoya@triorb.co.jp>\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "b6dc436abb3a5e8e08fa00a6ba3fa5a4e332a4b3",
+    "url": "https://api.github.com/repos/ros2/ros2_documentation/git/trees/b6dc436abb3a5e8e08fa00a6ba3fa5a4e332a4b3"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2_documentation/git/commits/a27b98af608a6fab944ea62ff0329154c9918601",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCUhYCRC1aQ7uu5UhlAAADboQADoqPYe9Zt8ZTWyZIYKmMlFU\nWwa4HuHS0YYCSAHX89Vh/S4CfEtcWhLyGtdcAfdsradE1EiiQ+MsdRI7l1dhWV4h\n7HOVfXRN8J+1yeaLQ9Oh2gwy7O4K4ip0I/XW3qSs7tfDprYBwaL0DyV2cIBS8d5O\nR+ht0kXovqn687HXCI5190oSICKPlEqqMBHRfBrdg82KlQTP8/SU39XDnw+O36qM\nkFDJoxV3hM3YnpL12lIXgVyjBeMh6UNzo0lWBYELWrbmdagVVWFZmlqHy+68BjZL\n8+Dxk9noUEH9+yBYdn53Y4LZ0xMYHmAAPPbA9J2Ji4wAwtrHTMVYilD6zqg/GTML\nL8e/cpQpIiubil6kDK/Ob8r2pA7cG9UsuWX0g3y6K/Ymbnl0hNg3RhxzjQhVctlc\nuu6/tVmK7HQs8GsETxtuqr8nBEL57B/8Ul9Y0EX4tz92K+A5Fp0LnM5oVd0PLtZv\nfXS+noGuTYB2IMqoZ9OLQp/ryf/hIzxvkikdCRNSLoz3QHXDbvD3W5J96YfczQ9b\nJ0bsZD78xhVgRULnw8vscBuyd1hC0cxuHUozFTfXkKtLJLn5QWNpotCthqYyLf38\nve0azBhLYeOaNOupyRHrYH4kmakke834U9ZDcPC7lOO3mQQ0QbWBtJb3ufWLNafk\nUU5siC8MyRXw0C+uV1uu\n=rxSX\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree b6dc436abb3a5e8e08fa00a6ba3fa5a4e332a4b3\nparent 6af89fda49c273d5e3298aa76bb537b8cfeab503\nauthor Tomoya Fujita <fujita.tomoya@triorb.co.jp> 1795770456 +0900\ncommitter GitHub <noreply@github.com> 1795770456 +0100\n\nFail lint on committed merge conflict markers (#7529)\n\nWhen a Mergify backport cherry-pick conflicts, the conflict markers are\ncommitted as-is. They parse as valid reStructuredText (the marker lines\nmerge with the adjacent heading into a plain paragraph), so sphinx -W,\ndoc8, sphinx-lint and codespell all pass, as seen in #7528.\n\nAdd a git grep to the lint target that fails when a tracked file under\nsource has a line starting with a conflict start or end marker.\n\nSigned-off-by: Tomoya.Fujita <fujita.tomoya@triorb.co.jp>\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+    "verified_at": "2026-11-27T09:07:36Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2_documentation/commits/a27b98af608a6fab944ea62ff0329154c9918601",
+  "html_url": "https://github.com/ros2/ros2_documentation/commit/a27b98af608a6fab944ea62ff0329154c9918601",
+  "comments_url": "https://api.github.com/repos/ros2/ros2_documentation/commits/a27b98af608a6fab944ea62ff0329154c9918601/comments",
+  "author": {
+   "login": "fujitatomoya",
+   "id": 43395114,
+   "node_id": "MDQ6VXNlcjQzMzk1MTE0",
+   "avatar_url": "https://avatars.githubusercontent.com/u/43395114?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/fujitatomoya",
+   "html_url": "https://github.com/fujitatomoya",
+   "followers_url": "https://api.github.com/users/fujitatomoya/followers",
+   "following_url": "https://api.github.com/users/fujitatomoya/following{/other_user}",
+   "gists_url": "https://api.github.com/users/fujitatomoya/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/fujitatomoya/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/fujitatomoya/subscriptions",
+   "organizations_url": "https://api.github.com/users/fujitatomoya/orgs",
+   "repos_url": "https://api.github.com/users/fujitatomoya/repos",
+   "events_url": "https://api.github.com/users/fujitatomoya/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/fujitatomoya/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "6af89fda49c273d5e3298aa76bb537b8cfeab503",
+    "url": "https://api.github.com/repos/ros2/ros2_documentation/commits/6af89fda49c273d5e3298aa76bb537b8cfeab503",
+    "html_url": "https://github.com/ros2/ros2_documentation/commit/6af89fda49c273d5e3298aa76bb537b8cfeab503"
+   }
+  ]
+ },
+ {
+  "sha": "6af89fda49c273d5e3298aa76bb537b8cfeab503",
+  "node_id": "C_kwDOCNWCptoAKDZhZjg5ZmRhNDljMjczZDVlMzI5OGFhNzZiYjUzN2I4Y2ZlYWI1MDM",
+  "commit": {
+   "author": {
+    "name": "Tomoya Fujita",
+    "email": "fujita.tomoya@triorb.co.jp",
+    "date": "2026-11-27T09:05:47Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T09:05:47Z"
+   },
+   "message": "Add temporary note directing Resolute users to ros-testing for Rolling (#7520)\n\nRolling has not been synced to the main apt repository since Ubuntu\nResolute became the Tier 1 platform, so following the Rolling deb\ninstallation page fails with \"Unable to locate package\".\n\nAdd a temporary warning at the top of the page that explains the\nsituation and how to install Rolling from the ros-testing repository,\nwith Lyrical as the stable alternative on Resolute.\n\nFixes #7519\n\nSigned-off-by: Tomoya.Fujita <fujita.tomoya@triorb.co.jp>\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "8348d5cc019167856d99ae9ef80a68c180708127",
+    "url": "https://api.github.com/repos/ros2/ros2_documentation/git/trees/8348d5cc019167856d99ae9ef80a68c180708127"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2_documentation/git/commits/6af89fda49c273d5e3298aa76bb537b8cfeab503",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCUfrCRC1aQ7uu5UhlAAACq8QACsZRRLfFt4PRGMRtDmMXT7K\nFpNR4njjgjb6LH2yGTz4IwulNsj5UnmMw0+RNa0XGhNXWelZuryLR7u3Q2ceSDqx\nid4bS231q+HADDwnOJNXscHdtA2ta9hfyeEW2qfcA/CEQYwfzzsJyyJpfIoFpCjN\nmz+z2t3ALsKmmg+ruZNE19m7TLJ3beXmOhXKQY4jFs9S83H4Hc+fn4KYPsQiLXJP\nVTtJp7BsdY9jMqgxxDA2qewFdrLeXRPoAGyAJ/Kl2lV36s9Liaqx6TcDg7SmWpEp\n7tWK7Ug/RyX73UPR3Pu9xA+/rOE4UyfGe9ykfjB/0XzPcBnTV/zlCCrGYw3zsM/b\n4ysoTV4RwAMwlj181PDjUhINXNiss53qRhmx371zEAIRe8g6G1tW/0sTYsvJf4IC\nR+yFyNp4E5wJgLgUjFtVLu/DlbM5mYYz43ysrf8DDdh0H3Gc8vw4YaBEgARfdQAG\nBmhSXIqcCL5I4WB3EV4Z0VfdtQTsr9GOFLdvWAb3h2ainVicsO2kvzTb1aNjJ088\naSsgT74wAHYfBEmdqS9FfX7Sj5H21ibfaQqdtjdw5oe/EUnpDsi4fYcxchGw8YDh\n0oQFH4ZegOcT+E9s3KdC/lfE/+NKRGnmO+hTS873I+ZL0VnBx6mBX065iYyRoaoN\nIg7DaiNzFDoGuFPUNEcs\n=gZWv\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 8348d5cc019167856d99ae9ef80a68c180708127\nparent 6cd08cfd0664866ca37a11572d7549c6a3c7bb8c\nauthor Tomoya Fujita <fujita.tomoya@triorb.co.jp> 1795770347 +0900\ncommitter GitHub <noreply@github.com> 1795770347 +0100\n\nAdd temporary note directing Resolute users to ros-testing for Rolling (#7520)\n\nRolling has not been synced to the main apt repository since Ubuntu\nResolute became the Tier 1 platform, so following the Rolling deb\ninstallation page fails with \"Unable to locate package\".\n\nAdd a temporary warning at the top of the page that explains the\nsituation and how to install Rolling from the ros-testing repository,\nwith Lyrical as the stable alternative on Resolute.\n\nFixes #7519\n\nSigned-off-by: Tomoya.Fujita <fujita.tomoya@triorb.co.jp>\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+    "verified_at": "2026-11-27T09:05:48Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2_documentation/commits/6af89fda49c273d5e3298aa76bb537b8cfeab503",
+  "html_url": "https://github.com/ros2/ros2_documentation/commit/6af89fda49c273d5e3298aa76bb537b8cfeab503",
+  "comments_url": "https://api.github.com/repos/ros2/ros2_documentation/commits/6af89fda49c273d5e3298aa76bb537b8cfeab503/comments",
+  "author": {
+   "login": "fujitatomoya",
+   "id": 43395114,
+   "node_id": "MDQ6VXNlcjQzMzk1MTE0",
+   "avatar_url": "https://avatars.githubusercontent.com/u/43395114?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/fujitatomoya",
+   "html_url": "https://github.com/fujitatomoya",
+   "followers_url": "https://api.github.com/users/fujitatomoya/followers",
+   "following_url": "https://api.github.com/users/fujitatomoya/following{/other_user}",
+   "gists_url": "https://api.github.com/users/fujitatomoya/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/fujitatomoya/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/fujitatomoya/subscriptions",
+   "organizations_url": "https://api.github.com/users/fujitatomoya/orgs",
+   "repos_url": "https://api.github.com/users/fujitatomoya/repos",
+   "events_url": "https://api.github.com/users/fujitatomoya/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/fujitatomoya/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "6cd08cfd0664866ca37a11572d7549c6a3c7bb8c",
+    "url": "https://api.github.com/repos/ros2/ros2_documentation/commits/6cd08cfd0664866ca37a11572d7549c6a3c7bb8c",
+    "html_url": "https://github.com/ros2/ros2_documentation/commit/6cd08cfd0664866ca37a11572d7549c6a3c7bb8c"
+   }
+  ]
+ },
+ {
+  "sha": "6cd08cfd0664866ca37a11572d7549c6a3c7bb8c",
+  "node_id": "C_kwDOCNWCptoAKDZjZDA4Y2ZkMDY2NDg2NmNhMzdhMTE1NzJkNzU0OWM2YTNjN2JiOGM",
+  "commit": {
+   "author": {
+    "name": "Erick G. Islas-Osuna",
+    "email": "erickisos653@gmail.com",
+    "date": "2026-11-27T01:02:41Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T01:02:41Z"
+   },
+   "message": "docs(macos): update macOS colcon build with custom python binary (#7517)\n\n* chore(macos): update macOS colcon build with custom python binary\n\nSigned-off-by: Erick G. Islas-Osuna <erickisos653@gmail.com>\n\n* docs(macos): apply suggestion with exception example\n\n---------\n\nSigned-off-by: Erick G. Islas-Osuna <erickisos653@gmail.com>\nCo-authored-by: Tomoya Fujita <fujita.tomoya@triorb.co.jp>",
+   "tree": {
+    "sha": "26dd3b1ca171e60a19ce2908b77fdd93c96439d4",
+    "url": "https://api.github.com/repos/ros2/ros2_documentation/git/trees/26dd3b1ca171e60a19ce2908b77fdd93c96439d4"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2_documentation/git/commits/6cd08cfd0664866ca37a11572d7549c6a3c7bb8c",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCNaxCRC1aQ7uu5UhlAAA11gQAKibK0YuhxjxYB9FMvJWW2R5\ni+LA5ioux88olT5Rvsbzt/72IEr4BIUIZgO60ydn8yBJj/Z1ebT8vq31fBJ1KhZe\ngO0DEle1HxZxWuIeT/Y8TJMkWpTA7tFfUI4zqvwHjsuW82xNMrzJ5CKbzCn/IA2H\n6wkb79i+kfTteHcJb74OL7TiGqhVfXuF/t4q4BrDaEcjFWGV4F5c2gkHybgG/Ssd\nyJn/9zN1MMAizwzzVOkhVyh4dBZJNsvwA+W3+O58g1YnfgZcDR9ch3keQhK7mxpg\nn4q0stHA/os2BhGjN0e6TTQojqSsLePwUPrMXNGch80ZmFfo8ghyVC62nj1o5Hus\ny/7viZGAgS6OFLxOfv3Ny7hSbUbAdraDb0NNsd9bUcNoHXHkEipcrxj9/dGTjiZq\nLIQ0en8Un+7wXwFlPm3VK9L1JmbW4nKTSfevc6yvMSVz2vtf4exG2stzi6S/E8LE\ndt/gXaRl2ex7KcaIhtZNnofGKYHx/2l7RnKboMR9QAGY8VEQWyZ+fj0hztF5ROyQ\nl4yMQk5LEewjZOGEkERc/tZlBCk5z2TghNrVLZLZrw8vpdzE08NPZD03OEX8zjLU\nWCxtXdo133rztx+ypB8GhcJq91qQKyJbX792m8RsbRsAAJcB0n3pNhV4/46w1JIz\ndO9dv0SvbM7M4EVXA2+6\n=iehk\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 26dd3b1ca171e60a19ce2908b77fdd93c96439d4\nparent 20e61cd2c8bff5d62180610440752191e9e638b1\nauthor Erick G. Islas-Osuna <erickisos653@gmail.com> 1795741361 -0600\ncommitter GitHub <noreply@github.com> 1795741361 +0900\n\ndocs(macos): update macOS colcon build with custom python binary (#7517)\n\n* chore(macos): update macOS colcon build with custom python binary\n\nSigned-off-by: Erick G. Islas-Osuna <erickisos653@gmail.com>\n\n* docs(macos): apply suggestion with exception example\n\n---------\n\nSigned-off-by: Erick G. Islas-Osuna <erickisos653@gmail.com>\nCo-authored-by: Tomoya Fujita <fujita.tomoya@triorb.co.jp>",
+    "verified_at": "2026-11-27T01:02:42Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2_documentation/commits/6cd08cfd0664866ca37a11572d7549c6a3c7bb8c",
+  "html_url": "https://github.com/ros2/ros2_documentation/commit/6cd08cfd0664866ca37a11572d7549c6a3c7bb8c",
+  "comments_url": "https://api.github.com/repos/ros2/ros2_documentation/commits/6cd08cfd0664866ca37a11572d7549c6a3c7bb8c/comments",
+  "author": {
+   "login": "erickisos",
+   "id": 14081477,
+   "node_id": "MDQ6VXNlcjE0MDgxNDc3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/14081477?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/erickisos",
+   "html_url": "https://github.com/erickisos",
+   "followers_url": "https://api.github.com/users/erickisos/followers",
+   "following_url": "https://api.github.com/users/erickisos/following{/other_user}",
+   "gists_url": "https://api.github.com/users/erickisos/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/erickisos/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/erickisos/subscriptions",
+   "organizations_url": "https://api.github.com/users/erickisos/orgs",
+   "repos_url": "https://api.github.com/users/erickisos/repos",
+   "events_url": "https://api.github.com/users/erickisos/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/erickisos/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "20e61cd2c8bff5d62180610440752191e9e638b1",
+    "url": "https://api.github.com/repos/ros2/ros2_documentation/commits/20e61cd2c8bff5d62180610440752191e9e638b1",
+    "html_url": "https://github.com/ros2/ros2_documentation/commit/20e61cd2c8bff5d62180610440752191e9e638b1"
+   }
+  ]
+ },
+ {
+  "sha": "20e61cd2c8bff5d62180610440752191e9e638b1",
+  "node_id": "C_kwDOCNWCptoAKDIwZTYxY2QyYzhiZmY1ZDYyMTgwNjEwNDQwNzUyMTkxZTllNjM4YjE",
+  "commit": {
+   "author": {
+    "name": "Erick G. Islas-Osuna",
+    "email": "erickisos653@gmail.com",
+    "date": "2026-11-27T00:57:05Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T00:57:05Z"
+   },
+   "message": "chore(macos): add googletest to brew install (#7518)\n\nSigned-off-by: Erick G. Islas-Osuna <erickisos653@gmail.com>\nCo-authored-by: Tomoya Fujita <fujita.tomoya@triorb.co.jp>",
+   "tree": {
+    "sha": "af119aa7878ff9f336b0cd525b3f979bc35ffcca",
+    "url": "https://api.github.com/repos/ros2/ros2_documentation/git/trees/af119aa7878ff9f336b0cd525b3f979bc35ffcca"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2_documentation/git/commits/20e61cd2c8bff5d62180610440752191e9e638b1",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCNVhCRC1aQ7uu5UhlAAA3MIQAHXJ13S547s96B3kQpM9yCeL\nV6ocpwLUy0pevgzzPeGWCf1tfQTnXIrOtK+gJ4eb6JQLmfLsHZzes13OjkBDN0dC\n1DHmx3telJ8y2UbV7JTZfhQ842dLLiDcNJkzXFJGWrewHveMOTVMAqY7uuTWiD9O\n5aQ6md+lq26fQQbZupXe7uaQnGsV5/jZmRixflxmd0CadVz774SRs6nYAQZO5l1k\nVrtJAiDGezfPTbauspcHSOkzkcvoaQzSjNilIsKiA75L7jmZT7bUzZs/7S9RckOG\nzeKdiGHK2QmOY4+tNPdtjcQ0BDAaZ9OqT7/W5djXafgPlVzNKTcdBeYD4WzPIYGd\nd1TBhCORQs9c5CGSJbo4AD1n6Lk3soaPWv8yQgYwB38TnBdDI8GUFYWCd31z6I2x\nd6LDQS5LVWWLVXJm6V9tKxbnbT7cWQ1u8TZtP71AG71L6fVLZFjRW61AWTakoJSo\nYDZfQ/73BP4KIWFyQbUb+NBwlVnFFIBGqG3ld84HVayG6gOOKF0cBXsG9Pc5AxRO\nVuvX0UOFWo/+h1f8YDRbC+RN4vt6aOofrIARwU9P+w9IhqPvFEaHxtZptDUXmvUD\nBD1ZCQIsWt3zFBRQoEYxkOvotcPU6DMCsuJyqMv+SoP1DXFeFxhRm1PBO4Fr6goF\nQwJAdjs6t37u5gvfYzYf\n=S7FJ\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree af119aa7878ff9f336b0cd525b3f979bc35ffcca\nparent cc891edeaa6f875f85c928b6c802f1df29e262fc\nauthor Erick G. Islas-Osuna <erickisos653@gmail.com> 1795741025 -0600\ncommitter GitHub <noreply@github.com> 1795741025 +0900\n\nchore(macos): add googletest to brew install (#7518)\n\nSigned-off-by: Erick G. Islas-Osuna <erickisos653@gmail.com>\nCo-authored-by: Tomoya Fujita <fujita.tomoya@triorb.co.jp>",
+    "verified_at": "2026-11-27T00:57:05Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2_documentation/commits/20e61cd2c8bff5d62180610440752191e9e638b1",
+  "html_url": "https://github.com/ros2/ros2_documentation/commit/20e61cd2c8bff5d62180610440752191e9e638b1",
+  "comments_url": "https://api.github.com/repos/ros2/ros2_documentation/commits/20e61cd2c8bff5d62180610440752191e9e638b1/comments",
+  "author": {
+   "login": "erickisos",
+   "id": 14081477,
+   "node_id": "MDQ6VXNlcjE0MDgxNDc3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/14081477?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/erickisos",
+   "html_url": "https://github.com/erickisos",
+   "followers_url": "https://api.github.com/users/erickisos/followers",
+   "following_url": "https://api.github.com/users/erickisos/following{/other_user}",
+   "gists_url": "https://api.github.com/users/erickisos/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/erickisos/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/erickisos/subscriptions",
+   "organizations_url": "https://api.github.com/users/erickisos/orgs",
+   "repos_url": "https://api.github.com/users/erickisos/repos",
+   "events_url": "https://api.github.com/users/erickisos/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/erickisos/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "cc891edeaa6f875f85c928b6c802f1df29e262fc",
+    "url": "https://api.github.com/repos/ros2/ros2_documentation/commits/cc891edeaa6f875f85c928b6c802f1df29e262fc",
+    "html_url": "https://github.com/ros2/ros2_documentation/commit/cc891edeaa6f875f85c928b6c802f1df29e262fc"
+   }
+  ]
+ },
+ {
+  "sha": "cc891edeaa6f875f85c928b6c802f1df29e262fc",
+  "node_id": "C_kwDOCNWCptoAKGNjODkxZWRlYWE2Zjg3NWY4NWM5MjhiNmM4MDJmMWRmMjllMjYyZmM",
+  "commit": {
+   "author": {
+    "name": "Luis Javier Arizmendi Alonso",
+    "email": "luis.ariz@gmail.com",
+    "date": "2026-11-26T20:02:54Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-26T20:02:54Z"
+   },
+   "message": "Update RHEL as Tier 1 for Rolling (#7414)\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>\nCo-authored-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "5d0b7b724bf1301c80d89c78d96bd8f9df12ba52",
+    "url": "https://api.github.com/repos/ros2/ros2_documentation/git/trees/5d0b7b724bf1301c80d89c78d96bd8f9df12ba52"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2_documentation/git/commits/cc891edeaa6f875f85c928b6c802f1df29e262fc",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCJBuCRC1aQ7uu5UhlAAACZsQADgw3WUfZ+ewKYo1TLAw0UrJ\neqQtdT88Bn66SurDMg+7fWH4aA9EqE5Om23pb9XzpS60UeC/rhi/ubw5mcrT0KSX\n5UbFLDrdOhV2BFNfR6148t9SNK9x2yd8trfipNSI40R2PoSjbu7MUJjjDZVT+D+l\nKkK6TqEL+QHPuvKLbLQzEhWbqu4g5c4r7rCfhl2jYjKPrarqD4nxCwen/ZycjFAt\njorNZRnwDV8nEvpHxfNuioNLaLvMFq4EpxWu5bWtmK19aEoeA7YTfxAQPG01g7U8\nThXUqMoWYOIhG+vBQvwXVLtlTD5Or+Ai72PTZ5Qq8tcHVsuUTwHe2LwSfZBQEJ2s\nUV2DFjSXFe2SlY/Q8zAuIiQE0+bWuKvuaC/SyQFx9igE+0k9mD19F0ZQLe3ViQ6I\n9h1TOkAzBVcln9kfZs5sLwBblPmGUuxgXk/R36Ug7hQITcDWoa4edZEQrnmnHE9Z\na+lwSTffmOALA3XLxQ82pPrd4BffQzCfi/1lCesbs4oxgZ4Wvw8LtG6+k9IiWDY4\n1S/Jz3rfToPSkzpL0YrhjfafF9sjRb7ccQ5I5qWaacRygqbBWA5v1cVdvXIRR8VG\nO3uZGUAgNuL7Uc4n2MXaQz6SNxxh1tifj/i8csuYqw/lfF9kASRKk+V0i0n60vT6\ncPDvF1snK9fMXSimM17b\n=29oo\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 5d0b7b724bf1301c80d89c78d96bd8f9df12ba52\nparent 3dcf1dc9537838c533deed0fbf562c0f67aeffcc\nauthor Luis Javier Arizmendi Alonso <luis.ariz@gmail.com> 1795723374 +0100\ncommitter GitHub <noreply@github.com> 1795723374 +0100\n\nUpdate RHEL as Tier 1 for Rolling (#7414)\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>\nCo-authored-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-26T20:02:55Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2_documentation/commits/cc891edeaa6f875f85c928b6c802f1df29e262fc",
+  "html_url": "https://github.com/ros2/ros2_documentation/commit/cc891edeaa6f875f85c928b6c802f1df29e262fc",
+  "comments_url": "https://api.github.com/repos/ros2/ros2_documentation/commits/cc891edeaa6f875f85c928b6c802f1df29e262fc/comments",
+  "author": {
+   "login": "luisarizmendi",
+   "id": 13270511,
+   "node_id": "MDQ6VXNlcjEzMjcwNTEx",
+   "avatar_url": "https://avatars.githubusercontent.com/u/13270511?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/luisarizmendi",
+   "html_url": "https://github.com/luisarizmendi",
+   "followers_url": "https://api.github.com/users/luisarizmendi/followers",
+   "following_url": "https://api.github.com/users/luisarizmendi/following{/other_user}",
+   "gists_url": "https://api.github.com/users/luisarizmendi/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/luisarizmendi/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/luisarizmendi/subscriptions",
+   "organizations_url": "https://api.github.com/users/luisarizmendi/orgs",
+   "repos_url": "https://api.github.com/users/luisarizmendi/repos",
+   "events_url": "https://api.github.com/users/luisarizmendi/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/luisarizmendi/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "3dcf1dc9537838c533deed0fbf562c0f67aeffcc",
+    "url": "https://api.github.com/repos/ros2/ros2_documentation/commits/3dcf1dc9537838c533deed0fbf562c0f67aeffcc",
+    "html_url": "https://github.com/ros2/ros2_documentation/commit/3dcf1dc9537838c533deed0fbf562c0f67aeffcc"
+   }
+  ]
+ },
+ {
+  "sha": "3dcf1dc9537838c533deed0fbf562c0f67aeffcc",
+  "node_id": "C_kwDOCNWCptoAKDNkY2YxZGM5NTM3ODM4YzUzM2RlZWQwZmJmNTYyYzBmNjdhZWZmY2M",
+  "commit": {
+   "author": {
+    "name": "Abderahmane BENALI",
+    "email": "46283596+benaliabderrahmane@users.noreply.github.com",
+    "date": "2026-11-23T20:10:25Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-23T20:10:25Z"
+   },
+   "message": "Add Exail DriX to ROS 2 adopters (#7506)\n\nSigned-off-by: Abderahmane BENALI <abderahmane.benali@exail.com>\nCo-authored-by: Abderahmane BENALI <abderahmane.benali@exail.com>",
+   "tree": {
+    "sha": "461fc4fb5b7a2b803ec8b99798c7a97d43b1112b",
+    "url": "https://api.github.com/repos/ros2/ros2_documentation/git/trees/461fc4fb5b7a2b803ec8b99798c7a97d43b1112b"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2_documentation/git/commits/3dcf1dc9537838c533deed0fbf562c0f67aeffcc",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBJ2xCRC1aQ7uu5UhlAAAMmQQAEV7EyICUU/CPlPADtvZpxNl\n8kUqbh9qhegg0JrxWwy8w/Lg0UcVS4zugDtFAVmVKKIumT4BH1GD5jshTAN1iC8b\nVyvi+HSqnp/n8EeX8Er+6EkW+10QIIi+2nvRGEZOf3xDeLSibA3SWrEvA7APy6ow\nFRwc1kgjJgvmFsMTzOv5hDgQneN27eYkxPFCt0At4pObT3otfRm2qu/u9+zDGJ8/\nzymDs8wJxvxww0W4jv61RX6u/Ms+zJRuJQGRLuwVqQ7AbAHXcfhPzBGFy8HtBkhV\nwJDaWySQq1DBq3wfLAnfVKaxOjps2JkZEEUTmSqa9Iio19nBdcrDG0KO/qEponxE\nrlJikQya/Dja0S1iUdFtMcWap4nJGKguoazj+OEhXpC6jKHyuyQLQFYhdARSd+oj\nywjhzMvyJ/tDVGunZ8hY0adb2JCPpx1mQ+UBRzJTzNsT/wRU4kCJYDoL72YakJgS\nb0sdIUOVKjLrMKDAKOrKrcaSa/IOm3eez6hWnrPIyPwvZagGPxpNWd4/hn9TykPl\nXYo9TP87VTs9PmG9Ldt/leRWPB0lVCjC+rNkyhw6HiJ1IHqywiWvxcD3zLgQR6zd\nHSX6znG3aEJzsM91s9qMqiNUwiiS8OH2Bx8Shk6x0U+WAwg4P/enfuwHBGrxBEeL\nB9mgiq5LGEURpmWzH3Bx\n=283S\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 461fc4fb5b7a2b803ec8b99798c7a97d43b1112b\nparent 6e331257ed0dc0f5e8648e746bd88c726dba4128\nauthor Abderahmane BENALI <46283596+benaliabderrahmane@users.noreply.github.com> 1795464625 +0100\ncommitter GitHub <noreply@github.com> 1795464625 +0100\n\nAdd Exail DriX to ROS 2 adopters (#7506)\n\nSigned-off-by: Abderahmane BENALI <abderahmane.benali@exail.com>\nCo-authored-by: Abderahmane BENALI <abderahmane.benali@exail.com>",
+    "verified_at": "2026-11-23T20:10:26Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2_documentation/commits/3dcf1dc9537838c533deed0fbf562c0f67aeffcc",
+  "html_url": "https://github.com/ros2/ros2_documentation/commit/3dcf1dc9537838c533deed0fbf562c0f67aeffcc",
+  "comments_url": "https://api.github.com/repos/ros2/ros2_documentation/commits/3dcf1dc9537838c533deed0fbf562c0f67aeffcc/comments",
+  "author": {
+   "login": "benaliabderrahmane",
+   "id": 46283596,
+   "node_id": "MDQ6VXNlcjQ2MjgzNTk2",
+   "avatar_url": "https://avatars.githubusercontent.com/u/46283596?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/benaliabderrahmane",
+   "html_url": "https://github.com/benaliabderrahmane",
+   "followers_url": "https://api.github.com/users/benaliabderrahmane/followers",
+   "following_url": "https://api.github.com/users/benaliabderrahmane/following{/other_user}",
+   "gists_url": "https://api.github.com/users/benaliabderrahmane/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/benaliabderrahmane/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/benaliabderrahmane/subscriptions",
+   "organizations_url": "https://api.github.com/users/benaliabderrahmane/orgs",
+   "repos_url": "https://api.github.com/users/benaliabderrahmane/repos",
+   "events_url": "https://api.github.com/users/benaliabderrahmane/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/benaliabderrahmane/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "6e331257ed0dc0f5e8648e746bd88c726dba4128",
+    "url": "https://api.github.com/repos/ros2/ros2_documentation/commits/6e331257ed0dc0f5e8648e746bd88c726dba4128",
+    "html_url": "https://github.com/ros2/ros2_documentation/commit/6e331257ed0dc0f5e8648e746bd88c726dba4128"
+   }
+  ]
+ },
+ {
+  "sha": "6e331257ed0dc0f5e8648e746bd88c726dba4128",
+  "node_id": "C_kwDOCNWCptoAKDZlMzMxMjU3ZWQwZGMwZjVlODY0OGU3NDZiZDg4YzcyNmRiYTQxMjg",
+  "commit": {
+   "author": {
+    "name": "Emre Yoleri",
+    "email": "86043612+emreyoleridev@users.noreply.github.com",
+    "date": "2026-11-23T00:59:16Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-23T00:59:16Z"
+   },
+   "message": "Fix broken Lyrical Luth installation link (#7507)\n\nThe Lyrical docs moved the installation page under Get-Started/,\nso ../../lyrical/Installation.html returns 404.\n\nSigned-off-by: emreyoleridev <emreyoleri.it@gmail.com>",
+   "tree": {
+    "sha": "5b97942c5a54d66a00d4fcb08c075d0bfe1ca805",
+    "url": "https://api.github.com/repos/ros2/ros2_documentation/git/trees/5b97942c5a54d66a00d4fcb08c075d0bfe1ca805"
+   },
+   "url": "https://api.github.com/repos/ros2/ros2_documentation/git/commits/6e331257ed0dc0f5e8648e746bd88c726dba4128",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrA4/kCRC1aQ7uu5UhlAAAp08QADjeQGN8Q4YzJrf8Qin8HMdj\nyr3U1mdQ8d+adxVA58Mw1MEp+IJNKguhp14CC20XbYQFOrI7vRagnWLtf/FCp+to\nZNOKJRjC4VM2LerWjTDzk3iY+TFvjvSdEwqk+CmtspCtkiqwdrvwkONsFPfR1OZj\n6d4t7aM3SLBfvNOUNcrZ3gttpTnidTC1SN7KKhJWnNNiiKxIo+rOYbTAq+Qcufb4\nPcmNzc+Y28cq/GVZLy3EdFejqEJLGfDIS7w0Z18WnKr+mAZH4mkjJUt7tbRBbQ+Y\nQAbNoq2voRmVQSF+CiMVPPjqkCSllhulMHD/7mUCKUcBETSv4rheKG+En55FUnre\nrfKzyeHjPV/pZnCDhg1vSERGziiXYtTnzwrfAzfuODyVS8sDCGoByEDL2B1tajn5\nyLR2nYaXvxVghtrEt08yF2IGytgjnqGics/THLDAaFJGzOsqdC6KXsnc26zB/yhw\nd4iM0/gW8iTk2ODu3oNsXc9Q6bFKiRzNzGa57Kn8QJjmvrbsdB0L2YNQGkqJYoU3\n/fHAizcDFeyuqa5mVU5TusFr3Cr42P22YaFOBFLHBAXvuf89o4IMjWjmeWzVQ4Ud\np7Q29V0rnsEBwhyDCbrypqVmkhTTOuk6Mzil2LCb/9RPsjsZVbzuaU+StbfaxL9f\n2w7olxbRbSzJuViXim7P\n=Z/XH\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 5b97942c5a54d66a00d4fcb08c075d0bfe1ca805\nparent 616f92462d7440f24dcf13e0e2e82b76b72efce5\nauthor Emre Yoleri <86043612+emreyoleridev@users.noreply.github.com> 1795395556 +0100\ncommitter GitHub <noreply@github.com> 1795395556 -0800\n\nFix broken Lyrical Luth installation link (#7507)\n\nThe Lyrical docs moved the installation page under Get-Started/,\nso ../../lyrical/Installation.html returns 404.\n\nSigned-off-by: emreyoleridev <emreyoleri.it@gmail.com>",
+    "verified_at": "2026-11-23T00:59:17Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/ros2_documentation/commits/6e331257ed0dc0f5e8648e746bd88c726dba4128",
+  "html_url": "https://github.com/ros2/ros2_documentation/commit/6e331257ed0dc0f5e8648e746bd88c726dba4128",
+  "comments_url": "https://api.github.com/repos/ros2/ros2_documentation/commits/6e331257ed0dc0f5e8648e746bd88c726dba4128/comments",
+  "author": {
+   "login": "emreyoleridev",
+   "id": 86043612,
+   "node_id": "MDQ6VXNlcjg2MDQzNjEy",
+   "avatar_url": "https://avatars.githubusercontent.com/u/86043612?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/emreyoleridev",
+   "html_url": "https://github.com/emreyoleridev",
+   "followers_url": "https://api.github.com/users/emreyoleridev/followers",
+   "following_url": "https://api.github.com/users/emreyoleridev/following{/other_user}",
+   "gists_url": "https://api.github.com/users/emreyoleridev/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/emreyoleridev/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/emreyoleridev/subscriptions",
+   "organizations_url": "https://api.github.com/users/emreyoleridev/orgs",
+   "repos_url": "https://api.github.com/users/emreyoleridev/repos",
+   "events_url": "https://api.github.com/users/emreyoleridev/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/emreyoleridev/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "616f92462d7440f24dcf13e0e2e82b76b72efce5",
+    "url": "https://api.github.com/repos/ros2/ros2_documentation/commits/616f92462d7440f24dcf13e0e2e82b76b72efce5",
+    "html_url": "https://github.com/ros2/ros2_documentation/commit/616f92462d7440f24dcf13e0e2e82b76b72efce5"
+   }
+  ]
+ }
+]

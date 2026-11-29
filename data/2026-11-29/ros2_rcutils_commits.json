@@ -1,0 +1,84 @@
+[
+ {
+  "sha": "106ae9cedc67c7853dd7c4e027bea33bc9362096",
+  "node_id": "C_kwDOBNtYFdoAKDEwNmFlOWNlZGM2N2M3ODUzZGQ3YzRlMDI3YmVhMzNiYzkzNjIwOTY",
+  "commit": {
+   "author": {
+    "name": "Christophe Bedard",
+    "email": "bedard.christophe@gmail.com",
+    "date": "2026-11-27T08:55:18Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-27T08:55:18Z"
+   },
+   "message": "Stop warning about RCUTILS_CONSOLE_STDOUT_LINE_BUFFERED (#614)\n\n`RCUTILS_CONSOLE_STDOUT_LINE_BUFFERED` has been ignored since\nhttps://github.com/ros2/rcutils/pull/196 (Foxy) in favor of\n`RCUTILS_LOGGING_USE_STDOUT` and `RCUTILS_LOGGING_BUFFERED_STREAM`, with\na warning when it is set. Remove the warning, and stop setting it for\ntests.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "tree": {
+    "sha": "25729c121041f023d8d2fd37e4e0da890b528f83",
+    "url": "https://api.github.com/repos/ros2/rcutils/git/trees/25729c121041f023d8d2fd37e4e0da890b528f83"
+   },
+   "url": "https://api.github.com/repos/ros2/rcutils/git/commits/106ae9cedc67c7853dd7c4e027bea33bc9362096",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrCUV2CRC1aQ7uu5UhlAAAX+oQAJ+S0WHrAHRDiPcYF2C9oewk\nIPVWvzDCeDId6VHEEzZ2TC+LCClSuGhPBY5DrDYLrULZeeR2sx4xiayTNBa2RU0p\n0A9rPABSzSoCuhrd/meQnTHDBnT/o132KWNerSvyTzOxwR+7pUpHFXLUMVQhmIRa\nzI8iaq+E7DANR/pSoDEMJOsc3id8vtpmZp+PLaGAV9IUfTacq2v7ikhasn/MKci8\nV4D7gRogriXJl97Jyjdr15x9WX9QpjVONCgJQU8AhB5cTF3MOROzm7a4LDFaGbpP\nR81D8VHiiUJjulBONkhwkSi2mX+l7NmSbY6X9oSI+Mj9bTi2VPoDSq/YUbcLcOKH\n3MAzVhCibz2Nk1xkdkbieopd8R/vh4tSY3RniMCkoMH4uQGnOW3H/qy+Ws9bx97N\nrta2vmlLDUj7bnNX+BpPXvVZii62wcb1DccHrDyzjbuldI7T6oJPKD+E1aX4u5fR\nTgz8OPWGnmYrtgZC2yWUEuFynKlu7/GU+pMOMmmv86dkn8TBH4RLtUeJscqwQHGA\nQpr1AOcrwiDBrGq5fEzeT0DT3lW3gTKkZ8W3wVfB90xTHJ5sYK61zWK/O23gV3sj\nQ4MF5HNgT1fe4UhFZbsPy0MMs6hxS7tHyWN0SURpZYuh3QsKMqtZRSOhfksd+vwj\nNgtMrh4d+6rKvnOTNBbM\n=21t6\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 25729c121041f023d8d2fd37e4e0da890b528f83\nparent 8b4a13dbb1f667f8d1f4e72ed2761188e1295993\nauthor Christophe Bedard <bedard.christophe@gmail.com> 1795769718 -0800\ncommitter GitHub <noreply@github.com> 1795769718 +0100\n\nStop warning about RCUTILS_CONSOLE_STDOUT_LINE_BUFFERED (#614)\n\n`RCUTILS_CONSOLE_STDOUT_LINE_BUFFERED` has been ignored since\nhttps://github.com/ros2/rcutils/pull/196 (Foxy) in favor of\n`RCUTILS_LOGGING_USE_STDOUT` and `RCUTILS_LOGGING_BUFFERED_STREAM`, with\na warning when it is set. Remove the warning, and stop setting it for\ntests.\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+    "verified_at": "2026-11-27T08:55:19Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rcutils/commits/106ae9cedc67c7853dd7c4e027bea33bc9362096",
+  "html_url": "https://github.com/ros2/rcutils/commit/106ae9cedc67c7853dd7c4e027bea33bc9362096",
+  "comments_url": "https://api.github.com/repos/ros2/rcutils/commits/106ae9cedc67c7853dd7c4e027bea33bc9362096/comments",
+  "author": {
+   "login": "christophebedard",
+   "id": 3717345,
+   "node_id": "MDQ6VXNlcjM3MTczNDU=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/3717345?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/christophebedard",
+   "html_url": "https://github.com/christophebedard",
+   "followers_url": "https://api.github.com/users/christophebedard/followers",
+   "following_url": "https://api.github.com/users/christophebedard/following{/other_user}",
+   "gists_url": "https://api.github.com/users/christophebedard/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/christophebedard/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/christophebedard/subscriptions",
+   "organizations_url": "https://api.github.com/users/christophebedard/orgs",
+   "repos_url": "https://api.github.com/users/christophebedard/repos",
+   "events_url": "https://api.github.com/users/christophebedard/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/christophebedard/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "8b4a13dbb1f667f8d1f4e72ed2761188e1295993",
+    "url": "https://api.github.com/repos/ros2/rcutils/commits/8b4a13dbb1f667f8d1f4e72ed2761188e1295993",
+    "html_url": "https://github.com/ros2/rcutils/commit/8b4a13dbb1f667f8d1f4e72ed2761188e1295993"
+   }
+  ]
+ }
+]

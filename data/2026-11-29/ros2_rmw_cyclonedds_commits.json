@@ -1,0 +1,166 @@
+[
+ {
+  "sha": "546bd02e65d505277236ec88270df3390b0fef73",
+  "node_id": "C_kwDOCFxtptoAKDU0NmJkMDJlNjVkNTA1Mjc3MjM2ZWM4ODI3MGRmMzM5MGIwZmVmNzM",
+  "commit": {
+   "author": {
+    "name": "Milan Vukov",
+    "email": "mvukov@gmail.com",
+    "date": "2026-11-26T08:27:27Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-26T08:27:27Z"
+   },
+   "message": "Initialize ArrayValueType::m_is_self_contained (#646)\n\nThe constructor left it uninitialized, so is_self_contained() of any\nmessage type with a fixed-size array member was undefined. This made\nloan availability (and DDS_DATA_TYPE_IS_MEMCPY_SAFE) random. Derive it\nfrom the element type.\n\nSigned-off-by: Milan Vukov <mvukov@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "074d384a93c67c48346a3b201564d59682f5549f",
+    "url": "https://api.github.com/repos/ros2/rmw_cyclonedds/git/trees/074d384a93c67c48346a3b201564d59682f5549f"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_cyclonedds/git/commits/546bd02e65d505277236ec88270df3390b0fef73",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrB+1vCRC1aQ7uu5UhlAAAT3cQAHgLxgtkpK0W8IRym81tZDKF\ncCcLNZYSmBaCPAXRHWi/3/6R2uSOgUA9nhuHgMUKJ4NguCVjdgANuud4g60uxy2i\nUvV9vMRtnfKd8tUTjHTVx7003V4eI/rd0eFeNYUCn+6aMkb/GGdeyR9Lmn7DrEKO\n7pjk1cvswCqPTJsyCvhlxV+gCv3nxbUKz9jx05Dm0XMWMummoxe6PS5iPUMVcNnC\nH3t4p35A4F3wLVh+hxcV7EEu+0jBBn8E1WQz7cYFJLHxSnBVDSkgTkc5IxOwrYB+\nu7bim+4pjm40+aij+nci7iaJ207exC3TR3U++BS2rMKsVM6L+04lZB8ETTiLzyYE\nbD0E1WqY3Y7wu7pgq3ie95W+hwHy/nbnOZwcaYT+C13DcYqqcSAZ2lYYKfk9ENEt\nLQQmAOQieB2MimcVABRq+vWVmljQg7q8U/U9D5HPJewjSSzYb5O3z0LIgYDFvNmw\n3Mr1BLA03du8EoQ7bppldPOP6uKKksV3JOkYOKllqH4jcdMcjB02ScDlJBKIfOAA\nObVHIID41L77mTZMcx9OcbC7mgMATbnMuMRSAfq1n6+PQVnKPYNU6L8J8qZkIVf4\nuuvUuAGxKzHdvPhpab3ewVBFYZMe+c7JZzUGriA4ad5sbJ3MQKrtdIFaWe6BztNd\nhg+gJzfEsFt5MC47nkqP\n=2x+g\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 074d384a93c67c48346a3b201564d59682f5549f\nparent e6dcc8596ba4db827de7273a0037f9e811413328\nauthor Milan Vukov <mvukov@gmail.com> 1795681647 +0100\ncommitter GitHub <noreply@github.com> 1795681647 +0100\n\nInitialize ArrayValueType::m_is_self_contained (#646)\n\nThe constructor left it uninitialized, so is_self_contained() of any\nmessage type with a fixed-size array member was undefined. This made\nloan availability (and DDS_DATA_TYPE_IS_MEMCPY_SAFE) random. Derive it\nfrom the element type.\n\nSigned-off-by: Milan Vukov <mvukov@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+    "verified_at": "2026-11-26T08:27:28Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_cyclonedds/commits/546bd02e65d505277236ec88270df3390b0fef73",
+  "html_url": "https://github.com/ros2/rmw_cyclonedds/commit/546bd02e65d505277236ec88270df3390b0fef73",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_cyclonedds/commits/546bd02e65d505277236ec88270df3390b0fef73/comments",
+  "author": {
+   "login": "mvukov",
+   "id": 2706319,
+   "node_id": "MDQ6VXNlcjI3MDYzMTk=",
+   "avatar_url": "https://avatars.githubusercontent.com/u/2706319?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/mvukov",
+   "html_url": "https://github.com/mvukov",
+   "followers_url": "https://api.github.com/users/mvukov/followers",
+   "following_url": "https://api.github.com/users/mvukov/following{/other_user}",
+   "gists_url": "https://api.github.com/users/mvukov/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/mvukov/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/mvukov/subscriptions",
+   "organizations_url": "https://api.github.com/users/mvukov/orgs",
+   "repos_url": "https://api.github.com/users/mvukov/repos",
+   "events_url": "https://api.github.com/users/mvukov/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/mvukov/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "e6dcc8596ba4db827de7273a0037f9e811413328",
+    "url": "https://api.github.com/repos/ros2/rmw_cyclonedds/commits/e6dcc8596ba4db827de7273a0037f9e811413328",
+    "html_url": "https://github.com/ros2/rmw_cyclonedds/commit/e6dcc8596ba4db827de7273a0037f9e811413328"
+   }
+  ]
+ },
+ {
+  "sha": "e6dcc8596ba4db827de7273a0037f9e811413328",
+  "node_id": "C_kwDOCFxtptoAKGU2ZGNjODU5NmJhNGRiODI3ZGU3MjczYTAwMzdmOWU4MTE0MTMzMjg",
+  "commit": {
+   "author": {
+    "name": "Tomoya Fujita",
+    "email": "fujita.tomoya@triorb.co.jp",
+    "date": "2026-11-24T09:01:45Z"
+   },
+   "committer": {
+    "name": "GitHub",
+    "email": "noreply@github.com",
+    "date": "2026-11-24T09:01:45Z"
+   },
+   "message": "Make rmw_send_response take a const response (#640)\n\nUpdate rmw_send_response to take const void * ros_response. The internal rmw_send_response_request helper already took a const pointer, so no behavior changes.\n\nCompanion change for ros2/rmw#437, which makes rmw_send_response take a const void * ros_response. A response only needs to be read to be serialized and sent, so the pointer should be const, consistent with rmw_send_request.\n\nSigned-off-by: Tomoya Fujita <fujita.tomoya@triorb.co.jp>\nCo-authored-by: Claude Fable 5.1 <noreply@anthropic.com>",
+   "tree": {
+    "sha": "31e00c1eebd9d5d498faed44d5b680277aa394e9",
+    "url": "https://api.github.com/repos/ros2/rmw_cyclonedds/git/trees/31e00c1eebd9d5d498faed44d5b680277aa394e9"
+   },
+   "url": "https://api.github.com/repos/ros2/rmw_cyclonedds/git/commits/e6dcc8596ba4db827de7273a0037f9e811413328",
+   "comment_count": 0,
+   "verification": {
+    "verified": true,
+    "reason": "valid",
+    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBVJ5CRC1aQ7uu5UhlAAA1w4QACCZU/7JKTgYClZiJvTZ7PeQ\nWUOnse+z0LVCCb5p1IJOwKz6RvN2el+KDENcWtuBfL0lfKl1VuN+9kCa0TJojGxa\n8ILRTXB5l2llagKxh0HOwRgIDx4hMzQYrDrPs8IVE0AYKIPbmDd7XpnO9AftbifZ\niMpVVZFvXfqO1v+UexjIGBy1/oMk4YCNj+pgWASKsb4+iJRGZXIcu1bEe2WiO8eW\nhJtWRlcrsF5HZ+FSh9DZGs5eWbyoq4lsZqeZmbOMAhE0CZKQKg4kPcpFx6VfpI80\nTHFpd9wgjLG42dCGOWZOHZTVeECK4V1QFsU4JT78Dx+5B/juJE/y0cggoqw29tx1\n4LJZUq45I1JzBQGT3I2GCCz7KM7Ma/zP9wdRY+mIrwHZBpnb1pga+BoW2XvyX+AI\ntgk7qAvNekyNZJjYct8YJYMcO1qLUa7UUL6XoDEtAuTfkMG/aRsOz1n/qDGNX8bW\niNdkkuY0kIB30VGzvHbx5Zzk1/CDscIwngrGd2iQg8UcxyFOFy7YYFcjcdp8o5gV\nuaMXLreof/1J/mS2oJvu9JBlwSV7656VQfOju6X9VE9a1BLQp0sAy12ORwhoskYy\n3LHL3yCsoGf1TTnoX/PQrxMd2r74BGk05eOiYYU2/CPbT6eIJTVgWDIFTvg6uYzB\nn6mj1RNx6jeuwLMJTnA5\n=ulrY\n-----END PGP SIGNATURE-----\n",
+    "payload": "tree 31e00c1eebd9d5d498faed44d5b680277aa394e9\nparent 13fc15678f520eb93a8923f533fd9603e065a5a9\nauthor Tomoya Fujita <fujita.tomoya@triorb.co.jp> 1795510905 +0900\ncommitter GitHub <noreply@github.com> 1795510905 +0100\n\nMake rmw_send_response take a const response (#640)\n\nUpdate rmw_send_response to take const void * ros_response. The internal rmw_send_response_request helper already took a const pointer, so no behavior changes.\n\nCompanion change for ros2/rmw#437, which makes rmw_send_response take a const void * ros_response. A response only needs to be read to be serialized and sent, so the pointer should be const, consistent with rmw_send_request.\n\nSigned-off-by: Tomoya Fujita <fujita.tomoya@triorb.co.jp>\nCo-authored-by: Claude Fable 5.1 <noreply@anthropic.com>",
+    "verified_at": "2026-11-24T09:01:46Z"
+   }
+  },
+  "url": "https://api.github.com/repos/ros2/rmw_cyclonedds/commits/e6dcc8596ba4db827de7273a0037f9e811413328",
+  "html_url": "https://github.com/ros2/rmw_cyclonedds/commit/e6dcc8596ba4db827de7273a0037f9e811413328",
+  "comments_url": "https://api.github.com/repos/ros2/rmw_cyclonedds/commits/e6dcc8596ba4db827de7273a0037f9e811413328/comments",
+  "author": {
+   "login": "fujitatomoya",
+   "id": 43395114,
+   "node_id": "MDQ6VXNlcjQzMzk1MTE0",
+   "avatar_url": "https://avatars.githubusercontent.com/u/43395114?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/fujitatomoya",
+   "html_url": "https://github.com/fujitatomoya",
+   "followers_url": "https://api.github.com/users/fujitatomoya/followers",
+   "following_url": "https://api.github.com/users/fujitatomoya/following{/other_user}",
+   "gists_url": "https://api.github.com/users/fujitatomoya/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/fujitatomoya/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/fujitatomoya/subscriptions",
+   "organizations_url": "https://api.github.com/users/fujitatomoya/orgs",
+   "repos_url": "https://api.github.com/users/fujitatomoya/repos",
+   "events_url": "https://api.github.com/users/fujitatomoya/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/fujitatomoya/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "committer": {
+   "login": "web-flow",
+   "id": 19864447,
+   "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+   "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/web-flow",
+   "html_url": "https://github.com/web-flow",
+   "followers_url": "https://api.github.com/users/web-flow/followers",
+   "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+   "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+   "organizations_url": "https://api.github.com/users/web-flow/orgs",
+   "repos_url": "https://api.github.com/users/web-flow/repos",
+   "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/web-flow/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "parents": [
+   {
+    "sha": "13fc15678f520eb93a8923f533fd9603e065a5a9",
+    "url": "https://api.github.com/repos/ros2/rmw_cyclonedds/commits/13fc15678f520eb93a8923f533fd9603e065a5a9",
+    "html_url": "https://github.com/ros2/rmw_cyclonedds/commit/13fc15678f520eb93a8923f533fd9603e065a5a9"
+   }
+  ]
+ }
+]
