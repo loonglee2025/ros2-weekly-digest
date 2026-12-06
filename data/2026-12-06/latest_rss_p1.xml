@@ -1,0 +1,1398 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:discourse="http://www.discourse.org/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Open Robotics Discourse - Latest topics</title>
+    <link>https://discourse.openrobotics.org/latest?page=1</link>
+    <description>Latest topics</description>
+    
+    <atom:link href="https://discourse.openrobotics.org/latest.rss?page=1" rel="self" type="application/rss+xml" />
+    <atom:link href="https://discourse.openrobotics.org/latest.md?page=1" rel="alternate" type="text/markdown" />
+      <lastBuildDate>Tue, 01 Dec 2026 18:23:05 +0000</lastBuildDate>
+        <item>
+          <title>Community Meeting #68 - December 7, 2026 @ 4pm UTC</title>
+          <dc:creator><![CDATA[robwoolley]]></dc:creator>
+          <category>OpenEmbedded</category>
+          <description><![CDATA[
+            <p>Our next meeting is coming up on Monday. It will be the last one in 2026.</p>
+<ul>
+<li>Testing the new Edge AI support on hardware</li>
+<li>Testing SDK workflows with devcontainers and colcon-buildx</li>
+<li>GitHub CI Runners for PRs</li>
+</ul>
+<p>See more details here: <a href="https://github.com/ros/meta-ros/discussions/1891" rel="noopener nofollow ugc">Community Meeting #67 - November 23rd, 2026 @ 4pm UTC · ros/meta-ros · Discussion #1891 · GitHub</a></p>
+<h1><a name="p-121297-meeting-details-1" class="anchor" href="https://discourse.openrobotics.org#p-121297-meeting-details-1" aria-label="Heading link"></a><strong>Meeting Details</strong></h1>
+<ul>
+<li>
+<p><strong>Date/Time</strong></p>
+<ul>
+<li>Monday, December 7th, 2026 @ 4pm UTC, (5pm CEST / 11am EDT / 8am PDT)</li>
+</ul>
+</li>
+<li>
+<p><strong>Google Meet</strong><br>
+Video call link: <a href="https://meet.google.com/bxp-triq-yvr" class="inline-onebox" rel="noopener nofollow ugc">Google Meet meeting</a><br>
+Dial-in numbers: <a href="https://meet.google.com/tel/fom-qmmu-nnw?pin=8216926365973" rel="noopener nofollow ugc">https://meet.google.com/tel/fom-qmmu-nnw?pin=8216926365973</a></p>
+</li>
+</ul>
+<p>To chat about meta-ros before then, come find us on the Open Robotics Zulip Channel: <a href="https://openrobotics.zulipchat.com/#narrow/channel/526059-OpenEmbedded" title="https://openrobotics.zulipchat.com/#narrow/channel/526059-OpenEmbedded" rel="noopener nofollow ugc">#OpenEmbedded - Open Source Robotics Foundation - Zulip</a></p>
+<p>Catch up on our meeting minutes here: <a href="https://github.com/ros/meta-ros/discussions/categories/meeting-minutes" title="https://github.com/ros/meta-ros/discussions/categories/meeting-minutes" rel="noopener nofollow ugc">ROS OpenEmbedded Community Meeting Minutes · Discussions · GitHub</a>)</p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/community-meeting-68-december-7-2026-4pm-utc/60480">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/community-meeting-68-december-7-2026-4pm-utc/60480</link>
+          <pubDate>Tue, 01 Dec 2026 18:23:05 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60480</guid>
+          <source url="https://discourse.openrobotics.org/t/community-meeting-68-december-7-2026-4pm-utc/60480.rss">Community Meeting #68 - December 7, 2026 @ 4pm UTC</source>
+        </item>
+        <item>
+          <title>Preparing for Lyrical Sync 2026-12-03</title>
+          <dc:creator><![CDATA[sloretz]]></dc:creator>
+          <category>Packaging and Release Management</category>
+          <description><![CDATA[
+            <p>Hello Lyrical maintainers!</p>
+<p>Starting now, I will be holding new Lyrical <a href="https://github.com/ros/rosdistro/" rel="noopener nofollow ugc">ros/rosdistro</a> release PRs with a plan to sync ROS Lyrical packages to the main apt repo on 2026-12-03. Please comment here if there are any issues I should know about before performing the sync.</p>
+<p>There are currently <a href="https://repo.ros2.org/status_page/ros_lyrical_default.html?q=SYNC" rel="noopener nofollow ugc">761 packages</a> waiting to sync and <a href="https://repo.ros2.org/status_page/ros_lyrical_default.html?q=REGRESSION" rel="noopener nofollow ugc">98 regressions</a> - though that’s because the buildfarm is currently rebuilding packages.</p>
+            <p><small>3 posts - 1 participant</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/preparing-for-lyrical-sync-2026-12-03/60475">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/preparing-for-lyrical-sync-2026-12-03/60475</link>
+          <pubDate>Tue, 01 Dec 2026 16:39:52 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60475</guid>
+          <source url="https://discourse.openrobotics.org/t/preparing-for-lyrical-sync-2026-12-03/60475.rss">Preparing for Lyrical Sync 2026-12-03</source>
+        </item>
+        <item>
+          <title>Support Open Source this Holiday Season!</title>
+          <dc:creator><![CDATA[Katherine_Scott]]></dc:creator>
+          <category>Community News</category>
+          <description><![CDATA[
+            <h1><a name="p-121286-support-open-source-this-holiday-season-1" class="anchor" href="https://discourse.openrobotics.org#p-121286-support-open-source-this-holiday-season-1" aria-label="Heading link"></a>Support Open Source this Holiday Season!</h1>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/8/6/86488429e8c1e87b6e3082e214dea7cffc7b6eac.jpeg" data-download-href="/uploads/short-url/j9VltDEDiata3NwLNmnobEVMD9i.jpeg?dl=1" title="The OSRF Build Farm (3)"><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/8/6/86488429e8c1e87b6e3082e214dea7cffc7b6eac_2_517x291.jpeg" alt="The OSRF Build Farm (3)" data-base62-sha1="j9VltDEDiata3NwLNmnobEVMD9i" width="517" height="291" srcset="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/8/6/86488429e8c1e87b6e3082e214dea7cffc7b6eac_2_517x291.jpeg, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/8/6/86488429e8c1e87b6e3082e214dea7cffc7b6eac_2_775x436.jpeg 1.5x, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/8/6/86488429e8c1e87b6e3082e214dea7cffc7b6eac_2_1034x582.jpeg 2x" data-dominant-color="419D63"></a></div><p></p>
+<p>Hi Everyone,</p>
+<p>It is Giving Tuesday, and we are launching our annual campaign to keep the heart of our open source community beating strong. If the pre-compiled packages from our Build Farm have saved you and your team time, please consider giving back this holiday season by becoming a<a href="https://donorbox.org/buildfarm-backer"> Build Farm Backer</a> <img src="https://emoji.discourse-cdn.com/noto/wrapped_gift.png?v=16" title=":wrapped_gift:" class="emoji" alt=":wrapped_gift:" loading="lazy" width="20" height="20"> and supporting our most critical (and most expensive) resource, the<a href="https://build.ros2.org/"> Open Robotics Build Farm</a>. The OSRF is a registered 501(c)3 nonprofit, making all your contributions tax-deductible in the US.</p>
+<p>The Open Robotics Build Farm is the silent engine powering global robotics development, and we need the community’s support, and the support of your employers, to keep it running safely and sustainably. Every time you run “<code>sudo apt update ros2-\*</code>” you are downloading pre-compiled ROS or Gazebo packages from a massive, complex operation called the Open Robotics Build Farm.</p>
+<p>To make that magic happen, <strong>we operate one of the largest public Jenkins instances in the entire world</strong>. It is a massive infrastructure footprint that takes serious resources to keep secure, updated, and highly available. <strong>It is also our single largest ongoing expense.</strong> Keeping the Build Farm running requires numerous AWS instances running around the clock to compile, test, and distribute thousands of packages. It also requires our infrastructure lead <a class="mention" href="https://discourse.openrobotics.org/u/cottsay">@cottsay</a>, and a tireless team of expert build farmers, <a class="mention" href="https://discourse.openrobotics.org/u/claraberendsen">@claraberendsen</a>, <a class="mention" href="https://discourse.openrobotics.org/u/miguelgonrod">@miguelgonrod</a>, <a class="mention" href="https://discourse.openrobotics.org/u/crola1702">@Crola1702</a>, and <a class="mention" href="https://discourse.openrobotics.org/u/blast545">@Blast545</a>. This team manages core development tooling,<a href="https://osrf.github.io/buildfarm-tools/dashboard/index.html"> fights flaky tests</a> and failed instances, keeps our documentation and index websites live, maintains the OSRF domains, and quickly responds to system incidents.</p>
+<p>To give you an idea of the scale of the Open Robotics Build Farm I’ve included a few stats below.</p>
+<ul>
+<li>In the past 30 days we’ve done 4,767 hours of ROS builds.</li>
+<li>In the last 30 days we’ve performed 1,854 individual ROS CI jobs totaling 3,333 hours of compute (~139 days)!</li>
+<li>In the last 30 days we’ve done 1,140 hours of nightly ROS builds for core packages.</li>
+<li>In the last 30 days we’ve run 760 Gazebo Build Farm jobs.</li>
+<li>We’ve built over 6362 Gazebo Debian packages in the past 30 days.</li>
+<li>In the past 30 days we’ve completed 2,498 Gazebo CI Builds and 2,761 Gazebo PR builds.</li>
+</ul>
+<p>Because we deeply value your privacy, we do not track our users. This means we cannot easily reach out individually when we need help, which is why public campaigns like this are so vital. If the pre-compiled packages from our Build Farm have saved you and your team time, please consider giving back this holiday season, and please help us spread the word by <a href="https://donorbox.org/buildfarm-backer">sharing this campaign with your networks and colleagues.</a></p>
+<p><strong>Also, you can and should get your employer involved!</strong> Talk to your company about the business value of our infrastructure. Remind them that the Build Farm does not just save their engineers countless hours of compilation time, but it also ensures they are deploying secure, stable, and up-to-date software.</p>
+<p><img src="https://emoji.discourse-cdn.com/noto/shirt.png?v=16" title=":shirt:" class="emoji" alt=":shirt:" loading="lazy" width="20" height="20"> If you are looking for a different way to support our projects <a href="https://open-robotics-shop.fourthwall.com/">all of our OSRF swag is 20-30% off until the end of the year</a>. All profits from our swag sales go directly to the OSRF.</p>
+<p>Finally, thank you for helping us keep the open-source robotics community strong, secure, and ready for the future!</p>
+            <p><small>3 posts - 2 participants</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/support-open-source-this-holiday-season/60474">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/support-open-source-this-holiday-season/60474</link>
+          <pubDate>Tue, 01 Dec 2026 16:37:53 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60474</guid>
+          <source url="https://discourse.openrobotics.org/t/support-open-source-this-holiday-season/60474.rss">Support Open Source this Holiday Season!</source>
+        </item>
+        <item>
+          <title>Kilted Kaiju Officially End-of-Life + Swag Sale</title>
+          <dc:creator><![CDATA[Katherine_Scott]]></dc:creator>
+          <category>ROS General</category>
+          <description><![CDATA[
+            <h1><a name="p-121284-kilted-kaiju-officially-end-of-life-swag-sale-1" class="anchor" href="https://discourse.openrobotics.org#p-121284-kilted-kaiju-officially-end-of-life-swag-sale-1" aria-label="Heading link"></a>Kilted Kaiju Officially End-of-Life + Swag Sale</h1>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/f/8/f8bc82c6d2f88b9b47ba1b7cbcfb4dc1e2cc715b.png" data-download-href="/uploads/short-url/zuqij7wl3fVMmYQTWKbdc9ufzt1.png?dl=1" title="KiltedKaiju_NoBackground"><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/f/8/f8bc82c6d2f88b9b47ba1b7cbcfb4dc1e2cc715b_2_250x250.png" alt="KiltedKaiju_NoBackground" data-base62-sha1="zuqij7wl3fVMmYQTWKbdc9ufzt1" width="250" height="250" srcset="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/f/8/f8bc82c6d2f88b9b47ba1b7cbcfb4dc1e2cc715b_2_250x250.png, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/f/8/f8bc82c6d2f88b9b47ba1b7cbcfb4dc1e2cc715b_2_375x375.png 1.5x, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/f/8/f8bc82c6d2f88b9b47ba1b7cbcfb4dc1e2cc715b_2_500x500.png 2x" data-dominant-color="92842A"></a></div><p></p>
+<p>Our dear friend and beloved distro, ROS Kilted Kaiju, is now officially end-of-life. I would like to take a moment to thank our Kilted ROS Boss Scott Logan (<a class="mention" href="https://discourse.openrobotics.org/u/cottsay">@cottsay</a>) and our ROS 2 maintainers, committers, contributors, and users. <a href="https://discourse.openrobotics.org/t/ros-2-kilted-kaiju-release/43902">Kilted Kaiju was released in May 2025</a> and was a short-term ROS 2 release with an 18-month service lifetime.</p>
+<p>What does End-of-Life mean exactly? It means we will no longer merge bug fixes, security patches, or updates for Kilted. We will also no longer produce new binary packages for Kilted. Binaries for Kilted will remain available indefinitely, <a href="https://github.com/ros/rosdistro/pull/55861">but after the final sync is merged,</a> they will no longer be updated.</p>
+<p><em>Kilted users are encouraged to update their systems to ROS 2 Lyrical Luth as soon as possible.</em></p>
+<p>As a goodbye to Kilted, and to make your holiday shopping easier, <a href="https://open-robotics-shop.fourthwall.com/">we are offering 30% off ROS 2 Kilted Kaiju merchandise in the Open Robotics FourthWall shop</a>. All other Open Robotics swag is 20% off. All proceeds from the sale of Open Robotics swag goes directly to the <a href="https://www.openrobotics.org/donate">Open Source Robotics Foundation, a 501(c)3 non-profit organization in the United States</a>.</p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/kilted-kaiju-officially-end-of-life-swag-sale/60473">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/kilted-kaiju-officially-end-of-life-swag-sale/60473</link>
+          <pubDate>Tue, 01 Dec 2026 15:56:21 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60473</guid>
+          <source url="https://discourse.openrobotics.org/t/kilted-kaiju-officially-end-of-life-swag-sale/60473.rss">Kilted Kaiju Officially End-of-Life + Swag Sale</source>
+        </item>
+        <item>
+          <title>Foxy documentation is still accessible as &quot;latest&quot;</title>
+          <dc:creator><![CDATA[Hugal31]]></dc:creator>
+          <category>ROS General</category>
+          <description><![CDATA[
+            <p>When searching for documentation on rclcpp API online, I often end up on <a href="https://docs.ros2.org/latest/api/" rel="noopener nofollow ugc">https://docs.ros2.org/latest/api/</a>, such as <a href="https://docs.ros2.org/latest/api/rclcpp/classrclcpp_1_1ClientBase.html" rel="noopener nofollow ugc">https://docs.ros2.org/latest/api/rclcpp/classrclcpp_1_1ClientBase.html</a></p>
+<p>Those links say “latest” but actually date back to Foxy. <a href="https://discourse.openrobotics.org/t/new-packages-and-patch-release-for-humble-hawksbill-2022-11-23/28495/9">This comment</a> suggested it should have been removed some time ago. It was not and it still often in the first few search results, proudly showing “latest”.</p>
+<p>I think the “latest/api” links should be removed, or at least redirect to “foxy/api”.</p>
+            <p><small>2 posts - 2 participants</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/foxy-documentation-is-still-accessible-as-latest/60471">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/foxy-documentation-is-still-accessible-as-latest/60471</link>
+          <pubDate>Tue, 01 Dec 2026 15:45:20 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60471</guid>
+          <source url="https://discourse.openrobotics.org/t/foxy-documentation-is-still-accessible-as-latest/60471.rss">Foxy documentation is still accessible as &quot;latest&quot;</source>
+        </item>
+        <item>
+          <title>UTXR: Native XR app for teleop, control, and body retargeting — Quest and PICO APKs available</title>
+          <dc:creator><![CDATA[rob_li]]></dc:creator>
+          <category>Projects</category>
+          <description><![CDATA[
+            <p>Hi everyone,</p>
+<p>I’ve been working on an open-source project that turns standalone XR device into reusable motion input devices for ROS 2.</p>
+<p>UTXR publishes tracking data directly through CycloneDDS, without requiring a separate ROS–TCP bridge in the validated setup. Developers can use the prebuilt headset app instead of setting up their own Unity or OpenXR project.</p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/f/0/f01d298ac42bdb348f5c4f09fd1edebaebc37ea6.jpeg" data-download-href="/uploads/short-url/yg94vO7aUvO05XD4jvY1OeKlAj4.jpeg?dl=1" title="UTXR" rel="noopener nofollow ugc"><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/f/0/f01d298ac42bdb348f5c4f09fd1edebaebc37ea6_2_690x338.jpeg" alt="UTXR" data-base62-sha1="yg94vO7aUvO05XD4jvY1OeKlAj4" width="690" height="338" srcset="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/f/0/f01d298ac42bdb348f5c4f09fd1edebaebc37ea6_2_690x338.jpeg, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/f/0/f01d298ac42bdb348f5c4f09fd1edebaebc37ea6_2_1035x507.jpeg 1.5x, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/f/0/f01d298ac42bdb348f5c4f09fd1edebaebc37ea6_2_1380x676.jpeg 2x" data-dominant-color="E0DFDE"></a></div><p></p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/0/9/09bf774f1265d94dab7911f87ef6adce77be36ac.jpeg" data-download-href="/uploads/short-url/1oevHEbR3rS2dcICWOgTR3LCU2M.jpeg?dl=1" title="UTXR-body" rel="noopener nofollow ugc"><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/0/9/09bf774f1265d94dab7911f87ef6adce77be36ac_2_690x388.jpeg" alt="UTXR-body" data-base62-sha1="1oevHEbR3rS2dcICWOgTR3LCU2M" width="690" height="388" srcset="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/0/9/09bf774f1265d94dab7911f87ef6adce77be36ac_2_690x388.jpeg, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/0/9/09bf774f1265d94dab7911f87ef6adce77be36ac_2_1035x582.jpeg 1.5x, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/0/9/09bf774f1265d94dab7911f87ef6adce77be36ac_2_1380x776.jpeg 2x" data-dominant-color="56554F"></a></div><p></p>
+<p>Currently available:</p>
+<ul>
+<li>
+<p>Head and controller poses and velocities, simulated body tracking</p>
+</li>
+<li>
+<p>Hand tracking with 26 joints per hand</p>
+</li>
+<li>
+<p>Controller button and joystick inputs</p>
+</li>
+<li>
+<p>Tracking-state reporting and configurable input processing</p>
+</li>
+<li>
+<p>APKs for Quest 3/3S and PICO 4 Ultra</p>
+</li>
+</ul>
+<p>The basic setup is to install the APK, connect the headset and ROS 2 receiver to the same network, and enable data publishing.</p>
+<p>On the ROS 2 side:</p>
+<pre data-code-wrap="bash"><code class="lang-bash">export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
+ros2 topic list
+ros2 topic echo /xr/head/pose
+</code></pre>
+<p>I’m also experimenting with body representation and live 3D spatial video for remote interaction.</p>
+<p>I’m currently looking for practical use cases, particularly from developers working with MoveIt, LeRobot, robot simulation or custom ROS 2 devices. If you need XR input for an existing project, I’d be happy to help with the integration.</p>
+<p>Video:</p>
+<p><a href="https://github.com/LiBinZyu/unified-teleop-xr/blob/main/doc/UTXR-hand.mp4" rel="noopener nofollow ugc">https://github.com/LiBinZyu/unified-teleop-xr/blob/main/doc/UTXR-hand.mp4</a></p>
+<p>Source code:</p><aside class="onebox githubrepo github-onebox" data-onebox-src="https://github.com/LiBinZyu/unified-teleop-xr">
+    <header class="source github-onebox__header">
+  <span class="github-onebox__label" role="img" aria-label="Repository" title="Repository">
+    <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"></path></svg>
+    <span>Repository</span>
+  </span>
+    <a class="github-onebox__repo" href="https://github.com/LiBinZyu/unified-teleop-xr" target="_blank" rel="noopener nofollow ugc">
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"></path></svg>
+      <span>LiBinZyu/unified-teleop-xr</span>
+    </a>
+</header>
+
+
+  <article class="onebox-body">
+    <div class="github-row" data-github-private-repo="false">
+  <img width="690" height="344" src="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/7/d/7d0a44a0a165882b5b9a34e801fc4468dfbf6188_2_690x344.png" class="thumbnail" data-dominant-color="F2EEF6">
+
+  <h3><a href="https://github.com/LiBinZyu/unified-teleop-xr" target="_blank" rel="noopener nofollow ugc">GitHub - LiBinZyu/unified-teleop-xr: Unified Teleop XR publishes XR input data directly...</a></h3>
+
+    <p><span class="github-repo-description">Unified Teleop XR publishes XR input data directly as ready-to-use DDS/ROS 2 topic streams.</span></p>
+</div>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+
+<p>APK downloads:</p>
+<p><a href="https://github.com/LiBinZyu/unified-teleop-xr/releases" rel="noopener nofollow ugc">https://github.com/LiBinZyu/unified-teleop-xr/releases</a></p>
+<p>MIT licensed.</p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/utxr-native-xr-app-for-teleop-control-and-body-retargeting-quest-and-pico-apks-available/60470">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/utxr-native-xr-app-for-teleop-control-and-body-retargeting-quest-and-pico-apks-available/60470</link>
+          <pubDate>Tue, 01 Dec 2026 15:20:29 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60470</guid>
+          <source url="https://discourse.openrobotics.org/t/utxr-native-xr-app-for-teleop-control-and-body-retargeting-quest-and-pico-apks-available/60470.rss">UTXR: Native XR app for teleop, control, and body retargeting — Quest and PICO APKs available</source>
+        </item>
+        <item>
+          <title>pnc-diag-mcp: small offline Python tool for inspecting ROS 2 MCAP/DB3 bags without a ROS install</title>
+          <dc:creator><![CDATA[VictorLiu0725]]></dc:creator>
+          <category>Projects</category>
+          <description><![CDATA[
+            <p>Hi everyone,</p>
+<p>I put together a small Apache-2.0 Python tool called pnc-diag-mcp for doing quick offline checks on ROS 2 .mcap / .db3 (and ROS 1 .bag) recordings without needing a local ROS 2 environment or Docker setup.</p>
+<p>I normally use PlotJuggler when I need to actually plot and dig into signals, but when going through lots of large Nav2 / Autoware bags I wanted a quick CLI step first to check topic rates, P95 jitter, timestamp gaps, and clock jumps before opening a GUI. It reads timestamps directly without full deserialization, supports YAML topic mapping for Nav2 and Autoware, includes a synthetic MCAP generator for testing, and wraps the read-only inspect commands in a simple stdio MCP server.</p>
+<p>Code is here if anyone wants to take a look:</p><aside class="onebox githubrepo github-onebox" data-onebox-src="https://github.com/VictorLiu0725/pnc-diag-mcp">
+    <header class="source github-onebox__header">
+  <span class="github-onebox__label" role="img" aria-label="Repository" title="Repository">
+    <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"></path></svg>
+    <span>Repository</span>
+  </span>
+    <a class="github-onebox__repo" href="https://github.com/VictorLiu0725/pnc-diag-mcp" target="_blank" rel="noopener nofollow ugc">
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"></path></svg>
+      <span>VictorLiu0725/pnc-diag-mcp</span>
+    </a>
+</header>
+
+
+  <article class="onebox-body">
+    <div class="github-row" data-github-private-repo="false">
+  <img width="690" height="344" src="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/f/b/fbed55243a0e9f470a96903a18046af06107398a_2_690x344.png" class="thumbnail" data-dominant-color="EAEDEC">
+
+  <h3><a href="https://github.com/VictorLiu0725/pnc-diag-mcp" target="_blank" rel="noopener nofollow ugc">GitHub - VictorLiu0725/pnc-diag-mcp: Read-only ROS bag and MCAP inspection for PNC and...</a></h3>
+
+    <p><span class="github-repo-description">Read-only ROS bag and MCAP inspection for PNC and LiDAR-SLAM, with timing audits, signal mapping, and an MCP Agent Skill.</span></p>
+</div>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+
+<p>You can test it without your own bag via:</p>
+<pre data-code-wrap="bash"><code class="lang-bash">pip install pnc-diag-mcp
+python -m fault_sim_kit.generator
+pnc-diag inspect data/golden/case_01_tf_jump
+</code></pre>
+<p>Curious if others here have lightweight scripts they run in CI to catch bad bag timestamps or dropped topics early.</p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/pnc-diag-mcp-small-offline-python-tool-for-inspecting-ros-2-mcap-db3-bags-without-a-ros-install/60469">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/pnc-diag-mcp-small-offline-python-tool-for-inspecting-ros-2-mcap-db3-bags-without-a-ros-install/60469</link>
+          <pubDate>Tue, 01 Dec 2026 15:09:48 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60469</guid>
+          <source url="https://discourse.openrobotics.org/t/pnc-diag-mcp-small-offline-python-tool-for-inspecting-ros-2-mcap-db3-bags-without-a-ros-install/60469.rss">pnc-diag-mcp: small offline Python tool for inspecting ROS 2 MCAP/DB3 bags without a ROS install</source>
+        </item>
+        <item>
+          <title>embodied.guide: Independent, source-linked spec catalogue of 1,016 robots, hands, AI models &amp; teleop devices</title>
+          <dc:creator><![CDATA[yesman1]]></dc:creator>
+          <category>ROS General</category>
+          <description><![CDATA[
+            <p>Hi everyone,</p>
+<p>I wanted to share a resource we’ve been building that might be handy when evaluating or comparing robot hardware: <a href="https://embodied.guide/" rel="noopener nofollow ugc">https://embodied.guide/</a></p>
+<p>It’s a free, static, independent specification catalogue covering 1,016 entries across 438 organizations:</p>
+<ul>
+<li>408 humanoids (<code>/humanoids/</code>)</li>
+<li>180 quadrupeds (<code>/quadrupeds/</code>)</li>
+<li>77 robot arms (<code>/robot-arms/</code>)</li>
+<li>76 robot hands (<code>/robot-hands/</code>)</li>
+<li>15 mobile manipulators (<code>/mobile-manipulators/</code>)</li>
+<li>196 robot AI models (<code>/ai-models/</code>)</li>
+<li>64 data-capture &amp; teleoperation devices (<code>/data-capture/</code>)</li>
+</ul>
+<p>A few design choices:</p>
+<ul>
+<li>Every figure links to its primary source with a retrieval date.</li>
+<li>“Not stated”, “no”, and “0” are kept separate — no estimated or scraped filler values.</li>
+<li>No paid placements, no affiliate links, no editorial ratings.</li>
+<li>Side-by-side comparison, metric/imperial toggle, and an RSS feed of newly added entries at <a href="https://embodied.guide/feed.xml" class="inline-onebox" rel="noopener nofollow ugc">embodied.guide â Robot catalogue: specifications and sources</a>.</li>
+</ul>
+<p>Disclosure: I maintain embodied.guide. Feedback on missing hardware, spec fields that would be useful for ROS/robotics workflows, or corrections is very welcome (either here or via <a href="https://embodied.guide/submit/" class="inline-onebox" rel="noopener nofollow ugc">Missing entry or wrong data? · embodied.guide</a>).</p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/embodied-guide-independent-source-linked-spec-catalogue-of-1-016-robots-hands-ai-models-teleop-devices/60467">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/embodied-guide-independent-source-linked-spec-catalogue-of-1-016-robots-hands-ai-models-teleop-devices/60467</link>
+          <pubDate>Tue, 01 Dec 2026 15:03:02 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60467</guid>
+          <source url="https://discourse.openrobotics.org/t/embodied-guide-independent-source-linked-spec-catalogue-of-1-016-robots-hands-ai-models-teleop-devices/60467.rss">embodied.guide: Independent, source-linked spec catalogue of 1,016 robots, hands, AI models &amp; teleop devices</source>
+        </item>
+        <item>
+          <title>Norbit WBMS ROS2 driver, existent or ongoing efforts?</title>
+          <dc:creator><![CDATA[aldoteran]]></dc:creator>
+          <category>Marine Robotics</category>
+          <description><![CDATA[
+            <p>Hello!</p>
+<p>I’m opening this topic as a bit of due diligence on my side before committing to the development (and support) of a ROS2 driver for the Norbit’s Wideband Multibeam Sonars. I call it due diligence because it seems to be an ongoing trend that we develop a driver only to find out, after a short while, that there’s an existing one. For some reason we can never find them beforehand..</p>
+<p>Anyways, we’ve been developing and testing our AUV with <a href="https://github.com/smarc-project/norbit_wbms_driver" rel="noopener nofollow ugc">this driver</a>. It’s been ongoing work for a couple of years now, but we’ve never had the bandwidth to mature it until now. My plan is to start supporting the community-standard <a href="https://github.com/apl-ocean-engineering/marine_msgs" rel="noopener nofollow ugc">marine_acoustic_msgs</a> to ensure interoperability with the wider ROS Maritime ecosystem.</p>
+<p>To the best of my Googling/Gemini-ing skills, and after perusing the <a href="https://ros-maritime.github.io/maritime_robotic_landscape/drivers/" rel="noopener nofollow ugc">Maritime Robotic Landscape notes</a>, there doesn’t seem to be any other publicly available ROS2 driver for these sonars out there. The closest one (which I unfortunately just recently discovered…) is <a href="https://github.com/uri-ocean-robotics/norbit" rel="noopener nofollow ugc">URI’s ROS1 norbit driver/repo</a>, but this repo (and all of its forks) don’t seem to be actively maintained. We’ll try to use their implementation and that of some of its forks as inspiration as we further develop ours.</p>
+<p>So my questions to the community are:</p>
+<ul>
+<li><strong>Are there any ROS2 drivers that I’ve missed?</strong></li>
+<li><strong>Is anyone currently working on one or planning to do so?</strong></li>
+</ul>
+<p>If no one’s working on it, but would benefit from it, feel free to drop any feature requests/issues/PRs in our repo or comment on this post (we appreciate any collaboration!).</p>
+<p>Cheers!<br>
+Aldo</p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/norbit-wbms-ros2-driver-existent-or-ongoing-efforts/60464">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/norbit-wbms-ros2-driver-existent-or-ongoing-efforts/60464</link>
+          <pubDate>Tue, 01 Dec 2026 09:58:28 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60464</guid>
+          <source url="https://discourse.openrobotics.org/t/norbit-wbms-ros2-driver-existent-or-ongoing-efforts/60464.rss">Norbit WBMS ROS2 driver, existent or ongoing efforts?</source>
+        </item>
+        <item>
+          <title>How can I use CPU Lidar on Gazebo Harmonic?</title>
+          <dc:creator><![CDATA[shamada1003910]]></dc:creator>
+          <category>ROS General</category>
+          <description><![CDATA[
+            <p>In the thread below, I confirmed that <strong>CPU LiDAR</strong> has been implemented in Gazebo Jetty.</p>
+<p><a href="https://github.com/gazebosim/gz-sensors/issues/26" class="inline-onebox" rel="noopener nofollow ugc">CPU lidar (no rendering) · Issue #26 · gazebosim/gz-sensors · GitHub</a> <a href="https://github.com/gazebosim/gz-physics/pull/976" class="inline-onebox" rel="noopener nofollow ugc">feat: Raycast implementation for ODE by jmachowinski · Pull Request #976 · gazebosim/gz-physics · GitHub</a></p>
+<p>However, the software I am currently developing still uses ROS 2 Jazzy, and ROS 2 Jazzy officially supports only Gazebo Harmonic.</p>
+<p>What would be the recommended way to use <strong>CPU LiDAR</strong> with <strong>Gazebo Harmonic</strong>?</p>
+<p>One option I have considered is to backport the <strong>CPU LiDAR</strong> implementation to Gazebo Harmonic and build it myself. However, I would prefer to avoid this approach if possible, as I am concerned about the development effort involved and the ongoing maintenance burden.</p>
+<p>I also posted this question on Robotics Stack Exchange, but since I haven’t received any responses there, I thought I would post it here as well.<br>
+<a href="https://robotics.stackexchange.com/questions/118660/how-can-i-use-cpu-lidar-on-gazebo-harmonic" rel="noopener nofollow ugc">ros jazzy - How can I use CPU Lidar on Gazebo Harmonic? - Robotics Stack Exchange</a></p>
+<p>I’d also appreciate hearing from anyone who is experiencing the same issue, even if you don’t have a solution yet!</p>
+            <p><small>6 posts - 4 participants</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/how-can-i-use-cpu-lidar-on-gazebo-harmonic/60463">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/how-can-i-use-cpu-lidar-on-gazebo-harmonic/60463</link>
+          <pubDate>Tue, 01 Dec 2026 09:15:01 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60463</guid>
+          <source url="https://discourse.openrobotics.org/t/how-can-i-use-cpu-lidar-on-gazebo-harmonic/60463.rss">How can I use CPU Lidar on Gazebo Harmonic?</source>
+        </item>
+        <item>
+          <title>Ros2_pulse 0.9: topic rates per DDS domain, now in apt testing for Humble to Lyrical</title>
+          <dc:creator><![CDATA[TanayK07]]></dc:creator>
+          <category>Projects</category>
+          <description><![CDATA[
+            <p>ros2_pulse (<a href="https://github.com/TanayK07/ros2_pulse" class="inline-onebox" rel="noopener nofollow ugc">GitHub - TanayK07/ros2_pulse: ros2 topic hz for every topic at once, without subscribing. Rates, gaps and node liveness, intra-process included, on stock ROS 2 binaries. · GitHub</a>) is an LD_PRELOAD probe that counts publishes and receives inside your existing nodes, so you get the rate of every topic in every process without starting a subscriber. Linux only.</p>
+<p>0.9 is now in ros2-testing for Humble, Jazzy, Kilted and Lyrical, and reaches the main repo at the next sync:</p>
+<pre><code>sudo apt install ros-$ROS_DISTRO-ros2-pulse
+</code></pre>
+<p>What changed since the 0.7 debs:</p>
+<ul>
+<li><strong>DDS domain on every rate.</strong> Each window and each Prometheus series carries the ROS_DOMAIN_ID the process actually joined, so when several robots or sims share a network you can tell which one a rate came from.</li>
+<li><strong>Humble: bag record and generic subscriptions counted.</strong> <code>ros2 bag record</code>, <code>create_generic_subscription</code> and rclpy <code>raw=True</code> subscribers had no receive rate on Humble. They do now.</li>
+<li><strong>pulse-check is calmer in CI.</strong> It judges each log by its complete windows only, so a process that lived a few seconds or exited early no longer fails the whole run.</li>
+<li><strong>ROS_TOPIC_STATS_OUTPUT_DIR.</strong> One directory for the per process logs, so parallel test runs stay apart without moving TMPDIR.</li>
+<li><strong>Prometheus alert rules</strong>, tested with promtool, and the exporter’s default port is now 10061.</li>
+<li><strong>Lyrical</strong> builds and runs the full test suite in CI.</li>
+</ul>
+<p>If you try it and something looks off, an issue or a reply here helps a lot.</p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/ros2-pulse-0-9-topic-rates-per-dds-domain-now-in-apt-testing-for-humble-to-lyrical/60453">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/ros2-pulse-0-9-topic-rates-per-dds-domain-now-in-apt-testing-for-humble-to-lyrical/60453</link>
+          <pubDate>Tue, 01 Dec 2026 06:33:19 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60453</guid>
+          <source url="https://discourse.openrobotics.org/t/ros2-pulse-0-9-topic-rates-per-dds-domain-now-in-apt-testing-for-humble-to-lyrical/60453.rss">Ros2_pulse 0.9: topic rates per DDS domain, now in apt testing for Humble to Lyrical</source>
+        </item>
+        <item>
+          <title>Beware not all Ouster Rev 8 are with color sensing!</title>
+          <dc:creator><![CDATA[peci1]]></dc:creator>
+          <category>Projects</category>
+          <description><![CDATA[
+            <p>I just wanted to warn that despite the marketing massage about “color digital lidars” introduced with Rev 8 of Ouster lidars, if you order “just rev 8”, you get a classical lidar without color sensing!</p>
+<p>Only the detailed product catalog mentions the existence of these lidar-only rev 8. All other materials we’ve found create the impression that Rev 8 == RGB lidar.</p>
+<p>So, be aware of this in your procurements <img src="https://emoji.discourse-cdn.com/noto/slight_smile.png?v=16" title=":slight_smile:" class="emoji" alt=":slight_smile:" loading="lazy" width="20" height="20"> (we’re currently trying to RMA ours regarding false advertisement).</p>
+            <p><small>4 posts - 2 participants</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/beware-not-all-ouster-rev-8-are-with-color-sensing/60445">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/beware-not-all-ouster-rev-8-are-with-color-sensing/60445</link>
+          <pubDate>Tue, 01 Dec 2026 01:46:26 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60445</guid>
+          <source url="https://discourse.openrobotics.org/t/beware-not-all-ouster-rev-8-are-with-color-sensing/60445.rss">Beware not all Ouster Rev 8 are with color sensing!</source>
+        </item>
+        <item>
+          <title>I spent Thanksgiving break turning ordinary sensors into intelligent ROS 2 network nodes! 🤖</title>
+          <dc:creator><![CDATA[Chris_Matthieu]]></dc:creator>
+          <category>Projects</category>
+          <description><![CDATA[
+            <p>I built a small Power over Ethernet (PoE) powered ROS 2 streaming adapter that turns a USB-based RealSense D4XX stereo depth camera into a network-connected camera, similar to the RealSense D555.</p>
+<p>Simply plug in an Ethernet cable, and the adapter powers the camera and automatically starts publishing color, depth, and IMU data (where supported) over ROS 2 topics. No dedicated host computer required!</p>
+<p>But why stop at stereo cameras?  I also got the adapter working with two additional sensor configurations:</p>
+<p><img src="https://emoji.discourse-cdn.com/noto/eyes.png?v=16" title=":eyes:" class="emoji" alt=":eyes:" loading="lazy" width="20" height="20"> Stereo Depth Adapter – RealSense color, depth, and IMU streaming.</p>
+<p><img src="https://emoji.discourse-cdn.com/noto/compass.png?v=16" title=":compass:" class="emoji" alt=":compass:" loading="lazy" width="20" height="20"> IMU Adapter – Stand-alone network-connected inertial sensing.</p>
+<p><img src="https://emoji.discourse-cdn.com/noto/brain.png?v=16" title=":brain:" class="emoji" alt=":brain:" loading="lazy" width="20" height="20"> AI RGB Adapter – RGB camera with onboard YOLO object detection and Depth Anything for monocular depth estimation.</p>
+<p>One Ethernet cable. Power, data, edge processing, and native ROS 2 connectivity.</p>
+<p>Imagine building robots and Physical AI applications simply by plugging intelligent sensors into a PoE network switch.</p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/b/f/bf7e6b97386bce87fe1c3b8dc366e81a1790b0d0.jpeg" data-download-href="/uploads/short-url/rk23aefqxN7jKeoZfI3knuqAit2.jpeg?dl=1" title="IMG_6873" rel="noopener nofollow ugc"><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/b/f/bf7e6b97386bce87fe1c3b8dc366e81a1790b0d0_2_375x500.jpeg" alt="IMG_6873" data-base62-sha1="rk23aefqxN7jKeoZfI3knuqAit2" width="375" height="500" srcset="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/b/f/bf7e6b97386bce87fe1c3b8dc366e81a1790b0d0_2_375x500.jpeg, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/b/f/bf7e6b97386bce87fe1c3b8dc366e81a1790b0d0_2_562x750.jpeg 1.5x, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/b/f/bf7e6b97386bce87fe1c3b8dc366e81a1790b0d0_2_750x1000.jpeg 2x" data-dominant-color="6A6A62"></a></div><p></p>
+            <p><small>7 posts - 3 participants</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/i-spent-thanksgiving-break-turning-ordinary-sensors-into-intelligent-ros-2-network-nodes/60442">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/i-spent-thanksgiving-break-turning-ordinary-sensors-into-intelligent-ros-2-network-nodes/60442</link>
+          <pubDate>Mon, 30 Nov 2026 23:52:58 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60442</guid>
+          <source url="https://discourse.openrobotics.org/t/i-spent-thanksgiving-break-turning-ordinary-sensors-into-intelligent-ros-2-network-nodes/60442.rss">I spent Thanksgiving break turning ordinary sensors into intelligent ROS 2 network nodes! 🤖</source>
+        </item>
+        <item>
+          <title>New Packages for Kilted Kaiju 2026-11-30</title>
+          <dc:creator><![CDATA[cottsay]]></dc:creator>
+          <category>ROS Announcements and News</category>
+          <description><![CDATA[
+            <p>This sync brings <strong>4</strong> new packages to Kilted and updates <strong>92</strong> others. Thanks very much to the many developers that were a part of this effort, including the <strong>19</strong> maintainers listed below.</p>
+<p><strong>This is the final sync for Kilted</strong>, which reached the documented end-of-life. In all, ROS 2 Kilted accumulated over 1800 packages during its short 18 month support window. We wish everyone a smooth migration to ROS 2 Lyrical Luth!</p>
+<p>ros/rosdistro tag: <a href="https://github.com/ros/rosdistro/releases/tag/kilted/2026-11-30" rel="noopener nofollow ugc">kilted/2026-11-30</a><br>
+ros2/ros2 tag: (pending)</p>
+<h3><a name="p-121237-added-packages-4-1" class="anchor" href="https://discourse.openrobotics.org#p-121237-added-packages-4-1" aria-label="Heading link"></a>Added Packages [4]:</h3>
+<ul>
+<li><a href="https://wiki.ros.org/cras_py_common">ros-kilted-cras-py-common</a>: 4.1.0-1</li>
+<li><a href="https://index.ros.org/p/dynmsg/#kilted">ros-kilted-dynmsg</a>: 1.1.0-1</li>
+<li><a href="https://index.ros.org/p/dynmsg_demo/#kilted">ros-kilted-dynmsg-demo</a>: 1.1.0-1</li>
+<li><a href="https://index.ros.org/p/dynmsg_msgs/#kilted">ros-kilted-dynmsg-msgs</a>: 1.1.0-1</li>
+</ul>
+<h3><a name="p-121237-updated-packages-92-2" class="anchor" href="https://discourse.openrobotics.org#p-121237-updated-packages-92-2" aria-label="Heading link"></a>Updated Packages [92]:</h3>
+<ul>
+<li><a href="https://control.ros.org">ros-kilted-ackermann-steering-controller</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-admittance-controller</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-battery-state-broadcaster</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-bicycle-steering-controller</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://index.ros.org/p/camera_aravis2/#kilted">ros-kilted-camera-aravis2</a>: 1.2.0-2 → 1.3.0-1</li>
+<li><a href="https://index.ros.org/p/camera_aravis2_msgs/#kilted">ros-kilted-camera-aravis2-msgs</a>: 1.2.0-2 → 1.3.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-chained-filter-controller</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://index.ros.org/p/cloudini_lib/#kilted">ros-kilted-cloudini-lib</a>: 1.4.0-1 → 1.5.0-1</li>
+<li><a href="https://index.ros.org/p/cloudini_ros/#kilted">ros-kilted-cloudini-ros</a>: 1.4.0-1 → 1.5.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-control-toolbox</a>: 5.11.0-1 → 5.11.1-1</li>
+<li><a href="https://index.ros.org/p/controller_interface/#kilted">ros-kilted-controller-interface</a>: 5.20.0-1 → 5.21.0-1</li>
+<li><a href="https://index.ros.org/p/controller_manager/#kilted">ros-kilted-controller-manager</a>: 5.20.0-1 → 5.21.0-1</li>
+<li><a href="http://ros.org/wiki/controller_manager_msgs">ros-kilted-controller-manager-msgs</a>: 5.20.0-1 → 5.21.0-1</li>
+<li><a href="https://index.ros.org/p/cras_bag_tools">ros-kilted-cras-bag-tools</a>: 4.0.2-1 → 4.1.0-1</li>
+<li><a href="https://index.ros.org/p/cras_cpp_common">ros-kilted-cras-cpp-common</a>: 4.0.2-1 → 4.1.0-1</li>
+<li><a href="https://index.ros.org/p/cras_lint">ros-kilted-cras-lint</a>: 4.0.2-1 → 4.1.0-1</li>
+<li><a href="https://index.ros.org/p/cras_topic_tools">ros-kilted-cras-topic-tools</a>: 4.0.2-1 → 4.1.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-diff-drive-controller</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-effort-controllers</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://index.ros.org/p/event_camera_renderer/#kilted">ros-kilted-event-camera-renderer</a>: 3.0.0-1 → 3.0.1-1</li>
+<li><a href="https://index.ros.org/p/event_camera_tools/#kilted">ros-kilted-event-camera-tools</a>: 3.1.2-1 → 3.1.6-1</li>
+<li><a href="https://index.ros.org/p/eventdispatch_python/#kilted">ros-kilted-eventdispatch-python</a>: 0.2.32-1 → 0.3.0-1</li>
+<li><a href="https://index.ros.org/p/eventdispatch_ros2/#kilted">ros-kilted-eventdispatch-ros2</a>: 0.2.32-1 → 0.3.0-1</li>
+<li><a href="https://index.ros.org/p/eventdispatch_ros2_interfaces/#kilted">ros-kilted-eventdispatch-ros2-interfaces</a>: 0.2.32-1 → 0.3.2-1</li>
+<li><a href="https://www.eprosima.com/" rel="noopener nofollow ugc">ros-kilted-fastcdr</a>: 2.3.7-1 → 2.3.8-1</li>
+<li><a href="https://www.eprosima.com/" rel="noopener nofollow ugc">ros-kilted-fastdds</a>: 3.2.5-1 → 3.2.6-1</li>
+<li><a href="https://control.ros.org">ros-kilted-force-torque-sensor-broadcaster</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-forward-command-controller</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-gpio-controllers</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://index.ros.org/p/gps_sensor_broadcaster/#kilted">ros-kilted-gps-sensor-broadcaster</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://github.com/gazebosim/gz-common" rel="noopener nofollow ugc">ros-kilted-gz-common-vendor</a>: 0.2.10-1 → 0.2.11-1</li>
+<li><a href="https://github.com/gazebosim/gz-fuel-tools" rel="noopener nofollow ugc">ros-kilted-gz-fuel-tools-vendor</a>: 0.2.5-1 → 0.2.6-1</li>
+<li><a href="https://github.com/gazebosim/gz-launch" rel="noopener nofollow ugc">ros-kilted-gz-launch-vendor</a>: 0.2.5-1 → 0.2.6-1</li>
+<li><a href="https://github.com/gazebosim/gz-math" rel="noopener nofollow ugc">ros-kilted-gz-math-vendor</a>: 0.2.9-1 → 0.2.10-1</li>
+<li><a href="https://github.com/gazebosim/gz-physics" rel="noopener nofollow ugc">ros-kilted-gz-physics-vendor</a>: 0.2.7-1 → 0.2.8-1</li>
+<li><a href="https://github.com/gazebosim/gz-rendering" rel="noopener nofollow ugc">ros-kilted-gz-rendering-vendor</a>: 0.2.9-1 → 0.2.10-1</li>
+<li><a href="https://github.com/gazebosim/gz-sim" rel="noopener nofollow ugc">ros-kilted-gz-sim-vendor</a>: 0.2.5-1 → 0.2.6-1</li>
+<li><a href="https://github.com/gazebosim/gz-utils" rel="noopener nofollow ugc">ros-kilted-gz-utils-vendor</a>: 0.3.2-1 → 0.3.3-1</li>
+<li><a href="https://index.ros.org/p/hardware_interface/#kilted">ros-kilted-hardware-interface</a>: 5.20.0-1 → 5.21.0-1</li>
+<li><a href="https://index.ros.org/p/hardware_interface_testing/#kilted">ros-kilted-hardware-interface-testing</a>: 5.20.0-1 → 5.21.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-imu-sensor-broadcaster</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://github.com/ros-controls/ros2_control/wiki" rel="noopener nofollow ugc">ros-kilted-joint-limits</a>: 5.20.0-1 → 5.21.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-joint-state-broadcaster</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-joint-trajectory-controller</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://index.ros.org/p/libcaer_driver/#kilted">ros-kilted-libcaer-driver</a>: 1.5.6-1 → 1.5.7-1</li>
+<li><a href="https://control.ros.org">ros-kilted-magnetometer-broadcaster</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://github.com/swri-robotics/mapviz" rel="noopener nofollow ugc">ros-kilted-mapviz</a>: 4.2.1-1 → 4.3.0-1</li>
+<li><a href="https://github.com/swri-robotics/mapviz" rel="noopener nofollow ugc">ros-kilted-mapviz-interfaces</a>: 4.2.1-1 → 4.3.0-1</li>
+<li><a href="https://github.com/swri-robotics/mapviz" rel="noopener nofollow ugc">ros-kilted-mapviz-plugins</a>: 4.2.1-1 → 4.3.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-mecanum-drive-controller</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-motion-primitives-controllers</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://github.com/swri-robotics/mapviz" rel="noopener nofollow ugc">ros-kilted-multires-image</a>: 4.2.1-1 → 4.3.0-1</li>
+<li><a href="https://index.ros.org/p/multisensor_calibration/#kilted">ros-kilted-multisensor-calibration</a>: 2.1.0-1 → 2.2.1-1</li>
+<li><a href="https://index.ros.org/p/multisensor_calibration_interface/#kilted">ros-kilted-multisensor-calibration-interface</a>: 2.1.0-1 → 2.2.1-1</li>
+<li><a href="https://index.ros.org/p/omni_wheel_drive_controller/#kilted">ros-kilted-omni-wheel-drive-controller</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://ros-perception.github.io/opencv_apps/" rel="noopener nofollow ugc">ros-kilted-opencv-apps</a>: 3.0.0-1 → 3.1.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-parallel-gripper-controller</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="http://wiki.ros.org/pcl_conversions">ros-kilted-pcl-conversions</a>: 2.10.0-1 → 2.11.0-1</li>
+<li><a href="http://ros.org/wiki/perception_pcl">ros-kilted-pcl-ros</a>: 2.10.0-1 → 2.11.0-1</li>
+<li><a href="http://ros.org/wiki/perception_pcl">ros-kilted-perception-pcl</a>: 2.10.0-1 → 2.11.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-pid-controller</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-pose-broadcaster</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-position-controllers</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-range-sensor-broadcaster</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="http://robotraconteur.com" rel="noopener nofollow ugc">ros-kilted-robotraconteur</a>: 1.2.9-1 → 1.3.0-1</li>
+<li><a href="http://robotraconteur.com" rel="noopener nofollow ugc">ros-kilted-robotraconteur-companion</a>: 0.4.3-1 → 0.4.4-1</li>
+<li><a href="https://control.ros.org">ros-kilted-ros2-control</a>: 5.20.0-1 → 5.21.0-1</li>
+<li><a href="https://index.ros.org/p/ros2_control_test_assets/#kilted">ros-kilted-ros2-control-test-assets</a>: 5.20.0-1 → 5.21.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-ros2-controllers</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-ros2-controllers-test-nodes</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://tanayk07.github.io/ros2_pulse/" rel="noopener nofollow ugc">ros-kilted-ros2-pulse</a>: 0.7.0-1 → 0.9.2-1</li>
+<li><a href="https://index.ros.org/p/ros2controlcli/#kilted">ros-kilted-ros2controlcli</a>: 5.20.0-1 → 5.21.0-1</li>
+<li><a href="http://ros.org/wiki/rqt_controller_manager">ros-kilted-rqt-controller-manager</a>: 5.20.0-1 → 5.21.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-rqt-joint-trajectory-controller</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="http://assimp.sourceforge.net/index.html" rel="noopener nofollow ugc">ros-kilted-rviz-assimp-vendor</a>: 15.0.15-1 → 15.0.17-1</li>
+<li><a href="https://github.com/ros2/rviz/blob/ros2/README.md" rel="noopener nofollow ugc">ros-kilted-rviz-common</a>: 15.0.15-1 → 15.0.17-1</li>
+<li><a href="https://github.com/ros2/rviz/blob/ros2/README.md" rel="noopener nofollow ugc">ros-kilted-rviz-default-plugins</a>: 15.0.15-1 → 15.0.17-1</li>
+<li><a href="https://www.ogre3d.org/" rel="noopener nofollow ugc">ros-kilted-rviz-ogre-vendor</a>: 15.0.15-1 → 15.0.17-1</li>
+<li><a href="https://github.com/ros2/rviz/blob/ros2/README.md" rel="noopener nofollow ugc">ros-kilted-rviz-rendering</a>: 15.0.15-1 → 15.0.17-1</li>
+<li><a href="https://index.ros.org/p/rviz_rendering_tests/#kilted">ros-kilted-rviz-rendering-tests</a>: 15.0.15-1 → 15.0.17-1</li>
+<li><a href="https://index.ros.org/p/rviz_resource_interfaces/#kilted">ros-kilted-rviz-resource-interfaces</a>: 15.0.15-1 → 15.0.17-1</li>
+<li><a href="http://ros.org/wiki/rviz2">ros-kilted-rviz-visual-testing-framework</a>: 15.0.15-1 → 15.0.17-1</li>
+<li><a href="https://github.com/ros2/rviz/blob/ros2/README.md" rel="noopener nofollow ugc">ros-kilted-rviz2</a>: 15.0.15-1 → 15.0.17-1</li>
+<li><a href="https://github.com/gazebosim/sdformat" rel="noopener nofollow ugc">ros-kilted-sdformat-vendor</a>: 0.2.8-1 → 0.2.9-1</li>
+<li><a href="https://github.com/koide3/small_gicp" rel="noopener nofollow ugc">ros-kilted-small-gicp-vendor</a>: 2.1.0-1 → 2.2.1-1</li>
+<li><a href="https://control.ros.org">ros-kilted-state-interfaces-broadcaster</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-steering-controllers-library</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://github.com/swri-robotics/mapviz" rel="noopener nofollow ugc">ros-kilted-tile-map</a>: 4.2.1-1 → 4.3.0-1</li>
+<li><a href="https://index.ros.org/p/transmission_interface/#kilted">ros-kilted-transmission-interface</a>: 5.20.0-1 → 5.21.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-tricycle-controller</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-tricycle-steering-controller</a>: 5.18.1-1 → 5.19.0-1</li>
+<li><a href="https://control.ros.org">ros-kilted-velocity-controllers</a>: 5.18.1-1 → 5.19.0-1</li>
+</ul>
+<h3><a name="p-121237-removed-packages-0-3" class="anchor" href="https://discourse.openrobotics.org#p-121237-removed-packages-0-3" aria-label="Heading link"></a>Removed Packages [0]:</h3>
+<ul>
+<li>(none)</li>
+</ul>
+<hr>
+<p>Thanks to all ROS maintainers who make packages available to the ROS community. The above list of packages was made possible by the work of the following maintainers:</p>
+<ul>
+<li>Aarav Gupta</li>
+<li>Addisu Z. Taddese</li>
+<li>Alejandro Hernandez Cordero</li>
+<li>Bence Magyar</li>
+<li>Bernd Pfrommer</li>
+<li>Charlie Yan</li>
+<li>Davide Faconti</li>
+<li>Geoffrey Biggs</li>
+<li>John Wason</li>
+<li>Kei Okada</li>
+<li>Martin Pecka</li>
+<li>Miguel Company</li>
+<li>Miguel Granero</li>
+<li>Paul Bovbel</li>
+<li>Raphael Hagmanns</li>
+<li>Raul Sanchez Mateos</li>
+<li>Southwest Research Institute</li>
+<li>Tanay Kedia</li>
+<li>miguel</li>
+</ul>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/new-packages-for-kilted-kaiju-2026-11-30/60441">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/new-packages-for-kilted-kaiju-2026-11-30/60441</link>
+          <pubDate>Mon, 30 Nov 2026 22:51:43 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60441</guid>
+          <source url="https://discourse.openrobotics.org/t/new-packages-for-kilted-kaiju-2026-11-30/60441.rss">New Packages for Kilted Kaiju 2026-11-30</source>
+        </item>
+        <item>
+          <title>ROS F.A.I.R.y: a dashcam for your robot&#39;s field missions (ROS 2 Jazzy)</title>
+          <dc:creator><![CDATA[mlisi1]]></dc:creator>
+          <category>Projects</category>
+          <description><![CDATA[
+            <p>Hi all,</p>
+<p>I’d like to share <strong>ROS F.A.I.R.y</strong> (the <code>fairy</code> package), a tool we’ve been building to stop losing the context of field-mission data. Version 0.2.0 is out today.</p>
+<p><strong>The problem.</strong> A rosbag from a field test is only half the story. Months later you need to know: which robot, which sensors and calibrations, which parameters, which software versions, which container images, whether the GPS actually published, who ran it and why. That context usually lives in someone’s memory, or in a notebook that didn’t make it back from the field.</p>
+<p><strong>What it does.</strong> It works like a dashcam for missions:</p>
+<ul>
+<li>The operator answers <strong>five plain-language questions</strong> (who, where, the goal, the environment, notes), or passes them as options from a script or launch file.</li>
+<li>A <strong>background service notices every recording</strong>, including plain <code>ros2 bag record</code>, the rosbag2 recorder node, and recorders inside Docker containers. While it runs, it captures the context: the ROS graph with every node’s parameters, the URDF and <code>/tf_static</code>, sensors seen publishing, ROS/Python/apt packages, Docker containers, hardware and USB devices, udev rules, and the exact build that saved it.</li>
+<li><strong>Recording health</strong> is checked when the mission closes: gaps, low data rates, clock jumps, declared sensors that never published. Each mission gets graded <em>ok</em>, <em>degraded</em> or <em>poor</em>, in plain language.</li>
+<li><strong>Every mission is saved as an <a href="https://www.researchobject.org/ro-crate/" rel="noopener nofollow ugc">RO-Crate</a></strong>: a plain folder with the untouched rosbag2 recordings (MCAP or sqlite3), a machine-readable record, a human-readable README, and a checksum for every file. It’s <a href="https://www.go-fair.org/fair-principles/" rel="noopener nofollow ugc">FAIR</a> data that people and tools without ROS can still read. Saving is crash-safe.</li>
+</ul>
+<p><strong>A mission looks like this:</strong></p>
+<pre data-code-wrap="bash"><code class="lang-bash">ros2 fairy mission_start          # five questions
+ros2 fairy mission_record         # wraps ros2 bag record, takes its options
+ros2 fairy mission_close          # review, health check, save
+</code></pre>
+<p>and afterwards:</p>
+<pre data-code-wrap="bash"><code class="lang-bash">ros2 fairy list --search "north pier"      # find missions
+ros2 fairy diff 2 1                        # what changed between two missions (sensors, params, graph, URDF…)
+ros2 fairy export --today --upload         # checksummed bundles, copied to cloud storage via rclone
+ros2 fairy verify mission.zip              # the recipient checks it without unpacking
+ros2 fairy prune --older-than 30           # free the robot's disk once missions are exported
+</code></pre>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/f/9/f9302850f51a0de186b5f7d255ebcad473d5bbf1.png" data-download-href="/uploads/short-url/zyq49QCK8gHpwgAeFCDt4keGJMd.png?dl=1" title="ros2 fairy mission_close: the mission summary with its sensors, a warning, and the Save question" rel="noopener nofollow ugc"><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/f/9/f9302850f51a0de186b5f7d255ebcad473d5bbf1.png" alt="ros2 fairy mission_close: the mission summary with its sensors, a warning, and the Save question" data-base62-sha1="zyq49QCK8gHpwgAeFCDt4keGJMd" width="690" height="290" data-dominant-color="2D3743"></a></div><p></p>
+<p><em>Closing a mission: the summary, the sensors seen, and plain-language warnings.</em></p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/9/a/9adc0a32a08d5a4b5d6da8a0455d5308414f7da2.png" data-download-href="/uploads/short-url/m5WXK9Y5WwR5vwN4ytGw7Rzm77Q.png?dl=1" title="ros2 fairy diff between two missions: an IMU added, its node and topic, and a parameter changed" rel="noopener nofollow ugc"><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/9/a/9adc0a32a08d5a4b5d6da8a0455d5308414f7da2.png" alt="ros2 fairy diff between two missions: an IMU added, its node and topic, and a parameter changed" data-base62-sha1="m5WXK9Y5WwR5vwN4ytGw7Rzm77Q" width="690" height="363" data-dominant-color="2C3743"></a></div><p></p>
+<p><em><code>diff</code> between two missions: an IMU was fitted and the base controller’s <code>max_speed</code> lowered.</em></p>
+<p><strong>New in 0.2.0:</strong> uploads to S3, Google Drive, OneDrive, Nextcloud, SFTP and other storage through rclone (fairy holds no credentials); <code>prune</code> to free disk space once missions are exported; <code>./update.sh</code> to update in place; multi-mission export and delete. <a href="https://github.com/mlisi1/ros_fairy/blob/main/CHANGELOG.rst" rel="noopener nofollow ugc">Full changelog</a>.</p>
+<p><strong>Status.</strong> It runs on ROS 2 Jazzy on Ubuntu 24.04 and is field-tested on one of our robots. It’s pre-1.0: the command line and the record format may still change. We presented it at ROSCon Italy in Bologna on 3 November.</p>
+<p><strong>Looking for feedback.</strong> The thing I’d value most is people trying it on <em>their</em> robots, especially setups unlike ours: other distros, containerised stacks, multi-machine robots, unusual sensors. Tell me what it misses or gets wrong. <code>ros2 fairy doctor</code> checks a robot’s setup and says how to fix what isn’t ready, so it’s a quick first test.</p>
+<ul>
+<li>Code: <a href="https://github.com/mlisi1/ros_fairy" class="inline-onebox" rel="noopener nofollow ugc">GitHub - mlisi1/ros_fairy: ROS 2 CLI extension (ros2 fairy) and watchdog service that make field mission data FAIR: it captures robot, graph and environment context automatically, writes plain-language briefings, and packages everything with the bags as checksummed RO-Crate archives. · GitHub</a></li>
+<li>Docs: <a href="https://mlisi1.github.io/ros_fairy/" class="inline-onebox" rel="noopener nofollow ugc">ROS F.A.I.R.y</a></li>
+<li>Getting started: <a href="https://mlisi1.github.io/ros_fairy/getting-started/" class="inline-onebox" rel="noopener nofollow ugc">Getting started - ROS F.A.I.R.y</a></li>
+</ul>
+<p>We think that this project could really help field roboticists, so any issues, ideas and  feedback are all welcome, here or on GitHub. Thanks!</p>
+            <p><small>3 posts - 2 participants</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/ros-f-a-i-r-y-a-dashcam-for-your-robots-field-missions-ros-2-jazzy/60430">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/ros-f-a-i-r-y-a-dashcam-for-your-robots-field-missions-ros-2-jazzy/60430</link>
+          <pubDate>Mon, 30 Nov 2026 16:02:31 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60430</guid>
+          <source url="https://discourse.openrobotics.org/t/ros-f-a-i-r-y-a-dashcam-for-your-robots-field-missions-ros-2-jazzy/60430.rss">ROS F.A.I.R.y: a dashcam for your robot&#39;s field missions (ROS 2 Jazzy)</source>
+        </item>
+        <item>
+          <title>Robot models vs their makers&#39; own specs: 121 of nearly 400 companies&#39; models didn&#39;t match, and some fixes are merged upstream</title>
+          <dc:creator><![CDATA[Shivansh2703]]></dc:creator>
+          <category>Projects</category>
+          <description><![CDATA[
+            <p>I’ve been building a small free tool that checks a robot model’s numbers against the datasheet they came from. To find out whether that matters beyond my own robots, I checked the published models of nearly 400 companies (395). 121 didn’t match their maker’s own specs, about 1 in 3. Two things came out of it.</p>
+<p>First, I sent fixes where the numbers were off, and robot makers and package maintainers have merged them. One mobile base’s model weighed 84.2 kg; its data sheet says 67 kg. One arm shipped two files for the same arm, one summing to 2.74 kg and the other to 4.93 kg. One drone’s inertia was physically impossible. Another arm’s links summed to 485 g against an 865 g arm. A few more are open.</p>
+<p>Second, I compared every robot that ships with one popular open-source simulator against its maker’s published weight.</p>
+<ul>
+<li>73 robot models, 25 with a vendor weight I could compare</li>
+<li>10 agree within 5%</li>
+<li>14 are more than 5% off, but most could be scope (battery in or out, cables, a newer revision), so I’m calling them candidates, not bugs</li>
+<li>1 is clearly off: a small drone’s model is 50 g, its maker’s own sheets give 31.3 g with the deck the model includes</li>
+<li>48 couldn’t be compared, mostly because no vendor weight is published</li>
+</ul>
+<p>That last line surprised me most. For most robots the real mass isn’t written down anywhere public.</p>
+<p>A model 60% heavier than the robot still loads and runs. Your controller just gets tuned for a different robot.</p>
+<p>The full table, every vendor quote and how to rerun it: <a href="https://github.com/Shivansh2703/lockwire/blob/main/docs/reports/webots-masses.md" class="inline-onebox" rel="noopener nofollow ugc">lockwire/docs/reports/webots-masses.md at main · Shivansh2703/lockwire · GitHub</a></p>
+<p>If you maintain a description package, post a link and I’ll run it and reply here with what it finds.</p>
+            <p><small>2 posts - 1 participant</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/robot-models-vs-their-makers-own-specs-121-of-nearly-400-companies-models-didnt-match-and-some-fixes-are-merged-upstream/60428">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/robot-models-vs-their-makers-own-specs-121-of-nearly-400-companies-models-didnt-match-and-some-fixes-are-merged-upstream/60428</link>
+          <pubDate>Mon, 30 Nov 2026 16:01:03 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60428</guid>
+          <source url="https://discourse.openrobotics.org/t/robot-models-vs-their-makers-own-specs-121-of-nearly-400-companies-models-didnt-match-and-some-fixes-are-merged-upstream/60428.rss">Robot models vs their makers&#39; own specs: 121 of nearly 400 companies&#39; models didn&#39;t match, and some fixes are merged upstream</source>
+        </item>
+        <item>
+          <title>Teleop2servo: gamepad and keyboard teleoperation for MoveIt 2 Servo</title>
+          <dc:creator><![CDATA[macale]]></dc:creator>
+          <category>Projects</category>
+          <description><![CDATA[
+            <p>Hello there!</p>
+<p>I’d like to present (yet another) tool, created because of the lack of similar ones: a ROS 2 package that takes gamepad <img src="https://emoji.discourse-cdn.com/noto/video_game.png?v=16" title=":video_game:" class="emoji" alt=":video_game:" loading="lazy" width="20" height="20"> or keyboard <img src="https://emoji.discourse-cdn.com/noto/keyboard.png?v=16" title=":keyboard:" class="emoji" alt=":keyboard:" loading="lazy" width="20" height="20"> input and sends <code>TwistStamped</code> or <code>JointJog</code> messages to MoveIt 2 Servo to control the robot <img src="https://emoji.discourse-cdn.com/noto/mechanical_arm.png?v=16" title=":mechanical_arm:" class="emoji" alt=":mechanical_arm:" loading="lazy" width="20" height="20">/<img src="https://emoji.discourse-cdn.com/noto/robot.png?v=16" title=":robot:" class="emoji" alt=":robot:" loading="lazy" width="20" height="20">.</p>
+<p>It all started with the <a href="https://moveit.picknik.ai/humble/doc/examples/realtime_servo/realtime_servo_tutorial.html" rel="noopener nofollow ugc">MoveIt 2 tutorial “Realtime Arm Servoing”</a> for Humble. There was a time when the “entire code” link in the tutorial pointed to <a href="https://github.com/moveit/moveit2_tutorials/blob/humble/doc/examples/realtime_servo/src/servo_cpp_interface_demo.cpp" rel="noopener nofollow ugc">this</a> file, but today it’s broken. Unfortunately, the <a href="https://moveit.picknik.ai/main/doc/examples/realtime_servo/realtime_servo_tutorial.html" rel="noopener nofollow ugc">new tutorial</a> uses a keyboard instead of a gamepad. Of course, this is a trade-off: it’s easier to get a keyboard working than a gamepad, but you can’t drive multiple axes at the same time (with standard input). Since we wanted a way to teleoperate our robot, we took inspiration from these two examples and created a unified way to run and control it with MoveIt 2 Servo.</p>
+<p>This project is a byproduct of our R&amp;D work at the Center of Excellence in Artificial Intelligence at AGH University of Krakow, distributed under the Apache 2.0 license:</p>
+<p>
+    <a href="https://github.com/AGH-CEAI/teleop2servo" rel="noopener nofollow ugc">
+    <b>teleop2servo</b><br>
+    <img src="https://github.com/AGH-CEAI/teleop2servo/raw/humble-devel/docs/banner.svg" alt="teleop2servo logo" width="600" height="112">
+    <img src="https://github.com/AGH-CEAI/teleop2servo/raw/humble-devel/docs/devices.svg" alt="hid controlers" width="600" height="139">
+    </a>
+</p>
+<hr>
+<h3><a name="p-121215-preview-teleoperation-in-action-1" class="anchor" href="https://discourse.openrobotics.org#p-121215-preview-teleoperation-in-action-1" aria-label="Heading link"></a>Preview: Teleoperation in action</h3>
+<p><a href="https://github.com/user-attachments/assets/772d363b-f1e6-480b-92e3-dd85c320a15a" rel="noopener nofollow ugc"><img width="480" height="270" alt="t2s_usage_preview" src="https://github.com/user-attachments/assets/96749c14-a437-4a6c-91b2-f3f9c1412301"></a></p>
+<h3><a name="p-121215-preview-cli-ui-2" class="anchor" href="https://discourse.openrobotics.org#p-121215-preview-cli-ui-2" aria-label="Heading link"></a>Preview: CLI UI</h3>
+<p>
+  <a href="https://github.com/user-attachments/assets/43b9d065-14e6-4b45-9f7d-4ce06baaea00" rel="noopener nofollow ugc"><img width="396" height="500" alt="t2s_gamepad_preview" src="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/2/d/2d25b82d4959c63feab68fdc5e02b169c721b16a.png" data-base62-sha1="6roiA2S7kSNPebhGMkfLcccw8zg"></a>
+  <a href="https://github.com/user-attachments/assets/be2e9ad3-2595-4d97-9e62-1addb68262ec" rel="noopener nofollow ugc"><img width="502" height="500" alt="t2s_keyboard_preview" src="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/f/4/f453669125202a9ca8d91aa5133a2a9e8ff161ea.png" data-base62-sha1="yRpbE8Zl6uGyyCcyzXLlnatwDz4"></a>
+</p>
+<h3><a name="p-121215-features-3" class="anchor" href="https://discourse.openrobotics.org#p-121215-features-3" aria-label="Heading link"></a>Features <img src="https://emoji.discourse-cdn.com/noto/sparkles.png?v=16" title=":sparkles:" class="emoji" alt=":sparkles:" loading="lazy" width="20" height="20"></h3>
+<ul>
+<li><img src="https://emoji.discourse-cdn.com/noto/video_game.png?v=16" title=":video_game:" class="emoji" alt=":video_game:" loading="lazy" width="20" height="20"><img src="https://emoji.discourse-cdn.com/noto/keyboard.png?v=16" title=":keyboard:" class="emoji" alt=":keyboard:" loading="lazy" width="20" height="20"> <strong>Two input devices, one package</strong>: a terminal keyboard (no extra drivers needed) or a gamepad via the <code>joy</code> package. Switch between them with a single launch argument: <code>teleop_device:=keyboard</code> (default) or <code>teleop_device:=gamepad</code>.</li>
+<li><img src="https://emoji.discourse-cdn.com/noto/mechanical_arm.png?v=16" title=":mechanical_arm:" class="emoji" alt=":mechanical_arm:" loading="lazy" width="20" height="20"> <strong>Direct MoveIt 2 Servo integration</strong>: publishes <code>TwistStamped</code> (Cartesian) and <code>JointJog</code> (joint) commands to the Servo node.</li>
+<li><strong>Three control modes</strong>: <code>JOINT</code> (single joints), <code>BASE</code> (Cartesian, base frame), and <code>TOOL</code> (Cartesian, end-effector frame).</li>
+<li><strong>Two speed modes</strong>: <code>STEP</code> (one fixed step per press) and <code>CONT</code> (continuous motion at 5, 10, 25, 50, 75, or 100% of the configured maximum).</li>
+<li><strong>Safety first</strong>: the device starts blocked and has to be unblocked explicitly. Blocking it stops the motion immediately.</li>
+<li><img src="https://emoji.discourse-cdn.com/noto/counterclockwise_arrows_button.png?v=16" title=":counterclockwise_arrows_button:" class="emoji" alt=":counterclockwise_arrows_button:" loading="lazy" width="20" height="20"> <strong>Optional automatic Servo activation</strong>: on unblock, it switches the controllers and calls <code>start_servo</code>. On block or <code>Ctrl+C</code>, it calls <code>stop_servo</code> and restores the original controllers.</li>
+<li><img src="https://emoji.discourse-cdn.com/noto/house.png?v=16" title=":house:" class="emoji" alt=":house:" loading="lazy" width="20" height="20"> <strong>Go home</strong>: moves the robot to a joint position defined in the YAML file, planned and executed by MoveIt. Blocking the device cancels the move.</li>
+<li><img src="https://emoji.discourse-cdn.com/noto/pinching_hand.png?v=16" title=":pinching_hand:" class="emoji" alt=":pinching_hand:" loading="lazy" width="20" height="20"> <strong>Gripper control</strong>: opens and closes the gripper through a <code>GripperCommand</code> action.</li>
+<li><strong>Live CLI UI</strong>: shows the current state (blocked/ready), mode, speed, and the controls available in the current mode.</li>
+<li><strong>Configurable via YAML</strong>: velocity steps and limits, frame names, joint names, publishing rate, and more (<code>config/teleop_keyboard.yaml</code> and <code>config/teleop_gamepad.yaml</code>).</li>
+<li><img src="https://emoji.discourse-cdn.com/noto/electric_plug.png?v=16" title=":electric_plug:" class="emoji" alt=":electric_plug:" loading="lazy" width="20" height="20"> <strong>Extensible design</strong>: ready to be extended with other input devices.</li>
+<li><img src="https://emoji.discourse-cdn.com/noto/scroll.png?v=16" title=":scroll:" class="emoji" alt=":scroll:" loading="lazy" width="20" height="20"> <strong>Apache 2.0 license</strong>, targeting <strong>ROS 2 Humble</strong>.</li>
+</ul>
+<h3><a name="p-121215-thanks-feedback-4" class="anchor" href="https://discourse.openrobotics.org#p-121215-thanks-feedback-4" aria-label="Heading link"></a>Thanks &amp; feedback <img src="https://emoji.discourse-cdn.com/noto/raising_hands.png?v=16" title=":raising_hands:" class="emoji" alt=":raising_hands:" loading="lazy" width="20" height="20"></h3>
+<p>The project consists mostly of the work of Antoni Radomiński-Lasek (<a href="https://github.com/AntoniRL" rel="noopener nofollow ugc">GitHub</a>, <a href="https://www.linkedin.com/in/antoni-radomi%C5%84ski-lasek-20188426b/" rel="noopener nofollow ugc">LinkedIn</a>), done during his first steps with ROS 2 and the MoveIt 2 ecosystem (reiterated multiple times).</p>
+<p>I’d like to say, once again, that I’m proud of Antoni and his results on this project. We hope that this small tool will help other teams prepare their teleoperation demos. Feedback, issues, and PRs are warmly welcome!</p>
+<aside class="onebox githubrepo github-onebox" data-onebox-src="https://github.com/AGH-CEAI/teleop2servo">
+    <header class="source github-onebox__header">
+  <span class="github-onebox__label" role="img" aria-label="Repository" title="Repository">
+    <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"></path></svg>
+    <span>Repository</span>
+  </span>
+    <a class="github-onebox__repo" href="https://github.com/AGH-CEAI/teleop2servo" target="_blank" rel="noopener nofollow ugc">
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"></path></svg>
+      <span>AGH-CEAI/teleop2servo</span>
+    </a>
+</header>
+
+
+  <article class="onebox-body">
+    <div class="github-row" data-github-private-repo="false">
+  <img width="690" height="344" src="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/c/1/c16ae1612ad9a294fce4d854584f105b60cc229b_2_690x344.png" class="thumbnail" data-dominant-color="F5EFF2">
+
+  <h3><a href="https://github.com/AGH-CEAI/teleop2servo" target="_blank" rel="noopener nofollow ugc">GitHub - AGH-CEAI/teleop2servo: A ROS 2 package to control the MoveIt actions from...</a></h3>
+
+    <p><span class="github-repo-description">A ROS 2 package to control the MoveIt actions from human input devices.</span></p>
+</div>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+
+<hr>
+<p>See also our other open source projects:<br>
+<a href="https://discourse.openrobotics.org/t/robotiq-hand-e-gripper-ros-2-humble-driver/"><br>
+Robotiq Hand-E gripper ROS 2 Humble driver</a><br>
+<a href="https://discourse.openrobotics.org/t/wled-ros-driver-control-wled-led-strips-from-ros-2/"><br>
+Wled_ros_driver: control WLED LED strips from ROS 2<br>
+</a></p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/teleop2servo-gamepad-and-keyboard-teleoperation-for-moveit-2-servo/60425">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/teleop2servo-gamepad-and-keyboard-teleoperation-for-moveit-2-servo/60425</link>
+          <pubDate>Mon, 30 Nov 2026 15:49:28 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60425</guid>
+          <source url="https://discourse.openrobotics.org/t/teleop2servo-gamepad-and-keyboard-teleoperation-for-moveit-2-servo/60425.rss">Teleop2servo: gamepad and keyboard teleoperation for MoveIt 2 Servo</source>
+        </item>
+        <item>
+          <title>Announcement of the upcoming meeting on 7 December</title>
+          <dc:creator><![CDATA[ct2034]]></dc:creator>
+          <category>Deliberation</category>
+          <description><![CDATA[
+            <p>Dear all,</p>
+<p>we have an exciting agenda for this meeting:</p>
+<p><strong>RAI: Agent-based AI Framework for ROS 2</strong> (20 min)<br>
+<a href="https://github.com/RobotecAI/rai" rel="noopener nofollow ugc">https://github.com/RobotecAI/rai</a><br>
+Adam Dabrowski (Robotec AI)</p>
+<p><strong>Graph-as-Policy</strong> (20 min)<br>
+<a href="https://graph-robots.github.io/gap/" rel="noopener nofollow ugc">https://graph-robots.github.io/gap/</a><br>
+Andrew Lee (Research Intern at Bosch USA)</p>
+<p><strong>Discussion</strong> (20 min)</p>
+<p>In order to prevent future time zone confusion, the meeting will be at: <span class="discourse-local-date" data-date="2026-12-07" data-email-preview="Mon, Dec 7, 2026 3:00 PM UTC" data-range="from" data-time="16:00:00" data-timezone="Europe/Berlin">Mon, Dec 7, 2026 3:00 PM UTC</span>→<span class="discourse-local-date" data-date="2026-12-07" data-email-preview="Mon, Dec 7, 2026 4:00 PM UTC" data-range="to" data-time="17:00:00" data-timezone="Europe/Berlin">Mon, Dec 7, 2026 4:00 PM UTC</span>, which should match the entry in this calendar: <a href="https://calendar.google.com/calendar/embed?src=c_3fc5c4d6ece9d80d49f136c1dcd54d7f44e1acefdbe87228c92ff268e85e2ea0@group.calendar.google.com" rel="noopener nofollow ugc">https://calendar.google.com/calendar/embed?src=c_3fc5c4d6ece9d80d49f136c1dcd54d7f44e1acefdbe87228c92ff268e85e2ea0@group.calendar.google.com</a> (after you set it to your time zone).</p>
+<p>Hope to see you there<br>
+Christian</p>
+<p>Please see <a href="https://docs.google.com/document/d/13TCHp3ycbDa2agGs0SjP3CpTllUeguAcXqih5LlCVDg" class="inline-onebox" rel="noopener nofollow ugc">ROS Deliberation Community Group - Google Docs</a> for further information.</p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/announcement-of-the-upcoming-meeting-on-7-december/60424">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/announcement-of-the-upcoming-meeting-on-7-december/60424</link>
+          <pubDate>Mon, 30 Nov 2026 15:10:23 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60424</guid>
+          <source url="https://discourse.openrobotics.org/t/announcement-of-the-upcoming-meeting-on-7-december/60424.rss">Announcement of the upcoming meeting on 7 December</source>
+        </item>
+        <item>
+          <title>VizMini2: RViz and ROS 2 tools on your phone and PC, now open source, no account, no ads</title>
+          <dc:creator><![CDATA[Juancams]]></dc:creator>
+          <category>Projects</category>
+          <description><![CDATA[
+            <p>Hi everyone!</p>
+<p>Some of you may remember <a href="https://discourse.openrobotics.org/t/vizmini2-rviz-teleop-and-ros-2-tools-on-your-android-phone-or-tablet/58822">my first post about VizMini2</a>, an Android app to view, drive and inspect ROS 2 robots from your phone. You gave me very clear feedback: closed source, an account required, ads, and only Fast DDS. I took it to heart, and <strong>VizMini2 1.1.0</strong> is out:</p>
+<ul>
+<li><strong>Open source</strong>, Apache-2.0: <a href="https://github.com/VizMini2/VizMini2" class="inline-onebox" rel="noopener nofollow ugc">GitHub - VizMini2/VizMini2: ROS 2 visualization and control for Android and Linux, from one code base: an RViz-like 3D view, dashboards, plots, teleop, MoveIt, Nav2, ros2_control, maps, NavMap and bags. Talks DDS directly, or Zenoh and foxglove_bridge. · GitHub</a></li>
+<li><strong>No account</strong>: it opens straight on Home and connects to your robots. An account is optional and only syncs robot profiles between devices.</li>
+<li><strong>No ads, nothing locked, free</strong>: every feature is enabled for everyone.</li>
+<li><strong>On Google Play</strong>: <a href="https://play.google.com/store/apps/details?id=com.juancams.vizmini2" rel="noopener nofollow ugc">https://play.google.com/store/apps/details?id=com.juancams.vizmini2</a> (or the <code>.apk</code> from the <a href="https://github.com/VizMini2/VizMini2/releases/latest" rel="noopener nofollow ugc">GitHub releases</a>).</li>
+<li><strong>Also on the PC</strong>, Linux and Windows, with the same tabs as on the phone.</li>
+</ul>
+<p>Thanks to everyone who commented on the first post, and to the testers who got it through Google Play’s closed testing. <img src="https://emoji.discourse-cdn.com/noto/folded_hands.png?v=16" title=":folded_hands:" class="emoji" alt=":folded_hands:" loading="lazy" width="20" height="20"></p>
+<p><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/e/2/e2896ae0cd15b91a13a151de9152d8a072963c0b.gif" alt="desktop" data-base62-sha1="wk2k5eo8KImDGi7OdJDLD71XZaj" width="690" height="438" class="animated"></p>
+<h2><a name="p-121198-not-just-the-phone-anymore-1" class="anchor" href="https://discourse.openrobotics.org#p-121198-not-just-the-phone-anymore-1" aria-label="Heading link"></a>Not just the phone anymore</h2>
+<ul>
+<li><strong>Ubuntu 20.04 or newer</strong>: a <code>.deb</code> that adds VizMini2’s own apt repository, so <code>sudo apt upgrade</code> brings new versions.</li>
+<li><strong>Windows 10 and 11</strong>: an <code>.msi</code> (no administrator needed) or a <code>.zip</code>.</li>
+<li><strong>As a ROS 2 package</strong>: clone it into your workspace, <code>rosdep install</code>, <code>colcon build</code>, then <code>ros2 run vizmini2 vizmini2</code>. It takes the domain and peers from your terminal. It is also on its way to the ROS buildfarm as <code>ros-&lt;distro&gt;-vizmini2</code>, for Jazzy and newer.</li>
+</ul>
+<h2><a name="p-121198-more-middleware-and-distros-2" class="anchor" href="https://discourse.openrobotics.org#p-121198-more-middleware-and-distros-2" aria-label="Heading link"></a>More middleware and distros</h2>
+<ul>
+<li><strong>Fast DDS, Cyclone DDS and Zenoh</strong>. Services, actions, parameters and lifecycle now work on Cyclone too.</li>
+<li><strong>foxglove_bridge</strong>, when you can’t (or don’t want to) be on the robot’s DDS network.</li>
+<li>Works with <strong>Foxy, Humble, Jazzy, Kilted and Lyrical</strong>.</li>
+<li><strong>Find robots</strong> lists the ROS domains with nodes on your network: tap one to connect.</li>
+</ul>
+<h2><a name="p-121198-whats-new-since-the-first-post-3" class="anchor" href="https://discourse.openrobotics.org#p-121198-whats-new-since-the-first-post-3" aria-label="Heading link"></a>What’s new since the first post</h2>
+<div class="md-table">
+<table>
+<thead>
+<tr>
+<th style="text-align:center">3D view</th>
+<th style="text-align:center">MoveIt</th>
+<th style="text-align:center">Dashboard</th>
+<th style="text-align:center">Map tools</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center"><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/4/1/41f14f023aff97d46467521e57ff92470e0c27d1.gif" alt="phone_rviz" data-base62-sha1="9pm2hXpAYUsXOq2z2UnfaJ2nxex" width="240" height="300" class="animated"></td>
+<td style="text-align:center"><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/4/9/49798e49f4dd062eba73a769bc9b4f3ffc725c06.gif" alt="phone_moveit" data-base62-sha1="atZhP3V7W9hMrhVbYzjxz05tEvY" width="240" height="300" class="animated"></td>
+<td style="text-align:center"><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/e/1/e115353a0a7f6c6eac072b7787d146262fa491c2.gif" alt="phone_dashboard" data-base62-sha1="w7aRQUvNtFuw09ExJavyCevQH8m" width="240" height="300" class="animated"></td>
+<td style="text-align:center"><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/a/3/a3c9b792042e2d24a542fba95d7131339583b739.gif" alt="phone_maps" data-base62-sha1="nmW0hmmwXlPlAU71VEwGkdsnL4t" width="240" height="300" class="animated"></td>
+</tr>
+<tr>
+<td style="text-align:center"></td>
+<td style="text-align:center"></td>
+<td style="text-align:center"></td>
+<td style="text-align:center"></td>
+</tr>
+</tbody>
+</table>
+</div><ul>
+<li><strong>MoveIt</strong>: plan and move an arm with <code>move_group</code>. It has planning groups, named poses, a slider per joint, moving the gripper in X, Y, Z and around its axes, straight lines and obstacles, plus a 3D tool to drag the goal.</li>
+<li><strong>ros2_control</strong>: controllers and their states (activate, deactivate, load…), moving the joints of trajectory and forward command controllers, and the hardware components with their interfaces.</li>
+<li><strong>Nav2 map tools</strong>: save the map (map_saver or SLAM Toolbox) or download it, pause SLAM, clear costmaps, and draw keepout and speed limit zones as costmap filter masks.</li>
+<li><strong>Plots</strong>: series over time, XY, state transitions, spectrum and histogram, with formulas and Lua scripts. Data can come from topics, bags, CSV, UDP, MQTT or ZeroMQ.</li>
+<li><strong>Behavior trees</strong>: Groot2 with the blackboard, recording and breakpoints, and the Nav2 log.</li>
+<li><strong>PlanSys2</strong>: follow a plan while it runs, with each action’s progress, the performers and the knowledge.</li>
+<li><strong>Alerts</strong>: your own rules on any topic (a threshold, or no messages for a while), with notifications even in the background.</li>
+<li><strong>Video</strong>: H.264 and H.265 topics (<code>foxglove_msgs/CompressedVideo</code>, ffmpeg_image_transport), and recording the screen as a video.</li>
+<li><strong>3D view</strong>: interactive markers, Camera, DepthCloud, Effort, Trajectory and Planning scene displays, mesh markers, and the Select, Measure and Publish point tools. It also shows EasyNavigation’s multi-floor NavMap maps.</li>
+<li><strong>Bring your setup</strong>: import your <strong>RViz 2 files</strong> (and export them), plus panel layouts (<code>.json</code>) and plot layouts (<code>.xml</code>).</li>
+<li><strong>Your own message types</strong>: paste what <code>ros2 interface show</code> prints and use them straight away.</li>
+<li><strong>Topic variables</strong>: write <code>${robot}</code> in any topic to switch every tab to another robot at once.</li>
+<li>Also new: Indicators, GPS map, Parameters and Message tabs, up to four cameras at once, and bag playback with a shared timeline across tabs.</li>
+</ul>
+<h2><a name="p-121198-try-it-without-a-robot-4" class="anchor" href="https://discourse.openrobotics.org#p-121198-try-it-without-a-robot-4" aria-label="Heading link"></a>Try it without a robot</h2>
+<p>The <strong>demo mode</strong> runs a simulated robot inside the app, on the phone or the PC. It has a map, a laser, a camera, TF, diagnostics, services, an action, a lifecycle node, a ros2_control controller manager and a PlanSys2 plan, so you can try every tab. All the GIFs above are recorded with it.</p>
+<h2><a name="p-121198-links-5" class="anchor" href="https://discourse.openrobotics.org#p-121198-links-5" aria-label="Heading link"></a>Links</h2>
+<ul>
+<li><img src="https://emoji.discourse-cdn.com/noto/mobile_phone.png?v=16" title=":mobile_phone:" class="emoji" alt=":mobile_phone:" loading="lazy" width="20" height="20"> Google Play: <a href="https://play.google.com/store/apps/details?id=com.juancams.vizmini2" rel="noopener nofollow ugc">https://play.google.com/store/apps/details?id=com.juancams.vizmini2</a></li>
+<li><img src="https://emoji.discourse-cdn.com/noto/laptop.png?v=16" title=":laptop:" class="emoji" alt=":laptop:" loading="lazy" width="20" height="20"> Downloads (Linux, Windows, APK): <a href="https://github.com/VizMini2/VizMini2/releases/latest" class="inline-onebox" rel="noopener nofollow ugc">Release VizMini2 1.1.0 · VizMini2/VizMini2 · GitHub</a></li>
+<li><img src="https://emoji.discourse-cdn.com/noto/open_book.png?v=16" title=":open_book:" class="emoji" alt=":open_book:" loading="lazy" width="20" height="20"> Manual (English and Spanish): <a href="https://vizmini2.github.io" rel="noopener nofollow ugc">https://vizmini2.github.io</a></li>
+<li><img src="https://emoji.discourse-cdn.com/noto/hammer_and_wrench.png?v=16" title=":hammer_and_wrench:" class="emoji" alt=":hammer_and_wrench:" loading="lazy" width="20" height="20"> Code, issues and PRs: <a href="https://github.com/VizMini2/VizMini2" class="inline-onebox" rel="noopener nofollow ugc">GitHub - VizMini2/VizMini2: ROS 2 visualization and control for Android and Linux, from one code base: an RViz-like 3D view, dashboards, plots, teleop, MoveIt, Nav2, ros2_control, maps, NavMap and bags. Talks DDS directly, or Zenoh and foxglove_bridge. · GitHub</a></li>
+</ul>
+<h2><a name="p-121198-feedback-welcome-6" class="anchor" href="https://discourse.openrobotics.org#p-121198-feedback-welcome-6" aria-label="Heading link"></a>Feedback welcome</h2>
+<p>Bug reports are especially useful for robots, networks or Android versions I don’t have. So are missing displays and tools. Open an <a href="https://github.com/VizMini2/VizMini2/issues" rel="noopener nofollow ugc">issue</a> or reply here, and PRs are very welcome now that the code is out there. If it’s useful to you, a <img src="https://emoji.discourse-cdn.com/noto/star.png?v=16" title=":star:" class="emoji" alt=":star:" loading="lazy" width="20" height="20"> on GitHub helps a lot.</p>
+<p>Juan Carlos ^^</p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/vizmini2-rviz-and-ros-2-tools-on-your-phone-and-pc-now-open-source-no-account-no-ads/60414">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/vizmini2-rviz-and-ros-2-tools-on-your-phone-and-pc-now-open-source-no-account-no-ads/60414</link>
+          <pubDate>Mon, 30 Nov 2026 07:31:28 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60414</guid>
+          <source url="https://discourse.openrobotics.org/t/vizmini2-rviz-and-ros-2-tools-on-your-phone-and-pc-now-open-source-no-account-no-ads/60414.rss">VizMini2: RViz and ROS 2 tools on your phone and PC, now open source, no account, no ads</source>
+        </item>
+        <item>
+          <title>Cubic Doggo 14A Googboi: An open-source quadruped carrying an SO-101 arm</title>
+          <dc:creator><![CDATA[SphericalCowww]]></dc:creator>
+          <category>Projects</category>
+          <description><![CDATA[
+            <p><a href="https://www.youtube.com/watch?v=I3xMETmq53A" rel="noopener nofollow ugc">Googboi Debut Video</a></p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/d/0/d047ba9b1969b04e4af870c649671a86d03474c0.jpeg" data-download-href="/uploads/short-url/tIwZwGORUZJ7t0GN7J4NuELiC7m.jpeg?dl=1" title="fig_Googboi00" rel="noopener nofollow ugc"><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/d/0/d047ba9b1969b04e4af870c649671a86d03474c0_2_355x500.jpeg" alt="fig_Googboi00" data-base62-sha1="tIwZwGORUZJ7t0GN7J4NuELiC7m" width="355" height="500" srcset="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/d/0/d047ba9b1969b04e4af870c649671a86d03474c0_2_355x500.jpeg, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/d/0/d047ba9b1969b04e4af870c649671a86d03474c0_2_532x750.jpeg 1.5x, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/d/0/d047ba9b1969b04e4af870c649671a86d03474c0_2_710x1000.jpeg 2x" data-dominant-color="A8A39B"></a></div><p></p>
+<p>Hello everyone! This is Ting. I am  an independent robotics hobbyist who got into ROS about 1.5 years ago.</p>
+<p>I have been developing the Cubic Doggo (CD) series of quadruped robots from scratch. With the help of ROS 2 and the <a href="https://github.com/adoodevv/so101_ros2" rel="noopener nofollow ugc">so101_ros2</a> package, I have now built the latest version, CD-14A Googboi: a fully open-source quadruped capable of carrying an SO-101 arm, with both the legs and arm controlled simultaneously through ROS 2 Jazzy!</p>
+<p>CD-14A Googboi is a quadruped (12-DOF in legs) carrying an SO-101 follower arm on its back, built around a 600-800 EUR budget (especially if you already have Raspberry Pi’s). All 18 joints are driven by ST3215 smart servos. This untethered robot dog “walks” on batteries and is remotely controlled using a joystick controller and an SO-101 leader arm. All components are either 3D-printed or off-the-shelf commercially available, with no custom PCBs required. FreeCAD models are provided on <a href="https://www.printables.com/model/1935362-cubic-doggo-14a-googboi" rel="noopener nofollow ugc">Printables</a>.</p>
+<p>In the demonstration video, Googboi shows basic walking and turning gaits, picking up and carrying a toy mushroom. It is still a bit wobbly, in a rather goofy way, largely because mounting the SO-101 arm raises the center of mass. The base quadruped model, <a href="https://github.com/SphericalCowww/CubicDoggo_07B" rel="noopener nofollow ugc">CD-07B Wouf</a>, has been tested to have a payload of more than 1 kg. So, perhaps the stability can be improved through further gait tuning and center-of-mass adjustments. For example, the SO-101’s original base is technically unnecessary when mounting it on the robot and removing it could help lower the center of mass.</p>
+<p>Another limitation is likely the speed of the servos. Googboi uses the ST-3215-C018, the high-torque variant of the ST3215 series. While this provides sufficient torque for carrying the arm, its speed may limit how fast the robot can walk. For example, to obtain deterministic trajectories for the turning gait through MoveIt 2, it needs 50 waypoints with a relatively large time step of 0.035 s (yes, the forward and turning gaits use a different time step of 0.02 s), which is especially impactful as the current command is issued once per gait cycle. The continuous gait is still under development.</p>
+<p>The ST3215 smart servos are not just chosen for their high torque, but for their ability to report internal states (position/velocity/load), which can provide feedback for closed-loop reinforcement learning in the future. However, the current firmware from the SCServo_Linux package does not quite have a parallel readout, which makes the gait incredibly slow when enabling the read function. So developing an independent parallel readout function for SCServo_Linux is also on my to-do list.</p>
+<p>Overall, I am super happy with how Googboi turned out. One particularly pleasant surprise is that integrating the SO-101 arm directly gives Googboi the ability to recover from a fall:</p>
+<p><a href="https://www.youtube.com/watch?v=7jL_RsCp8SE" rel="noopener nofollow ugc">Googboi Fall Recovery Video</a></p>
+<p>The full build recipe is covered on GitHub: <a href="https://github.com/SphericalCowww/CubicDoggo_14A" class="inline-onebox" rel="noopener nofollow ugc">GitHub - SphericalCowww/CubicDoggo_14A: Completed: Cubic Doggo 14A Googboi with SO-101 arm · GitHub</a></p>
+<p>Thanks for reading! I’d be happy to hear your thoughts and/or suggestions.</p>
+            <p><small>2 posts - 1 participant</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/cubic-doggo-14a-googboi-an-open-source-quadruped-carrying-an-so-101-arm/60412">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/cubic-doggo-14a-googboi-an-open-source-quadruped-carrying-an-so-101-arm/60412</link>
+          <pubDate>Mon, 30 Nov 2026 01:19:57 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60412</guid>
+          <source url="https://discourse.openrobotics.org/t/cubic-doggo-14a-googboi-an-open-source-quadruped-carrying-an-so-101-arm/60412.rss">Cubic Doggo 14A Googboi: An open-source quadruped carrying an SO-101 arm</source>
+        </item>
+        <item>
+          <title>batchplan-ros update: workcell collisions, planner controls, and batchplan 0.15</title>
+          <dc:creator><![CDATA[natsuku]]></dc:creator>
+          <category>Projects</category>
+          <description><![CDATA[
+            <p>batchplan-ros now uses batchplan 0.15.</p>
+<ul>
+<li>Dual-arm robots get more collision spheres by default. Fixed tables and fixtures can be kept in the planning scene as world obstacles.</li>
+<li>Tune planner settings from ROS or MoveIt, inspect the collision spheres in RViz, and cancel a specific planning or execution request.</li>
+<li>Try the two-arm TIAGo Pro tray demo with <code>pixi run demo-tiago-pro</code>: <a href="https://github.com/natsuku-lab/batchplan-ros" class="inline-onebox" rel="noopener nofollow ugc">GitHub - natsuku-lab/batchplan-ros: ROS 2 motion planning with batchplan: batched IK and planning on any GPU or CPU threads, no CUDA · GitHub</a></li>
+<li>New /create-oracle skill for building scripted manipulation tests that check task success in MuJoCo: <a href="https://github.com/natsuku-lab/batchplan/tree/v0.15.0/.claude/skills/create-oracle" class="inline-onebox" rel="noopener nofollow ugc">batchplan/.claude/skills/create-oracle at v0.15.0 · natsuku-lab/batchplan · GitHub</a></li>
+</ul>
+<p><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/a/4/a410a2caab510399327c202159c6eb92b65531b9.gif" alt="rebot_t701_held_socket_insertion" data-base62-sha1="npnWJRGGGsxSEVGDrhPy5VqY8fn" width="690" height="460" class="animated"></p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/batchplan-ros-update-workcell-collisions-planner-controls-and-batchplan-0-15/60411">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/batchplan-ros-update-workcell-collisions-planner-controls-and-batchplan-0-15/60411</link>
+          <pubDate>Mon, 30 Nov 2026 00:37:36 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60411</guid>
+          <source url="https://discourse.openrobotics.org/t/batchplan-ros-update-workcell-collisions-planner-controls-and-batchplan-0-15/60411.rss">batchplan-ros update: workcell collisions, planner controls, and batchplan 0.15</source>
+        </item>
+        <item>
+          <title>Free hands-on ROS 2 Jazzy course: from turtlesim to a MoveIt 2 pick-and-place (browser lab + real Jazzy)</title>
+          <dc:creator><![CDATA[Prasad_Prabhu]]></dc:creator>
+          <category>Training &amp; Education</category>
+          <description><![CDATA[
+            <p>Hi everyone,</p>
+<p>New ROS 2 learners often lose their first weeks to installing Ubuntu, sourcing and broken workspaces before they write a single node. To fix that, I built <strong>ROS2Lab</strong>: a hands-on course for <strong>ROS 2 Jazzy</strong> that takes you from your first <code>ros2 run</code> to a robot arm that picks up a cube and places it on another table.</p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/8/e/8ef483a6facd85da80c874b9967ee8597b5abdba.jpeg" data-download-href="/uploads/short-url/koDFygnNkUFt3uNOY4w4cMBzepY.jpeg?dl=1" title="ROS Discourse post image 1600x900@2x" rel="noopener nofollow ugc"><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/8/e/8ef483a6facd85da80c874b9967ee8597b5abdba_2_690x388.jpeg" alt="ROS Discourse post image 1600x900@2x" data-base62-sha1="koDFygnNkUFt3uNOY4w4cMBzepY" width="690" height="388" srcset="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/8/e/8ef483a6facd85da80c874b9967ee8597b5abdba_2_690x388.jpeg, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/8/e/8ef483a6facd85da80c874b9967ee8597b5abdba_2_1035x582.jpeg 1.5x, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/8/e/8ef483a6facd85da80c874b9967ee8597b5abdba_2_1380x776.jpeg 2x" data-dominant-color="34363A"></a></div><p></p>
+<p><strong>What’s in it</strong></p>
+<ul>
+<li><strong>Level 1 (free, 30 lessons):</strong> nodes, topics, services, parameters, custom interfaces, launch files, plus a turtlesim capstone</li>
+<li><strong>Level 2:</strong> URDF and Xacro, RViz 2, a mobile robot with a lidar in Gazebo Harmonic</li>
+<li><strong>Level 3:</strong> ros2_control with <code>diff_drive_controller</code> and <code>joint_trajectory_controller</code>, on mock hardware and in Gazebo</li>
+<li><strong>Level 4:</strong> MoveIt 2, from RViz and from Python, up to a collision-free pick and place</li>
+<li><strong>Optional Level 5:</strong> a C++ hardware interface for an (emulated) Arduino Uno with a digital twin</li>
+</ul>
+<p><strong>How it works</strong></p>
+<ul>
+<li>Every lesson ends with an automatic check of the <em>state of the system</em>, not of what you typed. Is the node running, is <code>/scan</code> publishing at a steady rate, is the cube within 6 cm of its target?</li>
+<li>You can do the lessons in a <strong>browser lab</strong> with nothing to install. To be clear about what that is: the terminal output is tested against recordings from real Jazzy on Ubuntu 24.04, while turtlesim, Gazebo, RViz 2 and MoveIt 2 are JavaScript models that run the course’s real launch files and configs. It’s for learning the workflow, not a replacement for a real install.</li>
+<li>The <strong>same lessons run on real ROS 2 Jazzy</strong> on your own Ubuntu 24.04 PC. That’s where they were built, recorded and checked, and a <code>ros2lab doctor</code> command tells you whether your setup is ready.</li>
+<li>Each lesson has a short screen recording from a real Jazzy system. The first Level 1 videos are on YouTube.</li>
+</ul>
+<p><strong>Level 1 is free now</strong>, and the full course starts on <strong>1 December</strong>.</p>
+<p><img src="https://emoji.discourse-cdn.com/noto/backhand_index_pointing_right.png?v=16" title=":backhand_index_pointing_right:" class="emoji" alt=":backhand_index_pointing_right:" loading="lazy" width="20" height="20"> <a href="https://www.ros2lab.com/?utm_source=rosdiscourse&amp;utm_medium=forum&amp;utm_campaign=launch_dec" class="inline-onebox" rel="noopener nofollow ugc">Learn ROS 2 Jazzy by typing real commands | ROS2Lab</a></p>
+<p>I’d really value feedback from this community, especially from people who teach ROS 2:</p>
+<ul>
+<li>Are there topics you would expect in a Jazzy course that are missing? (Nav2 and SLAM are not in the lessons yet.)</li>
+<li>Is anything in the lessons out of step with current best practice?</li>
+</ul>
+<p>Thanks for reading, and thanks to everyone who maintains the tools this course is built on.</p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/free-hands-on-ros-2-jazzy-course-from-turtlesim-to-a-moveit-2-pick-and-place-browser-lab-real-jazzy/60409">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/free-hands-on-ros-2-jazzy-course-from-turtlesim-to-a-moveit-2-pick-and-place-browser-lab-real-jazzy/60409</link>
+          <pubDate>Mon, 30 Nov 2026 00:37:11 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60409</guid>
+          <source url="https://discourse.openrobotics.org/t/free-hands-on-ros-2-jazzy-course-from-turtlesim-to-a-moveit-2-pick-and-place-browser-lab-real-jazzy/60409.rss">Free hands-on ROS 2 Jazzy course: from turtlesim to a MoveIt 2 pick-and-place (browser lab + real Jazzy)</source>
+        </item>
+        <item>
+          <title>What should a robot tell an AI agent about itself? Notes from a year of wiring a humanoid</title>
+          <dc:creator><![CDATA[Marin_Marian]]></dc:creator>
+          <category>ROS General</category>
+          <description><![CDATA[
+            <p>Hi all. I’m a robotics engineer at Prosus AI Lab in Amsterdam. Over the past year we’ve been getting a humanoid (we call him Darwin) to serve drinks and restock a bar: a cloud voice agent, an on-robot controller, dexterous hands, a face camera and a fine-tuned manipulation policy. Disclosure: this links to a write-up on our company blog, but I’m posting because I’d like this community’s view on the question.</p>
+<p>Most of our code is glue. Five components arrived with five wire protocols (DDS through the vendor SDK, Modbus TCP for the hands, ZeroMQ for the policy server, serial for the camera, real-time RPC for the voice agent) and we wrote every adapter. That’s a familiar pain and not the point of this post.</p>
+<p>The part I’m less sure about is one layer up. Once an agent can reach the robot (ros-mcp-server does that well over rosbridge), it finds topics, services and actions. Those tell it how to command a joint. They don’t tell it whether the arm is free, whether the robot is standing and has enough battery to try, which actions a person has to authorise first, whether two commands may overlap, or how an action reports that it ended stuck rather than done. Actions cover cancellation and a coarse succeeded/aborted/cancelled status; I haven’t found a convention for the rest, or a way for an agent to discover it at runtime.</p>
+<p>In our controller we ended up encoding five things per action: permissions, preconditions, duration and cancellation, exclusivity, and outcome. It works for one robot. I’m not proposing it as a standard; the next robot will show which parts were humanoid assumptions.</p>
+<p>The closest prior art I know of:</p>
+<ul>
+<li>Anthropic’s Model Hardware Standard, in research preview since August and discussed here in <a href="https://discourse.openrobotics.org/t/57725" class="inline-onebox">Where does an intent-validation layer sit relative to Anthropic's Model Hardware Standard and to ROS 2?</a>. Read/write primitives, discovery, and a per-device reference file with what the device measures, what can be adjusted and which safety limits are enforced. From the public announcement I can’t tell whether it covers runtime state, authorisation or exclusivity, and the spec isn’t open yet.</li>
+<li>Nayantra (<a href="https://discourse.openrobotics.org/t/54876" class="inline-onebox">Nayantra – Natural Language Fleet Control via LLM + Open-RMF + MCP</a>), which exposes Open-RMF through MCP at fleet level.</li>
+<li>Gemini Robotics ER 2, where control interfaces are declared as tools, in one vendor’s convention.</li>
+<li>The thread at <a href="https://discourse.openrobotics.org/t/52465" class="inline-onebox">Building and Integrating AI Agents for Robotics — Experiences, Tools, and Best Practices</a>, where several people describe a deterministic layer between the model and the hardware. That sounds like the same seam.</li>
+</ul>
+<p>Three questions:</p>
+<ol>
+<li>For those five fields, is there something in the ROS ecosystem I should be using instead of our own convention? Lifecycle states, ros2_control interfaces, action result codes, anything else.</li>
+<li>Where should this live: next to the device description (URDF, or an MHS-style reference file), in a layer above it, or in the agent bridge?</li>
+<li>Does the list match what you’ve needed on arms, mobile bases or anything that isn’t a humanoid? What’s missing?</li>
+</ol>
+<p>Longer write-up with diagrams: <a href="https://medium.com/prosus-ai-tech-blog/new-robots-old-tricks-teaching-robots-to-speak-ai-7299db9e23fb" rel="noopener nofollow ugc">https://medium.com/prosus-ai-tech-blog/new-robots-old-tricks-teaching-robots-to-speak-ai-7299db9e23fb</a></p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/what-should-a-robot-tell-an-ai-agent-about-itself-notes-from-a-year-of-wiring-a-humanoid/60407">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/what-should-a-robot-tell-an-ai-agent-about-itself-notes-from-a-year-of-wiring-a-humanoid/60407</link>
+          <pubDate>Mon, 30 Nov 2026 00:37:06 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60407</guid>
+          <source url="https://discourse.openrobotics.org/t/what-should-a-robot-tell-an-ai-agent-about-itself-notes-from-a-year-of-wiring-a-humanoid/60407.rss">What should a robot tell an AI agent about itself? Notes from a year of wiring a humanoid</source>
+        </item>
+        <item>
+          <title>I built a tool to stress-test robot controllers in MuJoCo. Looking for 1-2 projects to test for FREE.</title>
+          <dc:creator><![CDATA[Onur_Onur]]></dc:creator>
+          <category>Projects</category>
+          <description><![CDATA[
+            <p>I’m developing a tool that automatically stress-tests robot controllers (Python) using MuJoCo. It randomizes physics (friction, sensor noise, action delays, external impacts) and runs hundreds of parallel simulations to find bugs before you deploy to real hardware.</p>
+<p>It generates a report showing exactly which parameter causes your robot to fail (e.g., “falls at 0.2 friction” or “sensor bias &gt; 0.05”) and gives you the exact seed to reproduce the bug.</p>
+<p>I’m looking for <strong>1 or 2 projects</strong> to test for <strong>FREE</strong> to get some feedback and build my first case studies.</p>
+<p><strong>What you need to provide:</strong></p>
+<ol>
+<li>
+<p>Your robot model (URDF, MJCF/XML, or a ZIP with the model + assets).</p>
+</li>
+<li>
+<p>Your Python controller script (or a simple <code>compute(obs)</code> function).</p>
+</li>
+</ol>
+<p>If you’re interested, drop a comment or DM me. I’ll run 500 simulations and send you a detailed report of where your robot breaks. No strings attached, I just want to see if it’s useful for real developers.<br>
+Thank you for your response</p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/i-built-a-tool-to-stress-test-robot-controllers-in-mujoco-looking-for-1-2-projects-to-test-for-free/60406">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/i-built-a-tool-to-stress-test-robot-controllers-in-mujoco-looking-for-1-2-projects-to-test-for-free/60406</link>
+          <pubDate>Mon, 30 Nov 2026 00:36:56 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60406</guid>
+          <source url="https://discourse.openrobotics.org/t/i-built-a-tool-to-stress-test-robot-controllers-in-mujoco-looking-for-1-2-projects-to-test-for-free/60406.rss">I built a tool to stress-test robot controllers in MuJoCo. Looking for 1-2 projects to test for FREE.</source>
+        </item>
+        <item>
+          <title>ros2-snapshot: save the whole running ROS 2 graph to one YAML file and diff it later</title>
+          <dc:creator><![CDATA[fitzyracing1]]></dc:creator>
+          <category>Projects</category>
+          <description><![CDATA[
+            <p>Hi all,</p>
+<p>I kept running into the same question: <em>what changed between yesterday’s working robot and today’s broken one?</em> <code>ros2 param dump</code> covers one node’s parameters, and <code>ros2 node info</code> / <code>ros2 topic info -v</code> show one thing at a time. I wanted one command that captures the whole live system and a second one that tells me what’s different.</p>
+<p>So I wrote a small Python CLI, <strong>ros2-snapshot</strong>:</p>
+<ul>
+<li><code>ros2-snapshot save good.yaml</code> uses rclpy to record every node’s parameters, publishers, subscribers, services, clients and action servers/clients, plus every topic’s types and per-endpoint QoS. It writes them to one sorted YAML file, along with metadata (distro, timestamp, hostname, domain id, RMW).</li>
+<li><code>ros2-snapshot diff good.yaml broken.yaml</code> gives a plain-English diff. Exit code 0 means the snapshots match and 1 means they differ. Output can be text, JSON or Markdown, and <code>--ignore</code> globs skip noise like <code>param:*:use_sim_time</code>. The diff side is plain Python, so it also runs on a laptop without ROS.</li>
+<li><code>ros2-snapshot apply good.yaml</code> pushes saved parameter values back. It only previews unless you pass <code>--execute</code>.</li>
+<li>It also registers a <code>ros2 snapshot</code> verb.</li>
+</ul>
+<p>Here is real output, from two snapshots CI captured on Jazzy with the demo nodes. Between them I swapped <code>listener</code> for <code>listener_best_effort</code>, stopped the Fibonacci action server, started a second talker and changed two parameters:</p>
+<pre><code class="lang-plaintext">before: examples/before.yaml (jazzy on 427eb3512ba0 at 2026-11-29T06:53:42Z)
+after:  examples/after.yaml (jazzy on 427eb3512ba0 at 2026-11-29T06:53:53Z)
+
+Nodes:
+  - node /fibonacci_action_server removed (was: 6 params; publishes /parameter_events, /rosout; subscribes to /parameter_events; provides action /fibonacci)
+  + node /status_talker added (6 params; publishes /parameter_events, /robot_status, /rosout; subscribes to /parameter_events)
+
+Parameters:
+  ~ /parameter_blackboard param mode: "auto" -&gt; "manual"
+  ~ /parameter_blackboard param robot_speed: 1.0 -&gt; 2.5
+
+Topics:
+  + topic /robot_status added [std_msgs/msg/String]
+
+QoS:
+  ~ topic /chatter subscriber /listener qos reliability: "reliable" -&gt; "best_effort"
+
+6 differences: 2 nodes, 2 parameters, 1 topic, 1 QoS setting.
+</code></pre>
+<p>The last line is the kind of thing I was after: the replacement listener kept the name <code>/listener</code>, so <code>ros2 node list</code> looks the same, but its subscription quietly became best-effort.</p>
+<p>Caveats, honestly:</p>
+<ul>
+<li>It’s a v0.1. So far it’s only been tested in CI (ros:humble and ros:jazzy containers, Fast DDS, demo_nodes_cpp + action_tutorials_cpp), not on a big real robot.</li>
+<li>QoS comes from discovery, so a remote endpoint’s history/depth usually shows as unknown/0.</li>
+<li><code>apply</code> only sets parameters that are already declared, and it doesn’t start or stop nodes.</li>
+</ul>
+<p>Install: <code>pip install ros2-snapshot</code> (in the same Python as your sourced ROS 2)<br>
+Repo: <a href="https://github.com/fitzyracing1/ros2-snapshot" class="inline-onebox" rel="noopener nofollow ugc">GitHub - fitzyracing1/ros2-snapshot: Save a live ROS 2 system (nodes, topics, services, parameters) to one snapshot file and diff two snapshots. CLI. · GitHub</a> (MIT)</p>
+<p>I’d really like feedback. What’s missing from the snapshot for your debugging (TF tree? lifecycle states? launch args?), and does the diff wording make sense? Issues and PRs are welcome.</p>
+            <p><small>5 posts - 5 participants</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/ros2-snapshot-save-the-whole-running-ros-2-graph-to-one-yaml-file-and-diff-it-later/60403">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/ros2-snapshot-save-the-whole-running-ros-2-graph-to-one-yaml-file-and-diff-it-later/60403</link>
+          <pubDate>Sun, 29 Nov 2026 21:00:52 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60403</guid>
+          <source url="https://discourse.openrobotics.org/t/ros2-snapshot-save-the-whole-running-ros-2-graph-to-one-yaml-file-and-diff-it-later/60403.rss">ros2-snapshot: save the whole running ROS 2 graph to one YAML file and diff it later</source>
+        </item>
+        <item>
+          <title>Introducing SensorScope – An Open-Source ROS 2 Jazzy Project</title>
+          <dc:creator><![CDATA[ilovevampire]]></dc:creator>
+          <category>Projects</category>
+          <description><![CDATA[
+            <h1><a name="p-121176-h-1" class="anchor" href="https://discourse.openrobotics.org#p-121176-h-1" aria-label="Heading link"></a></h1>
+<p>Hi everyone,</p>
+<p>I’m working on an open-source robotics project called <strong>SensorScope Fully GUI based Sensor robot sensor data visualization and analysis tool</strong>, developed using ROS 2 Jazzy.</p>
+<p>it can be used in any ROS2 project without modifying your ROS2 workspace or confilicting with your dependencies.</p>
+<p><strong>Project repository:</strong></p>
+<aside class="onebox githubrepo github-onebox" data-onebox-src="https://github.com/ilovevampire/sensorscope">
+    <header class="source github-onebox__header">
+  <span class="github-onebox__label" role="img" aria-label="Repository" title="Repository">
+    <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"></path></svg>
+    <span>Repository</span>
+  </span>
+    <a class="github-onebox__repo" href="https://github.com/ilovevampire/sensorscope" target="_blank" rel="noopener nofollow ugc">
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"></path></svg>
+      <span>ilovevampire/sensorscope</span>
+    </a>
+</header>
+
+
+  <article class="onebox-body">
+    <div class="github-row" data-github-private-repo="false">
+  <img width="690" height="344" src="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/e/9/e9408ae50f217f3db0428d04a1cf4a3880e9a486_2_690x344.png" class="thumbnail" data-dominant-color="E7ECEF">
+
+  <h3><a href="https://github.com/ilovevampire/sensorscope" target="_blank" rel="noopener nofollow ugc">GitHub - ilovevampire/sensorscope: sensor data visualization tool for ros2</a></h3>
+
+    <p><span class="github-repo-description">sensor data visualization tool for ros2</span></p>
+</div>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+
+<h3><a name="p-121176-current-status-2" class="anchor" href="https://discourse.openrobotics.org#p-121176-current-status-2" aria-label="Heading link"></a>Current Status</h3>
+<p>The project is available on GitHub, and I’m looking to expand its testing and validation, particularly on physical robotics hardware. (Simulation in gazebo working fine)</p>
+<h3><a name="p-121176-looking-for-community-participation-3" class="anchor" href="https://discourse.openrobotics.org#p-121176-looking-for-community-participation-3" aria-label="Heading link"></a>Looking for Community Participation</h3>
+<p>I’m interested in connecting with:</p>
+<ul>
+<li>
+<p>ROS 2 developers who can review the code.</p>
+</li>
+<li>
+<p>Robotics enthusiasts and students interested in testing.</p>
+</li>
+<li>
+<p>Developers who can test the project on physical hardware.</p>
+</li>
+<li>
+<p>Contributors interested in improving the project.</p>
+</li>
+</ul>
+<p>I’m particularly interested in feedback regarding hardware compatibility, reliability, installation and potential improvements.</p>
+<p>I’d appreciate feedback, suggestions and contributions from the ROS community.</p>
+<p>Thank you!</p>
+<div class="d-image-grid">
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/1/e/1e5e6fe2f5d5bb2b5112561c5577737d5523a127.png" data-download-href="/uploads/short-url/4kEEAbtYMICBaxLb7FctYNVQy1h.png?dl=1" title="Screenshot from 2026-11-27 11-32-18" rel="noopener nofollow ugc"><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/1/e/1e5e6fe2f5d5bb2b5112561c5577737d5523a127_2_690x454.png" alt="Screenshot from 2026-11-27 11-32-18" data-base62-sha1="4kEEAbtYMICBaxLb7FctYNVQy1h" width="690" height="454" srcset="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/1/e/1e5e6fe2f5d5bb2b5112561c5577737d5523a127_2_690x454.png, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/1/e/1e5e6fe2f5d5bb2b5112561c5577737d5523a127_2_1035x681.png 1.5x, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/1/e/1e5e6fe2f5d5bb2b5112561c5577737d5523a127_2_1380x908.png 2x" data-dominant-color="1D2125"></a></div><p></p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/0/1/01fea4617d73ef51ad354f28d3aebf707efc8e26.png" data-download-href="/uploads/short-url/hE2PAWGEA3AWMYWGoCs5MsZYto.png?dl=1" title="Screenshot from 2026-11-27 11-32-14" rel="noopener nofollow ugc"><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/0/1/01fea4617d73ef51ad354f28d3aebf707efc8e26_2_690x454.png" alt="Screenshot from 2026-11-27 11-32-14" data-base62-sha1="hE2PAWGEA3AWMYWGoCs5MsZYto" width="690" height="454" srcset="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/0/1/01fea4617d73ef51ad354f28d3aebf707efc8e26_2_690x454.png, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/0/1/01fea4617d73ef51ad354f28d3aebf707efc8e26_2_1035x681.png 1.5x, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/0/1/01fea4617d73ef51ad354f28d3aebf707efc8e26_2_1380x908.png 2x" data-dominant-color="1F2429"></a></div><p></p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/9/d/9d5c1245d365d52f18bf1aadbc4935e92aba7da5.png" data-download-href="/uploads/short-url/ms4dWqJ31cMRHYcl1oPn8KsaPzL.png?dl=1" title="Screenshot from 2026-11-27 11-32-08" rel="noopener nofollow ugc"><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/9/d/9d5c1245d365d52f18bf1aadbc4935e92aba7da5_2_690x454.png" alt="Screenshot from 2026-11-27 11-32-08" data-base62-sha1="ms4dWqJ31cMRHYcl1oPn8KsaPzL" width="690" height="454" srcset="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/9/d/9d5c1245d365d52f18bf1aadbc4935e92aba7da5_2_690x454.png, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/9/d/9d5c1245d365d52f18bf1aadbc4935e92aba7da5_2_1035x681.png 1.5x, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/9/d/9d5c1245d365d52f18bf1aadbc4935e92aba7da5_2_1380x908.png 2x" data-dominant-color="1E2226"></a></div><p></p>
+</div>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/a/3/a314d08622f0e4a51340f6b7453e051e649ac183.png" data-download-href="/uploads/short-url/ngGqcDT9YSS6szwjO1ay5vq6VnZ.png?dl=1" title="Screenshot from 2026-11-27 11-33-07" rel="noopener nofollow ugc"><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/a/3/a314d08622f0e4a51340f6b7453e051e649ac183_2_690x454.png" alt="Screenshot from 2026-11-27 11-33-07" data-base62-sha1="ngGqcDT9YSS6szwjO1ay5vq6VnZ" width="690" height="454" srcset="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/a/3/a314d08622f0e4a51340f6b7453e051e649ac183_2_690x454.png, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/a/3/a314d08622f0e4a51340f6b7453e051e649ac183_2_1035x681.png 1.5x, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/a/3/a314d08622f0e4a51340f6b7453e051e649ac183_2_1380x908.png 2x" data-dominant-color="212529"></a></div><p></p>
+<p></p><div class="lightbox-wrapper"><a class="lightbox" href="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/c/0/c0921928010a1261f7bb29a1e22096a0623cf64b.png" data-download-href="/uploads/short-url/rtyGGhvyoe6JfXQvm9t0gCsSbQT.png?dl=1" title="Screenshot from 2026-11-27 11-32-21" rel="noopener nofollow ugc"><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/c/0/c0921928010a1261f7bb29a1e22096a0623cf64b_2_690x454.png" alt="Screenshot from 2026-11-27 11-32-21" data-base62-sha1="rtyGGhvyoe6JfXQvm9t0gCsSbQT" width="690" height="454" srcset="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/c/0/c0921928010a1261f7bb29a1e22096a0623cf64b_2_690x454.png, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/c/0/c0921928010a1261f7bb29a1e22096a0623cf64b_2_1035x681.png 1.5x, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/c/0/c0921928010a1261f7bb29a1e22096a0623cf64b_2_1380x908.png 2x" data-dominant-color="1D2126"></a></div><p></p>
+            <p><small>5 posts - 3 participants</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/introducing-sensorscope-an-open-source-ros-2-jazzy-project/60401">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/introducing-sensorscope-an-open-source-ros-2-jazzy-project/60401</link>
+          <pubDate>Sun, 29 Nov 2026 20:51:59 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60401</guid>
+          <source url="https://discourse.openrobotics.org/t/introducing-sensorscope-an-open-source-ros-2-jazzy-project/60401.rss">Introducing SensorScope – An Open-Source ROS 2 Jazzy Project</source>
+        </item>
+        <item>
+          <title> Rovant - a desktop IDE for ROS 2 on Ubuntu and Windows (Apache-2.0), v0.2.5</title>
+          <dc:creator><![CDATA[Prince]]></dc:creator>
+          <category>Projects</category>
+          <description><![CDATA[
+            <p>Hi all,</p>
+<p>I’ve been building Rovant, a desktop IDE for ROS 2, and v0.2.5 is out. Posting here because I’d rather hear what’s wrong from people who use ROS 2 daily than find out six months from now.</p>
+<p><strong>What it is</strong></p>
+<p>One window instead of four editor, terminal for colcon, rviz for the model, ground station for telemetry:</p>
+<ul>
+<li>ROS 2 Humble detection and guided install</li>
+<li>clangd and pyright bundled, so C++ and Python IntelliSense work without installing anything</li>
+<li>colcon and CMake build tasks</li>
+<li>C++ and Python attach-to-process debugging</li>
+<li>URDF / Xacro 3D viewer, fully offline (Three.js + roslibjs bundled, no CDN)</li>
+<li>Live telemetry over rosbridge, in the same window as the code</li>
+<li>Project templates: PX4, ArduPilot, Nav2, Jetson, Raspberry Pi</li>
+<li>Toolchain environment checker</li>
+<li>In-app auto-update</li>
+</ul>
+<p>Ubuntu (.deb / .AppImage) and Windows (.exe). Apache-2.0, free.</p>
+<p><strong>What doesn’t work yet</strong></p>
+<p>I’d rather state this up front than have someone discover it:</p>
+<ul>
+<li><strong>Humble only.</strong> No Jazzy, Iron or Rolling yet.</li>
+<li><strong>The URDF viewer renders primitives</strong> box, cylinder, sphere not meshes. <code>package://</code> mesh resolution is the next thing I need to solve.</li>
+<li><strong>Windows + WSL2 networking is the weakest part.</strong> The telemetry panel needs rosbridge reachable; if it isn’t, the panel currently doesn’t explain why. That’s tracked as an open issue and it’s the first thing I’m fixing.</li>
+<li><strong>No macOS.</strong></li>
+</ul>
+<p><strong>Why I built it</strong></p>
+<p>The debugging loop, mostly. When something breaks you want the robot’s state next to the line of code that broke it, not in another window. That’s the one thing I hadn’t seen an editor do.</p>
+<p><strong>Install</strong></p>
+<aside class="onebox allowlistedgeneric" data-onebox-src="https://rovant.dev">
+  <header class="source">
+      <img src="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/5/0/50392b291cdcd0b56c646db744c113bbb97ef512.png" class="site-icon" alt="" data-dominant-color="32353D" width="256" height="256">
+
+      <a href="https://rovant.dev" target="_blank" rel="noopener nofollow ugc">Rovant</a>
+  </header>
+
+  <article class="onebox-body">
+    <div class="aspect-image" style="--aspect-ratio:690/349;"><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/6/3/63d21827cdf4a24d2d5bb5a03fbc9596f05a2ebb_2_690x349.jpeg" class="thumbnail" alt="" data-dominant-color="16171C" width="690" height="349"></div>
+
+<h3><a href="https://rovant.dev" target="_blank" rel="noopener nofollow ugc">Rovant — ROS 2 IDE for Windows and Linux</a></h3>
+
+  <p>Live URDF preview, syntax highlighting and colcon tasks. No ROS environment to configure. Free and open source.</p>
+
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+
+<p><strong>What I’d like to know</strong></p>
+<ol>
+<li><strong>Does IntelliSense resolve properly in your workspace?</strong> It depends on how your packages are built, and I’ve only tested against mine.</li>
+<li><strong>If you run ROS 2 on Windows under</strong> WSL2, <strong>how do you handle the network boundary today?</strong> I’ve written up the three failure modes I hit (NAT, DDS interface binding, stale daemon) but I’d like to know what actually bites people in practice.</li>
+<li><strong>Is there a reason you wouldn’t use a separate IDE over VS Code?</strong> That’s the question I most need answered honestly.</li>
+</ol>
+<p>Happy to answer anything in the thread.</p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/rovant-a-desktop-ide-for-ros-2-on-ubuntu-and-windows-apache-2-0-v0-2-5/60400">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/rovant-a-desktop-ide-for-ros-2-on-ubuntu-and-windows-apache-2-0-v0-2-5/60400</link>
+          <pubDate>Sun, 29 Nov 2026 20:51:37 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60400</guid>
+          <source url="https://discourse.openrobotics.org/t/rovant-a-desktop-ide-for-ros-2-on-ubuntu-and-windows-apache-2-0-v0-2-5/60400.rss"> Rovant - a desktop IDE for ROS 2 on Ubuntu and Windows (Apache-2.0), v0.2.5</source>
+        </item>
+        <item>
+          <title>안녕하세요 로봇틱스에 관심있는 1인입니다. </title>
+          <dc:creator><![CDATA[dooboostore]]></dc:creator>
+          <category>Korea Users Group</category>
+          <description><![CDATA[
+            <p>방갑습니다 ^^ 잘부탁드립니다.</p>
+<p>최근 로보틱스에 관심이 많아 이런저런 공부를하고있어요</p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/topic/60399">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/topic/60399</link>
+          <pubDate>Sun, 29 Nov 2026 20:49:45 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60399</guid>
+          <source url="https://discourse.openrobotics.org/t/topic/60399.rss">안녕하세요 로봇틱스에 관심있는 1인입니다. </source>
+        </item>
+        <item>
+          <title>robot-tokens: a token wallet and spending cap for robot planners (ROS 2, Nav2, and MoveIt 2 adapters)</title>
+          <dc:creator><![CDATA[fitzyracing1]]></dc:creator>
+          <category>Projects</category>
+          <description><![CDATA[
+            <p>Hi everyone,</p>
+<p>I have been working on a small open-source idea: a robot has a token budget, and every good or service it uses has a token price. Electricity and charging, compute, a delivery, another robot’s help, motion, and energy can all be priced. The planner spends tokens per action and has to choose what is worth doing. A human can set a spending cap, including a cap of zero, and an optional hook for my <a href="https://github.com/fitzyracing1/offswitch" rel="noopener nofollow ugc">offswitch</a> library can cut spending entirely. The robot can read the cap and the switch. It cannot reset them.</p>
+<p>The core library is Python 3.9+, with no required dependencies:</p>
+<aside class="onebox githubrepo github-onebox" data-onebox-src="https://github.com/fitzyracing1/robot-tokens">
+    <header class="source github-onebox__header">
+  <span class="github-onebox__label" role="img" aria-label="Repository" title="Repository">
+    <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"></path></svg>
+    <span>Repository</span>
+  </span>
+    <a class="github-onebox__repo" href="https://github.com/fitzyracing1/robot-tokens" target="_blank" rel="noopener nofollow ugc">
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"></path></svg>
+      <span>fitzyracing1/robot-tokens</span>
+    </a>
+</header>
+
+
+  <article class="onebox-body">
+    <div class="github-row" data-github-private-repo="false">
+  <img width="690" height="344" src="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/9/b/9b947125a7045fa79c98cc57dd7a320480ee0565_2_690x344.png" class="thumbnail" data-dominant-color="EAEDEF">
+
+  <h3><a href="https://github.com/fitzyracing1/robot-tokens" target="_blank" rel="noopener nofollow ugc">GitHub - fitzyracing1/robot-tokens: A token wallet and price list for robots: every...</a></h3>
+
+    <p><span class="github-repo-description">A token wallet and price list for robots: every good or service has a token cost, and a human-held cap or off switch can stop spending.</span></p>
+</div>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+
+<p>There are unofficial adapters for a few ROS stacks. None of these is a patch against those projects, and I am not asking anyone to vendor the code. Tests run without a full desktop install.</p>
+<ul>
+<li><a href="https://github.com/fitzyracing1/robot-tokens-ros2" rel="noopener nofollow ugc">robot-tokens-ros2</a> — publishes a wallet balance topic and serves price and spend requests (rclpy; message types are ordinary dataclasses)</li>
+<li><a href="https://github.com/fitzyracing1/robot-tokens-nav2" rel="noopener nofollow ugc">robot-tokens-nav2</a> — a behavior-tree condition (<code>TokensAffordable</code>) and a token costmap layer, plus a header-only C++ helper</li>
+<li><a href="https://github.com/fitzyracing1/robot-tokens-moveit2" rel="noopener nofollow ugc">robot-tokens-moveit2</a> — scores motion plans by path length, duration, and energy, then picks the cheapest plan the wallet can afford</li>
+</ul>
+<p>A short example:</p>
+<pre data-code-wrap="python"><code class="lang-python">from robot_tokens import Action, PlannerBudget, Wallet
+
+wallet = Wallet(balance=100, cap=60, name="dock-bot")
+planner = PlannerBudget(wallet)
+candidates = (
+    Action("charge 10 Wh", "charging", 10, reason="dock"),
+    Action("ask a neighbor robot", "assist", 1, reason="help"),
+)
+chosen = planner.pick(candidates)
+planner.spend(chosen.action)
+</code></pre>
+<p>Default prices are illustrative, not a claim about real-world costs. Install from GitHub with <code>pip install git+https://github.com/fitzyracing1/robot-tokens</code>.</p>
+<p>I would be glad of feedback: does a token budget belong next to planners like this, and is the ROS 2 / Nav2 / MoveIt 2 shape useful? I am also happy to hear if a listing or link somewhere would be welcome, or if this is better left as a standalone package.</p>
+<p>Thanks for reading,<br>
+Joshua Almeida</p>
+            <p><small>1 post - 1 participant</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/robot-tokens-a-token-wallet-and-spending-cap-for-robot-planners-ros-2-nav2-and-moveit-2-adapters/60398">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/robot-tokens-a-token-wallet-and-spending-cap-for-robot-planners-ros-2-nav2-and-moveit-2-adapters/60398</link>
+          <pubDate>Sun, 29 Nov 2026 20:49:27 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60398</guid>
+          <source url="https://discourse.openrobotics.org/t/robot-tokens-a-token-wallet-and-spending-cap-for-robot-planners-ros-2-nav2-and-moveit-2-adapters/60398.rss">robot-tokens: a token wallet and spending cap for robot planners (ROS 2, Nav2, and MoveIt 2 adapters)</source>
+        </item>
+        <item>
+          <title>ROS 2 software update deployment survey (open results)</title>
+          <dc:creator><![CDATA[Craig_Lawton-Devine]]></dc:creator>
+          <category>ROS General</category>
+          <description><![CDATA[
+            <p>After a good discussion about Snaps in another topic, I thought I should explore a bit further what the community uses for updating their robot software.</p>
+<p>I’ve created a <strong>super short</strong> survey to collect this information.</p>
+<p>Anyone who responds will be able to see the aggregated survey results.</p>
+<aside class="onebox googledocs" data-onebox-src="https://docs.google.com/forms/d/e/1FAIpQLSfRS7SgC1Qq_iSBniLhqK5ftFzkqaStbU09QtZYoJHsmWndQQ/viewform?usp=send_form">
+  <header class="source">
+
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfRS7SgC1Qq_iSBniLhqK5ftFzkqaStbU09QtZYoJHsmWndQQ/viewform?usp=send_form" target="_blank" rel="noopener nofollow ugc">docs.google.com</a>
+  </header>
+
+  <article class="onebox-body">
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfRS7SgC1Qq_iSBniLhqK5ftFzkqaStbU09QtZYoJHsmWndQQ/viewform?usp=send_form" target="_blank" rel="noopener nofollow ugc"><span class="googledocs-onebox-logo g-forms-logo"></span></a>
+
+<h3><a href="https://docs.google.com/forms/d/e/1FAIpQLSfRS7SgC1Qq_iSBniLhqK5ftFzkqaStbU09QtZYoJHsmWndQQ/viewform?usp=send_form" target="_blank" rel="noopener nofollow ugc">ROS2 software update deployment</a></h3>
+
+<p>Aggregated responses will be shown once you submit your answers</p>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+
+<p>Please take a minute to respond.</p>
+<p>Thanks,<br>
+Craig</p>
+            <p><small>6 posts - 3 participants</small></p>
+            <p><a href="https://discourse.openrobotics.org/t/ros-2-software-update-deployment-survey-open-results/60320">Read full topic</a></p>
+          ]]></description>
+          <link>https://discourse.openrobotics.org/t/ros-2-software-update-deployment-survey-open-results/60320</link>
+          <pubDate>Fri, 27 Nov 2026 14:38:19 +0000</pubDate>
+          <discourse:topicPinned>No</discourse:topicPinned>
+          <discourse:topicClosed>No</discourse:topicClosed>
+          <discourse:topicArchived>No</discourse:topicArchived>
+          <guid isPermaLink="false">discourse.openrobotics.org-topic-60320</guid>
+          <source url="https://discourse.openrobotics.org/t/ros-2-software-update-deployment-survey-open-results/60320.rss">ROS 2 software update deployment survey (open results)</source>
+        </item>
+  </channel>
+</rss>
