@@ -1,0 +1,2324 @@
+{
+ "ros2/rclcpp": [
+  {
+   "sha": "fc2fc29c",
+   "msg": "Reject goal requests with a duplicate goal ID in the action server (#3479)\n\nWhen a goal request arrived with the ID of a goal the server still tracks\n(active, or finished and not expired yet), the server called handle_goal,\nsent accepted = true, and then rcl_action_accept_new_goal failed, throwing\n\"Failed to accept new goal\" out of spin().\n\nCheck the goal ID before calling the user callback and reject the request,\nlike rclpy does. ServerBase gets a goal_exists() helper wrapping\nrcl_action_server_goal_exists, which is already used for cancel and result\nrequests.\n\nAssisted-by: Claude Opus 5.5\n\nSigned-off-by: ferponse <ferranponsuniversidad@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "author_date": "2026-12-11T11:16:33Z",
+   "committer_date": "2026-12-11T11:16:33Z",
+   "author": "ferponse"
+  },
+  {
+   "sha": "91c55fd0",
+   "msg": "33.2.2",
+   "author_date": "2026-12-10T02:36:31Z",
+   "committer_date": "2026-12-10T02:36:31Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "e50003c6",
+   "msg": "Changelog.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "author_date": "2026-12-10T02:36:31Z",
+   "committer_date": "2026-12-10T02:36:31Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "0eac803b",
+   "msg": "Include <exception> for std::exception_ptr in exceptions.hpp (#3475)\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "author_date": "2026-12-09T20:36:58Z",
+   "committer_date": "2026-12-09T20:36:58Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "f79b92ae",
+   "msg": "Include <new> for std::bad_alloc in exceptions.hpp (#3472)\n\nRCLBadAlloc derives from std::bad_alloc, which is declared in <new>.\nexceptions.hpp only got it transitively through other standard headers,\nwhich the standard doesn't guarantee.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "author_date": "2026-12-09T03:34:53Z",
+   "committer_date": "2026-12-09T03:34:53Z",
+   "author": "clalancette"
+  }
+ ],
+ "ros2/rclpy": [
+  {
+   "sha": "ae540e98",
+   "msg": "11.1.0\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "author_date": "2026-12-11T16:09:48Z",
+   "committer_date": "2026-12-11T16:09:48Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "1fe107b9",
+   "msg": "Changelog.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "author_date": "2026-12-11T16:09:48Z",
+   "committer_date": "2026-12-11T16:09:48Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "82005833",
+   "msg": "Import the interface base classes from rosidl_generator_py (#1808)\n\nThe interface base classes moved from rosidl_pycommon, which is a code\ngeneration helper, to rosidl_generator_py.  Import them from there, and\ndepend on rosidl_generator_py at runtime instead of rosidl_pycommon.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "author_date": "2026-12-11T11:23:37Z",
+   "committer_date": "2026-12-11T11:23:37Z",
+   "author": "clalancette"
+  },
+  {
+   "sha": "202852b6",
+   "msg": "Only post one dispatch per ready timer in the EventsExecutor (#1800)\n\nWhen ROS time is updated several times before a ready timer's dispatch\ngets to run (for example a burst of /clock messages while the executor\nis busy), UpdateTimers posted another DispatchTimer for that timer on\nevery update.  Each extra dispatch called rcl_timer_call_with_info on a\ntimer that was no longer due, firing the callback early and pushing the\nnext call time a full period further out each time.\n\nPost a dispatch only when the timer is not already waiting in\nready_timers_.  This matches the default executor, which fires a ready timer\nonce.\n\nFixes #1799\n\nSigned-off-by: sudarshan-sridhar <sudarshansridhar18@gmail.com>",
+   "author_date": "2026-12-11T00:46:35Z",
+   "committer_date": "2026-12-11T00:46:35Z",
+   "author": "sudarshan-sridhar"
+  },
+  {
+   "sha": "bc643919",
+   "msg": "Fix ParameterEventHandler deadlock when a callback adds or removes callbacks (#1806)\n\nParameterEventHandler.Callbacks used a non-reentrant multiprocessing.Lock,\nheld while the user callbacks run. Adding or removing a parameter or\nparameter event callback from inside a callback tried to take the same lock\nand deadlocked the thread handling /parameter_events.\n\nUse threading.RLock, like the std::recursive_mutex of rclcpp's\nParameterEventHandler (multiprocessing.Lock was also leaking semaphores).\nevent_callback now iterates over copies of the callback containers, so they\ncan change while the callbacks run: callbacks added during an event are\ncalled from the next event on, and callbacks removed by an earlier callback\nare not called.\n\nAssisted-by: Claude Opus 5.5\n\nSigned-off-by: ferponse <ferranponsuniversidad@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "author_date": "2026-12-10T20:52:41Z",
+   "committer_date": "2026-12-10T20:52:41Z",
+   "author": "ferponse"
+  },
+  {
+   "sha": "267e88b3",
+   "msg": "Fix ActionServer skipping goals when processing a cancel request (#1804)\n\n_execute_cancel_request removed goals from cancel_response.goals_canceling\nwhile iterating over that same list. After a goal was removed (its cancel\nwas rejected, it was not tracked, or it could not transition), the next goal\nwas skipped: its cancel callback was never called and it stayed in the\nresponse, so the client was told the goal was canceling while it kept\nexecuting. Iterate over a copy of the list.\n\nAssisted-by: Claude Opus 5.5\n\nSigned-off-by: ferponse <ferranponsuniversidad@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "author_date": "2026-12-10T20:50:11Z",
+   "committer_date": "2026-12-10T20:50:11Z",
+   "author": "ferponse"
+  }
+ ],
+ "ros2/rosbag2": [
+  {
+   "sha": "43c005f9",
+   "msg": "Fix RecordOptions initializer in test_record_regex (#2599)\n\nThe test added in #2450 was written before rmw_serialization_format was\nremoved from RecordOptions in #2427, so it has one initializer too many\nand no longer compiles on rolling.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+   "author_date": "2026-12-11T16:33:14Z",
+   "committer_date": "2026-12-11T16:33:14Z",
+   "author": "clalancette"
+  },
+  {
+   "sha": "c3a8b18f",
+   "msg": "Fix discovery stopping with mixed topic selectors (#2450)\n\nOnly stop discovery after explicit topics are subscribed when no other inclusive selector can discover additional topics later.\n\nAdd a regression test that introduces an explicitly requested topic after a regex-matched topic has already been subscribed.\n\nSigned-off-by: Old-Ding <35417409+Old-Ding@users.noreply.github.com>",
+   "author_date": "2026-12-11T15:33:04Z",
+   "committer_date": "2026-12-11T15:33:04Z",
+   "author": "Old-Ding"
+  },
+  {
+   "sha": "c12cd178",
+   "msg": "0.36.0 (#2590)\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>\nCo-authored-by: Chris Lalancette <clalancette@gmail.com>",
+   "author_date": "2026-12-10T22:27:49Z",
+   "committer_date": "2026-12-10T22:27:49Z",
+   "author": "ahcorde"
+  },
+  {
+   "sha": "50f17960",
+   "msg": "Make Player and Recorder `rosbag2` components, with clean shutdown on Windows (#2593)\n\nSigned-off-by: Patrick Roncagliolo <ronca.pat@gmail.com>\nSigned-off-by: Michael Orlov <michael.orlov@apex.ai>\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\nCo-authored-by: Patrick Roncagliolo <ronca.pat@gmail.com>\nCo-authored-by: Michael Orlov <michael.orlov@apex.ai>",
+   "author_date": "2026-12-10T20:55:16Z",
+   "committer_date": "2026-12-10T20:55:16Z",
+   "author": "ahcorde"
+  },
+  {
+   "sha": "79eecafc",
+   "msg": "Wait for topic discovery to exit before closing the rosbag2 writer (#2589)\n\nAssisted-by: OpenAI Codex (GPT-6)\n\nSigned-off-by: Verse Zhang <88083575+fineverse@users.noreply.github.com>",
+   "author_date": "2026-12-07T19:09:07Z",
+   "committer_date": "2026-12-07T19:09:07Z",
+   "author": "fineverse"
+  },
+  {
+   "sha": "2fecd444",
+   "msg": "Revert \"Make Player and Recorder `rosbag2` components (instead of `rosbag2_tr\u2026\" (#2594)\n\nThis reverts commit 455fe52079ee6b3f0c846f15bcfe9e5d9a62334c.",
+   "author_date": "2026-12-07T15:01:14Z",
+   "committer_date": "2026-12-07T15:01:14Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "455fe520",
+   "msg": "Make Player and Recorder `rosbag2` components (instead of `rosbag2_transport`) (#1603)\n\nSigned-off-by: Patrick Roncagliolo <ronca.pat@gmail.com>\nSigned-off-by: Michael Orlov <michael.orlov@apex.ai>\nCo-authored-by: Michael Orlov <michael.orlov@apex.ai>",
+   "author_date": "2026-12-07T14:20:43Z",
+   "committer_date": "2026-12-07T14:20:43Z",
+   "author": "roncapat"
+  }
+ ],
+ "ros2/rmw": [],
+ "ros2/ros2cli": [
+  {
+   "sha": "ccc9fc59",
+   "msg": "Fix empty and invalid ROS_DOMAIN_ID in the daemon (#1403)\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "author_date": "2026-12-11T20:23:05Z",
+   "committer_date": "2026-12-11T20:23:05Z",
+   "author": "ahcorde"
+  },
+  {
+   "sha": "31d1bdc0",
+   "msg": "Add rosdoc2 documentation for ros2pkg (#1428)\n\nClaude-Session: https://claude.ai/code/session_01TwQfZpRn7cjY66P7jMGHwb\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "author_date": "2026-12-11T15:02:58Z",
+   "committer_date": "2026-12-11T15:02:58Z",
+   "author": "ahcorde"
+  },
+  {
+   "sha": "fe79e3f7",
+   "msg": "Add rosdoc2 documentation for ros2log (#1442)\n\nClaude-Session: https://claude.ai/code/session_01TwQfZpRn7cjY66P7jMGHwb\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "author_date": "2026-12-11T11:39:51Z",
+   "committer_date": "2026-12-11T11:39:51Z",
+   "author": "ahcorde"
+  },
+  {
+   "sha": "61d067e1",
+   "msg": "Add rosdoc2 documentation for ros2action (#1419)\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "author_date": "2026-12-10T22:36:35Z",
+   "committer_date": "2026-12-10T22:36:35Z",
+   "author": "ahcorde"
+  },
+  {
+   "sha": "a63a5ba1",
+   "msg": "Add rosdoc2 documentation for ros2param (#1416)\n\nClaude-Session: https://claude.ai/code/session_01TwQfZpRn7cjY66P7jMGHwb\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "author_date": "2026-12-10T22:36:15Z",
+   "committer_date": "2026-12-10T22:36:15Z",
+   "author": "ahcorde"
+  },
+  {
+   "sha": "0ecd3fce",
+   "msg": "Add rosdoc2 documentation for ros2service (#1412)\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "author_date": "2026-12-10T21:04:23Z",
+   "committer_date": "2026-12-10T21:04:23Z",
+   "author": "ahcorde"
+  },
+  {
+   "sha": "24dc6951",
+   "msg": "Add rosdoc2 documentation for ros2node (#1410)\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "author_date": "2026-12-10T21:04:08Z",
+   "committer_date": "2026-12-10T21:04:08Z",
+   "author": "ahcorde"
+  },
+  {
+   "sha": "959e02e9",
+   "msg": "Add rosdoc2 documentation for ros2cli (#1402)\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "author_date": "2026-12-10T08:24:45Z",
+   "committer_date": "2026-12-10T08:24:45Z",
+   "author": "ahcorde"
+  },
+  {
+   "sha": "f4bc6719",
+   "msg": "0.43.0",
+   "author_date": "2026-12-10T03:58:29Z",
+   "committer_date": "2026-12-10T03:58:29Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "6b2b6920",
+   "msg": "Changelog.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "author_date": "2026-12-10T03:58:28Z",
+   "committer_date": "2026-12-10T03:58:28Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "2f1ec756",
+   "msg": "Don't parse pytest's arguments in test_default_arguments (#1399)\n\nparse_args() with no arguments parses sys.argv, which is pytest's\ncommand line, so the test failed whenever pytest was given any\narguments.  Pass an empty list as the other tests in the file do.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "author_date": "2026-12-09T03:01:37Z",
+   "committer_date": "2026-12-09T03:01:37Z",
+   "author": "clalancette"
+  },
+  {
+   "sha": "2b0db506",
+   "msg": "Make the ros2topic tests faster (#1396)\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "author_date": "2026-12-07T19:23:46Z",
+   "committer_date": "2026-12-07T19:23:46Z",
+   "author": "clalancette"
+  }
+ ],
+ "ros2/launch": [
+  {
+   "sha": "286d7bd2",
+   "msg": "3.11.0",
+   "author_date": "2026-12-10T03:58:28Z",
+   "committer_date": "2026-12-10T03:58:28Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "3255c820",
+   "msg": "Changelog.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "author_date": "2026-12-10T03:58:27Z",
+   "committer_date": "2026-12-10T03:58:27Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "c9c131b8",
+   "msg": "Raise KeyError for output of a process that has not started (#1091)\n\nIoHandler.__getitem__ looked up a process action by\nprocess_details[\"name\"], but process_details is None until the\naction has been prepared.  Asking for the output of a process that\nhad not been started yet (for instance, ProcessProxy.output called\nright after launch_process()) therefore raised an unhelpful\nTypeError.\n\nRaise KeyError instead, which is what is already raised for a process\nthat has started but not produced any output yet, so callers can\ntreat both cases as \"no output yet\".\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "author_date": "2026-12-09T13:09:48Z",
+   "committer_date": "2026-12-09T13:09:48Z",
+   "author": "clalancette"
+  },
+  {
+   "sha": "56681d55",
+   "msg": "Fix incorrect wrapped module reference in logging handlers (#1085)\n\nSigned-off-by: Dmitry Borovoy <dmitriiborovoi@yandex.ru>",
+   "author_date": "2026-12-07T15:16:26Z",
+   "committer_date": "2026-12-07T15:16:26Z",
+   "author": "bin-i"
+  }
+ ],
+ "ros2/rosidl": [
+  {
+   "sha": "076cd71a",
+   "msg": "Deprecate rosidl_pycommon.interface_base_classes (#1044)\n\nThe interface base classes moved to\nrosidl_generator_py.interface_base_classes.  Keep this module as a\ndeprecated re-export of that one, so that code generated before the\nmove keeps working and uses the same classes until it is rebuilt.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "author_date": "2026-12-11T11:23:35Z",
+   "committer_date": "2026-12-11T11:23:35Z",
+   "author": "clalancette"
+  }
+ ],
+ "ros2/rcl": [
+  {
+   "sha": "11dbc295",
+   "msg": "Wait for the liveliness lost status in test_pubsub_liveliness_kill_pub (#1382)\n\nThe first liveliness event that the subscription gets\nmay only report the publisher as alive. Keep waiting\nfor events, and add up the changes, until the\npublisher is reported as not alive.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+   "author_date": "2026-12-12T04:52:19Z",
+   "committer_date": "2026-12-12T04:52:19Z",
+   "author": "clalancette"
+  },
+  {
+   "sha": "35df1667",
+   "msg": "10.6.3\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "author_date": "2026-12-11T16:09:45Z",
+   "committer_date": "2026-12-11T16:09:45Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "d3795841",
+   "msg": "Changelog.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "author_date": "2026-12-11T16:09:45Z",
+   "committer_date": "2026-12-11T16:09:45Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "8d669505",
+   "msg": "Fix unaligned size_t load in get_type_hash_hashmap_key (#1378)\n\nrosidl_type_hash_t.value follows the version byte, so it is not\nguaranteed to be aligned for a size_t load. UBSan reports a\nmisaligned load in get_type_hash_hashmap_key() during node/rosout\ninitialization. Copy the first sizeof(size_t) bytes into a properly\naligned local with memcpy instead of casting the byte array.\n\nFixes #1367\n\nSigned-off-by: SIDDARTHA REDDY <75976672+SIDDARTHAREDDY8@users.noreply.github.com>",
+   "author_date": "2026-12-11T11:12:30Z",
+   "committer_date": "2026-12-11T11:12:30Z",
+   "author": "SIDDARTHAREDDY8"
+  }
+ ],
+ "ros2/ros2": [
+  {
+   "sha": "f248de1f",
+   "msg": "Bump eclipse-cyclonedds/cyclonedds to releases/11.1.x (#1892)\n\nSee https://github.com/ros2/rmw_cyclonedds/issues/641\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "author_date": "2026-12-12T20:20:13Z",
+   "committer_date": "2026-12-12T20:20:13Z",
+   "author": "christophebedard"
+  },
+  {
+   "sha": "7f96815c",
+   "msg": "Remove realtime_tools and tlsf. (#1893)\n\nAt the November 24, 2026 ROS PMC meeting we agreed to\nremove these as unsupported.  We needed a change to\nthe demos repository which has now been merged, so this\nremoves the remnants.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>",
+   "author_date": "2026-12-11T12:35:42Z",
+   "committer_date": "2026-12-11T12:35:42Z",
+   "author": "clalancette"
+  }
+ ],
+ "ros2/geometry2": [
+  {
+   "sha": "3772df7f",
+   "msg": "Add regression test for lost extrapolation error (#600) (#1044)\n\nLooking up a transform between two sibling frames, where only the\nsource side is stale, must report the extrapolation error instead of\nreturning a transform that was never computed. This covers the fix\nfrom #601.\n\nCloses #603\n\nSigned-off-by: Patrick Roncagliolo <ronca.pat@gmail.com>",
+   "author_date": "2026-12-13T05:18:16Z",
+   "committer_date": "2026-12-13T05:18:16Z",
+   "author": "roncapat"
+  },
+  {
+   "sha": "ea481065",
+   "msg": "Copy the transforms the Python StaticTransformBroadcaster latches (#1041)\n\nsendTransform() kept the caller's TransformStamped objects in\nnet_message. A caller that reused one message for the next frame\n(change child_frame_id and values, send again) also changed the frame\nalready stored: the new frame matched the stored object itself and\nreplaced it, so the latched /tf_static message lost the first frame,\nand late subscribers never received it. Store a copy of each\ntransform, as the C++ broadcaster does.\n\nSigned-off-by: Rahul-cs50 <rahulseervi.dev@gmail.com>",
+   "author_date": "2026-12-13T05:18:11Z",
+   "committer_date": "2026-12-13T05:18:11Z",
+   "author": "Rahul-cs50"
+  },
+  {
+   "sha": "21b44e81",
+   "msg": "Keep do_transform_vector3 from zeroing the transform's translation (#1008)\n\ndo_transform_vector3() dropped the translation by setting it to zero on\nthe TransformStamped it was given, so the caller's transform lost its\ntranslation. Using the same transform afterwards, for example with\ndo_transform_point() or tf2_ros.Buffer.transform() on a cached\ntransform, then gave wrong results.\n\nBuild the matrix from the rotation alone instead, and add a test that\nchecks the transform is unchanged and still translates a point.\n\nSigned-off-by: Rahul-cs50 <rahulseervi.dev@gmail.com>",
+   "author_date": "2026-12-13T05:18:07Z",
+   "committer_date": "2026-12-13T05:18:07Z",
+   "author": "Rahul-cs50"
+  },
+  {
+   "sha": "4c0383c2",
+   "msg": "-dev packages are not required during runtime (#1042)\n\nSigned-off-by: Tim Clephas <tim.clephas@nobleo.nl>",
+   "author_date": "2026-12-12T17:13:50Z",
+   "committer_date": "2026-12-12T17:13:50Z",
+   "author": "Timple"
+  },
+  {
+   "sha": "7ddf93da",
+   "msg": "0.47.0",
+   "author_date": "2026-12-10T03:58:27Z",
+   "committer_date": "2026-12-10T03:58:27Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "a0ce92d1",
+   "msg": "Changelog.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "author_date": "2026-12-10T03:58:26Z",
+   "committer_date": "2026-12-10T03:58:26Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "8899fb6c",
+   "msg": "Look up the transform atomically when a transformable request is ready (#1034)\n\nBufferCore decided that a transformable request was ready with\ncanTransformInternal(), and tf2_ros::Buffer::waitForTransform then\nfetched the transform with a separate lookupTransform() call.  Each call\ntook frame_mutex_ independently, so the buffer could be cleared in\nbetween (e.g. on a time jump backwards).  The lookup would then throw,\neither out of waitForTransform() or, for a request that became ready\nlater, out of setTransform() on the listener thread, leaving the future\nunsatisfied.\n\nBufferCore now performs the lookup itself while holding frame_mutex_, so\navailability and the delivered transform always come from the same state\nof the buffer.  The separate short frame_mutex_ holds around\nlookupFrameNumber() and getLatestCommonTime() in\ntestTransformableRequests() and addTransformableRequest() are folded\ninto that hold.  In testTransformableRequests() the lock is taken once\nper request rather than across the whole loop, so that other users of\nthe buffer are not blocked for the duration of the loop when many\nrequests are pending.  Within that hold, the cheaper canTransform walk\nruns first and the full lookup only runs once it passes, since most\npending requests are not ready on any given update.\n\nTo deliver the transform, the transformable request API, which is only\nmeant for tf2_ros::Buffer, is reworked:\n\n* TransformableCallback now receives a TransformableRequestResult holding\n  whether the transform is available, the transform itself, and why it\n  will never be available otherwise.\n* addTransformableRequest() returns either the handle of the queued\n  request, or the result if it could be decided immediately.  This\n  replaces the 0 and 0xffffffffffffffff sentinel handles.\n* The tf2::TransformableResult enum is removed.\n* addTransformableRequest(), cancelTransformableRequest() and their types\n  are now protected, since they were already documented as internal use\n  only.  The tests access them through small subclasses.\n\ntf2_ros::Buffer::waitForTransform uses the delivered transform and no\nlonger calls lookupTransform() itself.  When a request can never be\nsatisfied because it is older than the cache allows, its LookupException\nnow says why, rather than only naming the frames.  The handle stored in\nTransformStampedFuture for requests decided immediately is unchanged.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "author_date": "2026-12-07T11:00:44Z",
+   "committer_date": "2026-12-07T11:00:44Z",
+   "author": "clalancette"
+  }
+ ],
+ "ros2/ros2_documentation": [
+  {
+   "sha": "8ab0402a",
+   "msg": "Add KUKA AMP to adopters (#7591)\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>\nSigned-off-by: Christophe Bedard <christophe.bedard@kuka.ai>",
+   "author_date": "2026-12-11T20:07:22Z",
+   "committer_date": "2026-12-11T20:07:22Z",
+   "author": "christophebedard"
+  },
+  {
+   "sha": "7a430a9e",
+   "msg": "Add Kar\u0131nca Robotics to adopters.yaml (#7587)\n\nSigned-off-by: Vahap Oguz TOKMAK <5289529+vahapt@users.noreply.github.com>",
+   "author_date": "2026-12-11T17:08:21Z",
+   "committer_date": "2026-12-11T17:08:21Z",
+   "author": "vahapt"
+  },
+  {
+   "sha": "d78ef6bd",
+   "msg": "Switch installation docs from vcstool to vcs2l (#7584)\n\nSigned-off-by: TranHoaiPhu <phubao789@gmail.com>",
+   "author_date": "2026-12-10T22:38:17Z",
+   "committer_date": "2026-12-10T22:38:17Z",
+   "author": "TranHoaiPhu"
+  },
+  {
+   "sha": "853ebd00",
+   "msg": "3di | Update docs about how ROS documentation works (#7417)\n\nSigned-off-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\nSigned-off-by: 3di Information Solutions <openrobotics@3di-info.com>\nCo-authored-by: Alejandro Hernandez Cordero <ahcorde@gmail.com>\nCo-authored-by: 3di Information Solutions <openrobotics@3di-info.com>\nCo-authored-by: Katherine Scott <katherineAScott@gmail.com>\nCo-authored-by: Tomoya Fujita <fujita.tomoya@triorb.co.jp>",
+   "author_date": "2026-12-07T08:42:06Z",
+   "committer_date": "2026-12-07T08:42:06Z",
+   "author": "kacperbojakowski-3di"
+  }
+ ],
+ "ros-navigation/navigation2": [
+  {
+   "sha": "5cc04dc9",
+   "msg": "add missing validation checks (#6898)\n\n* add missing validation checks\n\nSigned-off-by: Joshua Wallace <josho.wallace@gmail.com>\n\n* sensor msg validation\n\n* add validation checks for all field types\n\n* validate all messages\n\n* revert graph reformating\n\n* remove action and service message checks\n\n* cleanup\n\n* support counter clockwise laser scan\n\n* lint fix\n\nSigned-off-by: Joshua Wallace <josho.wallace@gmail.com>\n\n* include fix\n\nSigned-off-by: Joshua Wallace <josho.wallace@gmail.com>\n\n* resolve pr comments\n\nSigned-off-by: Joshua Wallace <josho.wallace@gmail.com>\n\n* check field boundary\n\nSigned-off-by: Joshua Wallace <josho.wallace@gmail.com>\n\n* restore exclusion zone check\n\nSigned-off-by: Joshua Wallace <josho.wallace@gmail.com>\n\n---------\n\nSigned-off-by: Joshua Wallace <josho.wallace@gmail.com>",
+   "author_date": "2026-12-11T20:09:59Z",
+   "committer_date": "2026-12-11T20:09:59Z",
+   "author": "jwallace42"
+  },
+  {
+   "sha": "37e6e354",
+   "msg": "Revert goal received callback changes (#6279, #6314, #6350) (#6879)\n\n* Revert \"Add goal received (#6279)\"\n\nThis reverts commit b356ac1f8512bcc5f9b595562139f5b02095319b.\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\n\n* Revert \"Fix smoother unit test from #6313 (#6314)\"\n\nThis reverts commit b6d5a05a5, which adapted the smoother test to the\ngoal received callback added in #6279.\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\n\n* Revert \"Fix CI issues introduced by new action server callback (#6350)\"\n\nThis reverts commit 4bbf6c864, a follow-up to #6279.\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>\n\n---------\n\nSigned-off-by: Maurice <mauricepurnawan@gmail.com>",
+   "author_date": "2026-12-11T16:43:10Z",
+   "committer_date": "2026-12-11T16:43:10Z",
+   "author": "mini-1235"
+  },
+  {
+   "sha": "49e446de",
+   "msg": "Apply runtime updates of docking timeouts and following max_retries (#6912)\n\ndock_approach_timeout, rotate_to_dock_timeout and dock_prestaging_tolerance\nin opennav_docking, and max_retries in opennav_following, were accepted by\nthe dynamic parameter callback but never written to the params struct.\nThe existing dynamic parameter tests now cover them.\n\nSigned-off-by: blessedefe4real <234967906+blessedefe4real@users.noreply.github.com>\nCo-authored-by: blessedefe4real <234967906+blessedefe4real@users.noreply.github.com>",
+   "author_date": "2026-12-11T16:39:41Z",
+   "committer_date": "2026-12-11T16:39:41Z",
+   "author": "blessedefe4real"
+  },
+  {
+   "sha": "3b7c6a00",
+   "msg": "[Collision Monitor] Keep only the latest velocity command in the input queue (#6931)\n\n* [Collision Monitor] Keep only the latest velocity command in the input queue\n\nThe cmd_vel input subscription used the default depth of 10. A velocity\ncommand is a setpoint: when a collision check takes longer than the command\nperiod, queued commands are processed late, one after the other, each one\nagainst newer sensor data than it was computed for and with an older stamp.\n\nUse a depth of 1 so that the next check always takes the latest command.\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>\nSigned-off-by: Tony Najjar <tony.najjar@dexory.com>\n\n* remove comment\n\nSigned-off-by: Tony Najjar <tony.najjar@dexory.com>\n\n---------\n\nSigned-off-by: Tony Najjar <tony.najjar@dexory.com>\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+   "author_date": "2026-12-11T16:34:20Z",
+   "committer_date": "2026-12-11T16:34:20Z",
+   "author": "tonynajjar"
+  },
+  {
+   "sha": "8b20fa5b",
+   "msg": "Add runtime Ceres dependency to nav2_constrained_smoother (#6945)\n\nlibceres-dev is only needed at build time, but the runtime library\nwas no longer declared, so `rosdep install -t exec` did not install\nit and the plugin failed to load libceres.so.4.\n\nFixes #6944\n\nSigned-off-by: BOOPESH-foxy <boopesh.mc@gmail.com>\nCo-authored-by: Steve Macenski <stevenmacenski@gmail.com>",
+   "author_date": "2026-12-11T16:29:52Z",
+   "committer_date": "2026-12-11T16:29:52Z",
+   "author": "BOOPESH-foxy"
+  },
+  {
+   "sha": "117fd752",
+   "msg": "Encode saved scale maps through the loader threshold mapping (#6927)\n\n* Encode saved scale maps through the loader threshold mapping\n\nScale saves wrote gray as (100 - cell) / 100 while loads map gray back\nthrough free_thresh and occupied_thresh, rescaling intermediate\noccupancy.\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>\n\n* Invert the loader occupancy table in the scale saver\n\nBoth directions now share one gray-to-occupancy lookup table so they\ncannot drift apart.\n\nCo-authored-by: Joshua Wallace <josho.wallace@gmail.com>\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>\n\n* Revert to the analytic scale-save mapping\n\nThe shared table added complexity; the round-trip test already keeps\nthe loader and saver aligned.\n\nCo-authored-by: Joshua Wallace <josho.wallace@gmail.com>\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>\n\n---------\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>\nCo-authored-by: Joshua Wallace <josho.wallace@gmail.com>",
+   "author_date": "2026-12-11T16:11:26Z",
+   "committer_date": "2026-12-11T16:11:26Z",
+   "author": "xia-chao"
+  },
+  {
+   "sha": "a81e2844",
+   "msg": "feat[DWB]: add obstacle_aware_propagation in MapGridCritic (#6693)\n\n* Make DWB map grid distances go around obstacles\n\nMapGridCritic gave every cell |dx| + |dy| to its source cell, and\nvalidCellToQueue admitted every cell, so GoalDist, GoalAlign, PathDist and\nPathAlign measured distance straight through lethal and inscribed cells.\nNext to a rack between the robot and the local goal, the best-scoring\ntrajectory end was the one closest to the rack, and the robot stalled\nagainst it.\n\npropagateManhattanDistances now runs a breadth-first search from the seed\ncells: each 4-connected step adds 1, and lethal, inscribed and unknown cells\nget obstacle_score and are not expanded. This matches ROS 1\nbase_local_planner::MapGrid::computeTargetDistance.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* Remove the unused costmap queue from MapGridCritic\n\nThe breadth-first search no longer reads the queue, so drop MapGridQueue,\nqueue_, the enqueueCell calls in GoalDist and PathDist, and the\ncostmap_queue dependency.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* fix select last free pose of path to search\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* review changes\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* when all are blocked, set 0 and after search mark obstacle again\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* Make obstacle aware propagation opt-in and bring back the costmap queue\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* use costmap->indexToCells\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* use getIndex\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* change\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* retrigger CI\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* add propagateObstacleAwareManhattanDistances and use it in propogateDistances\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* distances go through inscribed and unknown\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* disable obstacle aware for path align and goal align\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* reuse function\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* apply Wallace review suggestions\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n* parameter and simplify\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\n\n---------\n\nSigned-off-by: Nisarg <nisargnileshpanchal@gmail.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "author_date": "2026-12-10T22:59:53Z",
+   "committer_date": "2026-12-10T22:59:53Z",
+   "author": "Nisarg236"
+  },
+  {
+   "sha": "068a7253",
+   "msg": "Keep libraries mapped after dlclose() (#6940)\n\n* Keep libraries mapped after dlclose()\n\nLink shared libraries and modules with -z nodelete in nav2_package().\n\nA node keeps weak references to publishers and subscriptions that a plugin created on it. When pluginlib unloads the plugin's library before the node releases them, the release runs code in the unloaded library and the process segfaults (#6937). The binary packages are affected, because their libraries are really unmapped by dlclose().\n\nSigned-off-by: Emerson Knapp <emerson.b.knapp@gmail.com>\n\n* Clarify comments on library mapping after dlclose()\n\nUpdated comments for clarity regarding plugin behavior.\n\nSigned-off-by: Emerson Knapp <537409+emersonknapp@users.noreply.github.com>\n\n* Remove trailing whitespace\n\nSigned-off-by: Emerson Knapp <emerson.b.knapp@gmail.com>\n\n---------\n\nSigned-off-by: Emerson Knapp <emerson.b.knapp@gmail.com>\nSigned-off-by: Emerson Knapp <537409+emersonknapp@users.noreply.github.com>",
+   "author_date": "2026-12-10T22:29:30Z",
+   "committer_date": "2026-12-10T22:29:30Z",
+   "author": "emersonknapp"
+  },
+  {
+   "sha": "96caa56d",
+   "msg": "Fix preemption goal passing (#6938)\n\nSigned-off-by: SteveMacenski <stevenmacenski@gmail.com>",
+   "author_date": "2026-12-10T20:51:27Z",
+   "committer_date": "2026-12-10T20:51:27Z",
+   "author": "SteveMacenski"
+  },
+  {
+   "sha": "cc25752e",
+   "msg": "Update CircleCI config to use version 53\n\nSigned-off-by: Steve Macenski <stevenmacenski@gmail.com>",
+   "author_date": "2026-12-10T20:50:17Z",
+   "committer_date": "2026-12-10T20:50:17Z",
+   "author": "SteveMacenski"
+  },
+  {
+   "sha": "92ad860f",
+   "msg": "tf_manager to transform_manager (#6936)\n\n* tf_manager to transform_manager\n\nSigned-off-by: SteveMacenski <stevenmacenski@gmail.com>\n\n* tf_manager -> transform_manager\n\nSigned-off-by: SteveMacenski <stevenmacenski@gmail.com>\n\n---------\n\nSigned-off-by: SteveMacenski <stevenmacenski@gmail.com>",
+   "author_date": "2026-12-10T20:49:53Z",
+   "committer_date": "2026-12-10T20:49:53Z",
+   "author": "SteveMacenski"
+  },
+  {
+   "sha": "e99aac7e",
+   "msg": "Add TransformManager::getStampedPose (#6926)\n\n* Add TransformManager::getStampedPose\n\ngetLatestPose() never waits and getStampedTransform() returns a transform,\nso there is no way to get \"the latest pose, waiting up to a tolerance\" in one\ncall, which is what nav2_util::getCurrentPose() used to provide. Add\ngetStampedPose(), the pose counterpart of getStampedTransform(), so a zero\nstamp plus a positive tolerance covers that case without overloading the\nstaleness-threshold semantics of getLatestPose().\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>\nSigned-off-by: Tony Najjar <tony.najjar@dexory.com>\n\n* Use getStampedPose where a transform is converted to a pose\n\nAMCL's laser pose lookup lost its wait for the transform in the move to\nTransformManager (it used to wait up to transform_tolerance_); use\ngetStampedPose with a zero stamp so it waits again. AMCL's odom pose,\nFollowingServer::getFramePose and FootprintSubscriber already call\ngetStampedTransform followed by transformToPoseStamped; use\ngetStampedPose there as well, with no behavior change.\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>\nSigned-off-by: Tony Najjar <tony.najjar@dexory.com>\n\n* Move getStampedPose next to the other pose getters and simplify README entry\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>\n\n* Use node clock type for zero stamp in AMCL laser pose lookup\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>\n\n---------\n\nSigned-off-by: Tony Najjar <tony.najjar@dexory.com>\nCo-authored-by: Claude Sonnet 5.5 <noreply@anthropic.com>",
+   "author_date": "2026-12-10T18:21:01Z",
+   "committer_date": "2026-12-10T18:21:01Z",
+   "author": "tonynajjar"
+  },
+  {
+   "sha": "c3564c45",
+   "msg": "fix(opennav_docking): succeed undock goal when robot is not docked (#6933)\n\nThe not-docked guard in undockRobot() returned without completing the\ngoal, so SimpleActionServer aborted it with an empty result and warned\n\"Current goal was not completed successfully\", although the server logs\nthat no undock is needed. Mark the goal succeeded, matching dockRobot()\nwhen the robot is already docked.\n\nAdd a unit test covering undock when not docked.\n\nSigned-off-by: iam-shanmukha <vishnushanmukha@gmail.com>",
+   "author_date": "2026-12-10T17:22:04Z",
+   "committer_date": "2026-12-10T17:22:04Z",
+   "author": "iam-shanmukha"
+  },
+  {
+   "sha": "8c12ca06",
+   "msg": "Bump CircleCI cache version to v52 (#6930)\n\nSigned-off-by: Maurice Alexander Purnawan <mauricepurnawan@gmail.com>",
+   "author_date": "2026-12-10T17:21:27Z",
+   "committer_date": "2026-12-10T17:21:27Z",
+   "author": "mini-1235"
+  },
+  {
+   "sha": "54178149",
+   "msg": "Apply the not-docked undocking guard to non-charging docks (#6897)\n\n* Apply the not-docked undocking guard to non-charging docks\n\nthe guard only ran for charging docks. a non-charging dock\nstill backed out when not docked. apply it to non-charging\ndocks too; charging behavior is unchanged.\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>\n\n* Reuse TestFailureDock for the non-charging undock test\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>\n\n* Drop the unit test for the one line undock guard\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>\n\n---------\n\nSigned-off-by: Xia Chao <shapirolutts@gmail.com>",
+   "author_date": "2026-12-08T21:28:28Z",
+   "committer_date": "2026-12-08T21:28:28Z",
+   "author": "xia-chao"
+  },
+  {
+   "sha": "f1d50170",
+   "msg": "Decouple opennav_following from opennav_docking (#6905)\n\n* Moved docking exceptions to nav2_core\n\nSigned-off-by: Okan Demir <okan.demir.phd@gmail.com>\n\n* Moved PoseFilter to nav2_util\n\nSigned-off-by: Okan Demir <okan.demir.phd@gmail.com>\n\n* Moved controller.{hpp,cpp} to opennav_following\n\n - Remove dependence on opennav_docking\n - Remove unused collision related logic from opennav_following\n\nSigned-off-by: Okan Demir <okan.demir.phd@gmail.com>\n\n* Made exception names compatible with opennav_following package name\n\nSigned-off-by: Okan Demir <okan.demir.phd@gmail.com>\n\n---------\n\nSigned-off-by: Okan Demir <okan.demir.phd@gmail.com>",
+   "author_date": "2026-12-07T18:55:45Z",
+   "committer_date": "2026-12-07T18:55:45Z",
+   "author": "odemirs"
+  },
+  {
+   "sha": "8296272f",
+   "msg": "nav2_navfn_planner: Remove unused variable (#6917)\n\nThis causes compilation failure with GCC 16:\n\n    nav2_navfn_planner/src/navfn.cpp:249:11: error: variable \u2018k\u2019 set but not used [-Werror=unused-but-set-variable=]\n      249 |       int k = i * nx;\n          |           ^\n\nSigned-off-by: Michal Sojka <michal.sojka@cvut.cz>",
+   "author_date": "2026-12-07T13:57:35Z",
+   "committer_date": "2026-12-07T13:57:35Z",
+   "author": "wentasah"
+  }
+ ],
+ "moveit/moveit2": [
+  {
+   "sha": "10448d43",
+   "msg": "Key CI workspace caches on the docker image's installed packages (#4077)\n\nThe upstream and target workspace caches were keyed on the latest rosdistro\nrelease date, but that lookup only reads the first 100 rosdistro tags, which\nhold only rolling and noetic. The date was empty for humble, jazzy and lyrical\nand stuck for rolling, so a rebuilt image never invalidated the caches. After\nlyrical-ci-testing moved from libfastcdr 2.3.7 to 2.3.8, every job restored\nbuild trees linking the missing library and failed in moveit_msgs.\n\nHash the image's dpkg package versions instead and put the hash in both cache\nkeys, so they change exactly when a cached tree can go stale. Pass\nDOCKER_PULL=false so industrial_ci builds in the image that was hashed. The\nsonar job's upstream cache gets the same key.\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+   "author_date": "2026-12-12T23:47:06Z",
+   "committer_date": "2026-12-12T23:47:06Z",
+   "author": "nbbrooks"
+  },
+  {
+   "sha": "c85a9ba4",
+   "msg": "Run the Format job on ubuntu-26.04 (#4070)\n\nPin the runner to the Ubuntu release that ROS Lyrical targets. Drop the\napt clang-format-14 step: Ubuntu 26.04 does not ship it, and no hook\nuses it, because .pre-commit-config.yaml installs clang-format 14.0.6\nfrom pre-commit/mirrors-clang-format.\n\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+   "author_date": "2026-12-12T19:58:18Z",
+   "committer_date": "2026-12-12T19:58:18Z",
+   "author": "nbbrooks"
+  },
+  {
+   "sha": "aaa1764d",
+   "msg": "moveit_ros_benchmarks: Drop use of C++20 and go back to just use C++17 (#3509)\n\n* moveit_ros_benchmarks: Require cxx_std_20 compile feature\n\n* Fix benchmark initialization for C++17 compatibility\n\n* Value-initialize PlanRequestParameters and drop remaining designated initializers\n\nPlanRequestParameters has no default member initializers, so value-initialize\nit with {} to keep any unassigned field zeroed as the old designated\ninitializer did. Also replace the C++20 designated initializers in the\ntrajectory_cache test_utils parameterized cases, which MSVC rejects in C++17\nmode.\n\nCo-Authored-By: Claude Code <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Nathan Brooks <nathanbrooks@picknik.ai>\nCo-authored-by: Claude Code <noreply@anthropic.com>",
+   "author_date": "2026-12-12T18:54:24Z",
+   "committer_date": "2026-12-12T18:54:24Z",
+   "author": "traversaro"
+  }
+ ],
+ "ros-controls/ros2_control": [
+  {
+   "sha": "f5c1cea4",
+   "msg": "Unload controllers that fail to configure in the spawner (#3899)",
+   "author_date": "2026-12-13T08:28:24Z",
+   "committer_date": "2026-12-13T08:28:24Z",
+   "author": "saikishor"
+  },
+  {
+   "sha": "28f925c7",
+   "msg": "Fix statistics use-after-free on failed controller load (#3879)\n\nCo-authored-by: Sai Kishor Kothakota <sai.kishor@pal-robotics.com>",
+   "author_date": "2026-12-10T22:54:27Z",
+   "committer_date": "2026-12-10T22:54:27Z",
+   "author": "xia-chao"
+  },
+  {
+   "sha": "a665a4d8",
+   "msg": "Fix rqt_controller_manager test blocking on rmw_fastrtps response wait (#3889)",
+   "author_date": "2026-12-08T19:54:47Z",
+   "committer_date": "2026-12-08T19:54:47Z",
+   "author": "christophfroehlich"
+  }
+ ],
+ "gazebosim/gz-sim": [
+  {
+   "sha": "b24cfead",
+   "msg": "test: use EcmScope in multicopter integration tests (#4372)\n\nPart of #4178\n\nAssisted-by: Antigravity\n\nSigned-off-by: TranHoaiPhu <phubao789@gmail.com>\nCo-authored-by: Alejandro Hern\u00e1ndez Cordero <ahcorde@gmail.com>",
+   "author_date": "2026-12-11T16:23:08Z",
+   "committer_date": "2026-12-11T16:23:08Z",
+   "author": "TranHoaiPhu"
+  },
+  {
+   "sha": "043ae709",
+   "msg": "Fix gz-sim.pc Qt6 requirements to use a lower version bound (#4311)\n\nSigned-off-by: Goldloli <39011904+Goldloli@users.noreply.github.com>\nCo-authored-by: Luca Della Vedova <lucadv@intrinsic.ai>",
+   "author_date": "2026-12-11T14:42:57Z",
+   "committer_date": "2026-12-11T14:42:57Z",
+   "author": "Goldloli"
+  },
+  {
+   "sha": "298dee71",
+   "msg": "test(added_mass): use EcmScope in added mass integration test (#4319)\n\nSigned-off-by: Shivani Patel <patelshivani2283@gmail.com>",
+   "author_date": "2026-12-11T02:34:54Z",
+   "committer_date": "2026-12-11T02:34:54Z",
+   "author": "patelshivani2283-lab"
+  },
+  {
+   "sha": "0dc62b8f",
+   "msg": "Use EcmScope in altimeter test (#4263)\n\n* Use EcmScope in altimeter and force_torque tests\n\nReplace the Relay systems in altimeter_system.cc and the\nMeasureWeightECM test in force_torque_system.cc with Server::EcmScope,\nreading the ECM directly between runs.\n\nAssisted-by: Claude Code\nSigned-off-by: ammarjmahmood <ammarjmahmood@users.noreply.github.com>\n\n* Address review feedback\n\nUse a single EntitiesByComponents call to find the altimeter and only\ncheck its SensorTopic at the end of the test. Compare the measured\nwrench directly instead of copying it.\n\nAssisted-by: Claude Code\nSigned-off-by: ammarjmahmood <ammarjmahmood@users.noreply.github.com>\n\n---------\n\nSigned-off-by: ammarjmahmood <ammarjmahmood@users.noreply.github.com>\nCo-authored-by: ammarjmahmood <ammarjmahmood@users.noreply.github.com>\nCo-authored-by: Luca Della Vedova <lucadv@intrinsic.ai>",
+   "author_date": "2026-12-11T02:31:33Z",
+   "committer_date": "2026-12-11T02:31:33Z",
+   "author": "ammarjmahmood"
+  },
+  {
+   "sha": "9e60adc0",
+   "msg": "test(sensors_system_battery): use EcmScope in sensors battery integration test (#4310)\n\nSigned-off-by: Shivani Patel <patelshivani2283@gmail.com>",
+   "author_date": "2026-12-11T02:05:26Z",
+   "committer_date": "2026-12-11T02:05:26Z",
+   "author": "patelshivani2283-lab"
+  },
+  {
+   "sha": "26ae8bbd",
+   "msg": "test: use EcmScope in sensors_system_update_rate integration test (#4304)\n\nSigned-off-by: Shivani Patel <patelshivani2283@gmail.com>",
+   "author_date": "2026-12-10T12:52:48Z",
+   "committer_date": "2026-12-10T12:52:48Z",
+   "author": "patelshivani2283-lab"
+  },
+  {
+   "sha": "312b33d9",
+   "msg": "test: use EcmScope in material and mesh_inertia_calculation integration tests (#4237)\n\nAssisted-by: Google DeepMind Antigravity\nSigned-off-by: Shivani Patel <patelshivani2283@gmail.com>\nCo-authored-by: Luca Della Vedova <lucadv@intrinsic.ai>",
+   "author_date": "2026-12-10T12:45:42Z",
+   "committer_date": "2026-12-10T12:45:42Z",
+   "author": "patelshivani2283-lab"
+  },
+  {
+   "sha": "57c54be7",
+   "msg": "Fix macos bazel CI (#4179)\n\nSigned-off-by: Luca Della Vedova <lucadv@intrinsic.ai>",
+   "author_date": "2026-12-10T01:27:15Z",
+   "committer_date": "2026-12-10T01:27:15Z",
+   "author": "luca-della-vedova"
+  },
+  {
+   "sha": "64c47f55",
+   "msg": "Fix leak in MeshInertiaCalculator (#4358)\n\nSigned-off-by: Luca Della Vedova <lucadv@intrinsic.ai>",
+   "author_date": "2026-12-10T00:30:47Z",
+   "committer_date": "2026-12-10T00:30:47Z",
+   "author": "luca-della-vedova"
+  },
+  {
+   "sha": "65e03693",
+   "msg": "Fix MSVC C++20 lambda capture error in EntitiesByComponents (#4356)\n\nAssisted-by: Claude Opus 5.5\n\nSigned-off-by: Carlos Ag\u00fcero <caguero@honurobotics.com>",
+   "author_date": "2026-12-09T12:22:58Z",
+   "committer_date": "2026-12-09T12:22:58Z",
+   "author": "caguero"
+  },
+  {
+   "sha": "11d54c9c",
+   "msg": "test: use EcmScope in force_torque_system integration test (#4268)\n\nSigned-off-by: Shivani Patel <patelshivani2283@gmail.com>",
+   "author_date": "2026-12-09T11:24:03Z",
+   "committer_date": "2026-12-09T11:24:03Z",
+   "author": "patelshivani2283-lab"
+  },
+  {
+   "sha": "58998e57",
+   "msg": "test: remove unused SystemLoader.hh includes from integration tests (#4354)\n\nNone of buoyancy.cc, each_new_removed.cc, level_manager.cc, or\nlevel_manager_runtime_performers.cc use SystemLoader.\n\nSigned-off-by: Shivani Patel <patelshivani2283@gmail.com>",
+   "author_date": "2026-12-08T09:34:26Z",
+   "committer_date": "2026-12-08T09:34:26Z",
+   "author": "patelshivani2283-lab"
+  },
+  {
+   "sha": "7d426da9",
+   "msg": "test: use EcmScope in recreate_entities integration test (#4279)\n\nSigned-off-by: Shivani Patel <patelshivani2283@gmail.com>",
+   "author_date": "2026-12-08T01:07:25Z",
+   "committer_date": "2026-12-08T01:07:25Z",
+   "author": "patelshivani2283-lab"
+  },
+  {
+   "sha": "002c9ba8",
+   "msg": "test: remove unused SystemLoader.hh includes from camera/model tests (#4351)\n\nNone of ModelPhotoShootTest.hh, camera_sensor_background.cc,\ncamera_sensor_background_from_scene.cc, or\ncamera_sensor_global_illumination.cc use SystemLoader.\n\nSigned-off-by: Shivani Patel <patelshivani2283@gmail.com>",
+   "author_date": "2026-12-07T19:19:45Z",
+   "committer_date": "2026-12-07T19:19:45Z",
+   "author": "patelshivani2283-lab"
+  },
+  {
+   "sha": "f25e7c59",
+   "msg": "test(kinematic_links): replace Relay with EcmScope (#4259)\n\nSigned-off-by: Shivani Patel <patelshivani2283@gmail.com>",
+   "author_date": "2026-12-07T12:54:01Z",
+   "committer_date": "2026-12-07T12:54:01Z",
+   "author": "patelshivani2283-lab"
+  },
+  {
+   "sha": "1cd99116",
+   "msg": "test: use EcmScope in world_control_state integration test (#4254)\n\nSigned-off-by: Shivani Patel <patelshivani2283@gmail.com>",
+   "author_date": "2026-12-07T12:52:12Z",
+   "committer_date": "2026-12-07T12:52:12Z",
+   "author": "patelshivani2283-lab"
+  },
+  {
+   "sha": "64992aca",
+   "msg": "test(joint_position_controller): use EcmScope in joint position controller test (#4322)\n\nSigned-off-by: Shivani Patel <patelshivani2283@gmail.com>",
+   "author_date": "2026-12-07T12:39:50Z",
+   "committer_date": "2026-12-07T12:39:50Z",
+   "author": "patelshivani2283-lab"
+  },
+  {
+   "sha": "e6803f28",
+   "msg": "test(python_system_loader): use EcmScope instead of MockSystem (#4343)\n\nSigned-off-by: Shivani Patel <patelshivani2283@gmail.com>",
+   "author_date": "2026-12-07T12:31:06Z",
+   "committer_date": "2026-12-07T12:31:06Z",
+   "author": "patelshivani2283-lab"
+  },
+  {
+   "sha": "7a4d30f9",
+   "msg": "test: remove unused MockSystem.hh includes from sensor tests (#4345)\n\nSigned-off-by: Shivani Patel <patelshivani2283@gmail.com>\nCo-authored-by: Luca Della Vedova <lucadv@intrinsic.ai>",
+   "author_date": "2026-12-07T12:25:27Z",
+   "committer_date": "2026-12-07T12:25:27Z",
+   "author": "patelshivani2283-lab"
+  },
+  {
+   "sha": "102120be",
+   "msg": "MulticopterMotorModel: publish rotor speed on motorSpeedPubTopic (#3982)\n\n* MulticopterMotorModel: publish rotor speed on motorSpeedPubTopic\n\nThe <motorSpeedPubTopic> SDF tag has existed in the example world\n(examples/worlds/multicopter_velocity_control.sdf) since the plugin\nwas ported from RotorS in 2019, but the plugin never read the tag\nor published anything on it.\n\nDownstream consumers of measured rotor speed (e.g. ESC telemetry in\na PX4 SITL integration) have no way to get it: JointVelocity is\nscaled by rotorVelocitySlowdownSim, which varies per model and is\nonly known to this plugin.\n\nIf motorSpeedPubTopic is set, advertise a gz.msgs.Double publisher\non <robotNamespace>/<motorSpeedPubTopic> and publish the rotor's\nangular velocity in rad/s whenever it has subscribers. The sign is\nturningDirection * realMotorVelocity so the nominal spin direction\nis always positive, regardless of whether the rotor is cw or ccw.\nIf the tag is absent, no topic is advertised and behavior is\nunchanged.\n\nAdd MulticopterTest.MotorSpeedPub, using quadcopter.sdf which\nalready sets motorSpeedPubTopic on all 4 rotors and mixes cw and\nccw turningDirection: after commanding a positive motor speed, all\n4 motor_speed/N topics receive a positive rad/s value converging to\nthe command.\n\nAssisted-by: Claude Fable 5.1\nSigned-off-by: MDEAGEWT <kmk6061602@cbnu.ac.kr>\n\n* Drop update-loop callback from MotorSpeedPub test\n\nReview feedback on the motor speed feedback test: the command was\npublished from a test::Relay OnPostUpdate callback at a fixed\niteration, copied from the existing tests in this file. This test\nnever touches the ECM, so the callback and the iteration arithmetic\nare unnecessary.\n\nStep until the plugins subscribe to the command topic, publish once,\nthen step until every rotor's feedback has converged to the command,\nand assert. Bounded polling replaces the fixed iteration counts.\n\nAssisted-by: Claude Fable 5.1\nSigned-off-by: MDEAGEWT <kmk6061602@cbnu.ac.kr>\n\n---------\n\nSigned-off-by: MDEAGEWT <kmk6061602@cbnu.ac.kr>",
+   "author_date": "2026-12-07T09:24:33Z",
+   "committer_date": "2026-12-07T09:24:33Z",
+   "author": "MDEAGEWT"
+  },
+  {
+   "sha": "0a4f1674",
+   "msg": "test(cpu_lidar): replace Relay with EcmScope (#4249)\n\nSigned-off-by: Shivani Patel <patelshivani2283@gmail.com>",
+   "author_date": "2026-12-07T08:57:03Z",
+   "committer_date": "2026-12-07T08:57:03Z",
+   "author": "patelshivani2283-lab"
+  },
+  {
+   "sha": "7dd4c804",
+   "msg": "test: use EcmScope in thermal_sensor_system integration test (#4262)\n\nSigned-off-by: Shivani Patel <patelshivani2283@gmail.com>",
+   "author_date": "2026-12-07T08:48:00Z",
+   "committer_date": "2026-12-07T08:48:00Z",
+   "author": "patelshivani2283-lab"
+  },
+  {
+   "sha": "b19dc63f",
+   "msg": "Fix air_pressure_system integration test (#4346)\n\nSigned-off-by: Luca Della Vedova <lucadv@intrinsic.ai>",
+   "author_date": "2026-12-07T05:52:00Z",
+   "committer_date": "2026-12-07T05:52:00Z",
+   "author": "luca-della-vedova"
+  }
+ ],
+ "eProsima/Fast-DDS": [
+  {
+   "sha": "54feba3e",
+   "msg": "Fix GHSA-pj69-64h2-55wp\n\nFix GHSA-pj69-64h2-55wp\n\nThis commit fixes a crash of a Discovery Server when receiving a malformed DS_VERSION property.\n\nThis is a squashed commit of a privately reviewed branch.\n\nSigned-off-by: Zakaria Talbi Lalmi <zakariatalbi@eprosima.com>\nReviewed-by: <Carlos Ferreira> <carlosferreira@eprosima.com>",
+   "author_date": "2026-11-20T11:13:34Z",
+   "committer_date": "2026-12-09T13:48:37Z",
+   "author": "ZakariaTalbi"
+  },
+  {
+   "sha": "2820968a",
+   "msg": "Fix several Crypto Tokens CVEs\n\n* Fix GHSA-ppg2-324j-crqq by delivering participant and endpoint crypto tokens\n  only to the participant they are addressed to.\n* Fix GHSA-2rqq-x4j6-c3jm by discarding crypto tokens whose source does not\n  match the participant that sent them.\n* Fix GHSA-f5cw-77h9-cvjj by bounding the endpoint crypto tokens kept pending\n  discovery for each remote participant.\n\nThis is a squashed commit of a privately reviewed branch.\n\nSigned-off-by: Zakaria Talbi Lalmi <zakariatalbi@eprosima.com>\nReviewed-by: Daniel Pizarro Gallego <danielpizarro@eprosima.com>",
+   "author_date": "2026-11-25T07:25:00Z",
+   "committer_date": "2026-12-09T13:48:37Z",
+   "author": "ZakariaTalbi"
+  },
+  {
+   "sha": "39b274e2",
+   "msg": "Remove the 100 ms sleeps on shutdown (#6676)\n\nDomainParticipantFactory slept for 100 ms in its destructor before\nstopping the logging thread, so every process using Fast DDS took an\nextra 100 ms to exit.  The sleep dates from 2014 and gave the logging\nthread time to write out pending entries.  Call Log::Flush() instead,\nwhich waits only until the queued entries have been consumed, and\nreturns immediately when the logging thread was never started.\n\nRTPSDomain::stopAll() had the same sleep.  The logging teardown it\nused to precede moved out of that function long ago, so the sleep no\nlonger guards anything.  Remove it.\n\nSigned-off-by: Chris Lalancette <clalancette@gmail.com>\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+   "author_date": "2026-12-09T13:44:41Z",
+   "committer_date": "2026-12-09T13:44:41Z",
+   "author": "clalancette"
+  }
+ ],
+ "ros/rosdistro": [
+  {
+   "sha": "268326e8",
+   "msg": "cyclonedds: 11.1.0-1 in 'rolling/distribution.yaml' [bloom] (#56208)\n\n* cyclonedds: 11.1.0-1 in 'rolling/distribution.yaml' [bloom]\n\n* Bump cyclonedds source.version to releases/11.1.x\n\nMatches releases.version, the release repo, and ros2.repos\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>\n\n---------\n\nSigned-off-by: Christophe Bedard <bedard.christophe@gmail.com>",
+   "author_date": "2026-12-13T05:22:46Z",
+   "committer_date": "2026-12-13T05:22:46Z",
+   "author": "christophebedard"
+  },
+  {
+   "sha": "067be036",
+   "msg": "navigation2: 1.5.4-1 in 'lyrical/distribution.yaml' [bloom] (#56209)",
+   "author_date": "2026-12-13T05:22:19Z",
+   "committer_date": "2026-12-13T05:22:19Z",
+   "author": "SteveMacenski"
+  },
+  {
+   "sha": "da1036c1",
+   "msg": "opencv_apps: 3.1.2-1 in 'humble/distribution.yaml' [bloom] (#55860)\n\n* opencv_apps: 3.1.1-1 in 'humble/distribution.yaml' [bloom]\n\n* opencv_apps: 3.1.2-1 in 'humble/distribution.yaml'\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Xo6jRt2Rcht9sQS6ms6A4p\n\n---------\n\nCo-authored-by: Kei Okada <k-okada@jsk.imi.i.u-tokyo.ac.jp>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+   "author_date": "2026-12-12T22:33:37Z",
+   "committer_date": "2026-12-12T22:33:37Z",
+   "author": "k-okada"
+  },
+  {
+   "sha": "2f51bdb3",
+   "msg": "Add vizmini2 (doc + source) (#55808)\n\n* vizmini2: add doc and source entries (jazzy, kilted, lyrical, rolling)\n\n* Remove vizmini2 from kilted distribution.yaml\n\nRemoved vizmini2 entries from distribution.yaml.",
+   "author_date": "2026-12-12T18:15:48Z",
+   "committer_date": "2026-12-12T18:15:48Z",
+   "author": "Juancams"
+  },
+  {
+   "sha": "18dca191",
+   "msg": "Add ros2serial to rolling (naming review) (#56016)",
+   "author_date": "2026-12-12T18:14:11Z",
+   "committer_date": "2026-12-12T18:14:11Z",
+   "author": "apojomovsky"
+  },
+  {
+   "sha": "0f6ae16c",
+   "msg": "gz_rfid_system: add source and doc entry for jazzy (#56194)\n\nSigned-off-by: levi-dev8 <pranavparzival@gmail.com>",
+   "author_date": "2026-12-12T18:14:07Z",
+   "committer_date": "2026-12-12T18:14:07Z",
+   "author": "levi-dev8"
+  },
+  {
+   "sha": "9ec2728b",
+   "msg": "rmw_unix_socket_cpp: 0.7.0-1 in 'lyrical/distribution.yaml' [bloom] (#56207)\n\nCo-authored-by: Abderahmane BENALI <abderahmane.benali@exail.com>",
+   "author_date": "2026-12-12T18:10:43Z",
+   "committer_date": "2026-12-12T18:10:43Z",
+   "author": "benaliabderrahmane"
+  },
+  {
+   "sha": "674e729e",
+   "msg": "rmw_unix_socket_cpp: 0.7.0-1 in 'rolling/distribution.yaml' [bloom] (#56206)\n\nCo-authored-by: Abderahmane BENALI <abderahmane.benali@exail.com>",
+   "author_date": "2026-12-12T18:10:38Z",
+   "committer_date": "2026-12-12T18:10:38Z",
+   "author": "benaliabderrahmane"
+  },
+  {
+   "sha": "d7568868",
+   "msg": "rmw_unix_socket_cpp: 0.7.0-1 in 'jazzy/distribution.yaml' [bloom] (#56205)\n\nCo-authored-by: Abderahmane BENALI <abderahmane.benali@exail.com>",
+   "author_date": "2026-12-12T18:10:32Z",
+   "committer_date": "2026-12-12T18:10:32Z",
+   "author": "benaliabderrahmane"
+  },
+  {
+   "sha": "54198d22",
+   "msg": "robotiq-ros: 1.4.1-1 in 'rolling/distribution.yaml' [bloom] (#56089)",
+   "author_date": "2026-12-12T17:56:19Z",
+   "committer_date": "2026-12-12T17:56:19Z",
+   "author": "ebarnett3"
+  },
+  {
+   "sha": "5fbf491b",
+   "msg": "robotiq-ros: 1.4.1-1 in 'lyrical/distribution.yaml' [bloom] (#56088)",
+   "author_date": "2026-12-12T17:56:14Z",
+   "committer_date": "2026-12-12T17:56:14Z",
+   "author": "ebarnett3"
+  },
+  {
+   "sha": "c1dae364",
+   "msg": "robotiq-ros: 1.4.1-1 in 'jazzy/distribution.yaml' [bloom] (#56087)",
+   "author_date": "2026-12-12T17:56:09Z",
+   "committer_date": "2026-12-12T17:56:09Z",
+   "author": "ebarnett3"
+  },
+  {
+   "sha": "3022073c",
+   "msg": "robotiq-ros: 1.4.1-1 in 'humble/distribution.yaml' [bloom] (#56086)",
+   "author_date": "2026-12-12T17:56:05Z",
+   "committer_date": "2026-12-12T17:56:05Z",
+   "author": "ebarnett3"
+  },
+  {
+   "sha": "f881a2b2",
+   "msg": "nav2_virtual_layer: 0.0.2-1 in 'jazzy/distribution.yaml' [bloom] (#56094)\n\n* nav2_virtual_layer: 0.0.2-1 in 'jazzy/distribution.yaml' [bloom]\n\n* Change nav2_virtual_layer version to 'main'\n\nUpdated version of nav2_virtual_layer from '0.0.2' to 'main'.",
+   "author_date": "2026-12-12T17:56:00Z",
+   "committer_date": "2026-12-12T17:56:00Z",
+   "author": "SherifFathey"
+  },
+  {
+   "sha": "2cfe23f1",
+   "msg": "miti_sdk: 0.1.3-1 in humble and jazzy (#56163)",
+   "author_date": "2026-12-12T17:55:56Z",
+   "committer_date": "2026-12-12T17:55:56Z",
+   "author": "hiran-t"
+  },
+  {
+   "sha": "4e0e29dc",
+   "msg": "grid_map: 2.5.1-1 in 'lyrical/distribution.yaml' [bloom] (#56162)",
+   "author_date": "2026-12-12T17:55:51Z",
+   "committer_date": "2026-12-12T17:55:51Z",
+   "author": "wep21"
+  },
+  {
+   "sha": "5f9dcb9a",
+   "msg": "qrb_ros_interfaces: source entry in 'jazzy/distribution.yaml' (#55762)\n\nAdd a source-only entry for the qrb_ros_interfaces repository for naming\nreview, prior to requesting a ros2-gbp release repository.\n\nSigned-off-by: Jiaxing Shi <jiaxshi@qti.qualcomm.com>",
+   "author_date": "2026-12-12T17:46:00Z",
+   "committer_date": "2026-12-12T17:46:00Z",
+   "author": "jiaxshi"
+  },
+  {
+   "sha": "1e684288",
+   "msg": "Add robot_monitor to humble, jazzy, lyrical and rolling (#55745)\n\nCo-authored-by: PhysicalFleet <360193358+physicalfleet-dev-team@users.noreply.github.com>",
+   "author_date": "2026-12-12T17:45:56Z",
+   "committer_date": "2026-12-12T17:45:56Z",
+   "author": "physicalfleet-dev-team"
+  },
+  {
+   "sha": "8bf1f725",
+   "msg": "btick: 1.0.1-1 in 'humble/distribution.yaml' [bloom] (#55707)",
+   "author_date": "2026-12-12T17:45:52Z",
+   "committer_date": "2026-12-12T17:45:52Z",
+   "author": "SherifFathey"
+  },
+  {
+   "sha": "35686de1",
+   "msg": "wato_monorepo: 0.1.0-1 in 'jazzy/distribution.yaml' [bloom] (#55724)\n\n* wato_monorepo: 0.1.0-1 in 'jazzy/distribution.yaml' [bloom]\n\n* Restore REP 143 link in header",
+   "author_date": "2026-12-12T17:45:48Z",
+   "committer_date": "2026-12-12T17:45:48Z",
+   "author": "wilsonchenghy"
+  },
+  {
+   "sha": "8008183a",
+   "msg": "rqt_execution_flow: 0.2.0-1 in 'jazzy/distribution.yaml' [bloom] (#55723)\n\n* rqt_execution_flow: 0.2.0-1 in 'jazzy/distribution.yaml' [bloom]\n\n* Restore REP 143 link in header\n\n---------\n\nCo-authored-by: Nived Krishnan <nived.k@eyerov.com>",
+   "author_date": "2026-12-12T17:45:44Z",
+   "committer_date": "2026-12-12T17:45:44Z",
+   "author": "nivednivu1997"
+  },
+  {
+   "sha": "43baf3f1",
+   "msg": "gz_ecm_battery_plugin: 1.4.0-1 in 'jazzy/distribution.yaml' [bloom] (#55997)",
+   "author_date": "2026-12-12T17:45:41Z",
+   "committer_date": "2026-12-12T17:45:41Z",
+   "author": "rponguil"
+  },
+  {
+   "sha": "17834550",
+   "msg": "rosdep: nixos scikitimage -> scikit-image & scikitlearn -> scikit-learn (#56114)\n\n* rosdep: nixos scikitimage -> scikit-image\n\nref. https://github.com/NixOS/nixpkgs/commit/cddb66d6552f3fb9912081601303d890dd693cc0\n\n* rosdep: nixos scikitlearn -> scikit-learn\n\nref. https://github.com/NixOS/nixpkgs/commit/5c31546ae8a4b0103ed7d5378c8e281df8946585",
+   "author_date": "2026-12-12T17:45:37Z",
+   "committer_date": "2026-12-12T17:45:37Z",
+   "author": "nim65s"
+  },
+  {
+   "sha": "d3713157",
+   "msg": "Pin perception_pcl branch on kilted (#56026)\n\nAs kilted is EOL, let's pin the source branch of perception_pcl on the\nlatest released version. This is done so breaking changes on the ros2\nbranch won't affect the kilted version.",
+   "author_date": "2026-12-12T17:45:32Z",
+   "committer_date": "2026-12-12T17:45:32Z",
+   "author": "Rayman"
+  },
+  {
+   "sha": "ead79667",
+   "msg": "sick_safevisionary_base: 1.0.2-1 in 'jazzy/distribution.yaml' [bloom] (#56193)",
+   "author_date": "2026-12-12T17:45:28Z",
+   "committer_date": "2026-12-12T17:45:28Z",
+   "author": "chriseichmann"
+  },
+  {
+   "sha": "03d13dbc",
+   "msg": "sick_safevisionary_base: 1.0.2-1 in 'humble/distribution.yaml' [bloom] (#56192)",
+   "author_date": "2026-12-12T17:45:23Z",
+   "committer_date": "2026-12-12T17:45:23Z",
+   "author": "chriseichmann"
+  },
+  {
+   "sha": "b31a08e2",
+   "msg": "mavros: 2.18.0-1 in 'rolling/distribution.yaml' [bloom] (#56204)",
+   "author_date": "2026-12-12T17:45:18Z",
+   "committer_date": "2026-12-12T17:45:18Z",
+   "author": "vooon"
+  },
+  {
+   "sha": "bb36ab31",
+   "msg": "mavros: 2.18.0-1 in 'lyrical/distribution.yaml' [bloom] (#56203)",
+   "author_date": "2026-12-12T17:45:14Z",
+   "committer_date": "2026-12-12T17:45:14Z",
+   "author": "vooon"
+  },
+  {
+   "sha": "d6172600",
+   "msg": "mavros: 2.18.0-1 in 'jazzy/distribution.yaml' [bloom] (#56201)",
+   "author_date": "2026-12-12T17:45:09Z",
+   "committer_date": "2026-12-12T17:45:09Z",
+   "author": "vooon"
+  },
+  {
+   "sha": "8cce3609",
+   "msg": "mavros: 2.18.0-1 in 'humble/distribution.yaml' [bloom] (#56200)",
+   "author_date": "2026-12-12T17:45:04Z",
+   "committer_date": "2026-12-12T17:45:04Z",
+   "author": "vooon"
+  },
+  {
+   "sha": "51daa34b",
+   "msg": "mavlink: 2026.12.12-1 in 'rolling/distribution.yaml' [bloom] (#56199)",
+   "author_date": "2026-12-12T17:45:00Z",
+   "committer_date": "2026-12-12T17:45:00Z",
+   "author": "vooon"
+  },
+  {
+   "sha": "93a62cff",
+   "msg": "mavlink: 2026.12.12-1 in 'lyrical/distribution.yaml' [bloom] (#56198)",
+   "author_date": "2026-12-12T17:44:55Z",
+   "committer_date": "2026-12-12T17:44:55Z",
+   "author": "vooon"
+  },
+  {
+   "sha": "ce63ed36",
+   "msg": "mavlink: 2026.12.12-1 in 'jazzy/distribution.yaml' [bloom] (#56196)",
+   "author_date": "2026-12-12T17:44:50Z",
+   "committer_date": "2026-12-12T17:44:50Z",
+   "author": "vooon"
+  },
+  {
+   "sha": "c246cfdc",
+   "msg": "mavlink: 2026.12.12-1 in 'humble/distribution.yaml' [bloom] (#56195)",
+   "author_date": "2026-12-12T17:44:46Z",
+   "committer_date": "2026-12-12T17:44:46Z",
+   "author": "vooon"
+  },
+  {
+   "sha": "e455b42b",
+   "msg": "rqt_bag: 2.3.7-1 in 'rolling/distribution.yaml' [bloom] (#56191)",
+   "author_date": "2026-12-11T17:14:08Z",
+   "committer_date": "2026-12-11T17:14:08Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "87ce7964",
+   "msg": "rviz: 17.1.0-1 in 'rolling/distribution.yaml' [bloom] (#56190)",
+   "author_date": "2026-12-11T17:14:00Z",
+   "committer_date": "2026-12-11T17:14:00Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "c24801db",
+   "msg": "laser_geometry: 3.0.3-1 in 'rolling/distribution.yaml' [bloom] (#56189)",
+   "author_date": "2026-12-11T17:13:52Z",
+   "committer_date": "2026-12-11T17:13:52Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "0c3772e0",
+   "msg": "image_common: 7.1.0-1 in 'rolling/distribution.yaml' [bloom] (#56188)",
+   "author_date": "2026-12-11T17:13:42Z",
+   "committer_date": "2026-12-11T17:13:42Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "ad0a6b9e",
+   "msg": "qt_gui_core: 3.0.5-1 in 'rolling/distribution.yaml' [bloom] (#56187)",
+   "author_date": "2026-12-11T17:13:33Z",
+   "committer_date": "2026-12-11T17:13:33Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "1edb5c05",
+   "msg": "python_qt_binding: 2.7.0-1 in 'rolling/distribution.yaml' [bloom] (#56186)",
+   "author_date": "2026-12-11T17:13:23Z",
+   "committer_date": "2026-12-11T17:13:23Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "0ee4ab9b",
+   "msg": "robot_state_publisher: 3.6.4-1 in 'rolling/distribution.yaml' [bloom] (#56185)",
+   "author_date": "2026-12-11T17:13:12Z",
+   "committer_date": "2026-12-11T17:13:12Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "3c56de0e",
+   "msg": "urdf: 2.15.0-1 in 'rolling/distribution.yaml' [bloom] (#56184)",
+   "author_date": "2026-12-11T17:13:02Z",
+   "committer_date": "2026-12-11T17:13:02Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "3436bd80",
+   "msg": "ros2_tracing: 9.1.0-1 in 'rolling/distribution.yaml' [bloom] (#56183)",
+   "author_date": "2026-12-11T17:12:50Z",
+   "committer_date": "2026-12-11T17:12:50Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "a88dba95",
+   "msg": "rclpy: 11.1.0-1 in 'rolling/distribution.yaml' [bloom] (#56182)",
+   "author_date": "2026-12-11T17:12:34Z",
+   "committer_date": "2026-12-11T17:12:34Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "e9f15e02",
+   "msg": "Lyrical: Un-release repos which have never built (#56172)\n\nNone of the packages in these 28 repositories has a binary on Ubuntu,\nRHEL or Fedora, and none has had a successful amd64 build in over three\nmonths. A new bloom release restores them.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "author_date": "2026-12-11T17:11:08Z",
+   "committer_date": "2026-12-11T17:11:08Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "dbaba648",
+   "msg": "rmw_connextdds: 1.3.3-1 in 'rolling/distribution.yaml' [bloom] (#56180)",
+   "author_date": "2026-12-11T17:10:27Z",
+   "committer_date": "2026-12-11T17:10:27Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "0dba5f97",
+   "msg": "message_filters: 8.1.0-1 in 'rolling/distribution.yaml' [bloom] (#56181)",
+   "author_date": "2026-12-11T17:10:16Z",
+   "committer_date": "2026-12-11T17:10:16Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "409722f4",
+   "msg": "rcl: 10.6.3-1 in 'rolling/distribution.yaml' [bloom] (#56179)",
+   "author_date": "2026-12-11T16:27:49Z",
+   "committer_date": "2026-12-11T16:27:49Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "45eb9ffc",
+   "msg": "common_interfaces: 5.11.0-1 in 'rolling/distribution.yaml' [bloom] (#56178)",
+   "author_date": "2026-12-11T16:27:26Z",
+   "committer_date": "2026-12-11T16:27:26Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "d608e156",
+   "msg": "rosidl_runtime_py: 0.17.0-1 in 'rolling/distribution.yaml' [bloom] (#56177)",
+   "author_date": "2026-12-11T16:27:15Z",
+   "committer_date": "2026-12-11T16:27:15Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "5cbcbe9e",
+   "msg": "rcpputils: 2.16.1-1 in 'rolling/distribution.yaml' [bloom] (#56176)",
+   "author_date": "2026-12-11T16:27:06Z",
+   "committer_date": "2026-12-11T16:27:06Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "87d76ea3",
+   "msg": "rpyutils: 0.8.1-1 in 'rolling/distribution.yaml' [bloom] (#56175)",
+   "author_date": "2026-12-11T16:26:58Z",
+   "committer_date": "2026-12-11T16:26:58Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "f75b0475",
+   "msg": "ament_index: 1.14.3-1 in 'rolling/distribution.yaml' [bloom] (#56174)",
+   "author_date": "2026-12-11T16:26:48Z",
+   "committer_date": "2026-12-11T16:26:48Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "76a8d909",
+   "msg": "ament_lint: 0.22.0-1 in 'rolling/distribution.yaml' [bloom] (#56173)",
+   "author_date": "2026-12-11T16:26:39Z",
+   "committer_date": "2026-12-11T16:26:39Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "048a0eff",
+   "msg": "Rolling: Restore releases which build on RHEL or Fedora (#56171)\n\n#56170 un-released these for never building on Ubuntu amd64, but they\nhave binaries on RHEL and/or Fedora.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "author_date": "2026-12-11T15:59:40Z",
+   "committer_date": "2026-12-11T15:59:40Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "bce10d90",
+   "msg": "ruff: add system package (#56098)\n\nSigned-off-by: Esteve Fernandez <esteve@apache.org>",
+   "author_date": "2026-12-11T15:46:29Z",
+   "committer_date": "2026-12-11T15:46:29Z",
+   "author": "esteve"
+  },
+  {
+   "sha": "0cad5945",
+   "msg": "apache2-utils: add system package (#56097)\n\nSigned-off-by: Esteve Fernandez <esteve@apache.org>",
+   "author_date": "2026-12-11T15:46:10Z",
+   "committer_date": "2026-12-11T15:46:10Z",
+   "author": "esteve"
+  },
+  {
+   "sha": "6834a23f",
+   "msg": "ur_client_library: 2.19.0-1 in 'rolling/distribution.yaml' [bloom] (#56169)",
+   "author_date": "2026-12-11T15:45:39Z",
+   "committer_date": "2026-12-11T15:45:39Z",
+   "author": "urfeex"
+  },
+  {
+   "sha": "02dad6c4",
+   "msg": "ur_client_library: 2.19.0-1 in 'lyrical/distribution.yaml' [bloom] (#56168)",
+   "author_date": "2026-12-11T15:45:29Z",
+   "committer_date": "2026-12-11T15:45:29Z",
+   "author": "urfeex"
+  },
+  {
+   "sha": "7305ebeb",
+   "msg": "ur_client_library: 2.19.0-1 in 'jazzy/distribution.yaml' [bloom] (#56167)",
+   "author_date": "2026-12-11T15:45:18Z",
+   "committer_date": "2026-12-11T15:45:18Z",
+   "author": "urfeex"
+  },
+  {
+   "sha": "602f313e",
+   "msg": "ur_client_library: 2.19.0-1 in 'humble/distribution.yaml' [bloom] (#56166)",
+   "author_date": "2026-12-11T15:45:07Z",
+   "committer_date": "2026-12-11T15:45:07Z",
+   "author": "urfeex"
+  },
+  {
+   "sha": "6c699b59",
+   "msg": "imu_tools: 2.2.6-1 in 'rolling/distribution.yaml' [bloom] (#56165)",
+   "author_date": "2026-12-11T15:44:37Z",
+   "committer_date": "2026-12-11T15:44:37Z",
+   "author": "mintar"
+  },
+  {
+   "sha": "e6e5a2af",
+   "msg": "imu_tools: 2.2.6-1 in 'lyrical/distribution.yaml' [bloom] (#56164)",
+   "author_date": "2026-12-11T15:42:24Z",
+   "committer_date": "2026-12-11T15:42:24Z",
+   "author": "mintar"
+  },
+  {
+   "sha": "a9025752",
+   "msg": "Rolling: Un-release repos which have never built on Resolute (#56170)\n\nNone of the packages in these 22 repositories has had a successful amd64\nbinary build in over three months. Removing the release version stops\nthe buildfarm from retrying them; a new bloom release restores them.\n\nSigned-off-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "author_date": "2026-12-11T15:41:28Z",
+   "committer_date": "2026-12-11T15:41:28Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "2c0fbb8f",
+   "msg": "rmf_ros2: 2.15.1-1 in 'rolling/distribution.yaml' [bloom] (#56160)",
+   "author_date": "2026-12-11T11:02:17Z",
+   "committer_date": "2026-12-11T11:02:17Z",
+   "author": "aaronchongth"
+  },
+  {
+   "sha": "9a98f57e",
+   "msg": "rmf_demos: 2.11.1-1 in 'rolling/distribution.yaml' [bloom] (#56159)",
+   "author_date": "2026-12-11T11:01:46Z",
+   "committer_date": "2026-12-11T11:01:46Z",
+   "author": "aaronchongth"
+  },
+  {
+   "sha": "3e4302c9",
+   "msg": "rmf_simulation: 2.8.2-1 in 'rolling/distribution.yaml' [bloom] (#56158)",
+   "author_date": "2026-12-11T11:01:28Z",
+   "committer_date": "2026-12-11T11:01:28Z",
+   "author": "aaronchongth"
+  },
+  {
+   "sha": "86f44ec6",
+   "msg": "rmf_task: 2.12.1-1 in 'rolling/distribution.yaml' [bloom] (#56157)",
+   "author_date": "2026-12-11T11:01:18Z",
+   "committer_date": "2026-12-11T11:01:18Z",
+   "author": "aaronchongth"
+  },
+  {
+   "sha": "a2d2ccda",
+   "msg": "etsi_its_messages: 3.6.0-1 in 'jazzy/distribution.yaml' [bloom] (#56156)",
+   "author_date": "2026-12-11T11:01:08Z",
+   "committer_date": "2026-12-11T11:01:08Z",
+   "author": "jpbusch"
+  },
+  {
+   "sha": "8c363a25",
+   "msg": "etsi_its_messages: 3.6.0-1 in 'humble/distribution.yaml' [bloom] (#56155)",
+   "author_date": "2026-12-11T11:00:59Z",
+   "committer_date": "2026-12-11T11:00:59Z",
+   "author": "jpbusch"
+  },
+  {
+   "sha": "a7afe9c6",
+   "msg": "robotis_interfaces: 1.3.2-1 in 'rolling/distribution.yaml' [bloom] (#56154)\n\nSigned-off-by: Taehun Lim <thlim@robotis.com>",
+   "author_date": "2026-12-11T11:00:45Z",
+   "committer_date": "2026-12-11T11:00:45Z",
+   "author": "routiful"
+  },
+  {
+   "sha": "13482dd3",
+   "msg": "robotis_interfaces: 1.3.2-1 in 'lyrical/distribution.yaml' [bloom] (#56153)\n\nSigned-off-by: Taehun Lim <thlim@robotis.com>",
+   "author_date": "2026-12-11T11:00:29Z",
+   "committer_date": "2026-12-11T11:00:29Z",
+   "author": "routiful"
+  },
+  {
+   "sha": "eedd7fb4",
+   "msg": "robotis_interfaces: 1.3.2-1 in 'jazzy/distribution.yaml' [bloom] (#56152)\n\nSigned-off-by: Taehun Lim <thlim@robotis.com>",
+   "author_date": "2026-12-11T11:00:19Z",
+   "committer_date": "2026-12-11T11:00:19Z",
+   "author": "routiful"
+  },
+  {
+   "sha": "4116e452",
+   "msg": "mola_lidar_odometry: 3.8.0-1 in 'rolling/distribution.yaml' [bloom] (#56151)",
+   "author_date": "2026-12-11T11:00:09Z",
+   "committer_date": "2026-12-11T11:00:09Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "25b3e435",
+   "msg": "mola_lidar_odometry: 3.8.0-1 in 'lyrical/distribution.yaml' [bloom] (#56150)",
+   "author_date": "2026-12-11T11:00:00Z",
+   "committer_date": "2026-12-11T11:00:00Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "3b988021",
+   "msg": "mola_lidar_odometry: 3.8.0-1 in 'jazzy/distribution.yaml' [bloom] (#56149)",
+   "author_date": "2026-12-11T10:59:52Z",
+   "committer_date": "2026-12-11T10:59:52Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "a1ffae61",
+   "msg": "mrpt_navigation: 2.10.0-1 in 'rolling/distribution.yaml' [bloom] (#56148)",
+   "author_date": "2026-12-11T10:59:43Z",
+   "committer_date": "2026-12-11T10:59:43Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "a7747fb2",
+   "msg": "mola_lidar_odometry: 3.8.0-1 in 'humble/distribution.yaml' [bloom] (#56147)",
+   "author_date": "2026-12-11T10:59:35Z",
+   "committer_date": "2026-12-11T10:59:35Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "930291d6",
+   "msg": "mola: 3.8.0-1 in 'rolling/distribution.yaml' [bloom] (#56146)",
+   "author_date": "2026-12-11T10:59:26Z",
+   "committer_date": "2026-12-11T10:59:26Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "0078465a",
+   "msg": "mrpt_navigation: 2.10.0-1 in 'lyrical/distribution.yaml' [bloom] (#56145)",
+   "author_date": "2026-12-11T10:59:16Z",
+   "committer_date": "2026-12-11T10:59:16Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "faaa68a8",
+   "msg": "mrpt_navigation: 2.10.0-1 in 'jazzy/distribution.yaml' [bloom] (#56144)",
+   "author_date": "2026-12-11T10:59:03Z",
+   "committer_date": "2026-12-11T10:59:03Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "c5dfc59b",
+   "msg": "mrpt3: 3.8.1-1 in 'rolling/distribution.yaml' [bloom] (#56143)",
+   "author_date": "2026-12-11T10:58:44Z",
+   "committer_date": "2026-12-11T10:58:44Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "7a4e6c65",
+   "msg": "mvsim: 2.3.1-1 in 'rolling/distribution.yaml' [bloom] (#56142)",
+   "author_date": "2026-12-11T10:58:05Z",
+   "committer_date": "2026-12-11T10:58:05Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "1d7ecec4",
+   "msg": "mola: 3.8.0-1 in 'lyrical/distribution.yaml' [bloom] (#56141)",
+   "author_date": "2026-12-11T10:57:56Z",
+   "committer_date": "2026-12-11T10:57:56Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "8db72304",
+   "msg": "mvsim: 2.3.1-1 in 'lyrical/distribution.yaml' [bloom] (#56140)",
+   "author_date": "2026-12-11T10:57:47Z",
+   "committer_date": "2026-12-11T10:57:47Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "a2bb74ab",
+   "msg": "mrpt_navigation: 2.10.0-1 in 'humble/distribution.yaml' [bloom] (#56139)",
+   "author_date": "2026-12-11T10:57:38Z",
+   "committer_date": "2026-12-11T10:57:38Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "18ec0d93",
+   "msg": "mvsim: 2.3.1-1 in 'jazzy/distribution.yaml' [bloom] (#56138)",
+   "author_date": "2026-12-11T10:57:28Z",
+   "committer_date": "2026-12-11T10:57:28Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "66d89eea",
+   "msg": "mvsim: 2.3.1-1 in 'humble/distribution.yaml' [bloom] (#56137)",
+   "author_date": "2026-12-11T10:56:46Z",
+   "committer_date": "2026-12-11T10:56:46Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "a86adc63",
+   "msg": "mola: 3.8.0-1 in 'jazzy/distribution.yaml' [bloom] (#56136)",
+   "author_date": "2026-12-11T10:55:49Z",
+   "committer_date": "2026-12-11T10:55:49Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "4e33ad42",
+   "msg": "mola: 3.8.0-1 in 'humble/distribution.yaml' [bloom] (#56135)",
+   "author_date": "2026-12-11T10:55:22Z",
+   "committer_date": "2026-12-11T10:55:22Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "a39978a3",
+   "msg": "mrpt3: 3.8.1-1 in 'lyrical/distribution.yaml' [bloom] (#56134)",
+   "author_date": "2026-12-11T10:53:55Z",
+   "committer_date": "2026-12-11T10:53:55Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "e5916974",
+   "msg": "mola_state_estimation: 3.6.0-1 in 'rolling/distribution.yaml' [bloom] (#56133)",
+   "author_date": "2026-12-11T10:53:46Z",
+   "committer_date": "2026-12-11T10:53:46Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "d52c2d04",
+   "msg": "mola_state_estimation: 3.6.0-1 in 'lyrical/distribution.yaml' [bloom] (#56132)",
+   "author_date": "2026-12-11T10:53:37Z",
+   "committer_date": "2026-12-11T10:53:37Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "da939559",
+   "msg": "mola_mapper: 0.3.0-1 in 'rolling/distribution.yaml' [bloom] (#56131)",
+   "author_date": "2026-12-11T10:53:29Z",
+   "committer_date": "2026-12-11T10:53:29Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "11fa3dc2",
+   "msg": "mola_state_estimation: 3.6.0-1 in 'jazzy/distribution.yaml' [bloom] (#56130)",
+   "author_date": "2026-12-11T10:53:20Z",
+   "committer_date": "2026-12-11T10:53:20Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "da23c795",
+   "msg": "mola_mapper: 0.3.0-1 in 'lyrical/distribution.yaml' [bloom] (#56129)",
+   "author_date": "2026-12-11T10:52:57Z",
+   "committer_date": "2026-12-11T10:52:57Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "1bd98343",
+   "msg": "mola_mapper: 0.3.0-1 in 'jazzy/distribution.yaml' [bloom] (#56128)",
+   "author_date": "2026-12-11T10:52:45Z",
+   "committer_date": "2026-12-11T10:52:45Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "68ef6ba2",
+   "msg": "mola_state_estimation: 3.6.0-1 in 'humble/distribution.yaml' [bloom] (#56127)",
+   "author_date": "2026-12-11T10:52:35Z",
+   "committer_date": "2026-12-11T10:52:35Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "9c539ad5",
+   "msg": "mola_mapper: 0.3.0-1 in 'humble/distribution.yaml' [bloom] (#56126)",
+   "author_date": "2026-12-11T10:52:20Z",
+   "committer_date": "2026-12-11T10:52:20Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "46fe3b43",
+   "msg": "mrpt3: 3.8.1-1 in 'jazzy/distribution.yaml' [bloom] (#56125)",
+   "author_date": "2026-12-11T10:52:10Z",
+   "committer_date": "2026-12-11T10:52:10Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "8b017166",
+   "msg": "mp2p_icp: 3.4.0-1 in 'rolling/distribution.yaml' [bloom] (#56124)",
+   "author_date": "2026-12-11T10:51:49Z",
+   "committer_date": "2026-12-11T10:51:49Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "56e55586",
+   "msg": "mp2p_icp: 3.4.0-1 in 'lyrical/distribution.yaml' [bloom] (#56123)",
+   "author_date": "2026-12-11T10:50:45Z",
+   "committer_date": "2026-12-11T10:50:45Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "45755291",
+   "msg": "mp2p_icp: 3.4.0-1 in 'jazzy/distribution.yaml' [bloom] (#56122)",
+   "author_date": "2026-12-11T08:36:30Z",
+   "committer_date": "2026-12-11T08:36:30Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "70f412bc",
+   "msg": "mp2p_icp: 3.4.0-1 in 'humble/distribution.yaml' [bloom] (#56121)",
+   "author_date": "2026-12-11T08:36:19Z",
+   "committer_date": "2026-12-11T08:36:19Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "37011591",
+   "msg": "mola_test_datasets: 0.7.0-1 in 'rolling/distribution.yaml' [bloom] (#56120)",
+   "author_date": "2026-12-11T08:35:36Z",
+   "committer_date": "2026-12-11T08:35:36Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "6223322a",
+   "msg": "mola_test_datasets: 0.7.0-1 in 'lyrical/distribution.yaml' [bloom] (#56119)",
+   "author_date": "2026-12-11T08:35:26Z",
+   "committer_date": "2026-12-11T08:35:26Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "b532946d",
+   "msg": "mola_test_datasets: 0.7.0-1 in 'jazzy/distribution.yaml' [bloom] (#56118)",
+   "author_date": "2026-12-11T08:35:18Z",
+   "committer_date": "2026-12-11T08:35:18Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "4ce42fcd",
+   "msg": "mrpt3: 3.8.1-1 in 'humble/distribution.yaml' [bloom] (#56117)",
+   "author_date": "2026-12-11T08:35:08Z",
+   "committer_date": "2026-12-11T08:35:08Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "df890603",
+   "msg": "mola_test_datasets: 0.7.0-1 in 'humble/distribution.yaml' [bloom] (#56116)",
+   "author_date": "2026-12-11T08:34:57Z",
+   "committer_date": "2026-12-11T08:34:57Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "c9b24c8e",
+   "msg": "keyboard_handler: 0.5.2-1 in 'lyrical/distribution.yaml' [bloom] (#56113)",
+   "author_date": "2026-12-11T08:34:25Z",
+   "committer_date": "2026-12-11T08:34:25Z",
+   "author": "sloretz"
+  },
+  {
+   "sha": "8989bd26",
+   "msg": "rclcpp: 32.0.7-1 in 'lyrical/distribution.yaml' [bloom] (#56112)",
+   "author_date": "2026-12-11T08:34:14Z",
+   "committer_date": "2026-12-11T08:34:14Z",
+   "author": "sloretz"
+  },
+  {
+   "sha": "db6b21c8",
+   "msg": "rosdep: add libtomlplusplus-dev (#55854)\n\n* Add tomlplusplus rosdep key",
+   "author_date": "2026-12-11T01:50:36Z",
+   "committer_date": "2026-12-11T01:50:36Z",
+   "author": "MaximilienNaveau"
+  },
+  {
+   "sha": "d2ed9635",
+   "msg": "beluga: 2.2.0-1 in 'jazzy/distribution.yaml' [bloom] (#56105)",
+   "author_date": "2026-12-10T23:02:13Z",
+   "committer_date": "2026-12-10T23:02:13Z",
+   "author": "glpuga"
+  },
+  {
+   "sha": "feef53b1",
+   "msg": "beluga: 2.2.0-1 in 'humble/distribution.yaml' [bloom] (#56106)",
+   "author_date": "2026-12-10T23:02:06Z",
+   "committer_date": "2026-12-10T23:02:06Z",
+   "author": "glpuga"
+  },
+  {
+   "sha": "459b6765",
+   "msg": "osrf_testing_tools_cpp: 2.3.2-1 in 'lyrical/distribution.yaml' [bloom] (#56110)",
+   "author_date": "2026-12-10T23:01:56Z",
+   "committer_date": "2026-12-10T23:01:56Z",
+   "author": "sloretz"
+  },
+  {
+   "sha": "25855d6e",
+   "msg": "rosbag2: 0.36.0-1 in 'rolling/distribution.yaml' [bloom] (#56111)",
+   "author_date": "2026-12-10T22:36:33Z",
+   "committer_date": "2026-12-10T22:36:33Z",
+   "author": "clalancette"
+  },
+  {
+   "sha": "74aedcf3",
+   "msg": "osrf_testing_tools_cpp: 2.4.0-1 in 'rolling/distribution.yaml' [bloom] (#56109)",
+   "author_date": "2026-12-10T22:19:58Z",
+   "committer_date": "2026-12-10T22:19:58Z",
+   "author": "clalancette"
+  },
+  {
+   "sha": "fed34cc9",
+   "msg": "qt_gui_core: 2.11.2-1 in 'lyrical/distribution.yaml' [bloom] (#56108)",
+   "author_date": "2026-12-10T22:02:12Z",
+   "committer_date": "2026-12-10T22:02:12Z",
+   "author": "sloretz"
+  },
+  {
+   "sha": "a76c3390",
+   "msg": "ros_amr_interop: 2.0.2-1 in 'humble/distribution.yaml' [bloom] (#56107)",
+   "author_date": "2026-12-10T20:54:00Z",
+   "committer_date": "2026-12-10T20:54:00Z",
+   "author": "leandropineda"
+  },
+  {
+   "sha": "bf61fdd1",
+   "msg": "enpose_tracking: 0.3.0-1 in 'rolling/distribution.yaml' [bloom] (#56100)",
+   "author_date": "2026-12-10T16:13:41Z",
+   "committer_date": "2026-12-10T16:13:41Z",
+   "author": "kschauwecker"
+  },
+  {
+   "sha": "b19b81ab",
+   "msg": "qerra_core: 2.6.0-1 in 'jazzy/distribution.yaml' [bloom] (#56104)",
+   "author_date": "2026-12-10T16:13:14Z",
+   "committer_date": "2026-12-10T16:13:14Z",
+   "author": "marunigno-ship-it"
+  },
+  {
+   "sha": "d3ecbbcd",
+   "msg": "gz_fuel_tools_vendor: 0.3.3-1 in 'lyrical/distribution.yaml' [bloom] (#56103)",
+   "author_date": "2026-12-10T16:13:11Z",
+   "committer_date": "2026-12-10T16:13:11Z",
+   "author": "azeey"
+  },
+  {
+   "sha": "9f50854b",
+   "msg": "rosidl_python: 0.27.3-1 in 'lyrical/distribution.yaml' [bloom] (#56102)",
+   "author_date": "2026-12-10T16:12:27Z",
+   "committer_date": "2026-12-10T16:12:27Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "212e2dff",
+   "msg": "rosidl_typesupport_fastrtps: 3.9.8-1 in 'lyrical/distribution.yaml' [bloom] (#56101)",
+   "author_date": "2026-12-10T16:12:12Z",
+   "committer_date": "2026-12-10T16:12:12Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "fd1c3c5b",
+   "msg": "wuji_description: 2026.12.7-1 in 'lyrical/distribution.yaml' [bloom] (#56096)\n\nCo-authored-by: wuji-tech-dev <260395371+wuji-tech-dev@users.noreply.github.com>",
+   "author_date": "2026-12-10T11:48:26Z",
+   "committer_date": "2026-12-10T11:48:26Z",
+   "author": "wuji-tech-dev"
+  },
+  {
+   "sha": "3600e9ae",
+   "msg": "wuji_ros2: 2026.12.7-1 in 'lyrical/distribution.yaml' [bloom] (#56095)\n\nCo-authored-by: wuji-tech-dev <260395371+wuji-tech-dev@users.noreply.github.com>",
+   "author_date": "2026-12-10T11:48:06Z",
+   "committer_date": "2026-12-10T11:48:06Z",
+   "author": "wuji-tech-dev"
+  },
+  {
+   "sha": "2ca8a979",
+   "msg": "turtlebot3: 2.4.0-1 in 'lyrical/distribution.yaml' [bloom] (#56093)\n\nSigned-off-by: Taehun Lim <thlim@robotis.com>",
+   "author_date": "2026-12-10T08:34:59Z",
+   "committer_date": "2026-12-10T08:34:59Z",
+   "author": "routiful"
+  },
+  {
+   "sha": "80a2bfe8",
+   "msg": "turtlebot3: 2.4.0-1 in 'jazzy/distribution.yaml' [bloom] (#56092)\n\nSigned-off-by: Taehun Lim <thlim@robotis.com>",
+   "author_date": "2026-12-10T08:34:37Z",
+   "committer_date": "2026-12-10T08:34:37Z",
+   "author": "routiful"
+  },
+  {
+   "sha": "4177502d",
+   "msg": "turtlebot3: 2.4.0-1 in 'humble/distribution.yaml' [bloom] (#56091)\n\nSigned-off-by: Taehun Lim <thlim@robotis.com>",
+   "author_date": "2026-12-10T08:34:22Z",
+   "committer_date": "2026-12-10T08:34:22Z",
+   "author": "routiful"
+  },
+  {
+   "sha": "71f8faae",
+   "msg": "resource_retriever: 3.9.4-1 in 'lyrical/distribution.yaml' [bloom] (#56085)",
+   "author_date": "2026-12-10T08:33:31Z",
+   "committer_date": "2026-12-10T08:33:31Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "94aae7c0",
+   "msg": "demos: 0.37.11-1 in 'lyrical/distribution.yaml' [bloom] (#56084)",
+   "author_date": "2026-12-10T08:33:16Z",
+   "committer_date": "2026-12-10T08:33:16Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "fdf3e4fb",
+   "msg": "pluginlib: 5.8.6-1 in 'lyrical/distribution.yaml' [bloom] (#56083)",
+   "author_date": "2026-12-10T08:33:05Z",
+   "committer_date": "2026-12-10T08:33:05Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "3fe09762",
+   "msg": "rpyutils: 0.7.3-1 in 'lyrical/distribution.yaml' [bloom] (#56082)",
+   "author_date": "2026-12-10T08:32:49Z",
+   "committer_date": "2026-12-10T08:32:49Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "5a84f565",
+   "msg": "launch_ros: 0.29.11-1 in 'lyrical/distribution.yaml' [bloom] (#56080)",
+   "author_date": "2026-12-10T08:32:37Z",
+   "committer_date": "2026-12-10T08:32:37Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "345f7555",
+   "msg": "rviz: 15.3.2-1 in 'lyrical/distribution.yaml' [bloom] (#56081)",
+   "author_date": "2026-12-10T08:32:18Z",
+   "committer_date": "2026-12-10T08:32:18Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "76365ea4",
+   "msg": "message_filters: 7.4.4-1 in 'lyrical/distribution.yaml' [bloom] (#56079)",
+   "author_date": "2026-12-10T08:31:21Z",
+   "committer_date": "2026-12-10T08:31:21Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "960f940c",
+   "msg": "rcutils: 7.1.5-1 in 'lyrical/distribution.yaml' [bloom] (#56072)",
+   "author_date": "2026-12-10T08:31:00Z",
+   "committer_date": "2026-12-10T08:31:00Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "8c49c577",
+   "msg": "rmw_cyclonedds: 4.1.7-1 in 'lyrical/distribution.yaml' [bloom] (#56071)",
+   "author_date": "2026-12-10T08:29:53Z",
+   "committer_date": "2026-12-10T08:29:53Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "60d9296d",
+   "msg": "rclcpp: 32.0.6-1 in 'lyrical/distribution.yaml' [bloom] (#56070)",
+   "author_date": "2026-12-10T08:28:18Z",
+   "committer_date": "2026-12-10T08:28:18Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "9ef2f523",
+   "msg": "Add Fedora 45 (#55996)\n\nOnce the Fedora 45 jobs stabilize for Rolling and Lyrical, I'll drop the\nFedora 43/44 jobs from the buildfarm and then drop them from declared\nsupport in the distribution.yaml files.\n\nFor rosdep_repo_check, I'm also dropping Fedora 42, which went EOL a\nwhile back.\n\nOnce we drop Fedora 43 from Lyrical in the coming weeks, we can also\ndrop Fedora 43 from rosdep_repo_check.\n\nSigned-off-by: Scott K Logan <logans@cottsay.net>",
+   "author_date": "2026-12-10T05:17:05Z",
+   "committer_date": "2026-12-10T05:17:05Z",
+   "author": "cottsay"
+  },
+  {
+   "sha": "71d42e88",
+   "msg": "demos: 0.38.2-1 in 'rolling/distribution.yaml' [bloom] (#56078)",
+   "author_date": "2026-12-10T04:56:52Z",
+   "committer_date": "2026-12-10T04:56:52Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "ebb661b4",
+   "msg": "ros2cli: 0.43.0-1 in 'rolling/distribution.yaml' [bloom] (#56077)",
+   "author_date": "2026-12-10T04:53:35Z",
+   "committer_date": "2026-12-10T04:53:35Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "ccf7e627",
+   "msg": "geometry2: 0.47.0-1 in 'rolling/distribution.yaml' [bloom] (#56076)",
+   "author_date": "2026-12-10T04:52:07Z",
+   "committer_date": "2026-12-10T04:52:07Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "9493db3f",
+   "msg": "launch_ros: 0.31.0-1 in 'rolling/distribution.yaml' [bloom] (#56075)",
+   "author_date": "2026-12-10T04:51:10Z",
+   "committer_date": "2026-12-10T04:51:10Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "a045dfbd",
+   "msg": "launch: 3.11.0-1 in 'rolling/distribution.yaml' [bloom] (#56074)",
+   "author_date": "2026-12-10T04:50:20Z",
+   "committer_date": "2026-12-10T04:50:20Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "a738f4d3",
+   "msg": "rosidl_typesupport_fastrtps: 3.10.3-1 in 'rolling/distribution.yaml' [bloom] (#56068)",
+   "author_date": "2026-12-10T04:49:11Z",
+   "committer_date": "2026-12-10T04:49:11Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "22c6216e",
+   "msg": "rosidl_python: 0.28.2-1 in 'rolling/distribution.yaml' [bloom] (#56069)",
+   "author_date": "2026-12-10T04:48:35Z",
+   "committer_date": "2026-12-10T04:48:35Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "a322bf81",
+   "msg": "ament_cmake: 2.9.4-1 in 'rolling/distribution.yaml' [bloom] (#56073)",
+   "author_date": "2026-12-10T04:48:05Z",
+   "committer_date": "2026-12-10T04:48:05Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "a1b7d1e6",
+   "msg": "pluginlib: 6.0.4-1 in 'rolling/distribution.yaml' [bloom] (#56067)",
+   "author_date": "2026-12-10T04:47:11Z",
+   "committer_date": "2026-12-10T04:47:11Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "a2351928",
+   "msg": "class_loader: 3.1.0-1 in 'rolling/distribution.yaml' [bloom] (#56066)",
+   "author_date": "2026-12-10T04:46:35Z",
+   "committer_date": "2026-12-10T04:46:35Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "7b1b5d57",
+   "msg": "rclcpp: 33.2.2-1 in 'rolling/distribution.yaml' [bloom] (#56064)",
+   "author_date": "2026-12-10T04:45:44Z",
+   "committer_date": "2026-12-10T04:45:44Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "03b614cb",
+   "msg": "rcpputils: 2.16.0-1 in 'rolling/distribution.yaml' [bloom] (#56065)",
+   "author_date": "2026-12-10T04:45:13Z",
+   "committer_date": "2026-12-10T04:45:13Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "9dddf835",
+   "msg": "rcutils: 7.2.4-1 in 'rolling/distribution.yaml' [bloom] (#56063)",
+   "author_date": "2026-12-10T04:44:30Z",
+   "committer_date": "2026-12-10T04:44:30Z",
+   "author": "mjcarroll"
+  },
+  {
+   "sha": "98fb1d06",
+   "msg": "kddockwidgets_qt6_vendor: 2.5.1-1 in 'jazzy/distribution.yaml' [bloom] (#55850)",
+   "author_date": "2026-12-10T02:54:40Z",
+   "committer_date": "2026-12-10T02:54:40Z",
+   "author": "StefanFabian"
+  },
+  {
+   "sha": "18e4e197",
+   "msg": "ros_amr_interop: 2.0.1-1 in 'humble/distribution.yaml' [bloom] (#55921)",
+   "author_date": "2026-12-10T02:54:35Z",
+   "committer_date": "2026-12-10T02:54:35Z",
+   "author": "leandropineda"
+  },
+  {
+   "sha": "cd3e26c5",
+   "msg": "Add raph_simulator packages for indexing (#55995)",
+   "author_date": "2026-12-10T02:54:30Z",
+   "committer_date": "2026-12-10T02:54:30Z",
+   "author": "bjsowa"
+  },
+  {
+   "sha": "f0aa0613",
+   "msg": "humble: add mola_map_partition (source, doc) (#56062)",
+   "author_date": "2026-12-10T02:54:24Z",
+   "committer_date": "2026-12-10T02:54:24Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "30245b7d",
+   "msg": "robotiq-ros: add source and doc entries for lyrical (#55653)",
+   "author_date": "2026-12-10T02:48:48Z",
+   "committer_date": "2026-12-10T02:48:48Z",
+   "author": "ebarnett3"
+  },
+  {
+   "sha": "b275eaad",
+   "msg": "robotiq-ros: add source and doc entries for jazzy (#55652)",
+   "author_date": "2026-12-10T02:48:44Z",
+   "committer_date": "2026-12-10T02:48:44Z",
+   "author": "ebarnett3"
+  },
+  {
+   "sha": "f46cf590",
+   "msg": "xacro: 2.2.0-1 in 'jazzy/distribution.yaml' [bloom] (#56060)",
+   "author_date": "2026-12-10T02:48:40Z",
+   "committer_date": "2026-12-10T02:48:40Z",
+   "author": "rhaschke"
+  },
+  {
+   "sha": "3a1f0ad7",
+   "msg": "xacro: 2.2.0-1 in 'humble/distribution.yaml' [bloom] (#56059)",
+   "author_date": "2026-12-10T02:48:36Z",
+   "committer_date": "2026-12-10T02:48:36Z",
+   "author": "rhaschke"
+  },
+  {
+   "sha": "d72ace63",
+   "msg": "xacro: 2.2.0-1 in 'lyrical/distribution.yaml' [bloom] (#56058)",
+   "author_date": "2026-12-10T02:48:31Z",
+   "committer_date": "2026-12-10T02:48:31Z",
+   "author": "rhaschke"
+  },
+  {
+   "sha": "22ebf28d",
+   "msg": "xacro: 2.2.0-1 in 'rolling/distribution.yaml' [bloom] (#56057)",
+   "author_date": "2026-12-10T02:48:26Z",
+   "committer_date": "2026-12-10T02:48:26Z",
+   "author": "rhaschke"
+  },
+  {
+   "sha": "1644354b",
+   "msg": "ament_cmake: 2.8.10-1 in 'lyrical/distribution.yaml' [bloom] (#56053)",
+   "author_date": "2026-12-10T02:48:21Z",
+   "committer_date": "2026-12-10T02:48:21Z",
+   "author": "ahcorde"
+  },
+  {
+   "sha": "04f57656",
+   "msg": "ament_cmake: 2.5.8-1 in 'jazzy/distribution.yaml' [bloom] (#56052)",
+   "author_date": "2026-12-10T02:48:17Z",
+   "committer_date": "2026-12-10T02:48:17Z",
+   "author": "ahcorde"
+  },
+  {
+   "sha": "694a6210",
+   "msg": "rviz_2d_overlay_plugins: 1.4.3-1 in 'jazzy/distribution.yaml' [bloom] (#56056)",
+   "author_date": "2026-12-09T15:49:13Z",
+   "committer_date": "2026-12-09T15:49:13Z",
+   "author": "authaldo"
+  },
+  {
+   "sha": "793a8227",
+   "msg": "rviz_2d_overlay_plugins: 1.4.3-1 in 'lyrical/distribution.yaml' [bloom] (#56055)",
+   "author_date": "2026-12-09T15:48:51Z",
+   "committer_date": "2026-12-09T15:48:51Z",
+   "author": "authaldo"
+  },
+  {
+   "sha": "4f18f881",
+   "msg": "rviz_2d_overlay_plugins: 1.4.3-1 in 'rolling/distribution.yaml' [bloom] (#56054)",
+   "author_date": "2026-12-09T15:48:29Z",
+   "committer_date": "2026-12-09T15:48:29Z",
+   "author": "authaldo"
+  },
+  {
+   "sha": "2164f184",
+   "msg": "ament_cmake: 1.3.16-1 in 'humble/distribution.yaml' [bloom] (#56051)",
+   "author_date": "2026-12-09T10:44:51Z",
+   "committer_date": "2026-12-09T10:44:51Z",
+   "author": "ahcorde"
+  },
+  {
+   "sha": "50cba204",
+   "msg": "rbq_ros2: 1.2612.0-1 in 'humble/distribution.yaml' [bloom] (#56050)\n\nCo-authored-by: Hanah Jang <295720196+hanah-jang@users.noreply.github.com>",
+   "author_date": "2026-12-09T09:16:52Z",
+   "committer_date": "2026-12-09T09:16:52Z",
+   "author": "hanah-jang"
+  },
+  {
+   "sha": "559dbe91",
+   "msg": "robotis_interfaces: 1.3.1-1 in 'rolling/distribution.yaml' [bloom] (#56049)\n\nSigned-off-by: Taehun Lim <thlim@robotis.com>",
+   "author_date": "2026-12-09T09:13:54Z",
+   "committer_date": "2026-12-09T09:13:54Z",
+   "author": "routiful"
+  },
+  {
+   "sha": "cb51dee1",
+   "msg": "robotis_interfaces: 1.3.1-1 in 'lyrical/distribution.yaml' [bloom] (#56048)\n\nSigned-off-by: Taehun Lim <thlim@robotis.com>",
+   "author_date": "2026-12-09T09:13:43Z",
+   "committer_date": "2026-12-09T09:13:43Z",
+   "author": "routiful"
+  },
+  {
+   "sha": "a1a69f65",
+   "msg": "dynamixel_hardware_interface: 1.5.4-1 in 'jazzy/distribution.yaml' [bloom] (#56047)\n\nSigned-off-by: Taehun Lim <thlim@robotis.com>",
+   "author_date": "2026-12-09T09:13:33Z",
+   "committer_date": "2026-12-09T09:13:33Z",
+   "author": "routiful"
+  },
+  {
+   "sha": "abba6f96",
+   "msg": "robotis_interfaces: 1.3.1-1 in 'jazzy/distribution.yaml' [bloom] (#56046)\n\nSigned-off-by: Taehun Lim <thlim@robotis.com>",
+   "author_date": "2026-12-09T09:13:22Z",
+   "committer_date": "2026-12-09T09:13:22Z",
+   "author": "routiful"
+  },
+  {
+   "sha": "c8113cc2",
+   "msg": "ros_tutorials: 1.10.10-1 in 'lyrical/distribution.yaml' [bloom] (#56045)",
+   "author_date": "2026-12-09T09:12:49Z",
+   "committer_date": "2026-12-09T09:12:49Z",
+   "author": "sloretz"
+  },
+  {
+   "sha": "1d425239",
+   "msg": "geometry2: 0.45.12-1 in 'lyrical/distribution.yaml' [bloom] (#56044)",
+   "author_date": "2026-12-09T09:12:41Z",
+   "committer_date": "2026-12-09T09:12:41Z",
+   "author": "sloretz"
+  },
+  {
+   "sha": "dfcc2710",
+   "msg": "rmw_zenoh: 0.10.9-1 in 'lyrical/distribution.yaml' [bloom] (#56043)",
+   "author_date": "2026-12-09T09:12:32Z",
+   "committer_date": "2026-12-09T09:12:32Z",
+   "author": "sloretz"
+  },
+  {
+   "sha": "54218800",
+   "msg": "class_loader: 2.9.5-1 in 'lyrical/distribution.yaml' [bloom] (#56042)",
+   "author_date": "2026-12-09T09:12:22Z",
+   "committer_date": "2026-12-09T09:12:22Z",
+   "author": "sloretz"
+  },
+  {
+   "sha": "dc6f993e",
+   "msg": "rqt_bag: 2.2.7-1 in 'lyrical/distribution.yaml' [bloom] (#56041)",
+   "author_date": "2026-12-09T09:12:11Z",
+   "committer_date": "2026-12-09T09:12:11Z",
+   "author": "sloretz"
+  },
+  {
+   "sha": "93902c8b",
+   "msg": "launch: 3.9.10-1 in 'lyrical/distribution.yaml' [bloom] (#56040)",
+   "author_date": "2026-12-09T09:12:00Z",
+   "committer_date": "2026-12-09T09:12:00Z",
+   "author": "sloretz"
+  },
+  {
+   "sha": "4ed8695e",
+   "msg": "image_common: 6.4.11-1 in 'lyrical/distribution.yaml' [bloom] (#56039)",
+   "author_date": "2026-12-09T09:11:35Z",
+   "committer_date": "2026-12-09T09:11:35Z",
+   "author": "sloretz"
+  },
+  {
+   "sha": "c2c4eb90",
+   "msg": "mujoco_ros2_control: 0.1.5-1 in 'humble/distribution.yaml' [bloom] (#56038)",
+   "author_date": "2026-12-08T22:31:05Z",
+   "committer_date": "2026-12-08T22:31:05Z",
+   "author": "saikishor"
+  },
+  {
+   "sha": "6cde3efe",
+   "msg": "mujoco_ros2_control: 0.1.5-1 in 'jazzy/distribution.yaml' [bloom] (#56037)",
+   "author_date": "2026-12-08T22:30:52Z",
+   "committer_date": "2026-12-08T22:30:52Z",
+   "author": "saikishor"
+  },
+  {
+   "sha": "a78564ad",
+   "msg": "mujoco_ros2_control: 0.1.5-1 in 'lyrical/distribution.yaml' [bloom] (#56036)",
+   "author_date": "2026-12-08T22:30:43Z",
+   "committer_date": "2026-12-08T22:30:43Z",
+   "author": "saikishor"
+  },
+  {
+   "sha": "feccb37d",
+   "msg": "mujoco_ros2_control: 0.1.5-1 in 'rolling/distribution.yaml' [bloom] (#56035)",
+   "author_date": "2026-12-08T22:30:28Z",
+   "committer_date": "2026-12-08T22:30:28Z",
+   "author": "saikishor"
+  },
+  {
+   "sha": "7ff1406e",
+   "msg": "ros2_tracing: 8.10.3-1 in 'lyrical/distribution.yaml' [bloom] (#56029)\n\nCo-authored-by: Alejandro Hern\u00e1ndez Cordero <ahcorde@gmail.com>",
+   "author_date": "2026-12-08T09:03:16Z",
+   "committer_date": "2026-12-08T09:03:16Z",
+   "author": "sloretz"
+  },
+  {
+   "sha": "9feb8a7d",
+   "msg": "geometry2: 0.45.11-1 in 'lyrical/distribution.yaml' [bloom] (#56033)\n\nCo-authored-by: Alejandro Hern\u00e1ndez Cordero <ahcorde@gmail.com>",
+   "author_date": "2026-12-08T09:03:08Z",
+   "committer_date": "2026-12-08T09:03:08Z",
+   "author": "sloretz"
+  },
+  {
+   "sha": "f98bf304",
+   "msg": "rosbag2: 0.33.5-1 in 'lyrical/distribution.yaml' [bloom] (#56032)\n\nCo-authored-by: Alejandro Hern\u00e1ndez Cordero <ahcorde@gmail.com>",
+   "author_date": "2026-12-08T09:02:57Z",
+   "committer_date": "2026-12-08T09:02:57Z",
+   "author": "sloretz"
+  },
+  {
+   "sha": "5cb8121e",
+   "msg": "rclpy: 10.0.12-1 in 'lyrical/distribution.yaml' [bloom] (#56030)",
+   "author_date": "2026-12-08T08:00:56Z",
+   "committer_date": "2026-12-08T08:00:56Z",
+   "author": "sloretz"
+  },
+  {
+   "sha": "4afef742",
+   "msg": "ros2cli: 0.40.11-2 in 'lyrical/distribution.yaml' [bloom] (#56027)",
+   "author_date": "2026-12-08T01:27:42Z",
+   "committer_date": "2026-12-08T01:27:42Z",
+   "author": "sloretz"
+  },
+  {
+   "sha": "ab75c5dd",
+   "msg": "Migrate PR labeler from pull_request_target to pull_request + workflow_run (#56028)\n\nSigned-off-by: Shane Loretz <sloretz@intrinsic.ai>",
+   "author_date": "2026-12-08T01:25:51Z",
+   "committer_date": "2026-12-08T01:25:51Z",
+   "author": "sloretz"
+  },
+  {
+   "sha": "0b6e1189",
+   "msg": "rmw_fastrtps: 9.4.12-1 in 'lyrical/distribution.yaml' [bloom] (#55981)",
+   "author_date": "2026-12-07T23:22:46Z",
+   "committer_date": "2026-12-07T23:22:46Z",
+   "author": "ahcorde"
+  },
+  {
+   "sha": "0a4d9957",
+   "msg": "rmw_implementation: 3.1.8-1 in 'lyrical/distribution.yaml' [bloom] (#55973)",
+   "author_date": "2026-12-07T23:22:35Z",
+   "committer_date": "2026-12-07T23:22:35Z",
+   "author": "ahcorde"
+  },
+  {
+   "sha": "1a3d27f2",
+   "msg": "rclcpp: 32.0.5-1 in 'lyrical/distribution.yaml' [bloom] (#55982)",
+   "author_date": "2026-12-07T23:22:15Z",
+   "committer_date": "2026-12-07T23:22:15Z",
+   "author": "ahcorde"
+  },
+  {
+   "sha": "377b2cd4",
+   "msg": "rcl: 10.4.6-1 in 'lyrical/distribution.yaml' [bloom] (#55983)",
+   "author_date": "2026-12-07T23:21:59Z",
+   "committer_date": "2026-12-07T23:21:59Z",
+   "author": "ahcorde"
+  },
+  {
+   "sha": "b4f96a5a",
+   "msg": "rosidl: 5.2.3-1 in 'lyrical/distribution.yaml' [bloom] (#55984)",
+   "author_date": "2026-12-07T23:21:41Z",
+   "committer_date": "2026-12-07T23:21:41Z",
+   "author": "ahcorde"
+  },
+  {
+   "sha": "efb6ae7d",
+   "msg": "generate_parameter_library: 1.5.0-1 in 'lyrical/distribution.yaml' [bloom] (#56022)\n\nCo-authored-by: Alejandro Hern\u00e1ndez Cordero <ahcorde@gmail.com>",
+   "author_date": "2026-12-07T09:26:06Z",
+   "committer_date": "2026-12-07T09:26:06Z",
+   "author": "christophfroehlich"
+  },
+  {
+   "sha": "d4d0048b",
+   "msg": "gz_sim_vendor: 0.0.14-1 in 'jazzy/distribution.yaml' [bloom] (#56021)\n\nCo-authored-by: Alejandro Hern\u00e1ndez Cordero <ahcorde@gmail.com>",
+   "author_date": "2026-12-07T09:25:56Z",
+   "committer_date": "2026-12-07T09:25:56Z",
+   "author": "azeey"
+  },
+  {
+   "sha": "c45dd408",
+   "msg": "generate_parameter_library: 0.7.8-1 in 'humble/distribution.yaml' [bloom] (#56025)",
+   "author_date": "2026-12-07T09:23:46Z",
+   "committer_date": "2026-12-07T09:23:46Z",
+   "author": "christophfroehlich"
+  },
+  {
+   "sha": "5a70ed1d",
+   "msg": "gps_umd: 4.1.0-1 in 'jazzy/distribution.yaml' [bloom] (#56019)\n\nCo-authored-by: Alejandro Hern\u00e1ndez Cordero <ahcorde@gmail.com>",
+   "author_date": "2026-12-07T09:23:31Z",
+   "committer_date": "2026-12-07T09:23:31Z",
+   "author": "danthony06"
+  },
+  {
+   "sha": "e2db9334",
+   "msg": "generate_parameter_library: 0.7.8-1 in 'jazzy/distribution.yaml' [bloom] (#56024)",
+   "author_date": "2026-12-07T09:23:21Z",
+   "committer_date": "2026-12-07T09:23:21Z",
+   "author": "christophfroehlich"
+  },
+  {
+   "sha": "561a70e5",
+   "msg": "generate_parameter_library: 1.5.0-2 in 'rolling/distribution.yaml' [bloom] (#56023)",
+   "author_date": "2026-12-07T09:23:12Z",
+   "committer_date": "2026-12-07T09:23:12Z",
+   "author": "christophfroehlich"
+  },
+  {
+   "sha": "4438ed96",
+   "msg": "gps_umd: 4.1.0-1 in 'rolling/distribution.yaml' [bloom] (#56017)\n\nCo-authored-by: Alejandro Hern\u00e1ndez Cordero <ahcorde@gmail.com>",
+   "author_date": "2026-12-07T09:22:30Z",
+   "committer_date": "2026-12-07T09:22:30Z",
+   "author": "danthony06"
+  },
+  {
+   "sha": "03ae4ddb",
+   "msg": "ros2_controllers: 6.11.1-1 in 'rolling/distribution.yaml' [bloom] (#56010)\n\nCo-authored-by: Alejandro Hern\u00e1ndez Cordero <ahcorde@gmail.com>",
+   "author_date": "2026-12-07T09:22:20Z",
+   "committer_date": "2026-12-07T09:22:20Z",
+   "author": "christophfroehlich"
+  },
+  {
+   "sha": "fd080de1",
+   "msg": "gps_umd: 4.1.0-1 in 'humble/distribution.yaml' [bloom] (#56020)",
+   "author_date": "2026-12-07T09:21:58Z",
+   "committer_date": "2026-12-07T09:21:58Z",
+   "author": "danthony06"
+  },
+  {
+   "sha": "dca6a070",
+   "msg": "xacro: 2.1.2-1 in 'rolling/distribution.yaml' [bloom] (#56006)\n\nCo-authored-by: Alejandro Hern\u00e1ndez Cordero <ahcorde@gmail.com>",
+   "author_date": "2026-12-07T09:21:35Z",
+   "committer_date": "2026-12-07T09:21:35Z",
+   "author": "rhaschke"
+  },
+  {
+   "sha": "3e917df0",
+   "msg": "jsk_common: 3.0.6-1 in 'jazzy/distribution.yaml' [bloom] (#56002)\n\nCo-authored-by: Alejandro Hern\u00e1ndez Cordero <ahcorde@gmail.com>",
+   "author_date": "2026-12-07T09:21:27Z",
+   "committer_date": "2026-12-07T09:21:27Z",
+   "author": "k-okada"
+  },
+  {
+   "sha": "8ef123f6",
+   "msg": "mola_input_rosbag1: 0.7.0-1 in 'humble/distribution.yaml' [bloom] (#55998)\n\nCo-authored-by: Alejandro Hern\u00e1ndez Cordero <ahcorde@gmail.com>",
+   "author_date": "2026-12-07T09:21:06Z",
+   "committer_date": "2026-12-07T09:21:06Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "0ad24e6a",
+   "msg": "gps_umd: 4.1.0-1 in 'lyrical/distribution.yaml' [bloom] (#56018)",
+   "author_date": "2026-12-07T09:20:58Z",
+   "committer_date": "2026-12-07T09:20:58Z",
+   "author": "danthony06"
+  },
+  {
+   "sha": "f2e59486",
+   "msg": "ros2_controllers: 6.11.1-1 in 'lyrical/distribution.yaml' [bloom] (#56011)",
+   "author_date": "2026-12-07T09:20:27Z",
+   "committer_date": "2026-12-07T09:20:27Z",
+   "author": "christophfroehlich"
+  },
+  {
+   "sha": "307676e0",
+   "msg": "xacro: 2.1.2-1 in 'humble/distribution.yaml' [bloom] (#56009)",
+   "author_date": "2026-12-07T09:20:05Z",
+   "committer_date": "2026-12-07T09:20:05Z",
+   "author": "rhaschke"
+  },
+  {
+   "sha": "7655f33f",
+   "msg": "xacro: 2.1.2-1 in 'jazzy/distribution.yaml' [bloom] (#56008)",
+   "author_date": "2026-12-07T09:19:46Z",
+   "committer_date": "2026-12-07T09:19:46Z",
+   "author": "rhaschke"
+  },
+  {
+   "sha": "4b5ef2da",
+   "msg": "xacro: 2.1.2-1 in 'lyrical/distribution.yaml' [bloom] (#56007)",
+   "author_date": "2026-12-07T09:19:36Z",
+   "committer_date": "2026-12-07T09:19:36Z",
+   "author": "rhaschke"
+  },
+  {
+   "sha": "a2b010de",
+   "msg": "jsk_common_msgs: 5.0.3-1 in 'rolling/distribution.yaml' [bloom] (#56005)",
+   "author_date": "2026-12-07T09:19:08Z",
+   "committer_date": "2026-12-07T09:19:08Z",
+   "author": "k-okada"
+  },
+  {
+   "sha": "cc95a5c5",
+   "msg": "jsk_common: 3.0.6-1 in 'rolling/distribution.yaml' [bloom] (#56004)",
+   "author_date": "2026-12-07T09:18:55Z",
+   "committer_date": "2026-12-07T09:18:55Z",
+   "author": "k-okada"
+  },
+  {
+   "sha": "92f489dc",
+   "msg": "jsk_common: 3.0.6-1 in 'lyrical/distribution.yaml' [bloom] (#56003)",
+   "author_date": "2026-12-07T09:18:34Z",
+   "committer_date": "2026-12-07T09:18:34Z",
+   "author": "k-okada"
+  },
+  {
+   "sha": "fc203682",
+   "msg": "mola_input_rosbag1: 0.7.0-1 in 'rolling/distribution.yaml' [bloom] (#56001)",
+   "author_date": "2026-12-07T09:18:05Z",
+   "committer_date": "2026-12-07T09:18:05Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "f6beaeef",
+   "msg": "mola_input_rosbag1: 0.7.0-1 in 'lyrical/distribution.yaml' [bloom] (#56000)",
+   "author_date": "2026-12-07T09:17:53Z",
+   "committer_date": "2026-12-07T09:17:53Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "5a572465",
+   "msg": "mola_input_rosbag1: 0.7.0-1 in 'jazzy/distribution.yaml' [bloom] (#55999)",
+   "author_date": "2026-12-07T09:17:26Z",
+   "committer_date": "2026-12-07T09:17:26Z",
+   "author": "jlblancoc"
+  },
+  {
+   "sha": "da7ff9f1",
+   "msg": "rosbridge_suite: 4.3.0-1 in 'lyrical/distribution.yaml' [bloom] (#55991)",
+   "author_date": "2026-12-07T09:16:00Z",
+   "committer_date": "2026-12-07T09:16:00Z",
+   "author": "bjsowa"
+  },
+  {
+   "sha": "716d0321",
+   "msg": "depthai: 3.13.0-1 in 'lyrical/distribution.yaml' [bloom] (#55966)\n\nCo-authored-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "author_date": "2026-12-07T09:15:31Z",
+   "committer_date": "2026-12-07T09:15:31Z",
+   "author": "asahtik"
+  },
+  {
+   "sha": "9e8bfd81",
+   "msg": "gz_fuel_tools_vendor: 0.3.2-1 in 'lyrical/distribution.yaml' [bloom] (#55963)\n\nCo-authored-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "author_date": "2026-12-07T09:15:13Z",
+   "committer_date": "2026-12-07T09:15:13Z",
+   "author": "caguero"
+  },
+  {
+   "sha": "b3aeb56e",
+   "msg": "gz_transport_vendor: 0.3.7-1 in 'lyrical/distribution.yaml' [bloom] (#55961)\n\nCo-authored-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "author_date": "2026-12-07T09:15:04Z",
+   "committer_date": "2026-12-07T09:15:04Z",
+   "author": "caguero"
+  },
+  {
+   "sha": "70a769cc",
+   "msg": "multisensor_calibration: 2.2.2-1 in 'lyrical/distribution.yaml' [bloom] (#55959)\n\nCo-authored-by: Michael Carroll <mjcarroll.oss@gmail.com>",
+   "author_date": "2026-12-07T09:14:55Z",
+   "committer_date": "2026-12-07T09:14:55Z",
+   "author": "migranram"
+  },
+  {
+   "sha": "7ca624b2",
+   "msg": "robotraconteur: 1.3.2-1 in 'lyrical/distribution.yaml' [bloom] (#55956)",
+   "author_date": "2026-12-07T09:14:32Z",
+   "committer_date": "2026-12-07T09:14:32Z",
+   "author": "johnwason"
+  },
+  {
+   "sha": "228c7e80",
+   "msg": "depthai-ros: 3.5.0-1 in 'lyrical/distribution.yaml' [bloom] (#55951)",
+   "author_date": "2026-12-07T09:14:20Z",
+   "committer_date": "2026-12-07T09:14:20Z",
+   "author": "asahtik"
+  }
+ ]
+}
